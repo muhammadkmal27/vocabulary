@@ -4080,6 +4080,17 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "panting": { base: "pant", category: "Continuous / Gerund (-ing)", meaning: "tercungap-cungap kehausan" },
   "sniffing": { base: "sniff", category: "Continuous / Gerund (-ing)", meaning: "menghidu / menjilat-jilat" },
   "empowering": { base: "empower", category: "Continuous / Gerund (-ing)", meaning: "memberi kekuatan semangat" },
+  "blemished": {
+    base: "blemish",
+    pos: "verb",
+    explanation: "Bentuk past tense / past participle bagi blemish (mencemarkan / menodai).",
+  },
+  "wildfires": {
+    base: "wildfire",
+    pos: "noun",
+    explanation: "Bentuk jamak bagi wildfire (kebakaran hutan).",
+  },
+
 };
 
 /**

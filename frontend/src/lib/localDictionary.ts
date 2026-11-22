@@ -8598,4 +8598,13 @@ export const localDictionary: Record<string, string> = {
   "overshot": "melebihi had masa / melampaui sasaran",
   "blackmailing": "memujuk secara halus / mendesak secara kiasan",
   "stampeding": "kesesakan berasak-asak / tolak-menolak",
+  "atrophy": "pengecutan otot / kemerosotan tisu",
+  "qiraat": "kaedah bacaan al-Quran",
+  "blemish": "cacat cela / noda / keaiban",
+  "blemished": "tercela / ternoda / mempunyai aib",
+  "flab": "lemak menggeleber / kendur",
+  "hindrance": "halangan / rintangan",
+  "muscular": "berkaitan otot / berotot",
+  "perpetrated": "dilakukan / dilakukan secara zalim",
+  "wildfires": "kebakaran hutan liar",
 };

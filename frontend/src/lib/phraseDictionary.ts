@@ -3112,6 +3112,14 @@ export const phraseDictionary: Record<string, string> = {
   "give preference to": "mengutamakan / mendahulukan orang lain",
   "go into jannah": "melangkah masuk ke dalam syurga",
   "establish your prayer": "dirikanlah solatmu",
+  "resting face": "riak wajah sewaktu diam / ekspresi tenang",
+  "breaking point": "titik kemuncak / saat genting",
+  "ace it": "mencapai kejayaan cemerlang",
+  "quit sins": "meninggalkan dosa maksiat",
+  "underlying intentions": "niat yang tersirat di sanubari",
+  "off by heart": "di luar kepala / menghafal secara lancar",
+  "spinal muscular atrophy": "atrofi otot spina (SMA)",
+
 };
 
 /**
