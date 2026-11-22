@@ -3097,6 +3097,21 @@ export const phraseDictionary: Record<string, string> = {
   "keep it moving": "teruskan melangkah ke hadapan",
   "turn to allah": "kembali dan bertaubat kepada Allah",
   "source of distress": "punca keresahan / penderitaan",
+  "watch your tongue": "peliharalah lidahmu / jaga tutur katamu",
+  "don't get angry": "janganlah kamu marah",
+  "on many occasions": "dalam banyak kesempatan / sering kali",
+  "piece of advice": "sebutir nasihat / sepatah pesanan",
+  "house of allah": "rumah Allah / masjid",
+  "first pillar of islam": "rukun Islam yang pertama",
+  "day of qiyamah": "hari kiamat",
+  "don't judge a book by its cover": "jangan menilai seseorang dari luarannya sahaja",
+  "mercy of allah": "limpah rahmat Allah",
+  "in the same boat": "berada dalam nasib atau keadaan yang sama",
+  "burst the bubble": "memecahkan ilusi / menyedarkan hakikat sebenar",
+  "stand up for": "membela nasib / mempertahankan",
+  "give preference to": "mengutamakan / mendahulukan orang lain",
+  "go into jannah": "melangkah masuk ke dalam syurga",
+  "establish your prayer": "dirikanlah solatmu",
 };
 
 /**

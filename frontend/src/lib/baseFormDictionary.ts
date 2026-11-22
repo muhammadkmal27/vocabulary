@@ -4070,6 +4070,16 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "steadfast": { base: "steadfast", category: "Adjective", meaning: "teguh / istiqamah" },
   "accusing": { base: "accuse", category: "Continuous / Gerund (-ing)", meaning: "menuduh" },
   "financing": { base: "finance", category: "Continuous / Gerund (-ing)", meaning: "membiayai" },
+  "widowed": { base: "widow", category: "Past Tense (V2/V3)", meaning: "kematian pasangan / menduda / menjanda" },
+  "overshot": { base: "overshoot", category: "Past Tense (V2)", meaning: "telah melebihi had masa" },
+  "witnessing": { base: "witness", category: "Continuous / Gerund (-ing)", meaning: "menyaksikan" },
+  "bleeding": { base: "bleed", category: "Continuous / Gerund (-ing)", meaning: "berdarah / penderitaan luka" },
+  "displaced": { base: "displace", category: "Past Participle (V3)", meaning: "kehilangan tempat tinggal" },
+  "perpetrated": { base: "perpetrate", category: "Past Participle (V3)", meaning: "dilakukan / dilakukan secara zalim" },
+  "quenching": { base: "quench", category: "Continuous / Gerund (-ing)", meaning: "menghilangkan kehausan" },
+  "panting": { base: "pant", category: "Continuous / Gerund (-ing)", meaning: "tercungap-cungap kehausan" },
+  "sniffing": { base: "sniff", category: "Continuous / Gerund (-ing)", meaning: "menghidu / menjilat-jilat" },
+  "empowering": { base: "empower", category: "Continuous / Gerund (-ing)", meaning: "memberi kekuatan semangat" },
 };
 
 /**

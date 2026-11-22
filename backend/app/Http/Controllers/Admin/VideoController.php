@@ -104,12 +104,14 @@ class VideoController extends Controller
             'PYbU9cRrtFc' => '5SCimpKsK5E',
             'bxQEtrhjuXo' => 'DgpZs-VMLaM',
             'gMc0jRygktg' => '7YYIiVbkALo',
+            'fEif1GIWhFg' => '8NvN8o_z5Jk',
         ];
         $fetchId = $mirrorMap[$youtubeVideoId] ?? $youtubeVideoId;
 
         // Time offset adjustment for mirror videos with intro bumpers (in seconds)
         $mirrorOffsetMap = [
             '6rXG_fPTbl8' => -3.105,
+            'fEif1GIWhFg' => 11.2,
         ];
         $timeOffset = $mirrorOffsetMap[$youtubeVideoId] ?? 0.0;
 
