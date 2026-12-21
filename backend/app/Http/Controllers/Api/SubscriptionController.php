@@ -125,11 +125,15 @@ class SubscriptionController extends Controller
             try {
                 $stripeSub = $this->stripe->getSubscription($activeSub->stripe_subscription_id);
                 if ($stripeSub) {
-                    $activeSub->update([
+                    $syncData = [
                         'stripe_status' => $stripeSub->status,
                         'auto_renew' => !$stripeSub->cancel_at_period_end,
                         'ends_at' => $stripeSub->cancel_at ? \Illuminate\Support\Carbon::createFromTimestamp($stripeSub->cancel_at) : null,
-                    ]);
+                    ];
+                    if (in_array($stripeSub->status, ['canceled', 'unpaid', 'incomplete_expired'], true) && !$activeSub->canceled_at) {
+                        $syncData['canceled_at'] = now();
+                    }
+                    $activeSub->update($syncData);
                     // Refresh model and relation
                     $activeSub = $activeSub->fresh('plan');
                 }

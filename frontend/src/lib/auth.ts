@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback } from "react";
+import { getOrCreateVisitorId } from "./visitor";
 
 const Ctx = React.createContext<any>(null);
 
@@ -53,7 +54,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       await fetch("/api/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password, "cf-turnstile-response": turnstileToken }),
+        body: JSON.stringify({
+          email,
+          password,
+          "cf-turnstile-response": turnstileToken,
+          visitor_id: getOrCreateVisitorId(),
+        }),
       })
     ).json();
     setToken(res.token);
@@ -74,6 +80,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             password,
             password_confirmation: pw2,
             "cf-turnstile-response": turnstileToken,
+            visitor_id: getOrCreateVisitorId(),
           }),
         })
       ).json();

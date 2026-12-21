@@ -1,0 +1,28 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::table('site_visitors', function (Blueprint $table) {
+            $table->string('first_page', 255)->nullable()->after('last_page');
+        });
+
+        // Rekod halaman terakhir sedia ada sebagai halaman pertama bagi data lama
+        DB::table('site_visitors')
+            ->whereNull('first_page')
+            ->update(['first_page' => DB::raw('last_page')]);
+    }
+
+    public function down(): void
+    {
+        Schema::table('site_visitors', function (Blueprint $table) {
+            $table->dropColumn('first_page');
+        });
+    }
+};

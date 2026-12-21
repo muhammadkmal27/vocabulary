@@ -15,6 +15,7 @@ class SiteVisitor extends Model
         'ip_address',
         'user_agent',
         'last_page',
+        'first_page',
         'visits_count',
         'last_seen_at',
     ];

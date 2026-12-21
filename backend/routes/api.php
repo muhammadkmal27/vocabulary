@@ -1,4 +1,5 @@
 <?php
+use App\Http\Controllers\Admin\AnalyticsController;
 use App\Http\Controllers\Admin\CouponController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\LanguageController;
@@ -107,6 +108,10 @@ Route::middleware('auth:sanctum')->group(function () {
 Route::middleware(['auth:sanctum', 'admin'])->prefix('admin')->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index']);
     Route::get('/dashboard/live', [DashboardController::class, 'live']);
+
+    Route::get('/analytics/overview', [AnalyticsController::class, 'overview']);
+    Route::get('/analytics/features', [AnalyticsController::class, 'features']);
+    Route::get('/analytics/attribution', [AnalyticsController::class, 'attribution']);
     
     Route::apiResource('languages', LanguageController::class);
     Route::apiResource('languages.levels', LevelController::class)->shallow();

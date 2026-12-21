@@ -1,18 +1,23 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import {
   Users,
   CreditCard,
   Languages,
   BookOpen,
-  TrendingUp,
   DollarSign,
   Loader2,
   AlertCircle,
+  Activity,
+  ArrowRight,
 } from "lucide-react";
 import { useAuth } from "@/lib/auth";
+import UserAnalyticsCards from "@/components/admin/UserAnalyticsCards";
+import type { AnalyticsOverview } from "@/lib/analytics";
 
 interface DashboardStats {
   live_now: number;
@@ -43,29 +48,38 @@ interface DashboardStats {
 export default function AdminDashboardPage() {
   const { token } = useAuth();
   const [stats, setStats] = useState<DashboardStats | null>(null);
+  const [analytics, setAnalytics] = useState<AnalyticsOverview | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
   useEffect(() => {
     let isMounted = true;
 
-    // 1. Muatkan data penuh statistik dashboard kali pertama
+    // 1. Muatkan data penuh statistik dashboard & analitik pengguna kali pertama
     const fetchFullStats = async () => {
       if (!token) return;
       try {
         setLoading(true);
         setError("");
-        const res = await fetch("/api/admin/dashboard", {
-          headers: {
-            Authorization: `Bearer ${token}`,
-            Accept: "application/json",
-          },
-        });
+        const headers = {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/json",
+        };
+        const [res, analyticsRes] = await Promise.all([
+          fetch("/api/admin/dashboard", { headers }),
+          fetch("/api/admin/analytics/overview", { headers }),
+        ]);
         if (!res.ok) throw new Error("Gagal memuatkan statistik dashboard.");
         const data = await res.json();
-        if (isMounted) setStats(data);
-      } catch (err: any) {
-        if (isMounted) setError(err.message || "Ralat sambungan pelayan.");
+        const analyticsData = analyticsRes.ok ? await analyticsRes.json() : null;
+        if (isMounted) {
+          setStats(data);
+          setAnalytics(analyticsData);
+        }
+      } catch (err) {
+        if (isMounted) {
+          setError(err instanceof Error ? err.message : "Ralat sambungan pelayan.");
+        }
       } finally {
         if (isMounted) setLoading(false);
       }
@@ -252,6 +266,36 @@ export default function AdminDashboardPage() {
             </CardContent>
           </Card>
         ))}
+      </div>
+
+      {/* User Analytics */}
+      <div className="space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div>
+            <h2 className="text-lg font-bold flex items-center gap-2">
+              <Activity className="w-5 h-5 text-primary" />
+              User Analytics
+            </h2>
+            <p className="text-xs text-muted-foreground">
+              Pertumbuhan pengguna aktif, retensi, pendaftaran, pelanggan berbayar & churn
+            </p>
+          </div>
+          <Link href="/admin/analytics">
+            <Button variant="outline" size="sm">
+              Pusat Analitik
+              <ArrowRight className="w-4 h-4 ml-2" />
+            </Button>
+          </Link>
+        </div>
+        {analytics ? (
+          <UserAnalyticsCards overview={analytics} />
+        ) : (
+          <Card>
+            <CardContent className="p-5 text-sm text-muted-foreground">
+              Data analitik pengguna tidak dapat dimuatkan buat masa ini.
+            </CardContent>
+          </Card>
+        )}
       </div>
 
       {/* Revenue Card */}

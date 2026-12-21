@@ -161,7 +161,7 @@ class StripeService
     public function cancelSubscription(Subscription $subscription): void
     {
         $this->getStripe()->subscriptions->cancel($subscription->stripe_subscription_id);
-        $subscription->update(['stripe_status' => 'canceled', 'auto_renew' => false]);
+        $subscription->update(['stripe_status' => 'canceled', 'auto_renew' => false, 'canceled_at' => now()]);
 
         // Fix #10: Security event logging
         Log::info('Stripe subscription canceled', [
@@ -193,7 +193,7 @@ class StripeService
                 ->where('payment_gateway', 'stripe')
                 ->where('stripe_status', 'active')
                 ->where('stripe_subscription_id', '!=', $session->subscription)
-                ->update(['stripe_status' => 'canceled', 'auto_renew' => false]);
+                ->update(['stripe_status' => 'canceled', 'auto_renew' => false, 'canceled_at' => now()]);
 
             Subscription::updateOrCreate(
                 ['stripe_subscription_id' => $session->subscription],
@@ -275,6 +275,16 @@ class StripeService
                 'ends_at' => $stripeSub->cancel_at ? \Illuminate\Support\Carbon::createFromTimestamp($stripeSub->cancel_at) : null,
             ]);
 
+        if (in_array($stripeSub->status, ['canceled', 'unpaid', 'incomplete_expired'], true)) {
+            Subscription::where('stripe_subscription_id', $stripeSub->id)
+                ->whereNull('canceled_at')
+                ->update([
+                    'canceled_at' => $stripeSub->ended_at
+                        ? \Illuminate\Support\Carbon::createFromTimestamp($stripeSub->ended_at)
+                        : now(),
+                ]);
+        }
+
         // Fix #10: Security event logging
         Log::info('Stripe subscription synced', [
             'stripe_subscription_id' => $stripeSub->id,
@@ -293,6 +303,7 @@ class StripeService
                 'stripe_status' => 'canceled',
                 'auto_renew' => false,
                 'ends_at' => $stripeSub->ended_at ? \Illuminate\Support\Carbon::createFromTimestamp($stripeSub->ended_at) : now(),
+                'canceled_at' => $stripeSub->ended_at ? \Illuminate\Support\Carbon::createFromTimestamp($stripeSub->ended_at) : now(),
             ]);
 
         // Fix #10: Security event logging

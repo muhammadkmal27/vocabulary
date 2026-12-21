@@ -210,7 +210,7 @@ class ToyyibPayService
             }
 
             // Deactivate other existing subscriptions
-            $user->subscriptions()->update(['stripe_status' => 'canceled', 'auto_renew' => false]);
+            $user->subscriptions()->update(['stripe_status' => 'canceled', 'auto_renew' => false, 'canceled_at' => now()]);
 
             // Create active subscription based on duration_months
             $durationMonths = $plan->duration_months;

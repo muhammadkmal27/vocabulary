@@ -7,6 +7,7 @@ import { useAuth } from "@/lib/auth";
 import {
   Brain,
   LayoutDashboard,
+  BarChart3,
   Languages,
   Layers,
   BookOpen,
@@ -24,6 +25,7 @@ import { Badge } from "@/components/ui/badge";
 
 const NAV_ITEMS = [
   { href: "/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/admin/analytics", label: "Pusat Analitik", icon: BarChart3 },
   { href: "/admin/languages", label: "Bahasa", icon: Languages },
   { href: "/admin/levels", label: "Level", icon: Layers },
   { href: "/admin/sentences", label: "Ayat", icon: BookOpen },

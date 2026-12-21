@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Brain } from "lucide-react";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
+import { getOrCreateVisitorId } from "@/lib/visitor";
 
 function CallbackContent() {
   const router = useRouter();
@@ -20,7 +21,10 @@ function CallbackContent() {
 
     const exchangeCode = async () => {
       try {
-        const res = await fetch(`/api/auth/google/callback?code=${code}`);
+        const vid = getOrCreateVisitorId();
+        const params = new URLSearchParams({ code });
+        if (vid) params.set("visitor_id", vid);
+        const res = await fetch(`/api/auth/google/callback?${params.toString()}`);
         const data = await res.json();
         
         if (data.token && data.user) {
