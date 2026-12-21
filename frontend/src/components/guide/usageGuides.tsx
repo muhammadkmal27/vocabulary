@@ -6,7 +6,6 @@ import {
   Film,
   MousePointerClick,
   RotateCcw,
-  Sparkles,
   Video,
   Volume2,
 } from "lucide-react";
@@ -299,39 +298,6 @@ export const HOME_USAGE_SLIDES: UsageGuideSlide[] = [
         <Highlight>
           Sebab itulah ada ciri <strong className="text-white">Ulang Level (Review)</strong> dan{" "}
           <strong className="text-white">Listening Mode</strong> untuk memudahkan ulangan.
-        </Highlight>
-      </div>
-    ),
-    nextLabel: "Laman Utama",
-  },
-  {
-    badge: "Laman Utama",
-    title: "Pilih Bahasa & Level Anda",
-    icon: Sparkles,
-    body: (
-      <div className="space-y-2.5">
-        <Point>
-          Pilih bahasa di bahagian atas untuk menukar bahasa pembelajaran.
-        </Point>
-        <Point>
-          Kad utama memaparkan level semasa anda beserta kemajuan peratus. Tekan{" "}
-          <strong className="text-white">Mula Level</strong> atau{" "}
-          <strong className="text-white">Sambung Belajar</strong> untuk mula menghafal.
-        </Point>
-        <Point>
-          Bila level sudah 100% selesai, butang bertukar kepada{" "}
-          <strong className="text-white">Ulang Level (Review)</strong> untuk recap ayat yang
-          belum hafal.
-        </Point>
-        <Point>
-          Buka <strong className="text-white">Semua Level</strong> untuk melihat dan memilih
-          mana-mana level lama yang ingin diulang.
-        </Point>
-        <Highlight>
-          Panduan Kuiz juga ada di sini — tekan butang{" "}
-          <strong className="text-white">CARA PENGGUNAAN</strong> di laman utama ini bila-bila
-          masa. Untuk panduan Video &amp; Video Khas, butang CARA PENGGUNAAN ada di halaman
-          masing-masing.
         </Highlight>
       </div>
     ),

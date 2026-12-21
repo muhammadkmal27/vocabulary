@@ -2,7 +2,8 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **55 Video (L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, PH61HNWHCyU, VgHWqe0ltxs, kzIu3hrdqRM, Vdug1pNex54, xUqhH8gHdJw, 6M-NQKRdNuM, l1Zwj51KF9g, ntv3dJv8wqQ, qMmn1Lqh95M, butrsoKNPz4, EiuTxK2MbAo, KrzPe8NrRd4, qWubL2TGPlc, cRmeK1tKuiY, fH49JET37eY, 6MEIPR3f4u0, OTwmuzD-n2w, dsQkLDtVy4Q, Je-6cTCJtwM, SNmETUE2GFA, nFfMy76PfIc, EuyDY1bKkpk, FwbSkCofNA4, Ay8sLvO2jGQ, mu0BjJXXExY, TsjC5a7AwYU, 1JCCeBE81WQ, LZPqtScwpJQ, ziRT5GhtgvY, Ie8ebDeH7ck, 7pwXrrBg3Hw, TG9SrLECiBE, MjBmrgGibp8, xs_8xmFqRJ4, -geIvYlfJFE, GdxpXf9LUQY, 2hS9znm69Us, MuGN25xKrYA, 3XVWvBus08M, vtu7mc_hv4o, 7Nz-pDRDjVU, Mto6kv1Vv9k, EKYp-MiXXUs, 5AQjsPpNDsw, PG_4AyIrLzQ, PYbU9cRrtFc, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ) = ✅ SIAP**
+> Video Siap Sedia di Web: **10 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ) = ✅ SIAP**
+> Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
 
@@ -245,210 +246,189 @@
 | 231 | eD_vW53xwbU | This One Act Can Multiply Your Rewards \| Mufti Menk - Ramadan Reflections - Ep10 | 📱 Video Pendek (Reflections ~1 min) |
 | 232 | OPxVUoqOPoQ | What's Wealth Test? \| Mufti Menk - Ramadan Reflections - Ep11 | 📱 Video Pendek (Reflections ~1 min) |
 | 233 | J9H65enJzNk | Who Enters Jannah First? \| Mufti Menk - Ramadan Reflections - Ep12 | 📱 Video Pendek (Reflections ~1 min) |
+| 234 | PH61HNWHCyU | The Year of the Elephant \| Life of the Final Messengerﷺ \| Ep.1 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.1) |
+| 235 | VgHWqe0ltxs | The Vow of Sacrifice \| Life of the Final Messengerﷺ \| Ep.2 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.2) |
+| 236 | kzIu3hrdqRM | The Orphan of Makkah \| Life of the Final Messenger ﷺ \| Ep.3 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.3) |
+| 237 | Vdug1pNex54 | The Man Makkah Trusted \| Life of the Final Messenger ﷺ \| Ep.4 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.4) |
+| 238 | xUqhH8gHdJw | The Silence Before Revelation \| Life of the Final Messenger ﷺ \| Ep.5 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.5) |
+| 239 | 6M-NQKRdNuM | Iqra — When the Heavens Opened \| Life of the Final Messenger ﷺ \| Ep.6 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.6) |
+| 240 | l1Zwj51KF9g | The First People to Believe \| Life of the Final Messenger ﷺ \| Ep.7 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.7) |
+| 241 | ntv3dJv8wqQ | The Message Goes Public \| Life of the Final Messenger ﷺ \| Ep.8 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.8) |
+| 242 | qMmn1Lqh95M | The Migration to Abyssinia \| Life of the Final Messenger ﷺ \| Ep.9 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.9) |
+| 243 | butrsoKNPz4 | The Conversion of Umar (RA)  \| Life of the Final Messenger ﷺ \| Ep.10 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.10) |
+| 244 | EiuTxK2MbAo | The Night of Ascension \| Life of the Final Messenger ﷺ \| Ep.11 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.11) |
+| 245 | KrzPe8NrRd4 | The Pledge of ʿAqabah \| Life of the Final Messenger ﷺ \| Ep.12 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.12) |
+| 246 | qWubL2TGPlc | The Hijrah \| Life of the Final Messenger ﷺ \| Ep.13 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.13) |
+| 247 | cRmeK1tKuiY | The Brotherhood of Madinah \| Life of the Final Messenger ﷺ \| Ep.14 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.14) |
+| 248 | fH49JET37eY | The Battle of Badr \| Life of the Final Messenger ﷺ \| Ep.15 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.15) |
+| 249 | 6MEIPR3f4u0 | The Betrayal of Bana Qaynuqa \| Life of the Final Messenger ﷺ \| Ep.16 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.16) |
+| 250 | OTwmuzD-n2w | The Battle of Uhud \| Life of the Final Messenger ﷺ \| Ep.17 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.17) |
+| 251 | dsQkLDtVy4Q | The Aftermath of Uhud \| Life of the Final Messenger ﷺ \| Ep.18 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.18) |
+| 252 | Je-6cTCJtwM | The Siege of Banu al-Nadir \| Life of the Final Messenger ﷺ \| Ep.19 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.19) |
+| 253 | SNmETUE2GFA | The Battle of al-Ahzab \| Life of the Final Messenger ﷺ \| Ep.20 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.20) |
+| 254 | nFfMy76PfIc | The Siege of Banu Qurayzah \| Life of the Final Messenger ﷺ \| Ep.21 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.21) |
+| 255 | EuyDY1bKkpk | The Slander of A’ishah (RA) \| Life of the Final Messenger ﷺ \| Ep.22 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.22) |
+| 256 | FwbSkCofNA4 | The Treaty of Hudaybiyyah \| Life of the Final Messenger ﷺ \| Ep.23 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.23) |
+| 257 | Ay8sLvO2jGQ | The Battle of Khaybar \| Life of the Final Messenger ﷺ \| Ep.24 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.24) |
+| 258 | mu0BjJXXExY | The Battle of Muʾtah \| Life of the Final Messenger ﷺ \| Ep.25 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.25) |
+| 259 | TsjC5a7AwYU | The Conquest of Makkah \| Life of the Final Messenger ﷺ \| Ep.26 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.26) |
+| 260 | 1JCCeBE81WQ | The Battle of Hunayn \| Life of the Final Messenger ﷺ \| Ep.27 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.27) |
+| 261 | LZPqtScwpJQ | The Expedition to Tabuk \| Life of the Final Messenger ﷺ \| Ep.28 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.28) |
+| 262 | ziRT5GhtgvY | The Year of Delegations \| Life of the Final Messenger ﷺ \| Ep.29 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.29) |
+| 263 | Ie8ebDeH7ck | The Farewell Pilgrimage \| Life of the Final Messenger ﷺ \| Ep.30 \| Mufti Menk \| Ramadan Series | ⏭️ Siri Episod — Siri 1: Life of the Final Messenger (Ramadan Series 2026) (Ep.30) |
+| 264 | 7pwXrrBg3Hw | The Invitation \| 01 \| The Pilgrimage \| Mufti Menk | ⏭️ Siri Episod — Siri 2: The Pilgrimage (Hajj Series 2025) (Ep.1) |
+| 265 | TG9SrLECiBE | Origin Story \| 02 \| The Pilgrimage \| Mufti Menk | ⏭️ Siri Episod — Siri 2: The Pilgrimage (Hajj Series 2025) (Ep.2) |
+| 266 | MjBmrgGibp8 | The Journey \| 03 \| The Pilgrimage \| Mufti Menk | ⏭️ Siri Episod — Siri 2: The Pilgrimage (Hajj Series 2025) (Ep.3) |
+| 267 | xs_8xmFqRJ4 | Arafah \| 04 \| The Pilgrimage \| Mufti Menk | ⏭️ Siri Episod — Siri 2: The Pilgrimage (Hajj Series 2025) (Ep.4) |
+| 268 | -geIvYlfJFE | Reborn \| 05 \| The Pilgrimage \| Mufti Menk | ⏭️ Siri Episod — Siri 2: The Pilgrimage (Hajj Series 2025) (Ep.5) |
+| 269 | GdxpXf9LUQY | The Power of the Last 10 Nights - Episode 1 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.1) |
+| 270 | 2hS9znm69Us | Seeking Laylatul Qadr - Episode 2 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.2) |
+| 271 | MuGN25xKrYA | Avoid Spiritual Burnout - Episode 3 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.3) |
+| 272 | 3XVWvBus08M | Dua: Your Direct Line to Allah - Episode 4 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.4) |
+| 273 | vtu7mc_hv4o | Wiping the Slate Clean - Tawbah & Istighfar - Episode 5 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.5) |
+| 274 | 7Nz-pDRDjVU | Giving Until it Hurts - Episode 6 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.6) |
+| 275 | Mto6kv1Vv9k | Balancing Worship, Work and Family - Episode 7 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.7) |
+| 276 | EKYp-MiXXUs | The Most Powerful Dua for Laylatul Qadr - Episode 8 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.8) |
+| 277 | 5AQjsPpNDsw | Seeking Cure and Healing in Ramadan - Episode 9 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.9) |
+| 278 | PG_4AyIrLzQ | Ending Ramadan with Gratitude - Episode 10 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.10) |
 
 ---
 
 ## 📺 Senarai Video Ceramah Khas (Special)
 
-### 🌟 Siri 1: Life of the Final Messenger ﷺ (Ramadan Series 2026)
-
-> *Disusun teratur bermula daripada Episod 1 hingga Episod 30*
-
-| # | Status | Video ID | Tajuk |
-|---|---|---|---|
-| 1 | ✅ SIAP | PH61HNWHCyU | The Year of the Elephant \| Life of the Final Messengerﷺ \| Ep.1 \| Mufti Menk \| Ramadan Series |
-| 2 | ✅ SIAP | VgHWqe0ltxs | The Vow of Sacrifice \| Life of the Final Messengerﷺ \| Ep.2 \| Mufti Menk \| Ramadan Series |
-| 3 | ✅ SIAP | kzIu3hrdqRM | The Orphan of Makkah \| Life of the Final Messenger ﷺ \| Ep.3 \| Mufti Menk \| Ramadan Series |
-| 4 | ✅ SIAP | Vdug1pNex54 | The Man Makkah Trusted \| Life of the Final Messenger ﷺ \| Ep.4 \| Mufti Menk \| Ramadan Series |
-| 5 | ✅ SIAP | xUqhH8gHdJw | The Silence Before Revelation \| Life of the Final Messenger ﷺ \| Ep.5 \| Mufti Menk \| Ramadan Series |
-| 6 | ✅ SIAP | 6M-NQKRdNuM | Iqra — When the Heavens Opened \| Life of the Final Messenger ﷺ \| Ep.6 \| Mufti Menk \| Ramadan Series |
-| 7 | ✅ SIAP | l1Zwj51KF9g | The First People to Believe \| Life of the Final Messenger ﷺ \| Ep.7 \| Mufti Menk \| Ramadan Series |
-| 8 | ✅ SIAP | ntv3dJv8wqQ | The Message Goes Public \| Life of the Final Messenger ﷺ \| Ep.8 \| Mufti Menk \| Ramadan Series |
-| 9 | ✅ SIAP | qMmn1Lqh95M | The Migration to Abyssinia \| Life of the Final Messenger ﷺ \| Ep.9 \| Mufti Menk \| Ramadan Series |
-| 10 | ✅ SIAP | butrsoKNPz4 | The Conversion of Umar (RA)  \| Life of the Final Messenger ﷺ \| Ep.10 \| Mufti Menk \| Ramadan Series |
-| 11 | ✅ SIAP | EiuTxK2MbAo | The Night of Ascension \| Life of the Final Messenger ﷺ \| Ep.11 \| Mufti Menk \| Ramadan Series |
-| 12 | ✅ SIAP | KrzPe8NrRd4 | The Pledge of ʿAqabah \| Life of the Final Messenger ﷺ \| Ep.12 \| Mufti Menk \| Ramadan Series |
-| 13 | ✅ SIAP | qWubL2TGPlc | The Hijrah \| Life of the Final Messenger ﷺ \| Ep.13 \| Mufti Menk \| Ramadan Series |
-| 14 | ✅ SIAP | cRmeK1tKuiY | The Brotherhood of Madinah \| Life of the Final Messenger ﷺ \| Ep.14 \| Mufti Menk \| Ramadan Series |
-| 15 | ✅ SIAP | fH49JET37eY | The Battle of Badr \| Life of the Final Messenger ﷺ \| Ep.15 \| Mufti Menk \| Ramadan Series |
-| 16 | ✅ SIAP | 6MEIPR3f4u0 | The Betrayal of Bana Qaynuqa \| Life of the Final Messenger ﷺ \| Ep.16 \| Mufti Menk \| Ramadan Series |
-| 17 | ✅ SIAP | OTwmuzD-n2w | The Battle of Uhud \| Life of the Final Messenger ﷺ \| Ep.17 \| Mufti Menk \| Ramadan Series |
-| 18 | ✅ SIAP | dsQkLDtVy4Q | The Aftermath of Uhud \| Life of the Final Messenger ﷺ \| Ep.18 \| Mufti Menk \| Ramadan Series |
-| 19 | ✅ SIAP | Je-6cTCJtwM | The Siege of Banu al-Nadir \| Life of the Final Messenger ﷺ \| Ep.19 \| Mufti Menk \| Ramadan Series |
-| 20 | ✅ SIAP | SNmETUE2GFA | The Battle of al-Ahzab \| Life of the Final Messenger ﷺ \| Ep.20 \| Mufti Menk \| Ramadan Series |
-| 21 | ✅ SIAP | nFfMy76PfIc | The Siege of Banu Qurayzah \| Life of the Final Messenger ﷺ \| Ep.21 \| Mufti Menk \| Ramadan Series |
-| 22 | ✅ SIAP | EuyDY1bKkpk | The Slander of A’ishah (RA) \| Life of the Final Messenger ﷺ \| Ep.22 \| Mufti Menk \| Ramadan Series |
-| 23 | ✅ SIAP | FwbSkCofNA4 | The Treaty of Hudaybiyyah \| Life of the Final Messenger ﷺ \| Ep.23 \| Mufti Menk \| Ramadan Series |
-| 24 | ✅ SIAP | Ay8sLvO2jGQ | The Battle of Khaybar \| Life of the Final Messenger ﷺ \| Ep.24 \| Mufti Menk \| Ramadan Series |
-| 25 | ✅ SIAP | mu0BjJXXExY | The Battle of Muʾtah \| Life of the Final Messenger ﷺ \| Ep.25 \| Mufti Menk \| Ramadan Series |
-| 26 | ✅ SIAP | TsjC5a7AwYU | The Conquest of Makkah \| Life of the Final Messenger ﷺ \| Ep.26 \| Mufti Menk \| Ramadan Series |
-| 27 | ✅ SIAP | 1JCCeBE81WQ | The Battle of Hunayn \| Life of the Final Messenger ﷺ \| Ep.27 \| Mufti Menk \| Ramadan Series |
-| 28 | ✅ SIAP | LZPqtScwpJQ | The Expedition to Tabuk \| Life of the Final Messenger ﷺ \| Ep.28 \| Mufti Menk \| Ramadan Series |
-| 29 | ✅ SIAP | ziRT5GhtgvY | The Year of Delegations \| Life of the Final Messenger ﷺ \| Ep.29 \| Mufti Menk \| Ramadan Series |
-| 30 | ✅ SIAP | Ie8ebDeH7ck | The Farewell Pilgrimage \| Life of the Final Messenger ﷺ \| Ep.30 \| Mufti Menk \| Ramadan Series |
-
-### 🕋 Siri 2: The Pilgrimage (Hajj Series 2025)
-
-> *Disusun teratur bermula daripada Episod 01 hingga Episod 05*
-
-| # | Status | Video ID | Tajuk |
-|---|---|---|---|
-| 31 | ✅ SIAP | 7pwXrrBg3Hw | The Invitation \| 01 \| The Pilgrimage \| Mufti Menk |
-| 32 | ✅ SIAP | TG9SrLECiBE | Origin Story \| 02 \| The Pilgrimage \| Mufti Menk |
-| 33 | ✅ SIAP | MjBmrgGibp8 | The Journey \| 03 \| The Pilgrimage \| Mufti Menk |
-| 34 | ✅ SIAP | xs_8xmFqRJ4 | Arafah \| 04 \| The Pilgrimage \| Mufti Menk |
-| 35 | ✅ SIAP | -geIvYlfJFE | Reborn \| 05 \| The Pilgrimage \| Mufti Menk |
-
-### ⏳ Siri 3: The Final Stretch (Ramadan 2025 Mini-Series)
-
-> *Disusun teratur bermula daripada Episod 1 hingga Episod 10*
-
-| # | Status | Video ID | Tajuk |
-|---|---|---|---|
-| 36 | ✅ SIAP | GdxpXf9LUQY | The Power of the Last 10 Nights - Episode 1 - The Final Stretch - Mufti Menk |
-| 37 | ✅ SIAP | 2hS9znm69Us | Seeking Laylatul Qadr - Episode 2 - The Final Stretch - Mufti Menk |
-| 38 | ✅ SIAP | MuGN25xKrYA | Avoid Spiritual Burnout - Episode 3 - The Final Stretch - Mufti Menk |
-| 39 | ✅ SIAP | 3XVWvBus08M | Dua: Your Direct Line to Allah - Episode 4 - The Final Stretch - Mufti Menk |
-| 40 | ✅ SIAP | vtu7mc_hv4o | Wiping the Slate Clean - Tawbah & Istighfar - Episode 5 - The Final Stretch - Mufti Menk |
-| 41 | ✅ SIAP | 7Nz-pDRDjVU | Giving Until it Hurts - Episode 6 - The Final Stretch - Mufti Menk |
-| 42 | ✅ SIAP | Mto6kv1Vv9k | Balancing Worship, Work and Family - Episode 7 - The Final Stretch - Mufti Menk |
-| 43 | ✅ SIAP | EKYp-MiXXUs | The Most Powerful Dua for Laylatul Qadr - Episode 8 - The Final Stretch - Mufti Menk |
-| 44 | ✅ SIAP | 5AQjsPpNDsw | Seeking Cure and Healing in Ramadan - Episode 9 - The Final Stretch - Mufti Menk |
-| 45 | ✅ SIAP | PG_4AyIrLzQ | Ending Ramadan with Gratitude - Episode 10 - The Final Stretch - Mufti Menk |
-
 ### 🎙️ Ceramah & Khutbah Pilihan (Tahun 2026 & 2025)
 
 | # | Status | Video ID | Tajuk |
 |---|---|---|---|
-| 46 | ✅ SIAP | PYbU9cRrtFc | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk |
-| 47 | ✅ SIAP | L6QE6Vp7Oa4 | NEW \| Lessons from African Roads & Safari \| Mufti Menk - Cape Town |
-| 48 | ✅ SIAP | Ivb_Nnop4xs | Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026 |
-| 49 | ✅ SIAP | xxzQDuyjWj4 | Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk |
-| 50 | ✅ SIAP | uZT3McCJHzQ | The Ummah Can’t Heal Without This One Thing \| Mufti Menk |
-| 51 | ✅ SIAP | 6rXG_fPTbl8 | Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2014 |
-| 52 | ✅ SIAP | bxQEtrhjuXo | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 |
-| 53 | ✅ SIAP | gMc0jRygktg | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 |
-| 54 | ✅ SIAP | fEif1GIWhFg | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 |
-| 55 | ✅ SIAP | wXZxTkGD_YQ | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 |
-| 56 | ⬜ BELUM | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2014 |
-| 57 | ⬜ BELUM | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
-| 58 | ⬜ BELUM | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
-| 59 | ⬜ BELUM | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
-| 60 | ⬜ BELUM | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
-| 61 | ⬜ BELUM | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
-| 62 | ⬜ BELUM | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
-| 63 | ⬜ BELUM | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
-| 64 | ⬜ BELUM | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
-| 65 | ⬜ BELUM | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
-| 66 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
-| 67 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
-| 68 | ⬜ BELUM | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised |
-| 69 | ⬜ BELUM | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
-| 70 | ⬜ BELUM | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
-| 71 | ⬜ BELUM | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 |
-| 72 | ⬜ BELUM | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
-| 73 | ⬜ BELUM | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
-| 74 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
-| 75 | ⬜ BELUM | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
-| 76 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
-| 77 | ⬜ BELUM | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
-| 78 | ⬜ BELUM | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
-| 79 | ⬜ BELUM | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
-| 80 | ⬜ BELUM | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
-| 81 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
-| 82 | ⬜ BELUM | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
-| 83 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
-| 84 | ⬜ BELUM | Cg656R3kY4Y | Podcast \| Mufti Menk's Hajj Experience after 24 years! Nusuk System and more... |
-| 85 | ⬜ BELUM | -qWRfVqhR6s | POV: MUFTI MENK DOESN'T SPEAK ON THE GENOCIDE? |
-| 86 | ⬜ BELUM | Y9PPG6DBnpM | How The Impossible Actually Happened! - A lesson in Hope, Conviction & Effort - Mufti Menk |
-| 87 | ⬜ BELUM | bpVXXvnDtNA | Don't Go to Hell! Go to Heaven! - Mufti Menk in Birmingham |
-| 88 | ⬜ BELUM | k65lzGUI1M0 | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff |
-| 89 | ⬜ BELUM | 2WY3UpzsBNk | NEW \| The Ummah is Bleeding - Mufti Menk in Liverpool |
-| 90 | ⬜ BELUM | PRkkBaGXXKY | No. I didn't remove him, i didn't call the cops on him. I didn't mock at him, I didn't joke. |
-| 91 | ⬜ BELUM | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
-| 92 | ⬜ BELUM | O1kR9d634kw | NEW \| Are you ready for Marriage? Mufti Menk |
-| 93 | ⬜ BELUM | FI9I6KX8KQw | How, Why and When should I trust Allah? Mufti Menk |
-| 94 | ⬜ BELUM | _w0DHOfEXZI | NEW \| Will you forgive or just want to be forgiven? Mufti Menk - Light Upon Light Manchester |
-| 95 | ⬜ BELUM | nfDc44I_X7M | How to get Platinum Status FQTV \| Mufti Menk |
-| 96 | ⬜ BELUM | F2PcRShLa0E | Frequency of Pillars of Islam  Mufti Menk at Kuching Sarawak |
-| 97 | ⬜ BELUM | edt-9YzERk4 | The Quranic Circle of Life - Mufti Menk |
-| 98 | ⬜ BELUM | Gv1nvilUchk | NEW \| Halal Food & Prayer Room in a Casino - Mufti Menk |
-| 99 | ⬜ BELUM | UhYivzlRp0M | Unity Among Muslims During Hajj \| Mufti Menk |
-| 100 | ⬜ BELUM | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk |
-| 101 | ⬜ BELUM | 5j4xm3DMAZE | What I Saw on Hajj 2025 \| Mufti Menk |
-| 102 | ⬜ BELUM | tLORA64DZA0 | Why ALL Muslims Should Have an Islamic Will |
-| 103 | ⬜ BELUM | LdVyP-YU1fk | Mufti Menk - Lessons from Hajj 2025 |
-| 104 | ⬜ BELUM | L8sOk9rDckA | Tour of Mina with Mufti Menk \| Hajj |
-| 105 | ⬜ BELUM | ZG_QKhUJziU | An overview of the Days of Hajj  -  narrated by Mufti Menk |
-| 106 | ⬜ BELUM | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections |
-| 107 | ⬜ BELUM | 3miZzsoW6Q4 | Pay Your Workers in Full \| Mufti Menk |
-| 108 | ⬜ BELUM | k1D3yHrJ8fo | We are Generation Riba. $315T in debt. Wahed is building a fair Riba-free future. Join www.wahed.com |
-| 109 | ⬜ BELUM | JR12UVlVPjw | Phases of Children \| Mufti Menk |
-| 110 | ⬜ BELUM | 8OXKM93okH4 | Miraculous Footprints and Footsteps of Ibrahim AS - Mufti Menk |
-| 111 | ⬜ BELUM | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk |
-| 112 | ⬜ BELUM | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk |
-| 113 | ⬜ BELUM | UPgeOf7Ztjw | Praising Your Children \| Mufti Menk |
-| 114 | ⬜ BELUM | h0gEdRfGom4 | Health is a Gift \| Mufti Menk |
-| 115 | ⬜ BELUM | MaGNUNzhJmw | A Child Is a Gift \| Mufti Menk |
-| 116 | ⬜ BELUM | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk |
-| 117 | ⬜ BELUM | pIKhbKpacBM | From the most commonly asked questions… |
-| 118 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
-| 119 | ⬜ BELUM | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
-| 120 | ⬜ BELUM | 5OwWxywYKwA | NEW \| We're in Pain - Mufti Menk |
-| 121 | ⬜ BELUM | j_NsXgPUIEQ | Mufti Menk's Eid Message - The Final Stretch |
-| 122 | ⬜ BELUM | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 |
-| 123 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
-| 124 | ⬜ BELUM | xTkPD5z5p0s | Laylatul Qadr Qunoot by Mufti Menk |
-| 125 | ⬜ BELUM | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 |
-| 126 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
-| 127 | ⬜ BELUM | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 |
-| 128 | ⬜ BELUM | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 |
-| 129 | ⬜ BELUM | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 |
-| 130 | ⬜ BELUM | p98hJp5hMik | Time Management \| Mufti Menk \| Ramadan 2025 |
-| 131 | ⬜ BELUM | J9Ob7-nYrMg | Sin of Comparison \| Mufti Menk \| Ramadan 2025 |
-| 132 | ⬜ BELUM | yDp-PTTZOzc | Emaan Through Difficulty \| Mufti Menk \| Ramadan 2025 |
-| 133 | ⬜ BELUM | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
-| 134 | ⬜ BELUM | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 |
-| 135 | ⬜ BELUM | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
-| 136 | ⬜ BELUM | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
-| 137 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
-| 138 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
-| 139 | ⬜ BELUM | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
-| 140 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
-| 141 | ⬜ BELUM | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
-| 142 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
-| 143 | ⬜ BELUM | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 |
-| 144 | ⬜ BELUM | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
-| 145 | ⬜ BELUM | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
-| 146 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
-| 147 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
-| 148 | ⬜ BELUM | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 149 | ⬜ BELUM | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 |
-| 150 | ⬜ BELUM | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 |
-| 151 | ⬜ BELUM | D3mvqPNASqg | Dealing with Difficult Parents \| Mufti Menk \| Ramadan 2025 |
-| 152 | ⬜ BELUM | OyupTtxVpXM | Your Emotions, Control It! \| Mufti Menk \| Ramadan 2025 |
-| 153 | ⬜ BELUM | uTR6NGVHVUw | Spending \| Mufti Menk \| Ramadan 2025 |
-| 154 | ⬜ BELUM | eo30ZkeeznE | You're Not Shaytaan... Right? \| Mufti Menk \| Ramadan 2025 |
-| 155 | ⬜ BELUM | qfmy7jINjAs | Dubai - Ramadan 2025 - Find Allah! -  Mufti Menk |
-| 156 | ⬜ BELUM | 6b6o4QAvvwQ | Difficulty with Fasting? \| Mufti Menk \| Ramadan 2025 |
-| 157 | ⬜ BELUM | 5dEsX3DmXlQ | Power of the Qu'ran \| Mufti Menk \| Ramadan 2025 |
-| 158 | ⬜ BELUM | DnmwAj5t3gU | Prayer \| Mufti Menk \| Ramadan 2025 |
-| 159 | ⬜ BELUM | wMEbaeg69sE | You’re Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
-| 160 | ⬜ BELUM | klt2ArTuM0Q | Connecting with Allah \| Mufti Menk \| Ramadan 2025 |
-| 161 | ⬜ BELUM | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 |
-| 162 | ⬜ BELUM | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 |
-| 163 | ⬜ BELUM | kx_en9Kxjgk | Seeking Help \| Mufti Menk \| Ramadan 2025 |
-| 164 | ⬜ BELUM | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 |
-| 165 | ⬜ BELUM | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 166 | ⬜ BELUM | dzbF1D84YSk | Accidentally Ate in Ramadan? \| Mufti Menk \| Ramadan 2025 |
-| 167 | ⬜ BELUM | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 168 | ⬜ BELUM | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk |
-| 169 | ⬜ BELUM | FIg-P_8kL7A | Mufti Menk - Connect with the Prophet pbuh - Seerah Program |
-| 170 | ⬜ BELUM | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
-| 171 | ⬜ BELUM | 8830_lTLEjY | NEW! Blessings from the beginning - Mufti Menk in Wembley - Light Upon Light |
-| 172 | ⬜ BELUM | mZ3Jc82kQXo | NEW-When the Poor pay for the Rich to Worship Allah \| Back to Basics \| Mufti Menk \| Light Upon Light |
-| 173 | ⬜ BELUM | SiIgVEHbJyo | He wants you to ponder - Light Upon Light - Mufti Menk \| Birmingham |
+| 1 | ✅ SIAP | PYbU9cRrtFc | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk |
+| 2 | ✅ SIAP | L6QE6Vp7Oa4 | NEW \| Lessons from African Roads & Safari \| Mufti Menk - Cape Town |
+| 3 | ✅ SIAP | Ivb_Nnop4xs | Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026 |
+| 4 | ✅ SIAP | xxzQDuyjWj4 | Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk |
+| 5 | ✅ SIAP | uZT3McCJHzQ | The Ummah Can’t Heal Without This One Thing \| Mufti Menk |
+| 6 | ✅ SIAP | 6rXG_fPTbl8 | Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2014 |
+| 7 | ✅ SIAP | bxQEtrhjuXo | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 |
+| 8 | ✅ SIAP | gMc0jRygktg | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 |
+| 9 | ✅ SIAP | fEif1GIWhFg | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 |
+| 10 | ✅ SIAP | wXZxTkGD_YQ | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 |
+| 11 | ⬜ BELUM | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2014 |
+| 12 | ⬜ BELUM | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
+| 13 | ⬜ BELUM | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
+| 14 | ⬜ BELUM | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
+| 15 | ⬜ BELUM | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
+| 16 | ⬜ BELUM | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
+| 17 | ⬜ BELUM | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
+| 18 | ⬜ BELUM | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
+| 19 | ⬜ BELUM | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
+| 20 | ⬜ BELUM | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
+| 21 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
+| 22 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
+| 23 | ⬜ BELUM | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised |
+| 24 | ⬜ BELUM | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
+| 25 | ⬜ BELUM | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
+| 26 | ⬜ BELUM | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 |
+| 27 | ⬜ BELUM | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
+| 28 | ⬜ BELUM | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
+| 29 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
+| 30 | ⬜ BELUM | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
+| 31 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
+| 32 | ⬜ BELUM | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
+| 33 | ⬜ BELUM | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
+| 34 | ⬜ BELUM | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
+| 35 | ⬜ BELUM | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
+| 36 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
+| 37 | ⬜ BELUM | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
+| 38 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
+| 39 | ⬜ BELUM | Cg656R3kY4Y | Podcast \| Mufti Menk's Hajj Experience after 24 years! Nusuk System and more... |
+| 40 | ⬜ BELUM | -qWRfVqhR6s | POV: MUFTI MENK DOESN'T SPEAK ON THE GENOCIDE? |
+| 41 | ⬜ BELUM | Y9PPG6DBnpM | How The Impossible Actually Happened! - A lesson in Hope, Conviction & Effort - Mufti Menk |
+| 42 | ⬜ BELUM | bpVXXvnDtNA | Don't Go to Hell! Go to Heaven! - Mufti Menk in Birmingham |
+| 43 | ⬜ BELUM | k65lzGUI1M0 | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff |
+| 44 | ⬜ BELUM | 2WY3UpzsBNk | NEW \| The Ummah is Bleeding - Mufti Menk in Liverpool |
+| 45 | ⬜ BELUM | PRkkBaGXXKY | No. I didn't remove him, i didn't call the cops on him. I didn't mock at him, I didn't joke. |
+| 46 | ⬜ BELUM | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
+| 47 | ⬜ BELUM | O1kR9d634kw | NEW \| Are you ready for Marriage? Mufti Menk |
+| 48 | ⬜ BELUM | FI9I6KX8KQw | How, Why and When should I trust Allah? Mufti Menk |
+| 49 | ⬜ BELUM | _w0DHOfEXZI | NEW \| Will you forgive or just want to be forgiven? Mufti Menk - Light Upon Light Manchester |
+| 50 | ⬜ BELUM | nfDc44I_X7M | How to get Platinum Status FQTV \| Mufti Menk |
+| 51 | ⬜ BELUM | F2PcRShLa0E | Frequency of Pillars of Islam  Mufti Menk at Kuching Sarawak |
+| 52 | ⬜ BELUM | edt-9YzERk4 | The Quranic Circle of Life - Mufti Menk |
+| 53 | ⬜ BELUM | Gv1nvilUchk | NEW \| Halal Food & Prayer Room in a Casino - Mufti Menk |
+| 54 | ⬜ BELUM | UhYivzlRp0M | Unity Among Muslims During Hajj \| Mufti Menk |
+| 55 | ⬜ BELUM | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk |
+| 56 | ⬜ BELUM | 5j4xm3DMAZE | What I Saw on Hajj 2025 \| Mufti Menk |
+| 57 | ⬜ BELUM | tLORA64DZA0 | Why ALL Muslims Should Have an Islamic Will |
+| 58 | ⬜ BELUM | LdVyP-YU1fk | Mufti Menk - Lessons from Hajj 2025 |
+| 59 | ⬜ BELUM | L8sOk9rDckA | Tour of Mina with Mufti Menk \| Hajj |
+| 60 | ⬜ BELUM | ZG_QKhUJziU | An overview of the Days of Hajj  -  narrated by Mufti Menk |
+| 61 | ⬜ BELUM | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections |
+| 62 | ⬜ BELUM | 3miZzsoW6Q4 | Pay Your Workers in Full \| Mufti Menk |
+| 63 | ⬜ BELUM | k1D3yHrJ8fo | We are Generation Riba. $315T in debt. Wahed is building a fair Riba-free future. Join www.wahed.com |
+| 64 | ⬜ BELUM | JR12UVlVPjw | Phases of Children \| Mufti Menk |
+| 65 | ⬜ BELUM | 8OXKM93okH4 | Miraculous Footprints and Footsteps of Ibrahim AS - Mufti Menk |
+| 66 | ⬜ BELUM | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk |
+| 67 | ⬜ BELUM | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk |
+| 68 | ⬜ BELUM | UPgeOf7Ztjw | Praising Your Children \| Mufti Menk |
+| 69 | ⬜ BELUM | h0gEdRfGom4 | Health is a Gift \| Mufti Menk |
+| 70 | ⬜ BELUM | MaGNUNzhJmw | A Child Is a Gift \| Mufti Menk |
+| 71 | ⬜ BELUM | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk |
+| 72 | ⬜ BELUM | pIKhbKpacBM | From the most commonly asked questions… |
+| 73 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
+| 74 | ⬜ BELUM | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
+| 75 | ⬜ BELUM | 5OwWxywYKwA | NEW \| We're in Pain - Mufti Menk |
+| 76 | ⬜ BELUM | j_NsXgPUIEQ | Mufti Menk's Eid Message - The Final Stretch |
+| 77 | ⬜ BELUM | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 |
+| 78 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
+| 79 | ⬜ BELUM | xTkPD5z5p0s | Laylatul Qadr Qunoot by Mufti Menk |
+| 80 | ⬜ BELUM | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 |
+| 81 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
+| 82 | ⬜ BELUM | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 |
+| 83 | ⬜ BELUM | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 |
+| 84 | ⬜ BELUM | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 |
+| 85 | ⬜ BELUM | p98hJp5hMik | Time Management \| Mufti Menk \| Ramadan 2025 |
+| 86 | ⬜ BELUM | J9Ob7-nYrMg | Sin of Comparison \| Mufti Menk \| Ramadan 2025 |
+| 87 | ⬜ BELUM | yDp-PTTZOzc | Emaan Through Difficulty \| Mufti Menk \| Ramadan 2025 |
+| 88 | ⬜ BELUM | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
+| 89 | ⬜ BELUM | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 |
+| 90 | ⬜ BELUM | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
+| 91 | ⬜ BELUM | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
+| 92 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
+| 93 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
+| 94 | ⬜ BELUM | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
+| 95 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
+| 96 | ⬜ BELUM | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
+| 97 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
+| 98 | ⬜ BELUM | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 |
+| 99 | ⬜ BELUM | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
+| 100 | ⬜ BELUM | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
+| 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
+| 102 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
+| 103 | ⬜ BELUM | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
+| 104 | ⬜ BELUM | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 |
+| 105 | ⬜ BELUM | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 |
+| 106 | ⬜ BELUM | D3mvqPNASqg | Dealing with Difficult Parents \| Mufti Menk \| Ramadan 2025 |
+| 107 | ⬜ BELUM | OyupTtxVpXM | Your Emotions, Control It! \| Mufti Menk \| Ramadan 2025 |
+| 108 | ⬜ BELUM | uTR6NGVHVUw | Spending \| Mufti Menk \| Ramadan 2025 |
+| 109 | ⬜ BELUM | eo30ZkeeznE | You're Not Shaytaan... Right? \| Mufti Menk \| Ramadan 2025 |
+| 110 | ⬜ BELUM | qfmy7jINjAs | Dubai - Ramadan 2025 - Find Allah! -  Mufti Menk |
+| 111 | ⬜ BELUM | 6b6o4QAvvwQ | Difficulty with Fasting? \| Mufti Menk \| Ramadan 2025 |
+| 112 | ⬜ BELUM | 5dEsX3DmXlQ | Power of the Qu'ran \| Mufti Menk \| Ramadan 2025 |
+| 113 | ⬜ BELUM | DnmwAj5t3gU | Prayer \| Mufti Menk \| Ramadan 2025 |
+| 114 | ⬜ BELUM | wMEbaeg69sE | You’re Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
+| 115 | ⬜ BELUM | klt2ArTuM0Q | Connecting with Allah \| Mufti Menk \| Ramadan 2025 |
+| 116 | ⬜ BELUM | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 |
+| 117 | ⬜ BELUM | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 |
+| 118 | ⬜ BELUM | kx_en9Kxjgk | Seeking Help \| Mufti Menk \| Ramadan 2025 |
+| 119 | ⬜ BELUM | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 |
+| 120 | ⬜ BELUM | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 |
+| 121 | ⬜ BELUM | dzbF1D84YSk | Accidentally Ate in Ramadan? \| Mufti Menk \| Ramadan 2025 |
+| 122 | ⬜ BELUM | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 |
+| 123 | ⬜ BELUM | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk |
+| 124 | ⬜ BELUM | FIg-P_8kL7A | Mufti Menk - Connect with the Prophet pbuh - Seerah Program |
+| 125 | ⬜ BELUM | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
+| 126 | ⬜ BELUM | 8830_lTLEjY | NEW! Blessings from the beginning - Mufti Menk in Wembley - Light Upon Light |
+| 127 | ⬜ BELUM | mZ3Jc82kQXo | NEW-When the Poor pay for the Rich to Worship Allah \| Back to Basics \| Mufti Menk \| Light Upon Light |
+| 128 | ⬜ BELUM | SiIgVEHbJyo | He wants you to ponder - Light Upon Light - Mufti Menk \| Birmingham |
 
 ---
 
-**Progress: 15/185 selesai** — Siri 1 (Ep.1 PH61HNWHCyU, Ep.2 VgHWqe0ltxs, Ep.3 kzIu3hrdqRM, Ep.4 Vdug1pNex54, Ep.5 xUqhH8gHdJw, Ep.6 6M-NQKRdNuM, Ep.7 l1Zwj51KF9g, Ep.8 ntv3dJv8wqQ, Ep.9 qMmn1Lqh95M, Ep.10 butrsoKNPz4) & 5 Video Perintis Khas sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅
+**Progress: 10/128 selesai** — 10 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
