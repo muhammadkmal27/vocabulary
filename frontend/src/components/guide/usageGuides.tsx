@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import {
   BookOpenCheck,
-  Brain,
   CheckCircle2,
   Film,
   MousePointerClick,
@@ -269,40 +268,6 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
 ];
 
 export const HOME_USAGE_SLIDES: UsageGuideSlide[] = [
-  {
-    badge: "Konsep Hafalan",
-    title: "Macam Hafal Al-Quran — Kena Ulang!",
-    icon: Brain,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Setiap level mengandungi ayat untuk dihafal. Konsepnya{" "}
-          <strong className="text-white">sama seperti menghafal Al-Quran</strong> — kena ulang
-          selalu supaya kekal ingat.
-        </Paragraph>
-        <Point>
-          Hafal <strong className="text-white">Level 1</strong> sehingga lancar.
-        </Point>
-        <Point>
-          Bila dah hafal <strong className="text-white">Level 2</strong>, ulang balik{" "}
-          <strong className="text-white">Level 1</strong> untuk pastikan masih ingat.
-        </Point>
-        <Point>
-          Teruskan untuk Level 3, 4 dan seterusnya — setiap kali naik level baharu,{" "}
-          <strong className="text-white">recap semula level-level sebelumnya</strong>.
-        </Point>
-        <Point>
-          Walaupun dah hafal sampai <strong className="text-white">Level 50</strong>, tetap
-          kena recap balik ke <strong className="text-white">Level 1</strong>.
-        </Point>
-        <Highlight>
-          Sebab itulah ada ciri <strong className="text-white">Ulang Level (Review)</strong> dan{" "}
-          <strong className="text-white">Listening Mode</strong> untuk memudahkan ulangan.
-        </Highlight>
-      </div>
-    ),
-    nextLabel: "Cara Main Kuiz",
-  },
   {
     badge: "Cara Main Kuiz",
     title: "Taip, Semak & Ulang Tulis",
