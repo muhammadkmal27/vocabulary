@@ -3,7 +3,6 @@ import {
   BookOpenCheck,
   Brain,
   CheckCircle2,
-  Film,
   MousePointerClick,
   RotateCcw,
   Video,
@@ -152,33 +151,6 @@ const videoSlides: UsageGuideSlide[] = [
 export const VIDEO_USAGE_SLIDES: UsageGuideSlide[] = videoSlides;
 
 export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
-  {
-    badge: "Video Khas",
-    title: "Belajar English Sambil Dengar Ceramah Agama",
-    icon: Film,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Koleksi <strong className="text-white">Video Khas</strong> menghimpunkan ceramah agama
-          antarabangsa pilihan dengan sari kata dwibahasa (Bahasa Inggeris + terjemahan Bahasa
-          Melayu).
-        </Paragraph>
-        <Point>
-          Belajar Bahasa Inggeris melalui pertuturan penceramah yang fasih, sopan dan penuh
-          hikmah — sambil mendapat pahala mendengar ceramah agama.
-        </Point>
-        <Point>
-          Koleksi video masih sedikit buat masa ini, tetapi{" "}
-          <strong className="text-white">video baharu ditambah secara berterusan</strong> dari
-          semasa ke semasa.
-        </Point>
-        <Point>
-          Notis di bawah butang ini menerangkan inspirasi dan kelebihan ciri Video Khas.
-        </Point>
-      </div>
-    ),
-    nextLabel: "Dwi-Sari Kata",
-  },
   {
     badge: "Dwi-Sari Kata",
     title: "Sari Kata English + BM Automatik",
