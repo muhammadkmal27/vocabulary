@@ -4073,23 +4073,12 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "widowed": { base: "widow", category: "Past Tense (V2/V3)", meaning: "kematian pasangan / menduda / menjanda" },
   "overshot": { base: "overshoot", category: "Past Tense (V2)", meaning: "telah melebihi had masa" },
   "witnessing": { base: "witness", category: "Continuous / Gerund (-ing)", meaning: "menyaksikan" },
-  "bleeding": { base: "bleed", category: "Continuous / Gerund (-ing)", meaning: "berdarah / penderitaan luka" },
   "displaced": { base: "displace", category: "Past Participle (V3)", meaning: "kehilangan tempat tinggal" },
   "perpetrated": { base: "perpetrate", category: "Past Participle (V3)", meaning: "dilakukan / dilakukan secara zalim" },
-  "quenching": { base: "quench", category: "Continuous / Gerund (-ing)", meaning: "menghilangkan kehausan" },
-  "panting": { base: "pant", category: "Continuous / Gerund (-ing)", meaning: "tercungap-cungap kehausan" },
   "sniffing": { base: "sniff", category: "Continuous / Gerund (-ing)", meaning: "menghidu / menjilat-jilat" },
   "empowering": { base: "empower", category: "Continuous / Gerund (-ing)", meaning: "memberi kekuatan semangat" },
-  "blemished": {
-    base: "blemish",
-    pos: "verb",
-    explanation: "Bentuk past tense / past participle bagi blemish (mencemarkan / menodai).",
-  },
-  "wildfires": {
-    base: "wildfire",
-    pos: "noun",
-    explanation: "Bentuk jamak bagi wildfire (kebakaran hutan).",
-  },
+  "blemished": { base: "blemish", category: "Past Participle (V3)", meaning: "tercela / ternoda / mempunyai aib" },
+  "wildfires": { base: "wildfire", category: "Kata Nama Jamak (Plural -s)", meaning: "kebakaran hutan liar" },
 
 };
 

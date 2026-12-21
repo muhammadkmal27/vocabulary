@@ -8597,7 +8597,6 @@ export const localDictionary: Record<string, string> = {
   "go-getters": "orang yang gigih berusaha / berdaya maju",
   "overshot": "melebihi had masa / melampaui sasaran",
   "blackmailing": "memujuk secara halus / mendesak secara kiasan",
-  "stampeding": "kesesakan berasak-asak / tolak-menolak",
   "atrophy": "pengecutan otot / kemerosotan tisu",
   "qiraat": "kaedah bacaan al-Quran",
   "blemish": "cacat cela / noda / keaiban",
