@@ -9,9 +9,6 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { useAuth } from "@/lib/auth";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
-import UsageGuideFab from "@/components/guide/UsageGuideFab";
-import UsageGuideModal from "@/components/guide/UsageGuideModal";
-import { QUIZ_USAGE_SLIDES } from "@/components/guide/usageGuides";
 import {
   ArrowRight,
   Eye,
@@ -47,7 +44,6 @@ export default function QuizPage() {
   const [completedResults, setCompletedResults] = useState<any>(null);
   const [isListeningMode, setIsListeningMode] = useState(false);
   const [listeningRevealed, setListeningRevealed] = useState(false);
-  const [showGuideModal, setShowGuideModal] = useState(false);
 
   const questions = session?.answers || [];
   const total = questions.length;
@@ -926,18 +922,6 @@ export default function QuizPage() {
           </div>
         </div>
       )}
-
-      {/* FLOATING USAGE GUIDE BUTTON */}
-      <div className="fixed bottom-5 right-4 sm:right-6 lg:bottom-6 lg:right-8 z-40">
-        <UsageGuideFab onClick={() => setShowGuideModal(true)} />
-      </div>
-
-      {/* POPUP CARA PENGGUNAAN (KUIS) */}
-      <UsageGuideModal
-        isOpen={showGuideModal}
-        onClose={() => setShowGuideModal(false)}
-        slides={QUIZ_USAGE_SLIDES}
-      />
     </div>
   );
 }

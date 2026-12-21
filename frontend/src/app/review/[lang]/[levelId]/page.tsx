@@ -9,9 +9,6 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Check, RotateCcw, ArrowLeft, Loader2, AlertCircle } from "lucide-react";
 import { useAuth } from "@/lib/auth";
-import UsageGuideFab from "@/components/guide/UsageGuideFab";
-import UsageGuideModal from "@/components/guide/UsageGuideModal";
-import { REVIEW_USAGE_SLIDES } from "@/components/guide/usageGuides";
 
 interface ReviewSentence {
   id: string;
@@ -28,7 +25,6 @@ export default function ReviewPage() {
   const [langCode, setLangCode] = useState<string>("");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
-  const [showGuideModal, setShowGuideModal] = useState(false);
 
   useEffect(() => {
     if (!token || !langId || !levelId) return;
@@ -200,18 +196,6 @@ export default function ReviewPage() {
           </>
         )}
       </main>
-
-      {/* FLOATING USAGE GUIDE BUTTON */}
-      <div className="fixed bottom-5 right-4 sm:right-6 z-40">
-        <UsageGuideFab onClick={() => setShowGuideModal(true)} />
-      </div>
-
-      {/* POPUP CARA PENGGUNAAN (ULANG HAFAL) */}
-      <UsageGuideModal
-        isOpen={showGuideModal}
-        onClose={() => setShowGuideModal(false)}
-        slides={REVIEW_USAGE_SLIDES}
-      />
     </div>
   );
 }

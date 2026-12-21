@@ -35,6 +35,31 @@ function Paragraph({ children }: { children: ReactNode }) {
   );
 }
 
+function Step({ number, children }: { number: number; children: ReactNode }) {
+  return (
+    <div className="flex items-start gap-2.5 rounded-xl border border-slate-700/60 bg-slate-800/60 p-2.5 sm:p-3">
+      <span className="shrink-0 w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[11px] sm:text-xs font-black flex items-center justify-center mt-0.5">
+        {number}
+      </span>
+      <div className="text-xs sm:text-[13px] leading-relaxed text-slate-200 flex-1">
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function WhereToFind({ children }: { children: ReactNode }) {
+  return (
+    <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-2.5 sm:p-3 text-xs sm:text-[13px] leading-relaxed text-amber-100">
+      <div className="font-bold text-amber-300 mb-1 flex items-center gap-1.5">
+        <MousePointerClick className="w-3.5 h-3.5 shrink-0" />
+        Di mana butangnya?
+      </div>
+      {children}
+    </div>
+  );
+}
+
 const videoSlides: UsageGuideSlide[] = [
   {
     badge: "Dwi-Sari Kata",
@@ -244,7 +269,7 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
   },
 ];
 
-export const QUIZ_USAGE_SLIDES: UsageGuideSlide[] = [
+export const HOME_USAGE_SLIDES: UsageGuideSlide[] = [
   {
     badge: "Konsep Hafalan",
     title: "Macam Hafal Al-Quran — Kena Ulang!",
@@ -274,6 +299,39 @@ export const QUIZ_USAGE_SLIDES: UsageGuideSlide[] = [
         <Highlight>
           Sebab itulah ada ciri <strong className="text-white">Ulang Level (Review)</strong> dan{" "}
           <strong className="text-white">Listening Mode</strong> untuk memudahkan ulangan.
+        </Highlight>
+      </div>
+    ),
+    nextLabel: "Laman Utama",
+  },
+  {
+    badge: "Laman Utama",
+    title: "Pilih Bahasa & Level Anda",
+    icon: Sparkles,
+    body: (
+      <div className="space-y-2.5">
+        <Point>
+          Pilih bahasa di bahagian atas untuk menukar bahasa pembelajaran.
+        </Point>
+        <Point>
+          Kad utama memaparkan level semasa anda beserta kemajuan peratus. Tekan{" "}
+          <strong className="text-white">Mula Level</strong> atau{" "}
+          <strong className="text-white">Sambung Belajar</strong> untuk mula menghafal.
+        </Point>
+        <Point>
+          Bila level sudah 100% selesai, butang bertukar kepada{" "}
+          <strong className="text-white">Ulang Level (Review)</strong> untuk recap ayat yang
+          belum hafal.
+        </Point>
+        <Point>
+          Buka <strong className="text-white">Semua Level</strong> untuk melihat dan memilih
+          mana-mana level lama yang ingin diulang.
+        </Point>
+        <Highlight>
+          Panduan Kuiz juga ada di sini — tekan butang{" "}
+          <strong className="text-white">CARA PENGGUNAAN</strong> di laman utama ini bila-bila
+          masa. Untuk panduan Video &amp; Video Khas, butang CARA PENGGUNAAN ada di halaman
+          masing-masing.
         </Highlight>
       </div>
     ),
@@ -318,21 +376,48 @@ export const QUIZ_USAGE_SLIDES: UsageGuideSlide[] = [
     body: (
       <div className="space-y-2.5">
         <Paragraph>
-          Menghafal Al-Quran pun jarang orang tulis — kebanyakan orang mendengar dan mengulang.
-          Ciri <strong className="text-white">Listening Mode</strong> dicipta untuk situasi ini.
+          <strong className="text-white">Listening Mode</strong> ialah cara menghafal tanpa perlu
+          menaip — anda hanya dengar, teka dalam hati dan ulang. Sesuai untuk recap pantas,
+          sama seperti mengulang bacaan Al-Quran.
         </Paragraph>
-        <Point>
-          Tekan butang <strong className="text-white">Listening Mode</strong> di bahagian atas
-          skrin kuiz.
-        </Point>
-        <Point>
-          Teka sebutan dan terjemahan dalam hati, kemudian tekan{" "}
-          <strong className="text-white">Tunjuk Jawapan &amp; Dengar Sebutan</strong>.
-        </Point>
-        <Point>
-          Jawapan akan dipaparkan dan sebutan akan dimainkan. Ulang langkah ini untuk setiap
-          ayat.
-        </Point>
+
+        <WhereToFind>
+          Buka mana-mana level (tekan <strong className="text-white">Mula Level</strong> atau{" "}
+          <strong className="text-white">Sambung Belajar</strong> di laman utama). Di bahagian
+          atas kanan skrin kuiz, sebelah nombor soalan (contoh: <strong className="text-white">1 / 20</strong>),
+          cari butang bergambar pembesar suara bertulis{" "}
+          <strong className="text-white">Listening Mode</strong>. Di komputer, hover pada butang
+          itu untuk melihat penerangan ringkasnya.
+        </WhereToFind>
+
+        <Step number={1}>
+          Tekan butang <strong className="text-white">Listening Mode</strong>. Butang akan
+          bertukar warna <strong className="text-amber-300">oren</strong> — tandanya Listening
+          Mode sudah aktif. (Tekan sekali lagi untuk mematikannya dan kembali ke mod menaip
+          biasa.)
+        </Step>
+        <Step number={2}>
+          Untuk setiap soalan, baca ayat yang dipaparkan dan cuba teka sebutan serta
+          terjemahannya dalam hati.
+        </Step>
+        <Step number={3}>
+          Tekan butang oren <strong className="text-white">Tunjuk Jawapan &amp; Dengar Sebutan</strong>.
+          Jawapan betul akan dipaparkan dan sebutan akan dimainkan secara automatik.
+        </Step>
+        <Step number={4}>
+          Tekan ikon <strong className="text-white">pembesar suara</strong> untuk mendengar
+          semula sebutan seberapa banyak kali yang anda mahu — ulang sehingga lancar.
+        </Step>
+        <Step number={5}>
+          Tekan <strong className="text-white">Soalan Seterusnya</strong> untuk teruskan ke ayat
+          berikutnya. Tekan <strong className="text-white">Ulang Soalan 1</strong> jika mahu
+          mengulang dari awal.
+        </Step>
+        <Step number={6}>
+          Selepas soalan terakhir, tekan <strong className="text-white">Lihat Keputusan</strong>.
+          Level akan selesai dan level seterusnya terus dibuka walaupun tanpa menaip jawapan.
+        </Step>
+
         <Highlight>
           Dengan Listening Mode, anda boleh ke <strong className="text-white">level seterusnya</strong>{" "}
           tanpa perlu mendapat markah 100% — sangat sesuai untuk recap pantas!
@@ -369,127 +454,6 @@ export const QUIZ_USAGE_SLIDES: UsageGuideSlide[] = [
         </Point>
         <Highlight>
           Ulang selalu level lama, macam ulang hafalan Al-Quran — supaya tidak lupa.
-        </Highlight>
-      </div>
-    ),
-  },
-];
-
-export const REVIEW_USAGE_SLIDES: UsageGuideSlide[] = [
-  {
-    badge: "Ulang Hafal",
-    title: "Senarai Ayat Belum Hafal Sahaja",
-    icon: RotateCcw,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Halaman ini memaparkan ayat-ayat yang anda{" "}
-          <strong className="text-white">belum hafal</strong> dalam level ini. Ayat yang sudah
-          lancar tidak lagi disenaraikan.
-        </Paragraph>
-        <Point>
-          Baca dan ulang hafalan ayat di sini, macam mengulang hafazan Al-Quran.
-        </Point>
-        <Point>
-          Bila tiada lagi ayat yang belum hafal, anda akan melihat mesej tahniah — tanda level
-          tersebut sudah dikuasai.
-        </Point>
-        <Highlight>
-          Halaman ini membaca sahaja — untuk mengulang kuiz penuh, tekan{" "}
-          <strong className="text-white">Mula Ulangan Quiz</strong> di bahagian bawah.
-        </Highlight>
-      </div>
-    ),
-    nextLabel: "Mula Ulangan Quiz",
-  },
-  {
-    badge: "Mula Ulangan Quiz",
-    title: "Ulang Level dengan Listening Mode",
-    icon: Brain,
-    body: (
-      <div className="space-y-2.5">
-        <Point>
-          Tekan <strong className="text-white">Mula Ulangan Quiz</strong> untuk membuka semula
-          kuiz level ini dari soalan pertama.
-        </Point>
-        <Point>
-          Di skrin kuiz, anda boleh guna <strong className="text-white">Listening Mode</strong>{" "}
-          untuk recap pantas tanpa perlu menaip — teka dalam hati, kemudian tekan{" "}
-          <strong className="text-white">Tunjuk Jawapan &amp; Dengar Sebutan</strong>.
-        </Point>
-        <Point>
-          Konsepnya macam hafal Al-Quran: setiap kali naik level baharu, ulang balik level lama
-          supaya kekal ingat — walaupun dah sampai level terakhir.
-        </Point>
-        <Highlight>
-          Konsisten ulang selalu, insha-Allah hafalan anda kekal kuat.
-        </Highlight>
-      </div>
-    ),
-  },
-];
-
-export const HOME_USAGE_SLIDES: UsageGuideSlide[] = [
-  {
-    badge: "Konsep Hafalan",
-    title: "Macam Hafal Al-Quran — Kena Ulang!",
-    icon: Brain,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Setiap level mengandungi ayat untuk dihafal. Konsepnya{" "}
-          <strong className="text-white">sama seperti menghafal Al-Quran</strong> — kena ulang
-          selalu supaya kekal ingat.
-        </Paragraph>
-        <Point>
-          Hafal <strong className="text-white">Level 1</strong> sehingga lancar.
-        </Point>
-        <Point>
-          Bila dah hafal <strong className="text-white">Level 2</strong>, ulang balik{" "}
-          <strong className="text-white">Level 1</strong> untuk pastikan masih ingat.
-        </Point>
-        <Point>
-          Teruskan untuk Level 3, 4 dan seterusnya — setiap kali naik level baharu,{" "}
-          <strong className="text-white">recap semula level-level sebelumnya</strong>.
-        </Point>
-        <Point>
-          Walaupun dah hafal sampai <strong className="text-white">Level 50</strong>, tetap
-          kena recap balik ke <strong className="text-white">Level 1</strong>.
-        </Point>
-        <Highlight>
-          Sebab itulah ada ciri <strong className="text-white">Ulang Level (Review)</strong> dan{" "}
-          <strong className="text-white">Listening Mode</strong> untuk memudahkan ulangan.
-        </Highlight>
-      </div>
-    ),
-    nextLabel: "Cara Guna Laman Utama",
-  },
-  {
-    badge: "Laman Utama",
-    title: "Pilih Bahasa & Level Anda",
-    icon: Sparkles,
-    body: (
-      <div className="space-y-2.5">
-        <Point>
-          Pilih bahasa di bahagian atas untuk menukar bahasa pembelajaran.
-        </Point>
-        <Point>
-          Kad utama memaparkan level semasa anda beserta kemajuan peratus. Tekan{" "}
-          <strong className="text-white">Mula Level</strong> atau{" "}
-          <strong className="text-white">Sambung Belajar</strong> untuk mula menghafal.
-        </Point>
-        <Point>
-          Bila level sudah 100% selesai, butang bertukar kepada{" "}
-          <strong className="text-white">Ulang Level (Review)</strong> untuk recap ayat yang
-          belum hafal.
-        </Point>
-        <Point>
-          Buka <strong className="text-white">Semua Level</strong> untuk melihat dan memilih
-          mana-mana level lama yang ingin diulang.
-        </Point>
-        <Highlight>
-          Tekan butang <strong className="text-white">CARA PENGGUNAAN</strong> di halaman Kuiz,
-          Video dan Video Khas untuk panduan khusus setiap halaman.
         </Highlight>
       </div>
     ),
