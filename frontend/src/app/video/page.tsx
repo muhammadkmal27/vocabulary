@@ -180,7 +180,7 @@ export default function VideoPage() {
               Kuasai Percakapan Sebenar dengan <span className="text-primary bg-primary/10 px-2 py-0.5 rounded-lg border border-primary/20">Dual Subtitles</span>
             </h2>
             <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Tonton video YouTube pilihan khas kami yang dilengkapi dengan dwi-sari kata (Bahasa Inggeris + terjemahan Bahasa Melayu) serentak. Klik pada transkrip interaktif untuk melompat ke babak kegemaran anda atau simpan ayat terus ke sesi kuiz harian anda!
+              Tonton video YouTube pilihan khas kami yang dilengkapi dengan dwi-sari kata (Bahasa Inggeris + terjemahan Bahasa Melayu) serentak. Klik pada transkrip interaktif untuk melompat ke babak kegemaran anda!
             </p>
           </div>
         </section>

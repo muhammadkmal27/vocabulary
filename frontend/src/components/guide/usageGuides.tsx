@@ -93,36 +93,6 @@ const videoSlides: UsageGuideSlide[] = [
         </Highlight>
       </div>
     ),
-    nextLabel: "Simpan Ayat",
-  },
-  {
-    badge: "Transkrip Interaktif",
-    title: "Hover Baris untuk Simpan Ayat",
-    icon: BookOpenCheck,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Anda boleh simpan ayat daripada sari kata untuk dihafal dalam kuiz harian.
-        </Paragraph>
-        <Point>
-          <strong className="text-white">Di komputer:</strong> hover pada baris transkrip untuk
-          memunculkan butang <strong className="text-white">+ Hafal Ayat</strong>.
-        </Point>
-        <Point>
-          <strong className="text-white">Di telefon:</strong> butang{" "}
-          <strong className="text-white">+ Hafal Ayat</strong> sudah dipaparkan pada setiap baris
-          transkrip.
-        </Point>
-        <Point>
-          Klik <strong className="text-white">+ Hafal Ayat</strong> untuk menyimpan ayat
-          tersebut ke sesi hafalan anda.
-        </Point>
-        <Highlight>
-          Jangan terlepas pandang butang ini — ia muncul apabila anda hover atau sentuh baris
-          transkrip!
-        </Highlight>
-      </div>
-    ),
     nextLabel: "Kemajuan & Akses",
   },
   {
@@ -148,7 +118,7 @@ const videoSlides: UsageGuideSlide[] = [
           Selepas itu, akses penuh memerlukan langganan Premium.
         </Point>
         <Highlight>
-          Log masuk diperlukan untuk menyimpan kemajuan dan ayat yang dihafal.
+          Log masuk diperlukan untuk menyimpan kemajuan tontonan anda.
         </Highlight>
       </div>
     ),
@@ -242,36 +212,6 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
         </Highlight>
       </div>
     ),
-    nextLabel: "Simpan Ayat",
-  },
-  {
-    badge: "Transkrip Interaktif",
-    title: "Hover Baris untuk Simpan Ayat",
-    icon: BookOpenCheck,
-    body: (
-      <div className="space-y-2.5">
-        <Paragraph>
-          Anda boleh simpan ayat daripada ceramah untuk dihafal dalam kuiz harian.
-        </Paragraph>
-        <Point>
-          <strong className="text-white">Di komputer:</strong> hover pada baris transkrip untuk
-          memunculkan butang <strong className="text-white">+ Hafal Ayat</strong>.
-        </Point>
-        <Point>
-          <strong className="text-white">Di telefon:</strong> butang{" "}
-          <strong className="text-white">+ Hafal Ayat</strong> sudah dipaparkan pada setiap baris
-          transkrip.
-        </Point>
-        <Point>
-          Klik <strong className="text-white">+ Hafal Ayat</strong> untuk menyimpan ayat
-          tersebut ke sesi hafalan anda.
-        </Point>
-        <Highlight>
-          Jangan terlepas pandang butang ini — ia muncul apabila anda hover atau sentuh baris
-          transkrip!
-        </Highlight>
-      </div>
-    ),
     nextLabel: "Kemajuan & Akses",
   },
   {
@@ -297,7 +237,7 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
           Selepas itu, akses penuh memerlukan langganan Premium.
         </Point>
         <Highlight>
-          Log masuk diperlukan untuk menyimpan kemajuan dan ayat yang dihafal.
+          Log masuk diperlukan untuk menyimpan kemajuan tontonan anda.
         </Highlight>
       </div>
     ),

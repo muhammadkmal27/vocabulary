@@ -180,7 +180,7 @@ export default function SpecialVideoPage() {
               Special! Belajar Agama Sambil Belajar Bahasa English dengan <span className="text-primary bg-primary/10 px-2 py-0.5 rounded-lg border border-primary/20">Dual Subtitles</span>
             </h2>
             <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-              Tonton ceramah agama pilihan bertaraf antarabangsa yang dilengkapi dengan dwi-sari kata (Bahasa Inggeris + terjemahan Bahasa Melayu) serentak. Klik pada transkrip interaktif untuk melompat ke babak kegemaran anda atau simpan ayat terus ke sesi hafalan anda!
+              Tonton ceramah agama pilihan bertaraf antarabangsa yang dilengkapi dengan dwi-sari kata (Bahasa Inggeris + terjemahan Bahasa Melayu) serentak. Klik pada transkrip interaktif untuk melompat ke babak kegemaran anda!
             </p>
           </div>
         </section>

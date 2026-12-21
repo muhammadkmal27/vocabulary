@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowLeft, Play, Pause, RotateCcw, Volume2, Plus, Loader2, Sparkles, AlertTriangle, CheckCircle2, Circle, ChevronRight, ChevronUp, ChevronDown, Lock } from "lucide-react";
+import { ArrowLeft, Play, Pause, RotateCcw, Volume2, Loader2, Sparkles, AlertTriangle, CheckCircle2, Circle, ChevronRight, ChevronUp, ChevronDown, Lock } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
 import { localDictionary } from "@/lib/localDictionary";
@@ -643,11 +643,6 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
     }
   }, [activeSubtitle]);
 
-  // Hafal Ayat Action
-  const handleAddSentence = (sub: Subtitle) => {
-    toast("Ciri Hafal Ayat dari video ini akan datang tidak lama lagi!", "info");
-  };
-
   // Lompat ke minit transkrip babak sebelumnya atau seterusnya (Atas / Bawah)
   const navigateSubtitle = (direction: "prev" | "next") => {
     const subs = subtitlesRef.current;
@@ -966,23 +961,6 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
                     <p className="text-xs text-muted-foreground leading-normal">
                       {sub.source_text}
                     </p>
-
-                    {!isLocked && (
-                      <div className="pt-1.5 flex justify-end lg:opacity-0 lg:group-hover:opacity-100 transition-opacity">
-                        <Button
-                          size="sm"
-                          variant="ghost"
-                          className="h-7 text-[10px] gap-1 hover:text-primary"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            handleAddSentence(sub);
-                          }}
-                        >
-                          <Plus className="w-3 h-3" />
-                          Hafal Ayat
-                        </Button>
-                      </div>
-                    )}
                   </div>
               );
             })}
