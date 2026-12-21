@@ -33,7 +33,7 @@ class SpecialVideo42Seeder extends Seeder
                 'category'      => 'Special',
                 'is_premium'    => false,
                 'is_free'       => true,
-                'is_active'     => true,
+                'is_active'     => false,
                 'order'         => 42,
             ]
         );
