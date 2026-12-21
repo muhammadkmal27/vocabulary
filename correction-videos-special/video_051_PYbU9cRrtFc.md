@@ -1211,109 +1211,109 @@
 | 255 | 836.90s | 839.60s | But Allah makes you forget. | Namun Allah juga yang mengurniakan nikmat lupa kepada anda. |
 | 256 | 839.70s | 844.70s | Sometimes certain things have happened when you younger and you can't even remember it until you are reminded again and you | Kadang-kadang ada perkara tertentu yang berlaku semasa anda masih muda, dan anda langsung tidak dapat mengingatnya sehinggalah seseorang mengingatkan anda kembali, lalu |
 | 257 | 844.80s | 845.80s | say ah I can't really recall. | anda berkata: 'Ah, saya betul-betul tak dapat ingat.' |
-| 258 | 845.90s | 847.10s | Okay, yeah, yeah, yeah. | 'Baiklah, ya, ya, sekarang baru saya teringat masa kita budak-budak dulu, ada berlaku perkara ini dan itu.' |
-| 259 | 847.20s | 849.20s | I remember we were kids and this happened and that happened. | Siapakah yang membuatkan anda melupakan kepahitan itu? |
-| 260 | 849.30s | 850.00s | Who made you forget? | Allah SWT. |
-| 261 | 850.10s | 850.70s | Allah. | Saya hanyalah seorang manusia. |
-| 262 | 850.80s | 851.40s | I'm a human. | Saya sememangnya sukar untuk melupakan perbuatan orang yang pernah mengkhianati atau menikam saya dari belakang. |
-| 263 | 851.50s | 853.80s | I can't really forget someone who stabbed me. | Saya akan sentiasa ingat sekalipun hubungan kami telah bertambah baik, namun sekiranya hubungan itu pulih dengan begitu indah sehingga kami saling berurusan, |
-| 264 | 853.90s | 860.10s | I will always remember even if the relationship has become better, but if the relationship becomes so good that we dealt and | kami mendamaikan masalah, kami saling memahami, lama-kelamaan saya mungkin benar-benar melupakan bahawa kami pernah bertelingkah suatu ketika dahulu. |
-| 265 | 860.20s | 864.80s | we resolved and we saw and we saw, I may forget that we ever had a problem. | Itu semua adalah sebahagian daripada perancangan hikmah Allah. |
-| 266 | 864.90s | 866.60s | That's part of Allah's plan. | Semoga Allah Yang Maha Berkuasa mengurniakan kita kemudahan dan kebaikan. |
-| 267 | 866.70s | 869.10s | May Allah Almighty grant us ease and goodness. | Wahai saudara-saudari yang saya kasihi sekalian, begitu juga satu lagi tonggak utama dalam mendamaikan persengketaan adalah keupayaan |
-| 268 | 869.20s | 878.50s | My beloved brothers, my sisters, similarly, another another cornerstone of resolving the matter is to be able to | melantik orang yang anda percayai sebagai individu yang amanah serta dihormati oleh kedua-dua belah pihak, dan mereka mampu membimbing |
-| 269 | 878.60s | 887.90s | appoint those whom you believe are trustworthy people who are respected by both parties and then they would be able to navigate | ke arah mencari jalan penyelesaian yang adil lagi saksama. |
-| 270 | 888.00s | 893.00s | through finding a solution that is just and fair. | Dan Allah berfirman mengenai pertikaian antara suami dan isteri, |
-| 271 | 893.10s | 900.80s | And Allah says regarding regarding the dispute between husband and wife | bahawa anda boleh melantik seorang hakam (pendamai) daripada pihak keluarga perempuan dan seorang daripada pihak keluarga lelaki, lalu biarkan kedua-duanya berbincang. |
-| 272 | 905.90s | 913.40s | that you can actually appoint a person, an arbitrator from her side and from his side and let the two of them talk. | Prinsip yang sama terpakai dalam apa jua bentuk pertikaian. |
-| 273 | 913.50s | 915.70s | The same applies with any dispute. | Sekiranya kaedah itu mampu membawa kepada perdamaian, insya-Allah ia pasti berjaya. |
-| 274 | 915.80s | 919.20s | If that is going to bring about solution, inshallah it will. | Katakanlah anda mempunyai masalah dan anda tidak mahu bercakap terus dengan individu tersebut. |
-| 275 | 919.30s | 921.60s | Say you have a problem, you don't want to talk with someone. | Ia juga sering berlaku dalam kancah politik antarabangsa. |
-| 276 | 921.70s | 923.90s | It happens in world politics also. | Maka anda melantik wakil anda dan pihak sana melantik wakil mereka; para perantara ini akan duduk berbincang bersama dan kemudian pulang membawa |
-| 277 | 924.00s | 930.80s | So now you appoint someone and they appoint someone, the mediators go to talk to each other and they come back and they find | jalan penyelesaian dengan izin Allah. |
-| 278 | 930.90s | 931.90s | a solution by the will of Allah. | Namun sekiranya penyelesaian itu berat sebelah dan tidak adil, ia tidak akan dapat meredakan kemelut tersebut. |
-| 279 | 932.00s | 935.90s | But if that solution is unfair, it will not resolve the matter. | Dan ini membawa saya kepada poin yang ketiga. |
-| 280 | 936.00s | 938.00s | And that brings me to point number three. | Sentiasalah berlaku adil dan saksama. |
-| 281 | 938.10s | 939.50s | Always be fair and just. | Akui kesilapan anda di mana anda sememangnya bersalah. |
-| 282 | 939.60s | 941.50s | Admit your fault where you have to. | Cuba lihat sesuatu perkara daripada sudut pandang pihak yang satu lagi, sama ada anda suka atau tidak, biarpun untuk seketika. |
-| 283 | 941.60s | 946.30s | Look at it from the other person's angle, whether you like it or not for a moment. | Anda mungkin akan melihat kebenaran buat pertama kalinya dalam sudut pandang yang berbeza sama sekali. |
-| 284 | 946.40s | 950.40s | You might just see the light for the first time in a different way. | Anda bersengketa dengan seseorang dan anda langsung tidak menyedari bahawa sebenarnya anda yang silap manakala mereka di pihak yang benar. |
-| 285 | 950.50s | 954.50s | You have a dispute with someone and you don't realize actually you are wrong and they are right. | Namun oleh kerana anda enggan melihat dari sudut pandang mereka, anda berkeras mempertahankan: 'Aku yang betul, dialah yang bersalah.' |
-| 286 | 954.60s | 961.70s | But you because you didn't see their angle, you are bent on the fact that I am right, this person is wrong. | Sedangkan mereka mempunyai naratif dan cerita yang berbeza sama sekali. |
-| 287 | 961.80s | 963.60s | And they have a totally different story. | Baru-baru ini saya terlibat dalam satu sesi perdamaian (tahkim). |
-| 288 | 963.70s | 966.60s | Recently I was involved in an arbitration. | Kami tidak berjaya mendamaikan kes tersebut semata-mata kerana kedua-dua belah pihak bercakap dari buku rujukan yang langsung berlainan. |
-| 289 | 966.70s | 972.90s | We did not succeed to resolve the matter simply because the two of them were reading from different books altogether. | Tatkala anda bertanya kepada pihak pertama: 'Apakah masalahnya?' |
-| 290 | 973.00s | 975.10s | When you go to one party, say what's the problem? | Mereka menceritakan peristiwa yang kononnya berlaku di Honolulu. |
-| 291 | 975.20s | 978.00s | They are speaking about something that happened in Honolulu. | Dan tatkala anda bertanya kepada pihak kedua apa yang berlaku, ia seolah-olah menceritakan kisah lain yang terjadi di Selatan India! |
-| 292 | 978.10s | 982.80s | And when ask the other party what happened, it's like something else happened in Southern India. | Semoga Allah mengurniakan kita kemudahan. |
-| 293 | 982.90s | 984.10s | May Allah grant us ease. | Bagaimana boleh jadi begitu? |
-| 294 | 984.20s | 984.70s | How? | Kedua-duanya kedengaran seperti dua kisah yang berbeza sama sekali. |
-| 295 | 984.80s | 986.90s | They sound like two totally different stories. | Dan apabila anda sampaikan cerita pihak pertama, pihak kedua mendakwa mereka menipu. |
-| 296 | 987.00s | 988.40s | And when you tell one, they say they're lying. | Dan pihak yang satu lagi pula menuduh pihak lawannya menipu. |
-| 297 | 988.50s | 990.10s | And the other one, they say they're lying. | Lalu anda berkata: 'Dengar sini, mesti ada titik tolak ansur di antara kamu berdua.' |
-| 298 | 990.20s | 992.30s | And then you say, look, there has to be a compromise. | Biar saya beritahu anda sesuatu. |
-| 299 | 992.40s | 994.20s | Tell you something. | Pada kebiasaannya, |
-| 300 | 994.30s | 996.00s | Mostly, | berusahalah mencari titik damai, penyelesaian, atau noktah pengakhiran dengan apa jua cara sekalipun. |
-| 301 | 996.10s | 1003.40s | try to find a resolve or a solution or a conclusion by hook or crook. | Dan saya sedar mengapa saya tekankan perkara ini di sini, kerana ia sangat mustahak. |
-| 302 | 1003.50s | 1005.60s | And I know I said that here because it's important. | Kerap kali, berdamai itu jauh lebih baik untuk diri anda, untuk kesihatan tubuh, tidur malam anda, bacaan gula darah, buah pinggang, hati, paras kortisol, dan segenap kesihatan anda. |
-| 303 | 1005.70s | 1015.10s | Many, many times it's better for you, your health, your sleep, your sugar, your kidneys, your liver, your cortisol, your everything. | Anda tidak menyedari bahawa tubuh anda sedang merosot secara perlahan-lahan semata-mata kerana anda menyimpan dendam kesumat di dalam hati. |
-| 304 | 1015.20s | 1019.40s | You don't realize your body is turning off because you have hate in your heart. | Bahang api kebencian itu begitu toksik sehingga ia merosakkan kesihatan anda tanpa anda ketahui apakah puncanya. |
-| 305 | 1019.50s | 1024.50s | The heat of hatred is so bad that it affects your health and you don't know what's wrong. | Terlalu banyak kebencian bersarang di dalam dada anda, wahai saudaraku. |
-| 306 | 1024.60s | 1026.50s | You have too much hatred in you, my brother. | Ada kajian menyatakan bahawa mereka yang berumur panjang adalah golongan yang sentiasa tenang, santai, dan berlapang dada. |
-| 307 | 1026.60s | 1030.40s | They say those who live the longest are those who are calm and cool. | Saya tidak pasti sejauh mana kebenarannya secara saintifik. |
-| 308 | 1030.50s | 1030.90s | I don't know. | Bagi kita umat Islam, ajal itu sudah tentulah mutlak di tangan Allah. |
-| 309 | 1031.00s | 1033.40s | According to us, it's obviously the hands of Allah. | Namun pada kebanyakan waktu, seseorang yang tenang, santai, tidak mudah melenting, dan belajar memaafkan serta melepaskan perkara remeh, mutu kehidupan mereka jauh lebih |
-| 310 | 1033.50s | 1039.30s | But a lot of the time someone who's calm and cool and relaxed and they they they learning to forgo things, they are far better | berkualiti dan bahagia. |
-| 311 | 1039.40s | 1041.30s | in terms of quality of life. | Itu tidak bermakna Islam mengajar anda untuk terus-menerus memaafkan setiap waktu tanpa sempadan. |
-| 312 | 1041.40s | 1046.00s | That doesn't mean Islam teaches you to just forgive every single time. | Saya yakin anda pasti pernah mendengar kisah seorang pemuda yang datang menemui tiga orang wali atau orang soleh yang sedang berdiri atau duduk |
-| 313 | 1046.10s | 1052.50s | I'm sure you know the story of the youngster who came in and there were three holy people, pious people standing or sitting | di saf pertama masjid sambil khusyuk beribadah, dan seseorang memberitahu pemuda itu bahawa mereka ini orang yang sangat warak — orang itu, orang ini dan yang seorang lagi. |
-| 314 | 1052.60s | 1058.50s | in the first suff and they were praying and someone told him these guys are pious, that guy, this guy and the other guy. | Mereka begitu tenggelam dalam ibadah sehingga kononnya mereka tidak akan mampu, |
-| 315 | 1058.60s | 1063.30s | They won't even they won't even be able to, you know, | merasai apa-apa kesakitan sekalipun sekiranya anda menampar mereka. |
-| 316 | 1063.40s | 1065.30s | feel if you were to slap them. | Maka pemuda ini berkata dalam hatinya: 'Biar aku pergi tampar mereka.' |
-| 317 | 1065.40s | 1067.20s | So this guy says, let me go slap them. | Lalu dia menampar orang soleh yang pertama. |
-| 318 | 1067.30s | 1069.20s | He slapped the first one. | Orang pertama itu langsung tidak mempedulikannya. |
-| 319 | 1069.30s | 1070.40s | He didn't notice. | Beliau terus khusyuk berzikir mengingati Allah. |
-| 320 | 1070.50s | 1073.00s | The guy kept on doing his zikr. | Beliau langsung tidak mengendahkan tamparan tersebut. |
-| 321 | 1073.10s | 1074.70s | The guy never noticed. | Kemudian pemuda itu menampar orang yang kedua pula, kerana orang ramai memberitahu bahawa syeikh yang ini jauh lebih alim dan warak daripada yang pertama. |
-| 322 | 1074.80s | 1078.50s | He slapped the second one because they told him this guy is a bigger sheikh than the other one. | Dia pun menampar lelaki kedua itu. |
-| 323 | 1078.60s | 1079.60s | He slapped the second guy. | Lelaki kedua itu bingkas bangun, memandang ke arahnya dan bertanya: 'Bagaimanakah keadaan tanganmu? Adakah kamu berasa sakit?' |
-| 324 | 1079.70s | 1082.10s | The second guy got up and he looks at him. He says, how's your hand? | 'Kamu pasti kamu tidak apa-apa?' |
-| 325 | 1082.20s | 1083.40s | Are you sure you okay? | Faham kan? |
-| 326 | 1083.50s | 1084.00s | You know? | Lalu pemuda itu berkata: 'Wah, luar biasa sekali!' |
-| 327 | 1084.10s | 1085.20s | He said, oh, wow. | 'Tengoklah orang ini.' |
-| 328 | 1085.30s | 1086.20s | Look at this guy. | 'Beliau sememangnya seorang yang sangat warak.' |
-| 329 | 1086.30s | 1088.60s | He is actually so pious. | 'Beliau lebih risaukan kesakitan tangan aku daripada pipinya yang ditampar.' |
-| 330 | 1088.70s | 1091.90s | He's more worried about my hand than his face. | Maka dengan penuh yakin dia pergi pula kepada orang soleh yang ketiga, sambil berfikir apakah reaksi yang bakal ditunjukkan. |
-| 331 | 1092.00s | 1096.60s | So then he pitches up by the third guy and he says, I wonder what he's going to do. | Lalu dia memberikan SATU TAMPARAN yang kuat. |
-| 332 | 1096.70s | 1097.80s | He gave him ONE SLAP. | Lelaki ketiga itu terus bingkas berdiri dan MEMBALAS KEPADANYA DUA TAMPARAN YANG PADU DAN PANAS! |
-| 333 | 1097.90s | 1102.00s | THAT guy got up and gave HIM BACK TWO HARD, HOT | PEMUDA ITU BERTERIAK: 'TETAPI SAYA SANGKAKAN TUAN JAUH LEBIH WARAK DARIPADA DUA ORANG TADI!' |
-| 334 | 1102.10s | 1104.80s | HE SAID, BUT I THOUGHT YOU ARE MORE PIOUS THAN THE OTHER TWO. | Lelaki itu menjawab: 'Benar, tetapi mesti ada seseorang yang mengajar kamu dan menghentikan perbuatan biadab kamu!' |
-| 335 | 1104.90s | 1106.70s | He says, yes, someone has to stop you. | 'Kamu tidak boleh sewenang-wenangnya berjalan ke sana ke mari menampar semua orang soleh!' |
-| 336 | 1106.80s | 1110.20s | You can't go around slapping all pious people. | Dan itulah hakikat kehidupan sebenar. |
-| 337 | 1110.40s | 1111.10s | And that's the fact. | Inilah perkara yang berlaku dalam realiti dunia. |
-| 338 | 1111.20s | 1112.40s | This is what happens in life. | Semoga Allah Yang Maha Berkuasa mengurniakan kita kemudahan. |
-| 339 | 1112.50s | 1114.60s | May Allah Almighty grant us ease. | Maka sekiranya seseorang berhutang kepada anda sesuatu, |
-| 340 | 1114.70s | 1116.60s | So someone owes you something. | atau berlaku sesuatu kezaliman, |
-| 341 | 1116.70s | 1117.40s | Something happened. | Islam tidak pernah mengajar anda untuk sekadar memaafkan secara membuta tuli sepanjang masa. |
-| 342 | 1117.50s | 1119.90s | Islam does not teach you to just forgive all the time. | Sikap pasif sebegitu mungkin hanya akan menggalakkan mereka terus menindas orang lain. |
-| 343 | 1120.00s | 1121.30s | You could be encouraging them. | Kadang-kadang anda WAJIB MENGAMBIL TINDAKAN TEGAS SEMATA-MATA KERANA kezaliman itu mesti dihentikan. |
-| 344 | 1121.40s | 1126.20s | Sometimes you have to take people TO TASK SIMPLY BECAUSE it must stop. | Ia tidak boleh dibiarkan berterusan begitu sahaja. |
-| 345 | 1126.30s | 1127.60s | It can't go on. | Adakah anda faham mesej yang saya sampaikan ini? |
-| 346 | 1127.70s | 1128.50s | Do you get the point? | Kadang-kadang ada orang menegur: 'Mengapakah kamu bertindak begitu keras dan tidak bertolak ansur?' |
-| 347 | 1128.60s | 1130.70s | Sometimes you have people say, why are you being unreasonable? | Anda tegaskan kepada mereka: 'Ini sudah kali keempat perkara ini berlaku!' |
-| 348 | 1130.80s | 1133.50s | You tell them this is the fourth time it's happening. | 'Kita tidak boleh membiarkannya berulang lagi kerana ia telah memangsakan begitu ramai orang.' |
-| 349 | 1133.60s | 1135.50s | We can't allow it's happened to so many people. | Kadangkala Allah menganugerahkan anda kekuatan dan kedudukan untuk bangkit menentang kezaliman. |
-| 350 | 1135.60s | 1139.40s | Sometimes Allah gives you the capacity to stand up against tyranny. | Maka anda wajib bangkit melawan kezaliman tersebut kerana si zalim itu telah menindas ramai insan lain yang tidak berdaya untuk bangkit mempertahankan diri. |
-| 351 | 1139.50s | 1145.30s | You have to stand up against tyranny because that tyrant did it to so many others who did not have the ability to stand up. | Oleh itu, perkara ini juga wajib diambil kira secara adil. |
-| 352 | 1145.40s | 1147.90s | So this is also taken into consideration. | Namun begitu wahai saudara-saudariku, bersikap adil dan saksama adalah prinsip mutlak yang sentiasa diajarkan oleh Islam. |
-| 353 | 1148.00s | 1153.80s | But my brothers and sisters, being fair and just is something that Islam teaches. | Anda tahu, pada setiap hari Jumaat kita pasti mendengar sepotong ayat al-Quran dibacakan. |
-| 354 | 1153.90s | 1156.00s | You know, every Friday we hear a verse. | Mungkin pada hari ini pun anda akan mendengarnya dalam khutbah Jumaat. |
-| 355 | 1156.10s | 1159.40s | You may hear it today also in the khutbah. | Apakah maksud ayat tersebut? |
-| 356 | 1172.60s | 1174.70s | What does it mean? | Ia bukan sekadar menandakan bahawa khutbah Jumaat sudah hampir tamat. |
-| 357 | 1175.00s | 1178.20s | It doesn't mean that the Jumu'ah khutbah has come to an end. | Biasanya anak-anak muda tidak memahami apakah maksud sebenar bacaan tersebut. |
-| 358 | 1178.30s | 1180.30s | Usually the youngsters don't know what anything means. | Khatib sedang membaca ayat dalam bahasa Arab, |
-| 359 | 1180.40s | 1181.80s | The Arabic is being spoken. | sedangkan hanya lima orang sahaja dalam kalangan jemaah yang benar-benar memahami bahasa Arab. |
-| 360 | 1181.90s | 1183.20s | Five people in the crowd know Arabic. | Sebaik sahaja mendengar ayat itu, mereka berasa sangat gembira. |
+| 258 | 845.90s | 847.10s | Okay, yeah, yeah, yeah. | Baiklah, ya, ya, ya. |
+| 259 | 847.20s | 849.20s | I remember we were kids and this happened and that happened. | Sekarang baru saya teringat masa kita budak-budak dulu, ada berlaku perkara ini dan itu. |
+| 260 | 849.30s | 850.00s | Who made you forget? | Siapakah yang membuatkan anda melupakan kepahitan itu? |
+| 261 | 850.10s | 850.70s | Allah. | Allah SWT. |
+| 262 | 850.80s | 851.40s | I'm a human. | Saya hanyalah seorang manusia. |
+| 263 | 851.50s | 853.80s | I can't really forget someone who stabbed me. | Saya sememangnya sukar untuk melupakan perbuatan orang yang pernah mengkhianati atau menikam saya dari belakang. |
+| 264 | 853.90s | 860.10s | I will always remember even if the relationship has become better, but if the relationship becomes so good that we dealt and | Saya akan sentiasa ingat sekalipun hubungan kami telah bertambah baik, namun sekiranya hubungan itu pulih dengan begitu indah sehingga kami saling berurusan, |
+| 265 | 860.20s | 864.80s | we resolved and we saw and we saw, I may forget that we ever had a problem. | kami mendamaikan masalah, kami saling memahami, lama-kelamaan saya mungkin benar-benar melupakan bahawa kami pernah bertelingkah suatu ketika dahulu. |
+| 266 | 864.90s | 866.60s | That's part of Allah's plan. | Itu semua adalah sebahagian daripada perancangan hikmah Allah. |
+| 267 | 866.70s | 869.10s | May Allah Almighty grant us ease and goodness. | Semoga Allah Yang Maha Berkuasa mengurniakan kita kemudahan dan kebaikan. |
+| 268 | 869.20s | 878.50s | My beloved brothers, my sisters, similarly, another another cornerstone of resolving the matter is to be able to | Wahai saudara-saudari yang saya kasihi sekalian, begitu juga satu lagi tonggak utama dalam mendamaikan persengketaan adalah keupayaan |
+| 269 | 878.60s | 887.90s | appoint those whom you believe are trustworthy people who are respected by both parties and then they would be able to navigate | melantik orang yang anda percayai sebagai individu yang amanah serta dihormati oleh kedua-dua belah pihak, dan mereka mampu membimbing |
+| 270 | 888.00s | 893.00s | through finding a solution that is just and fair. | ke arah mencari jalan penyelesaian yang adil lagi saksama. |
+| 271 | 893.10s | 900.80s | And Allah says regarding regarding the dispute between husband and wife | Dan Allah berfirman mengenai pertikaian antara suami dan isteri, |
+| 272 | 905.90s | 913.40s | that you can actually appoint a person, an arbitrator from her side and from his side and let the two of them talk. | bahawa anda boleh melantik seorang hakam (pendamai) daripada pihak keluarga perempuan dan seorang daripada pihak keluarga lelaki, lalu biarkan kedua-duanya berbincang. |
+| 273 | 913.50s | 915.70s | The same applies with any dispute. | Prinsip yang sama terpakai dalam apa jua bentuk pertikaian. |
+| 274 | 915.80s | 919.20s | If that is going to bring about solution, inshallah it will. | Sekiranya kaedah itu mampu membawa kepada perdamaian, insya-Allah ia pasti berjaya. |
+| 275 | 919.30s | 921.60s | Say you have a problem, you don't want to talk with someone. | Katakanlah anda mempunyai masalah dan anda tidak mahu bercakap terus dengan individu tersebut. |
+| 276 | 921.70s | 923.90s | It happens in world politics also. | Ia juga sering berlaku dalam kancah politik antarabangsa. |
+| 277 | 924.00s | 930.80s | So now you appoint someone and they appoint someone, the mediators go to talk to each other and they come back and they find | Maka anda melantik wakil anda dan pihak sana melantik wakil mereka; para perantara ini akan duduk berbincang bersama dan kemudian pulang membawa |
+| 278 | 930.90s | 931.90s | a solution by the will of Allah. | jalan penyelesaian dengan izin Allah. |
+| 279 | 932.00s | 935.90s | But if that solution is unfair, it will not resolve the matter. | Namun sekiranya penyelesaian itu berat sebelah dan tidak adil, ia tidak akan dapat meredakan kemelut tersebut. |
+| 280 | 936.00s | 938.00s | And that brings me to point number three. | Dan ini membawa saya kepada poin yang ketiga. |
+| 281 | 938.10s | 939.50s | Always be fair and just. | Sentiasalah berlaku adil dan saksama. |
+| 282 | 939.60s | 941.50s | Admit your fault where you have to. | Akui kesilapan anda di mana anda sememangnya bersalah. |
+| 283 | 941.60s | 946.30s | Look at it from the other person's angle, whether you like it or not for a moment. | Cuba lihat sesuatu perkara daripada sudut pandang pihak yang satu lagi, sama ada anda suka atau tidak, biarpun untuk seketika. |
+| 284 | 946.40s | 950.40s | You might just see the light for the first time in a different way. | Anda mungkin akan melihat kebenaran buat pertama kalinya dalam sudut pandang yang berbeza sama sekali. |
+| 285 | 950.50s | 954.50s | You have a dispute with someone and you don't realize actually you are wrong and they are right. | Anda bersengketa dengan seseorang dan anda langsung tidak menyedari bahawa sebenarnya anda yang silap manakala mereka di pihak yang benar. |
+| 286 | 954.60s | 961.70s | But you because you didn't see their angle, you are bent on the fact that I am right, this person is wrong. | Namun oleh kerana anda enggan melihat dari sudut pandang mereka, anda berkeras mempertahankan: 'Aku yang betul, dialah yang bersalah.' |
+| 287 | 961.80s | 963.60s | And they have a totally different story. | Sedangkan mereka mempunyai naratif dan cerita yang berbeza sama sekali. |
+| 288 | 963.70s | 966.60s | Recently I was involved in an arbitration. | Baru-baru ini saya terlibat dalam satu sesi perdamaian (tahkim). |
+| 289 | 966.70s | 972.90s | We did not succeed to resolve the matter simply because the two of them were reading from different books altogether. | Kami tidak berjaya mendamaikan kes tersebut semata-mata kerana kedua-dua belah pihak bercakap dari buku rujukan yang langsung berlainan. |
+| 290 | 973.00s | 975.10s | When you go to one party, say what's the problem? | Tatkala anda bertanya kepada pihak pertama: 'Apakah masalahnya?' |
+| 291 | 975.20s | 978.00s | They are speaking about something that happened in Honolulu. | Mereka menceritakan peristiwa yang kononnya berlaku di Honolulu. |
+| 292 | 978.10s | 982.80s | And when ask the other party what happened, it's like something else happened in Southern India. | Dan tatkala anda bertanya kepada pihak kedua apa yang berlaku, ia seolah-olah menceritakan kisah lain yang terjadi di Selatan India! |
+| 293 | 982.90s | 984.10s | May Allah grant us ease. | Semoga Allah mengurniakan kita kemudahan. |
+| 294 | 984.20s | 984.70s | How? | Bagaimana boleh jadi begitu? |
+| 295 | 984.80s | 986.90s | They sound like two totally different stories. | Kedua-duanya kedengaran seperti dua kisah yang berbeza sama sekali. |
+| 296 | 987.00s | 988.40s | And when you tell one, they say they're lying. | Dan apabila anda sampaikan cerita pihak pertama, pihak kedua mendakwa mereka menipu. |
+| 297 | 988.50s | 990.10s | And the other one, they say they're lying. | Dan pihak yang satu lagi pula menuduh pihak lawannya menipu. |
+| 298 | 990.20s | 992.30s | And then you say, look, there has to be a compromise. | Lalu anda berkata: 'Dengar sini, mesti ada titik tolak ansur di antara kamu berdua.' |
+| 299 | 992.40s | 994.20s | Tell you something. | Biar saya beritahu anda sesuatu. |
+| 300 | 994.30s | 996.00s | Mostly, | Pada kebiasaannya, |
+| 301 | 996.10s | 1003.40s | try to find a resolve or a solution or a conclusion by hook or crook. | berusahalah mencari titik damai, penyelesaian, atau noktah pengakhiran dengan apa jua cara sekalipun. |
+| 302 | 1003.50s | 1005.60s | And I know I said that here because it's important. | Dan saya sedar mengapa saya tekankan perkara ini di sini, kerana ia sangat mustahak. |
+| 303 | 1005.70s | 1015.10s | Many, many times it's better for you, your health, your sleep, your sugar, your kidneys, your liver, your cortisol, your everything. | Kerap kali, berdamai itu jauh lebih baik untuk diri anda, untuk kesihatan tubuh, tidur malam anda, bacaan gula darah, buah pinggang, hati, paras kortisol, dan segenap kesihatan anda. |
+| 304 | 1015.20s | 1019.40s | You don't realize your body is turning off because you have hate in your heart. | Anda tidak menyedari bahawa tubuh anda sedang merosot secara perlahan-lahan semata-mata kerana anda menyimpan dendam kesumat di dalam hati. |
+| 305 | 1019.50s | 1024.50s | The heat of hatred is so bad that it affects your health and you don't know what's wrong. | Bahang api kebencian itu begitu toksik sehingga ia merosakkan kesihatan anda tanpa anda ketahui apakah puncanya. |
+| 306 | 1024.60s | 1026.50s | You have too much hatred in you, my brother. | Terlalu banyak kebencian bersarang di dalam dada anda, wahai saudaraku. |
+| 307 | 1026.60s | 1030.40s | They say those who live the longest are those who are calm and cool. | Ada kajian menyatakan bahawa mereka yang berumur panjang adalah golongan yang sentiasa tenang, santai, dan berlapang dada. |
+| 308 | 1030.50s | 1030.90s | I don't know. | Saya tidak pasti sejauh mana kebenarannya secara saintifik. |
+| 309 | 1031.00s | 1033.40s | According to us, it's obviously the hands of Allah. | Bagi kita umat Islam, ajal itu sudah tentulah mutlak di tangan Allah. |
+| 310 | 1033.50s | 1039.30s | But a lot of the time someone who's calm and cool and relaxed and they they they learning to forgo things, they are far better | Namun pada kebanyakan waktu, seseorang yang tenang, santai, tidak mudah melenting, dan belajar memaafkan serta melepaskan perkara remeh, mutu kehidupan mereka jauh lebih |
+| 311 | 1039.40s | 1041.30s | in terms of quality of life. | berkualiti dan bahagia. |
+| 312 | 1041.40s | 1046.00s | That doesn't mean Islam teaches you to just forgive every single time. | Itu tidak bermakna Islam mengajar anda untuk terus-menerus memaafkan setiap waktu tanpa sempadan. |
+| 313 | 1046.10s | 1052.50s | I'm sure you know the story of the youngster who came in and there were three holy people, pious people standing or sitting | Saya yakin anda pasti pernah mendengar kisah seorang pemuda yang datang menemui tiga orang wali atau orang soleh yang sedang berdiri atau duduk |
+| 314 | 1052.60s | 1058.50s | in the first suff and they were praying and someone told him these guys are pious, that guy, this guy and the other guy. | di saf pertama masjid sambil khusyuk beribadah, dan seseorang memberitahu pemuda itu bahawa mereka ini orang yang sangat warak — orang itu, orang ini dan yang seorang lagi. |
+| 315 | 1058.60s | 1063.30s | They won't even they won't even be able to, you know, | Mereka begitu tenggelam dalam ibadah sehingga kononnya mereka tidak akan mampu, |
+| 316 | 1063.40s | 1065.30s | feel if you were to slap them. | merasai apa-apa kesakitan sekalipun sekiranya anda menampar mereka. |
+| 317 | 1065.40s | 1067.20s | So this guy says, let me go slap them. | Maka pemuda ini berkata dalam hatinya: 'Biar aku pergi tampar mereka.' |
+| 318 | 1067.30s | 1069.20s | He slapped the first one. | Lalu dia menampar orang soleh yang pertama. |
+| 319 | 1069.30s | 1070.40s | He didn't notice. | Orang pertama itu langsung tidak mempedulikannya. |
+| 320 | 1070.50s | 1073.00s | The guy kept on doing his zikr. | Beliau terus khusyuk berzikir mengingati Allah. |
+| 321 | 1073.10s | 1074.70s | The guy never noticed. | Beliau langsung tidak mengendahkan tamparan tersebut. |
+| 322 | 1074.80s | 1078.50s | He slapped the second one because they told him this guy is a bigger sheikh than the other one. | Kemudian pemuda itu menampar orang yang kedua pula, kerana orang ramai memberitahu bahawa syeikh yang ini jauh lebih alim dan warak daripada yang pertama. |
+| 323 | 1078.60s | 1079.60s | He slapped the second guy. | Dia pun menampar lelaki kedua itu. |
+| 324 | 1079.70s | 1082.10s | The second guy got up and he looks at him. He says, how's your hand? | Lelaki kedua itu bingkas bangun, memandang ke arahnya dan bertanya: 'Bagaimanakah keadaan tanganmu? Adakah kamu berasa sakit?' |
+| 325 | 1082.20s | 1083.40s | Are you sure you okay? | 'Kamu pasti kamu tidak apa-apa?' |
+| 326 | 1083.50s | 1084.00s | You know? | Faham kan? |
+| 327 | 1084.10s | 1085.20s | He said, oh, wow. | Lalu pemuda itu berkata: 'Wah, luar biasa sekali!' |
+| 328 | 1085.30s | 1086.20s | Look at this guy. | 'Tengoklah orang ini.' |
+| 329 | 1086.30s | 1088.60s | He is actually so pious. | 'Beliau sememangnya seorang yang sangat warak.' |
+| 330 | 1088.70s | 1091.90s | He's more worried about my hand than his face. | 'Beliau lebih risaukan kesakitan tangan aku daripada pipinya yang ditampar.' |
+| 331 | 1092.00s | 1096.60s | So then he pitches up by the third guy and he says, I wonder what he's going to do. | Maka dengan penuh yakin dia pergi pula kepada orang soleh yang ketiga, sambil berfikir apakah reaksi yang bakal ditunjukkan. |
+| 332 | 1096.70s | 1097.80s | He gave him ONE SLAP. | Lalu dia memberikan SATU TAMPARAN yang kuat. |
+| 333 | 1097.90s | 1102.00s | THAT guy got up and gave HIM BACK TWO HARD, HOT | Lelaki ketiga itu terus bingkas berdiri dan MEMBALAS KEPADANYA DUA TAMPARAN YANG PADU DAN PANAS! |
+| 334 | 1102.10s | 1104.80s | HE SAID, BUT I THOUGHT YOU ARE MORE PIOUS THAN THE OTHER TWO. | PEMUDA ITU BERTERIAK: 'TETAPI SAYA SANGKAKAN TUAN JAUH LEBIH WARAK DARIPADA DUA ORANG TADI!' |
+| 335 | 1104.90s | 1106.70s | He says, yes, someone has to stop you. | Lelaki itu menjawab: 'Benar, tetapi mesti ada seseorang yang mengajar kamu dan menghentikan perbuatan biadab kamu!' |
+| 336 | 1106.80s | 1110.20s | You can't go around slapping all pious people. | 'Kamu tidak boleh sewenang-wenangnya berjalan ke sana ke mari menampar semua orang soleh!' |
+| 337 | 1110.40s | 1111.10s | And that's the fact. | Dan itulah hakikat kehidupan sebenar. |
+| 338 | 1111.20s | 1112.40s | This is what happens in life. | Inilah perkara yang berlaku dalam realiti dunia. |
+| 339 | 1112.50s | 1114.60s | May Allah Almighty grant us ease. | Semoga Allah Yang Maha Berkuasa mengurniakan kita kemudahan. |
+| 340 | 1114.70s | 1116.60s | So someone owes you something. | Maka sekiranya seseorang berhutang kepada anda sesuatu, |
+| 341 | 1116.70s | 1117.40s | Something happened. | atau berlaku sesuatu kezaliman, |
+| 342 | 1117.50s | 1119.90s | Islam does not teach you to just forgive all the time. | Islam tidak pernah mengajar anda untuk sekadar memaafkan secara membuta tuli sepanjang masa. |
+| 343 | 1120.00s | 1121.30s | You could be encouraging them. | Sikap pasif sebegitu mungkin hanya akan menggalakkan mereka terus menindas orang lain. |
+| 344 | 1121.40s | 1126.20s | Sometimes you have to take people TO TASK SIMPLY BECAUSE it must stop. | Kadang-kadang anda WAJIB MENGAMBIL TINDAKAN TEGAS SEMATA-MATA KERANA kezaliman itu mesti dihentikan. |
+| 345 | 1126.30s | 1127.60s | It can't go on. | Ia tidak boleh dibiarkan berterusan begitu sahaja. |
+| 346 | 1127.70s | 1128.50s | Do you get the point? | Adakah anda faham mesej yang saya sampaikan ini? |
+| 347 | 1128.60s | 1130.70s | Sometimes you have people say, why are you being unreasonable? | Kadang-kadang ada orang menegur: 'Mengapakah kamu bertindak begitu keras dan tidak bertolak ansur?' |
+| 348 | 1130.80s | 1133.50s | You tell them this is the fourth time it's happening. | Anda tegaskan kepada mereka: 'Ini sudah kali keempat perkara ini berlaku!' |
+| 349 | 1133.60s | 1135.50s | We can't allow it's happened to so many people. | 'Kita tidak boleh membiarkannya berulang lagi kerana ia telah memangsakan begitu ramai orang.' |
+| 350 | 1135.60s | 1139.40s | Sometimes Allah gives you the capacity to stand up against tyranny. | Kadangkala Allah menganugerahkan anda kekuatan dan kedudukan untuk bangkit menentang kezaliman. |
+| 351 | 1139.50s | 1145.30s | You have to stand up against tyranny because that tyrant did it to so many others who did not have the ability to stand up. | Maka anda wajib bangkit melawan kezaliman tersebut kerana si zalim itu telah menindas ramai insan lain yang tidak berdaya untuk bangkit mempertahankan diri. |
+| 352 | 1145.40s | 1147.90s | So this is also taken into consideration. | Oleh itu, perkara ini juga wajib diambil kira secara adil. |
+| 353 | 1148.00s | 1153.80s | But my brothers and sisters, being fair and just is something that Islam teaches. | Namun begitu wahai saudara-saudariku, bersikap adil dan saksama adalah prinsip mutlak yang sentiasa diajarkan oleh Islam. |
+| 354 | 1153.90s | 1156.00s | You know, every Friday we hear a verse. | Anda tahu, pada setiap hari Jumaat kita pasti mendengar sepotong ayat al-Quran dibacakan. |
+| 355 | 1156.10s | 1159.40s | You may hear it today also in the khutbah. | Mungkin pada hari ini pun anda akan mendengarnya dalam khutbah Jumaat. |
+| 356 | 1172.60s | 1174.70s | What does it mean? | Apakah maksud ayat tersebut? |
+| 357 | 1175.00s | 1178.20s | It doesn't mean that the Jumu'ah khutbah has come to an end. | Ia bukan sekadar menandakan bahawa khutbah Jumaat sudah hampir tamat. |
+| 358 | 1178.30s | 1180.30s | Usually the youngsters don't know what anything means. | Biasanya anak-anak muda tidak memahami apakah maksud sebenar bacaan tersebut. |
+| 359 | 1180.40s | 1181.80s | The Arabic is being spoken. | Khatib sedang membaca ayat dalam bahasa Arab, |
+| 360 | 1181.90s | 1183.20s | Five people in the crowd know Arabic. | sedangkan hanya lima orang sahaja dalam kalangan jemaah yang benar-benar memahami bahasa Arab. |
 | 361 | 1183.30s | 1185.40s | The minute they hear they so happy. | Sebaik sahaja mendengar ayat itu, mereka berasa sangat gembira. |
 | 362 | 1185.50s | 1190.50s | They start fixing up all the things, put the phone in the pocket, get ready to stand up because for them that means the khutbah | Mereka mula mengemas barang-barang, memasukkan telefon ke dalam poket, dan bersiap-sedia untuk berdiri kerana bagi mereka itu tandanya khutbah |
 | 363 | 1190.60s | 1191.80s | is ended. | sudah selesai. |
@@ -1341,98 +1341,98 @@
 | 385 | 1251.20s | 1257.40s | Even if you don't get along with that person, I know a brother so wealthy and he had a major dispute with his brother. | Sekalipun anda tidak sehaluan atau bermusuh dengan individu tersebut — saya mengenali seorang hartawan yang sangat kaya dan dia berselisih faham teruk dengan saudara kandungnya. |
 | 386 | 1257.51s | 1263.01s | And his brother was so poor and he wanted to help because we'd said that Allah will ask you. | Dan saudaranya itu hidup dalam kemiskinan tegar, lalu si hartawan tadi ingin membantunya kerana dia sedar bahawa Allah akan menyoalnya di akhirat kelak. |
 | 387 | 1263.11s | 1271.11s | He helped that brother through a third party until one day years later the brother says, you know, when I was in need, you | Maka dia membantu saudaranya itu secara rahsia melalui pihak ketiga, sehinggalah suatu hari bertahun-tahun kemudian, saudaranya itu mengadu: 'Tahu tak, masa aku susah dulu, kau sikit pun tak tolong aku.' |
-| 388 | 1271.20s | 1272.01s | didn't even help me. | 'Orang luar yang langsung tak kenal pula yang datang menghulurkan bantuan.' |
-| 389 | 1272.11s | 1274.81s | Another guy outside came to help. | Si hartawan tadi hanya tersenyum tenang. |
-| 390 | 1274.90s | 1275.51s | He was smiling. | Dia berkata: 'Pergilah tanya kepada orang luar itu dari manakah sebenarnya punca wang bantuan tersebut datang.' |
-| 391 | 1275.61s | 1278.11s | He said, go ask the guy where it comes from. | Lalu orang perantara itu memberitahu: 'Tahu tak, |
-| 392 | 1278.20s | 1279.11s | That guy says, you know what? | saudara kandung kamulah yang mengirimkan wang belanja untuk kamu pada setiap bulan.' |
-| 393 | 1279.20s | 1281.20s | Your brother gave me every month. | Maka selesai dan terlerailah persengketaan tersebut. |
-| 394 | 1281.31s | 1282.61s | It solved the problem. | Saya terfikir sekiranya dia berterus-terang sedikit awal, tentu masalah permusuhan itu dapat diselesaikan lebih awal, bukan? |
-| 395 | 1282.70s | 1287.61s | I was thinking that if he told him a little bit earlier, it could have solved the problem earlier, right? | Namun walau apa pun, inilah hukum syariat Allah. |
-| 396 | 1287.70s | 1290.51s | But nonetheless, this is Allah. | Allah memerintahkan anda agar berlaku adil dan berbuat ihsan. |
-| 397 | 1291.11s | 1293.20s | Allah asks you to be just and kind. | Perhatikanlah susunan kalimah yang Allah gunakan. |
-| 398 | 1293.31s | 1294.01s | Look at the order. | Allah tidak berfirman bahawa Dia memerintahkan kamu agar berbuat ihsan terlebih dahulu kemudian barulah berlaku adil, kerana jika demikian manusia akan beralasan: 'Oh, dia curi $100 sahaja.' |
-| 399 | 1294.11s | 1299.81s | Allah didn't say Allah asks you to be kind and just because then people would say, oh, he stole 100 bucks. | 'Maafkan sahajalah dia.' |
-| 400 | 1299.90s | 1300.70s | Just forgive him. | 'Berbuat baik sahajalah kepadanya.' |
-| 401 | 1300.81s | 1301.31s | Just be kind. | Bukankah Allah suruh berbuat ihsan? |
-| 402 | 1301.40s | 1302.20s | Allah says be kind. | Namun Allah menegaskan: 'Tidak, Aku memerintahkan kamu agar menegakkan KEADILAN terlebih dahulu, kemudian barulah berbuat KEBAJIKAN (ihsan).' |
-| 403 | 1302.31s | 1305.40s | Allah says, no, I ask you to be just first and then kind. | Jangan sesekali melupakan ketetapan itu. |
-| 404 | 1305.51s | 1306.40s | Don't forget that. | Ia adalah panduan hidup yang sangat bernilai. |
-| 405 | 1306.51s | 1307.61s | Very important teaching. | Janganlah sembarangan mendesak seseorang: 'Maafkanlah, maafkanlah, maafkanlah.' |
-| 406 | 1307.70s | 1310.31s | Don't go to someone and just say, forgive, forgive, forgive. | Berapa banyak yang perlu dimaafkan? |
-| 407 | 1310.40s | 1311.11s | Forgive how much? | Berapa lama hendak ditanggung? |
-| 408 | 1311.20s | 1312.11s | How long? | Apakah hak yang sedang dipertaruhkan di sini? |
-| 409 | 1312.20s | 1313.70s | What is at stake here? | Sebesar manakah kemudaratan yang telah berlaku? |
-| 410 | 1313.81s | 1314.70s | How big is the matter? | Sekiranya ia perkara kecil yang remeh, saya boleh lepaskan tanpa sebarang masalah. |
-| 411 | 1314.81s | 1317.01s | If it's a minor matter, I can give no problem. | Namun sekiranya ia melibatkan kezaliman yang besar, saya tidak bersedia untuk sekadar melepaskannya. |
-| 412 | 1317.11s | 1319.20s | If it is a major matter, I'm not prepared. | Itu adalah sebahagian daripada tuntutan keadilan. |
-| 413 | 1319.31s | 1320.01s | It's part of justice. | Dan ia juga sebahagian daripada berbuat ihsan secara bijaksana. |
-| 414 | 1320.11s | 1322.01s | It's part of being kind. | Inilah ketetapan Allah SWT. |
-| 415 | 1322.11s | 1322.81s | This is Allah. | Itulah ayat yang sering anda dengarkan. |
-| 416 | 1322.90s | 1324.11s | That's the verse you hear. | Dan Allah berfirman: hulurkanlah bantuan, |
-| 417 | 1324.20s | 1326.61s | And Allah says, give | sudah tentu anda juga wajib memberi sumbangan kepada mereka yang memerlukan walau di mana jua mereka berada di seluruh pelosok dunia. |
-| 418 | 1326.90s | 1330.61s | obviously you need to give those in need as well wherever they are across the globe. | Kadang-kadang ia juga berkait rapat dengan tahap keterdesakan dan kecemasan sesuatu situasi. |
-| 419 | 1330.70s | 1334.20s | Sometimes it's also got to do with the level of desperation. | Semoga Allah Yang Maha Berkuasa mempermudahkan segala urusan kita. |
-| 420 | 1334.31s | 1335.81s | May Allah Almighty make it easy for us. | Di bahagian akhir ayat tersebut, Allah berfirman: |
-| 421 | 1335.90s | 1339.40s | The last part of that verse, Allah says, | Allah melarang daripada melakukan perbuatan keji, |
-| 422 | 1340.31s | 1343.70s | Allah prohibits immorality, | segala kemungkaran, serta kezaliman dan pencerobohan hak. |
-| 423 | 1344.70s | 1348.21s | that which is evil and transgression. | Oleh itu, |
-| 424 | 1348.31s | 1350.11s | So, | perbuatan keji, apa jua dosa maksiat, dan pencerobohan zalim, |
-| 425 | 1350.31s | 1354.81s | immorality, something which is sinful and transgression. | Allah Yang Maha Kuasa menegaskan bahawa Dia mengharamkan kesemua perkara itu. |
-| 426 | 1354.91s | 1358.21s | Allah Almighty says he prohibits that. | Ayat tersebut mengandungi perintah dan larangan yang kekal relevan sehinggalah hari kiamat; semoga Allah Yang Maha Kuasa memelihara kita daripada segala kejahatan dan kemudaratan. |
-| 427 | 1358.31s | 1367.11s | Those or that verse has an instruction that will actually last up to May Allah Almighty protect us from evil and harm. | Wahai saudara-saudariku sekalian, saya ingin mengakhiri ceramah ini dengan berpesan, |
-| 428 | 1367.21s | 1370.61s | My brothers and sisters, I want to end off by saying | bahawa sekalipun pada peringkat global, tatkala negara-negara berdepan konflik, kita sebagai umat Islam diajar untuk mendamaikan sengketa dan berusaha |
-| 429 | 1370.71s | 1377.51s | that even on a global level, when countries have a problem, we as Muslims are taught to resolve the matter and to try and | membincangkan jalan penyelesaian secara diplomasi. |
-| 430 | 1377.61s | 1379.41s | discuss the solutions. | Dan adapun tindakan mengheret negara ke kancah peperangan, ia hanyalah pilihan yang paling terakhir sekali. |
-| 431 | 1379.51s | 1385.71s | And as for becoming countries that are at war, it's the last last resort. | Peperangan mesti dielakkan sedaya upaya. |
-| 432 | 1385.81s | 1388.21s | It should be avoided. | Allah berfirman: Janganlah kamu saling bertelingkah dan berpecah-belah, kerana nescaya kamu akan gagal, |
-| 433 | 1396.41s | 1400.41s | Allah says don't dispute amongst one another because you will be unsuccessful. | dan kamu akan kehilangan kekuatan serta wibawa kamu. |
-| 434 | 1400.51s | 1402.21s | You will lose your power. | Sememangnya ia adalah benar. |
-| 435 | 1402.31s | 1403.61s | It's true. | Anda pasti akan kehilangan wibawa dan kekuatan. |
-| 436 | 1403.71s | 1405.11s | You lose your power. | Dan apakah akibatnya? |
-| 437 | 1405.21s | 1405.71s | And what happens? | Allah menegaskan bahawa kamu akhirnya akan ditimpa kegagalan. |
-| 438 | 1405.81s | 1408.01s | Allah says then you become unsuccessful. | Dan kamu... Inilah matlamat utama seluruh perancangan tipu daya syaitan. |
-| 439 | 1408.11s | 1412.21s | And you This is the whole plot of Shaitan. | Oleh sebab itulah, amat penting untuk kita mendamaikan segala pertikaian. |
-| 440 | 1412.31s | 1414.91s | So, this is why it's very important to resolve matters. | Semoga Allah membantu kita mendamaikan kemelut dalam keluarga, kemelut dalam masyarakat, permasalahan di dalam negara, konflik di luar negara, dan di mana jua |
-| 441 | 1415.01s | 1421.91s | May Allah help us resolve family matters, community matters, matters within the country, matters abroad, matters wherever | ia berlaku. |
-| 442 | 1422.01s | 1422.81s | they may be. | Berusahalah bersungguh-sungguh, sekurang-kurangnya panjatkanlah doa. |
-| 443 | 1422.91s | 1424.91s | Make an effort, make dua at least. | Mohonlah pertolongan daripada Allah. |
-| 444 | 1425.01s | 1425.71s | Ask Allah. | Dengan cara inilah kita mampu menjadi umat yang teguh dan kuat. |
-| 445 | 1425.81s | 1428.21s | In this way, we can be strong. | Fokuslah kepada titik persamaan yang menyatukan anda semua, bukannya asyik menumpukan kepada perbezaan yang memecah-belahkan kamu. |
-| 446 | 1428.31s | 1434.11s | Look at the points that bring you together rather than concentrating on the points that divide you. | Kerap kali anda akan menemui 1,000 titik persamaan yang dikongsi bersama, |
-| 447 | 1434.21s | 1438.11s | A lot of the times you will find 1,000 common points. | namun hanya kerana lima perkara kecil yang anda tidak sependapat dengannya, |
-| 448 | 1438.21s | 1441.11s | And then you will find five things we strongly differ on. | lantaran lima perkara itulah, habis segalanya musnah. |
-| 449 | 1441.21s | 1443.01s | And because of those five, that's it. | Kita sanggup berperang sesama sendiri dan saling membunuh antara satu sama lain secara nyata. |
-| 450 | 1443.11s | 1446.81s | We are at war with each other, killing each other literally. | Dan itu sama sekali bukanlah apa yang diredai oleh Allah. |
-| 451 | 1446.91s | 1448.61s | And that's not what Allah wants. | Semoga Allah Yang Maha Berkuasa memberkati setiap seorang daripada kita, membantu kita mendamaikan persengketaan dan bertutur dengan penuh rasa hormat antara satu sama lain, serta saling menghargai |
-| 452 | 1448.71s | 1454.61s | May Allah Almighty bless every one of us, help us resolve the dispute and to speak respectfully to one another, to consider | insan yang lain. |
-| 453 | 1454.71s | 1455.31s | the other person. | Kehidupan di dunia ini sangat singkat. |
-| 454 | 1455.41s | 1456.51s | Life is very short. | Hidup kita ini terlalu singkat. |
-| 455 | 1456.61s | 1458.21s | Life is very short. | Sebelum anda menyedarinya, kita semua akan terbujur kaku di bawah tanah (liang lahad). |
-| 456 | 1458.31s | 1461.51s | Before you know it, all of us will be under the ground. | Kita semua pasti akan kembali menemui Allah. |
-| 457 | 1461.61s | 1463.61s | All of us will be back to Allah. | Sekurang-kurangnya marilah kita kembali menghadap Ilahi dengan hati yang sejahtera di mana kita telah berusaha sedaya upaya di atas muka bumi, dan kita telah memperbaiki keperibadian diri kita. |
-| 458 | 1463.71s | 1468.41s | At least we go back with a good heart where we tried our best on earth, we developed ourselves. | Bercakaplah dengan orang ramai dengan penuh adab dan penghormatan. |
-| 459 | 1468.51s | 1469.91s | Speak to people respectfully. | Lidah ini adalah organ yang boleh meruntuhkan hubungan silaturahim tanpa sebarang sebab yang kukuh. |
-| 460 | 1470.01s | 1475.41s | This tongue is something that can break a relation for no reason. | Hanya kerana kata-kata kesat anda yang menghina seseorang, mereka menangis teresak-esak di belakang anda. |
-| 461 | 1475.51s | 1478.81s | Just because of how you abuse someone, they cry behind you. | Mereka merintih mendoakan keburukan ke atas diri anda di keheningan malam. |
-| 462 | 1478.91s | 1480.11s | They curse you at night. | Mengapakah ia berlaku? |
-| 463 | 1480.21s | 1480.61s | Why? | Semata-mata kerana celakanya mulut anda yang celupar. |
-| 464 | 1480.71s | 1482.91s | Just because you have a rough mouth. | Dan kita semua tidak terlepas daripada kelemahan ini pada suatu ketika atau terhadap orang-orang tertentu. |
-| 465 | 1483.01s | 1486.01s | And we all have the problem at some point or with some people. | Belajarlah menghormati sesama manusia. |
-| 466 | 1486.11s | 1487.91s | Learn to respect people. | Kemuliaan dan kehormatan itu akan dikurniakan oleh Allah kepada anda semata-mata kerana anda berjaya mengawal lidah anda. |
-| 467 | 1488.01s | 1493.51s | That respect Allah will grant you simply because you controlled your tongue. | Dan atas sebab itulah hadis tatkala Nabi SAW berpesan kepada Mu'adh bin Jabal: 'Wahai Mu'adh, kawallah lidahmu ini.' |
-| 468 | 1493.61s | 1500.21s | And that's why the hadith of where the Prophet told him, Oh control your tongue. | Lalu baginda memegang lidah baginda, seketul daging ini. |
-| 469 | 1500.31s | 1504.01s | And he held his this organ, this piece of flesh. | Maka Mu'adh bertanya: |
-| 470 | 1504.11s | 1506.91s | So says | 'Adakah kita benar-benar akan dihisab dan diazab atas apa yang kita tuturkan sedangkan kita belum pun melakukannya dalam bentuk perbuatan?' |
-| 471 | 1511.71s | 1515.91s | Are we going to be held accountable for what we say when we haven't even acted on it? | 'Aku cuma bercakap sahaja.' |
-| 472 | 1516.01s | 1516.91s | I just said something. | 'Apakah yang sebenarnya dimaksudkan?' |
-| 473 | 1517.01s | 1518.11s | I What's it all about? | 'Bagaimanakah daku boleh dipertanggungjawabkan sebegitu rupa?' |
-| 474 | 1518.21s | 1519.41s | How can I be held account? | 'Adakah kita benar-benar akan dipersoalkan atas setiap tutur kata kita?' |
-| 475 | 1519.51s | 1521.21s | Are we going to be held accountable? | Nabi SAW bersabda: |
-| 476 | 1521.31s | 1523.21s | He says | 'Tidakkah manusia dihumban ke dalam api neraka di atas muka mereka melainkan akibat hasil tuaian lidah mereka sendiri?' |
-| 477 | 1529.71s | 1534.51s | Is there anything else that is going to drive people to hell besides their tongues? | Lidah itulah yang bakal membawa anda ke syurga atau mengheret anda ke neraka jahanam. |
-| 478 | 1534.61s | 1537.71s | It's the tongue that will take you to heaven or hell. | Oleh itu, perkara ini adalah sesuatu yang amat mustahak. |
-| 479 | 1537.81s | 1539.11s | So this is something very important. | Ia adalah sebuah hadis yang sangat mendalam dan menggetarkan jiwa. |
-| 480 | 1539.21s | 1540.61s | It's a very powerful hadith. | Semoga Allah Yang Maha Berkuasa mengurniakan taufik kepada kita semua. Semoga Allah memperbaiki kehidupan kita dan kehidupan seluruh insan yang sedang bergelut dan menderita di serata |
-| 481 | 1540.71s | 1546.61s | May Allah Almighty grant us all May Allah improve our lives and the lives of all those who are struggling and suffering across | pelosok dunia. |
-| 482 | 1546.71s | 1548.61s | the globe. | Aamiin Ya Rabbal 'Alamin. |
+| 388 | 1271.20s | 1272.01s | didn't even help me. | Kau langsung tidak membantuku. |
+| 389 | 1272.11s | 1274.81s | Another guy outside came to help. | 'Orang luar yang langsung tak kenal pula yang datang menghulurkan bantuan.' |
+| 390 | 1274.90s | 1275.51s | He was smiling. | Si hartawan tadi hanya tersenyum tenang. |
+| 391 | 1275.61s | 1278.11s | He said, go ask the guy where it comes from. | Dia berkata: 'Pergilah tanya kepada orang luar itu dari manakah sebenarnya punca wang bantuan tersebut datang.' |
+| 392 | 1278.20s | 1279.11s | That guy says, you know what? | Lalu orang perantara itu memberitahu: 'Tahu tak, |
+| 393 | 1279.20s | 1281.20s | Your brother gave me every month. | saudara kandung kamulah yang mengirimkan wang belanja untuk kamu pada setiap bulan.' |
+| 394 | 1281.31s | 1282.61s | It solved the problem. | Maka selesai dan terlerailah persengketaan tersebut. |
+| 395 | 1282.70s | 1287.61s | I was thinking that if he told him a little bit earlier, it could have solved the problem earlier, right? | Saya terfikir sekiranya dia berterus-terang sedikit awal, tentu masalah permusuhan itu dapat diselesaikan lebih awal, bukan? |
+| 396 | 1287.70s | 1290.51s | But nonetheless, this is Allah. | Namun walau apa pun, inilah hukum syariat Allah. |
+| 397 | 1291.11s | 1293.20s | Allah asks you to be just and kind. | Allah memerintahkan anda agar berlaku adil dan berbuat ihsan. |
+| 398 | 1293.31s | 1294.01s | Look at the order. | Perhatikanlah susunan kalimah yang Allah gunakan. |
+| 399 | 1294.11s | 1299.81s | Allah didn't say Allah asks you to be kind and just because then people would say, oh, he stole 100 bucks. | Allah tidak berfirman bahawa Dia memerintahkan kamu agar berbuat ihsan terlebih dahulu kemudian barulah berlaku adil, kerana jika demikian manusia akan beralasan: 'Oh, dia curi $100 sahaja.' |
+| 400 | 1299.90s | 1300.70s | Just forgive him. | 'Maafkan sahajalah dia.' |
+| 401 | 1300.81s | 1301.31s | Just be kind. | 'Berbuat baik sahajalah kepadanya.' |
+| 402 | 1301.40s | 1302.20s | Allah says be kind. | Bukankah Allah suruh berbuat ihsan? |
+| 403 | 1302.31s | 1305.40s | Allah says, no, I ask you to be just first and then kind. | Namun Allah menegaskan: 'Tidak, Aku memerintahkan kamu agar menegakkan KEADILAN terlebih dahulu, kemudian barulah berbuat KEBAJIKAN (ihsan).' |
+| 404 | 1305.51s | 1306.40s | Don't forget that. | Jangan sesekali melupakan ketetapan itu. |
+| 405 | 1306.51s | 1307.61s | Very important teaching. | Ia adalah panduan hidup yang sangat bernilai. |
+| 406 | 1307.70s | 1310.31s | Don't go to someone and just say, forgive, forgive, forgive. | Janganlah sembarangan mendesak seseorang: 'Maafkanlah, maafkanlah, maafkanlah.' |
+| 407 | 1310.40s | 1311.11s | Forgive how much? | Berapa banyak yang perlu dimaafkan? |
+| 408 | 1311.20s | 1312.11s | How long? | Berapa lama hendak ditanggung? |
+| 409 | 1312.20s | 1313.70s | What is at stake here? | Apakah hak yang sedang dipertaruhkan di sini? |
+| 410 | 1313.81s | 1314.70s | How big is the matter? | Sebesar manakah kemudaratan yang telah berlaku? |
+| 411 | 1314.81s | 1317.01s | If it's a minor matter, I can give no problem. | Sekiranya ia perkara kecil yang remeh, saya boleh lepaskan tanpa sebarang masalah. |
+| 412 | 1317.11s | 1319.20s | If it is a major matter, I'm not prepared. | Namun sekiranya ia melibatkan kezaliman yang besar, saya tidak bersedia untuk sekadar melepaskannya. |
+| 413 | 1319.31s | 1320.01s | It's part of justice. | Itu adalah sebahagian daripada tuntutan keadilan. |
+| 414 | 1320.11s | 1322.01s | It's part of being kind. | Dan ia juga sebahagian daripada berbuat ihsan secara bijaksana. |
+| 415 | 1322.11s | 1322.81s | This is Allah. | Inilah ketetapan Allah SWT. |
+| 416 | 1322.90s | 1324.11s | That's the verse you hear. | Itulah ayat yang sering anda dengarkan. |
+| 417 | 1324.20s | 1326.61s | And Allah says, give | Dan Allah berfirman: hulurkanlah bantuan, |
+| 418 | 1326.90s | 1330.61s | obviously you need to give those in need as well wherever they are across the globe. | sudah tentu anda juga wajib memberi sumbangan kepada mereka yang memerlukan walau di mana jua mereka berada di seluruh pelosok dunia. |
+| 419 | 1330.70s | 1334.20s | Sometimes it's also got to do with the level of desperation. | Kadang-kadang ia juga berkait rapat dengan tahap keterdesakan dan kecemasan sesuatu situasi. |
+| 420 | 1334.31s | 1335.81s | May Allah Almighty make it easy for us. | Semoga Allah Yang Maha Berkuasa mempermudahkan segala urusan kita. |
+| 421 | 1335.90s | 1339.40s | The last part of that verse, Allah says, | Di bahagian akhir ayat tersebut, Allah berfirman: |
+| 422 | 1340.31s | 1343.70s | Allah prohibits immorality, | Allah melarang daripada melakukan perbuatan keji, |
+| 423 | 1344.70s | 1348.21s | that which is evil and transgression. | segala kemungkaran, serta kezaliman dan pencerobohan hak. |
+| 424 | 1348.31s | 1350.11s | So, | Oleh itu, |
+| 425 | 1350.31s | 1354.81s | immorality, something which is sinful and transgression. | perbuatan keji, apa jua dosa maksiat, dan pencerobohan zalim, |
+| 426 | 1354.91s | 1358.21s | Allah Almighty says he prohibits that. | Allah Yang Maha Kuasa menegaskan bahawa Dia mengharamkan kesemua perkara itu. |
+| 427 | 1358.31s | 1367.11s | Those or that verse has an instruction that will actually last up to May Allah Almighty protect us from evil and harm. | Ayat tersebut mengandungi perintah dan larangan yang kekal relevan sehinggalah hari kiamat; semoga Allah Yang Maha Kuasa memelihara kita daripada segala kejahatan dan kemudaratan. |
+| 428 | 1367.21s | 1370.61s | My brothers and sisters, I want to end off by saying | Wahai saudara-saudariku sekalian, saya ingin mengakhiri ceramah ini dengan berpesan, |
+| 429 | 1370.71s | 1377.51s | that even on a global level, when countries have a problem, we as Muslims are taught to resolve the matter and to try and | bahawa sekalipun pada peringkat global, tatkala negara-negara berdepan konflik, kita sebagai umat Islam diajar untuk mendamaikan sengketa dan berusaha |
+| 430 | 1377.61s | 1379.41s | discuss the solutions. | membincangkan jalan penyelesaian secara diplomasi. |
+| 431 | 1379.51s | 1385.71s | And as for becoming countries that are at war, it's the last last resort. | Dan adapun tindakan mengheret negara ke kancah peperangan, ia hanyalah pilihan yang paling terakhir sekali. |
+| 432 | 1385.81s | 1388.21s | It should be avoided. | Peperangan mesti dielakkan sedaya upaya. |
+| 433 | 1396.41s | 1400.41s | Allah says don't dispute amongst one another because you will be unsuccessful. | Allah berfirman: Janganlah kamu saling bertelingkah dan berpecah-belah, kerana nescaya kamu akan gagal, |
+| 434 | 1400.51s | 1402.21s | You will lose your power. | dan kamu akan kehilangan kekuatan serta wibawa kamu. |
+| 435 | 1402.31s | 1403.61s | It's true. | Sememangnya ia adalah benar. |
+| 436 | 1403.71s | 1405.11s | You lose your power. | Anda pasti akan kehilangan wibawa dan kekuatan. |
+| 437 | 1405.21s | 1405.71s | And what happens? | Dan apakah akibatnya? |
+| 438 | 1405.81s | 1408.01s | Allah says then you become unsuccessful. | Allah menegaskan bahawa kamu akhirnya akan ditimpa kegagalan. |
+| 439 | 1408.11s | 1412.21s | And you This is the whole plot of Shaitan. | Dan kamu... Inilah matlamat utama seluruh perancangan tipu daya syaitan. |
+| 440 | 1412.31s | 1414.91s | So, this is why it's very important to resolve matters. | Oleh sebab itulah, amat penting untuk kita mendamaikan segala pertikaian. |
+| 441 | 1415.01s | 1421.91s | May Allah help us resolve family matters, community matters, matters within the country, matters abroad, matters wherever | Semoga Allah membantu kita mendamaikan kemelut dalam keluarga, kemelut dalam masyarakat, permasalahan di dalam negara, konflik di luar negara, dan di mana jua |
+| 442 | 1422.01s | 1422.81s | they may be. | ia berlaku. |
+| 443 | 1422.91s | 1424.91s | Make an effort, make dua at least. | Berusahalah bersungguh-sungguh, sekurang-kurangnya panjatkanlah doa. |
+| 444 | 1425.01s | 1425.71s | Ask Allah. | Mohonlah pertolongan daripada Allah. |
+| 445 | 1425.81s | 1428.21s | In this way, we can be strong. | Dengan cara inilah kita mampu menjadi umat yang teguh dan kuat. |
+| 446 | 1428.31s | 1434.11s | Look at the points that bring you together rather than concentrating on the points that divide you. | Fokuslah kepada titik persamaan yang menyatukan anda semua, bukannya asyik menumpukan kepada perbezaan yang memecah-belahkan kamu. |
+| 447 | 1434.21s | 1438.11s | A lot of the times you will find 1,000 common points. | Kerap kali anda akan menemui 1,000 titik persamaan yang dikongsi bersama, |
+| 448 | 1438.21s | 1441.11s | And then you will find five things we strongly differ on. | namun hanya kerana lima perkara kecil yang anda tidak sependapat dengannya, |
+| 449 | 1441.21s | 1443.01s | And because of those five, that's it. | lantaran lima perkara itulah, habis segalanya musnah. |
+| 450 | 1443.11s | 1446.81s | We are at war with each other, killing each other literally. | Kita sanggup berperang sesama sendiri dan saling membunuh antara satu sama lain secara nyata. |
+| 451 | 1446.91s | 1448.61s | And that's not what Allah wants. | Dan itu sama sekali bukanlah apa yang diredai oleh Allah. |
+| 452 | 1448.71s | 1454.61s | May Allah Almighty bless every one of us, help us resolve the dispute and to speak respectfully to one another, to consider | Semoga Allah Yang Maha Berkuasa memberkati setiap seorang daripada kita, membantu kita mendamaikan persengketaan dan bertutur dengan penuh rasa hormat antara satu sama lain, serta saling menghargai |
+| 453 | 1454.71s | 1455.31s | the other person. | insan yang lain. |
+| 454 | 1455.41s | 1456.51s | Life is very short. | Kehidupan di dunia ini sangat singkat. |
+| 455 | 1456.61s | 1458.21s | Life is very short. | Hidup kita ini terlalu singkat. |
+| 456 | 1458.31s | 1461.51s | Before you know it, all of us will be under the ground. | Sebelum anda menyedarinya, kita semua akan terbujur kaku di bawah tanah (liang lahad). |
+| 457 | 1461.61s | 1463.61s | All of us will be back to Allah. | Kita semua pasti akan kembali menemui Allah. |
+| 458 | 1463.71s | 1468.41s | At least we go back with a good heart where we tried our best on earth, we developed ourselves. | Sekurang-kurangnya marilah kita kembali menghadap Ilahi dengan hati yang sejahtera di mana kita telah berusaha sedaya upaya di atas muka bumi, dan kita telah memperbaiki keperibadian diri kita. |
+| 459 | 1468.51s | 1469.91s | Speak to people respectfully. | Bercakaplah dengan orang ramai dengan penuh adab dan penghormatan. |
+| 460 | 1470.01s | 1475.41s | This tongue is something that can break a relation for no reason. | Lidah ini adalah organ yang boleh meruntuhkan hubungan silaturahim tanpa sebarang sebab yang kukuh. |
+| 461 | 1475.51s | 1478.81s | Just because of how you abuse someone, they cry behind you. | Hanya kerana kata-kata kesat anda yang menghina seseorang, mereka menangis teresak-esak di belakang anda. |
+| 462 | 1478.91s | 1480.11s | They curse you at night. | Mereka merintih mendoakan keburukan ke atas diri anda di keheningan malam. |
+| 463 | 1480.21s | 1480.61s | Why? | Mengapakah ia berlaku? |
+| 464 | 1480.71s | 1482.91s | Just because you have a rough mouth. | Semata-mata kerana celakanya mulut anda yang celupar. |
+| 465 | 1483.01s | 1486.01s | And we all have the problem at some point or with some people. | Dan kita semua tidak terlepas daripada kelemahan ini pada suatu ketika atau terhadap orang-orang tertentu. |
+| 466 | 1486.11s | 1487.91s | Learn to respect people. | Belajarlah menghormati sesama manusia. |
+| 467 | 1488.01s | 1493.51s | That respect Allah will grant you simply because you controlled your tongue. | Kemuliaan dan kehormatan itu akan dikurniakan oleh Allah kepada anda semata-mata kerana anda berjaya mengawal lidah anda. |
+| 468 | 1493.61s | 1500.21s | And that's why the hadith of where the Prophet told him, Oh control your tongue. | Dan atas sebab itulah hadis tatkala Nabi SAW berpesan kepada Mu'adh bin Jabal: 'Wahai Mu'adh, kawallah lidahmu ini.' |
+| 469 | 1500.31s | 1504.01s | And he held his this organ, this piece of flesh. | Lalu baginda memegang lidah baginda, seketul daging ini. |
+| 470 | 1504.11s | 1506.91s | So says | Maka Mu'adh bertanya: |
+| 471 | 1511.71s | 1515.91s | Are we going to be held accountable for what we say when we haven't even acted on it? | 'Adakah kita benar-benar akan dihisab dan diazab atas apa yang kita tuturkan sedangkan kita belum pun melakukannya dalam bentuk perbuatan?' |
+| 472 | 1516.01s | 1516.91s | I just said something. | 'Aku cuma bercakap sahaja.' |
+| 473 | 1517.01s | 1518.11s | I What's it all about? | 'Apakah yang sebenarnya dimaksudkan?' |
+| 474 | 1518.21s | 1519.41s | How can I be held account? | 'Bagaimanakah daku boleh dipertanggungjawabkan sebegitu rupa?' |
+| 475 | 1519.51s | 1521.21s | Are we going to be held accountable? | 'Adakah kita benar-benar akan dipersoalkan atas setiap tutur kata kita?' |
+| 476 | 1521.31s | 1523.21s | He says | Nabi SAW bersabda: |
+| 477 | 1529.71s | 1534.51s | Is there anything else that is going to drive people to hell besides their tongues? | 'Tidakkah manusia dihumban ke dalam api neraka di atas muka mereka melainkan akibat hasil tuaian lidah mereka sendiri?' |
+| 478 | 1534.61s | 1537.71s | It's the tongue that will take you to heaven or hell. | Lidah itulah yang bakal membawa anda ke syurga atau mengheret anda ke neraka jahanam. |
+| 479 | 1537.81s | 1539.11s | So this is something very important. | Oleh itu, perkara ini adalah sesuatu yang amat mustahak. |
+| 480 | 1539.21s | 1540.61s | It's a very powerful hadith. | Ia adalah sebuah hadis yang sangat mendalam dan menggetarkan jiwa. |
+| 481 | 1540.71s | 1546.61s | May Allah Almighty grant us all May Allah improve our lives and the lives of all those who are struggling and suffering across | Semoga Allah Yang Maha Berkuasa mengurniakan taufik kepada kita semua. Semoga Allah memperbaiki kehidupan kita dan kehidupan seluruh insan yang sedang bergelut dan menderita di serata |
+| 482 | 1546.71s | 1548.61s | the globe. | pelosok dunia. Aamiin Ya Rabbal 'Alamin. |
