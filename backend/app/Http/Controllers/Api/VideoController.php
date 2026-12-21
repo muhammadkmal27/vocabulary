@@ -75,7 +75,7 @@ class VideoController extends Controller
     public function show(Request $request, string $id)
     {
         $user = auth('sanctum')->user();
-        $video = YoutubeVideo::with('subtitles')->findOrFail($id);
+        $video = YoutubeVideo::with(['subtitles', 'expressions'])->findOrFail($id);
 
         $isUserPremium = false;
         if ($user) {

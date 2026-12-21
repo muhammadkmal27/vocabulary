@@ -880,6 +880,9 @@ class SpecialVideoSeeder extends Seeder
             DB::table('video_subtitles')->insert($insertData);
         }
 
+        // Seed Useful Vocabulary & Practical Expressions for video #1 (trial)
+        $this->call(VideoExpressionSeeder::class);
+
         // Call Special Video #2 (Tanzania 2026 - Mufti Menk) Seeder
         $this->call(SpecialVideo2Seeder::class);
 

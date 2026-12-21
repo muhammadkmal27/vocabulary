@@ -6,6 +6,7 @@ use App\Models\User;
 use App\Models\Language;
 use App\Models\YoutubeVideo;
 use App\Models\VideoSubtitle;
+use App\Models\VideoExpression;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -177,6 +178,41 @@ class VideoApiTest extends TestCase
             'id' => $sub->id,
             'target_text' => 'Hello World',
             'source_text' => 'Halo Dunia',
+        ]);
+    }
+
+    public function test_video_show_includes_useful_expressions()
+    {
+        VideoExpression::create([
+            'video_id' => $this->freeVideo->id,
+            'category' => 'Phrasal Verb',
+            'term' => 'start off',
+            'meaning' => 'memulakan sesuatu',
+            'example' => 'I want to start off by telling you about driving in Africa.',
+            'example_translation' => 'Saya ingin memulakan ceramah ini dengan berkongsi tentang pengalaman memandu di Afrika.',
+            'order' => 1,
+        ]);
+
+        $response = $this->actingAs($this->user)
+            ->getJson("/api/videos/{$this->freeVideo->id}");
+
+        $response->assertStatus(200)
+            ->assertJsonCount(1, 'expressions')
+            ->assertJsonPath('expressions.0.term', 'start off')
+            ->assertJsonPath('expressions.0.category', 'Phrasal Verb');
+    }
+
+    public function test_video_expression_seeder_populates_trial_special_video()
+    {
+        $special = YoutubeVideo::where('youtube_video_id', 'L6QE6Vp7Oa4')->firstOrFail();
+
+        $this->seed(\Database\Seeders\VideoExpressionSeeder::class);
+
+        $this->assertSame(34, VideoExpression::where('video_id', $special->id)->count());
+        $this->assertDatabaseHas('video_expressions', [
+            'video_id' => $special->id,
+            'term' => 'start off',
+            'category' => 'Phrasal Verb',
         ]);
     }
 }

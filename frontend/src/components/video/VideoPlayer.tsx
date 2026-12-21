@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ArrowLeft, Play, Pause, RotateCcw, Volume2, Loader2, Sparkles, AlertTriangle, CheckCircle2, Circle, ChevronRight, ChevronUp, ChevronDown, Lock } from "lucide-react";
+import { ArrowLeft, Play, Pause, RotateCcw, Volume2, Loader2, Sparkles, AlertTriangle, CheckCircle2, Circle, ChevronRight, ChevronUp, ChevronDown, Lock, BookOpen, List } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
 import { localDictionary } from "@/lib/localDictionary";
@@ -29,6 +29,16 @@ interface Subtitle {
   order: number;
 }
 
+interface VideoExpression {
+  id: string;
+  category: string;
+  term: string;
+  meaning: string;
+  example?: string | null;
+  example_translation?: string | null;
+  order: number;
+}
+
 interface UserVideoProgress {
   is_completed: boolean;
   last_watched_seconds: number;
@@ -43,6 +53,7 @@ interface YoutubeVideoData {
   youtube_video_id: string;
   category: string;
   subtitles: Subtitle[];
+  expressions?: VideoExpression[];
   is_premium?: boolean;
   is_free?: boolean;
   is_user_premium?: boolean;
@@ -109,6 +120,12 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
     width: number;
   } | null>(null);
   const [translationCache, setTranslationCache] = useState<{ [key: string]: string }>({});
+
+  // Panel sisi: Transkrip Interaktif / Kosa Kata & Ungkapan
+  const [sidebarTab, setSidebarTab] = useState<"transcript" | "expressions">("transcript");
+  const expressions = videoData?.expressions ?? [];
+  const hasExpressions = expressions.length > 0;
+  const showExpressions = hasExpressions && sidebarTab === "expressions";
 
   const speakWord = (text: string) => {
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
@@ -330,6 +347,7 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
             }
           } catch {}
         }
+        setSidebarTab("transcript");
         setVideoData(data);
       } catch (err) {
         setError("Ralat menyambung ke pelayan.");
@@ -880,43 +898,137 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
           </div>
         </div>
 
-        {/* RIGHT COLUMN: INTERACTIVE TRANSCRIPT SIDEBAR */}
+        {/* RIGHT COLUMN: INTERACTIVE TRANSCRIPT / USEFUL VOCABULARY SIDEBAR */}
         <div className="w-full lg:w-96 border-t lg:border-t-0 lg:border-l border-border bg-card flex flex-col h-[400px] lg:h-full">
-          <div className="p-3 sm:p-4 border-b border-border flex items-center justify-between gap-2">
-            <div className="min-w-0 flex-1">
-              <h3 className="font-bold text-sm truncate">Transkrip Interaktif</h3>
-              <p className="text-[11px] sm:text-xs text-muted-foreground truncate">Klik pada baris untuk melompat ke babak tersebut</p>
-            </div>
-            <div className="flex items-center gap-1.5 shrink-0">
-              {isCompleted && (
-                <Badge className="bg-emerald-600/90 text-white gap-1 text-[10px] px-2 py-0.5 shrink-0">
-                  <CheckCircle2 className="w-3 h-3" /> Selesai
-                </Badge>
-              )}
-              {/* BUTTON ANAK PANAH ATAS & BAWAH WARNA UNGU (KHAS UNTUK MOBILE SAHAJA, HIDE DI DESKTOP/LAPTOP) */}
-              <div className="flex lg:hidden items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => navigateSubtitle("prev")}
-                  className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm shadow-primary/25 flex items-center justify-center active:scale-95 transition-all cursor-pointer"
-                  title="Minit transkrip sebelumnya"
-                  aria-label="Minit transkrip sebelumnya"
-                >
-                  <ChevronUp className="w-4 h-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => navigateSubtitle("next")}
-                  className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm shadow-primary/25 flex items-center justify-center active:scale-95 transition-all cursor-pointer"
-                  title="Minit transkrip seterusnya"
-                  aria-label="Minit transkrip seterusnya"
-                >
-                  <ChevronDown className="w-4 h-4" />
-                </button>
+          <div className="p-3 sm:p-4 border-b border-border space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <div className="min-w-0 flex-1">
+                <h3 className="font-bold text-sm truncate">
+                  {showExpressions ? "Kosa Kata & Ungkapan" : "Transkrip Interaktif"}
+                </h3>
+                <p className="text-[11px] sm:text-xs text-muted-foreground truncate">
+                  {showExpressions
+                    ? "Kosa Kata Menarik & Frasa Praktikal"
+                    : "Klik pada baris untuk melompat ke babak tersebut"}
+                </p>
+              </div>
+              <div className="flex items-center gap-1.5 shrink-0">
+                {isCompleted && (
+                  <Badge className="bg-emerald-600/90 text-white gap-1 text-[10px] px-2 py-0.5 shrink-0">
+                    <CheckCircle2 className="w-3 h-3" /> Selesai
+                  </Badge>
+                )}
+                {!showExpressions && (
+                  /* BUTTON ANAK PANAH ATAS & BAWAH WARNA UNGU (KHAS UNTUK MOBILE SAHAJA, HIDE DI DESKTOP/LAPTOP) */
+                  <div className="flex lg:hidden items-center gap-1">
+                    <button
+                      type="button"
+                      onClick={() => navigateSubtitle("prev")}
+                      className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm shadow-primary/25 flex items-center justify-center active:scale-95 transition-all cursor-pointer"
+                      title="Minit transkrip sebelumnya"
+                      aria-label="Minit transkrip sebelumnya"
+                    >
+                      <ChevronUp className="w-4 h-4" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigateSubtitle("next")}
+                      className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm shadow-primary/25 flex items-center justify-center active:scale-95 transition-all cursor-pointer"
+                      title="Minit transkrip seterusnya"
+                      aria-label="Minit transkrip seterusnya"
+                    >
+                      <ChevronDown className="w-4 h-4" />
+                    </button>
+                  </div>
+                )}
               </div>
             </div>
+
+            {hasExpressions && (
+              <div
+                className="grid grid-cols-2 gap-1 rounded-lg border border-border bg-muted/40 p-1"
+                role="tablist"
+                aria-label="Panel sisi video"
+              >
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={!showExpressions}
+                  onClick={() => setSidebarTab("transcript")}
+                  className={`flex items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+                    !showExpressions
+                      ? "bg-background text-foreground shadow-sm border border-border"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  <List className="w-3.5 h-3.5" /> Transkrip
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={showExpressions}
+                  onClick={() => setSidebarTab("expressions")}
+                  className={`flex items-center justify-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
+                    showExpressions
+                      ? "bg-background text-foreground shadow-sm border border-border"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  <BookOpen className="w-3.5 h-3.5" /> Kosa Kata
+                  <span className="text-[10px] font-bold bg-primary/10 text-primary rounded-full px-1.5 py-0">
+                    {expressions.length}
+                  </span>
+                </button>
+              </div>
+            )}
           </div>
-          <div ref={transcriptContainerRef} className="flex-1 overflow-y-auto p-4 space-y-3 relative">
+
+          {showExpressions ? (
+            <div className="flex-1 overflow-y-auto p-3 sm:p-4 space-y-3 relative">
+              <div className="rounded-xl border border-primary/20 bg-primary/5 p-3">
+                <p className="text-xs font-bold text-primary flex items-center gap-1.5">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  Useful Vocabulary &amp; Practical Expressions
+                </p>
+                <p className="text-[11px] text-muted-foreground mt-1 leading-relaxed">
+                  Kosa Kata Menarik &amp; Frasa Praktikal — senarai ungkapan penting dalam video ini
+                  berserta maksud dan contoh ayat.
+                </p>
+              </div>
+              {expressions.map((expr) => (
+                <div
+                  key={expr.id || `${expr.order}-${expr.term}`}
+                  className="rounded-xl border border-border bg-background/60 p-3 space-y-2"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <p className="text-sm font-bold text-foreground leading-tight">{expr.term}</p>
+                    <span className="text-[10px] font-semibold text-primary shrink-0 text-right">
+                      ({expr.category})
+                    </span>
+                  </div>
+                  <p className="text-xs text-muted-foreground leading-relaxed">{expr.meaning}</p>
+                  {(expr.example || expr.example_translation) && (
+                    <div className="rounded-lg border border-border/60 bg-muted/40 p-2 space-y-1">
+                      {expr.example && (
+                        <p className="text-[11px] font-medium text-foreground leading-snug">
+                          <span className="text-[10px] uppercase tracking-wide text-muted-foreground font-semibold mr-1">
+                            Example:
+                          </span>
+                          &ldquo;{expr.example}&rdquo;
+                        </p>
+                      )}
+                      {expr.example_translation && (
+                        <p className="text-[11px] text-muted-foreground leading-snug">
+                          &ldquo;{expr.example_translation}&rdquo;
+                        </p>
+                      )}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div ref={transcriptContainerRef} className="flex-1 overflow-y-auto p-4 space-y-3 relative">
             {videoData?.subtitles.map((sub) => {
               const isActive = activeSubtitle?.id === sub.id;
               const isLocked = isTimeLocked(sub.start_time);
@@ -964,7 +1076,8 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
                   </div>
               );
             })}
-          </div>
+            </div>
+          )}
         </div>
       </div>
 
