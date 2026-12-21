@@ -378,6 +378,65 @@ export default function AdminAnalyticsPage() {
       <Card>
         <CardHeader className="pb-3">
           <CardTitle className="text-base flex items-center gap-2">
+            <Info className="w-4 h-4 text-primary" />
+            Panduan Istilah
+          </CardTitle>
+          <CardDescription>
+            Maksud singkatan & istilah Inggeris yang digunakan dalam laporan ini
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-3 text-xs">
+            {[
+              {
+                term: "DAU (Daily Active Users)",
+                desc: "Pengguna berdaftar unik yang aktif dalam sesuatu hari.",
+              },
+              {
+                term: "WAU (Weekly Active Users)",
+                desc: "Pengguna berdaftar unik yang aktif dalam 7 hari terakhir.",
+              },
+              {
+                term: "MAU (Monthly Active Users)",
+                desc: "Pengguna berdaftar unik yang aktif dalam 30 hari terakhir.",
+              },
+              {
+                term: "Retensi / Returning Users",
+                desc: "Pengguna bulan lepas yang kembali aktif bulan ini. Kadar retensi = peratus mereka daripada pengguna aktif bulan lepas.",
+              },
+              {
+                term: "Sign-ups (Pendaftaran)",
+                desc: "Bilangan akaun pengguna baharu yang didaftarkan.",
+              },
+              {
+                term: "Paying Subscribers (Pelanggan Berbayar)",
+                desc: "Pengguna dengan langganan berbayar yang masih aktif.",
+              },
+              {
+                term: "Churn (Pembatalan)",
+                desc: "Pelanggan yang memberhentikan langganan. Pertukaran atau naik taraf plan tidak dikira sebagai churn.",
+              },
+              {
+                term: "Revenue (Hasil)",
+                desc: "Jumlah nilai transaksi berbayar dalam tempoh dipaparkan.",
+              },
+              {
+                term: "Atribusi Pendaftaran",
+                desc: "Halaman yang dilihat pengguna sebelum mereka mendaftar — membantu melihat ciri yang menarik minat.",
+              },
+            ].map((item) => (
+              <div key={item.term}>
+                <p className="font-semibold text-foreground">{item.term}</p>
+                <p className="text-muted-foreground leading-relaxed mt-0.5">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base flex items-center gap-2">
             <Activity className="w-4 h-4 text-primary" />
             Pengguna Aktif Harian (30 Hari Terakhir)
           </CardTitle>
@@ -397,7 +456,7 @@ export default function AdminAnalyticsPage() {
             Trend Bulanan (12 Bulan)
           </CardTitle>
           <CardDescription>
-            Prestasi pengguna, pendaftaran, langganan, churn dan hasil mengikut bulan
+            Prestasi pengguna, pendaftaran, langganan, churn (pembatalan) dan hasil mengikut bulan
           </CardDescription>
         </CardHeader>
         <CardContent className="p-0">
@@ -407,11 +466,11 @@ export default function AdminAnalyticsPage() {
                 <TableRow>
                   <TableHead>Bulan</TableHead>
                   <TableHead className="text-right">Pengguna Aktif</TableHead>
-                  <TableHead className="text-right">Purata DAU</TableHead>
+                  <TableHead className="text-right">Purata DAU (harian)</TableHead>
                   <TableHead className="text-right">Pendaftaran</TableHead>
                   <TableHead className="text-right">Langganan Baharu</TableHead>
-                  <TableHead className="text-right">Pelanggan Baharu</TableHead>
-                  <TableHead className="text-right">Churn</TableHead>
+                  <TableHead className="text-right">Pelanggan Berbayar Baharu</TableHead>
+                  <TableHead className="text-right">Churn (pembatalan)</TableHead>
                   <TableHead className="text-right">Hasil</TableHead>
                 </TableRow>
               </TableHeader>
@@ -557,7 +616,7 @@ export default function AdminAnalyticsPage() {
                       <TableHead className="text-right">Pengguna Berdaftar</TableHead>
                       <TableHead className="text-right">Tetamu</TableHead>
                       <TableHead className="text-right">Bahagian</TableHead>
-                      <TableHead className="text-right">Trend 7H</TableHead>
+                      <TableHead className="text-right">Trend 7 Hari</TableHead>
                       <TableHead className="text-right">Terakhir Digunakan</TableHead>
                     </TableRow>
                   </TableHeader>

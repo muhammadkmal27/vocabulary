@@ -274,10 +274,11 @@ export default function AdminDashboardPage() {
           <div>
             <h2 className="text-lg font-bold flex items-center gap-2">
               <Activity className="w-5 h-5 text-primary" />
-              User Analytics
+              Analitik Pengguna
             </h2>
             <p className="text-xs text-muted-foreground">
-              Pertumbuhan pengguna aktif, retensi, pendaftaran, pelanggan berbayar & churn
+              Pertumbuhan pengguna aktif, retensi (kadar pengguna kembali), pendaftaran baharu,
+              pelanggan berbayar & churn (kadar pembatalan langganan)
             </p>
           </div>
           <Link href="/admin/analytics">

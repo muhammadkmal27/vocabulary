@@ -78,6 +78,7 @@ function ChangeBadge({
 function MetricCard({
   icon: Icon,
   label,
+  term,
   value,
   subtitle,
   metric,
@@ -86,6 +87,7 @@ function MetricCard({
 }: {
   icon: typeof Activity;
   label: string;
+  term?: string;
   value: ReactNode;
   subtitle?: ReactNode;
   metric?: MetricComparison;
@@ -96,9 +98,14 @@ function MetricCard({
     <Card className="border-border bg-card shadow-sm">
       <CardContent className="p-5 space-y-3">
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
-            {label}
-          </span>
+          <div>
+            <span className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+              {label}
+            </span>
+            {term && (
+              <p className="text-[11px] text-muted-foreground/90 leading-snug mt-0.5">{term}</p>
+            )}
+          </div>
           <Icon className={`w-4 h-4 shrink-0 ${iconClass}`} />
         </div>
         <div className="flex items-end justify-between gap-2">
@@ -130,30 +137,34 @@ export default function UserAnalyticsCards({ overview }: { overview: AnalyticsOv
       <MetricCard
         icon={Activity}
         label="DAU"
+        term="Daily Active Users — pengguna aktif harian"
         value={dau.value.toLocaleString()}
         metric={dau}
-        subtitle={`Pengguna aktif hari ini • semalam: ${dau.previous.toLocaleString()}`}
+        subtitle={`Pengguna berdaftar unik yang aktif hari ini • semalam: ${dau.previous.toLocaleString()}`}
         iconClass="text-emerald-600 dark:text-emerald-400"
       />
       <MetricCard
         icon={Calendar}
         label="WAU"
+        term="Weekly Active Users — pengguna aktif mingguan"
         value={wau.value.toLocaleString()}
         metric={wau}
-        subtitle={`7 hari terakhir • sebelumnya: ${wau.previous.toLocaleString()}`}
+        subtitle={`Pengguna aktif 7 hari terakhir • sebelumnya: ${wau.previous.toLocaleString()}`}
         iconClass="text-primary"
       />
       <MetricCard
         icon={Users}
         label="MAU"
+        term="Monthly Active Users — pengguna aktif bulanan"
         value={mau.value.toLocaleString()}
         metric={mau}
-        subtitle={`30 hari terakhir • sebelumnya: ${mau.previous.toLocaleString()}`}
+        subtitle={`Pengguna aktif 30 hari terakhir • sebelumnya: ${mau.previous.toLocaleString()}`}
         iconClass="text-primary"
       />
       <MetricCard
         icon={RefreshCw}
         label="Pengguna Berulang"
+        term="Returning Users / Retensi — pengguna bulan lepas yang kembali aktif"
         value={returning_users.value.toLocaleString()}
         metric={returning_users}
         subtitle={`Kadar retensi: ${retentionText} • aktif bulan lepas: ${returning_users.previous_month_active.toLocaleString()}`}
@@ -162,6 +173,7 @@ export default function UserAnalyticsCards({ overview }: { overview: AnalyticsOv
       <MetricCard
         icon={UserPlus}
         label="Pendaftaran Baharu"
+        term="Sign-ups — pendaftaran akaun baharu"
         value={signups.value.toLocaleString()}
         metric={signups}
         subtitle={`Bulan ini • bulan lepas: ${signups.previous.toLocaleString()}`}
@@ -169,7 +181,8 @@ export default function UserAnalyticsCards({ overview }: { overview: AnalyticsOv
       />
       <MetricCard
         icon={CreditCard}
-        label="Paying / Pelanggan Baharu"
+        label="Pelanggan Berbayar"
+        term="Paying Subscribers — pelanggan yang membayar langganan"
         value={paying.active_subscribers.toLocaleString()}
         metric={paying.new_paying_customers}
         subtitle={`Pelanggan berbayar aktif • baharu bulan ini: ${paying.new_paying_customers.value.toLocaleString()} • langganan baharu: ${paying.new_subscribers.value.toLocaleString()}`}
@@ -178,15 +191,17 @@ export default function UserAnalyticsCards({ overview }: { overview: AnalyticsOv
       <MetricCard
         icon={TrendingDown}
         label="Churn"
+        term="Churn / Pembatalan — pelanggan yang berhenti melanggan"
         value={churn.value.toLocaleString()}
         metric={churn}
         invert
-        subtitle={`Kadar churn: ${churnRateText} • bulan lepas: ${churn.previous.toLocaleString()}`}
+        subtitle={`Kadar pembatalan: ${churnRateText} • bulan lepas: ${churn.previous.toLocaleString()}`}
         iconClass="text-destructive"
       />
       <MetricCard
         icon={DollarSign}
         label="Hasil Bulan Ini"
+        term="Revenue — pendapatan daripada transaksi berbayar"
         value={formatCurrency(revenue.current)}
         metric={{
           value: revenue.current,
