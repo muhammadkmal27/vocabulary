@@ -9,6 +9,9 @@ import { Play, Lock, Sparkles, Loader2, Video, CheckCircle2, Circle, RotateCcw }
 import { useAuth } from "@/lib/auth";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
 import BottomNav from "@/components/BottomNav";
+import UsageGuideFab from "@/components/guide/UsageGuideFab";
+import UsageGuideModal from "@/components/guide/UsageGuideModal";
+import { VIDEO_USAGE_SLIDES } from "@/components/guide/usageGuides";
 
 interface UserVideoProgress {
   is_completed: boolean;
@@ -37,6 +40,7 @@ export default function VideoPage() {
   const [videos, setVideos] = useState<YoutubeVideoData[]>([]);
   const [loading, setLoading] = useState(true);
   const [togglingId, setTogglingId] = useState<string | null>(null);
+  const [showGuideModal, setShowGuideModal] = useState(false);
 
   useEffect(() => {
     if (authLoading) return;
@@ -329,6 +333,18 @@ export default function VideoPage() {
           )}
         </section>
       </main>
+
+      {/* FLOATING USAGE GUIDE BUTTON */}
+      <div className="fixed bottom-20 right-4 sm:right-6 lg:bottom-6 lg:right-8 z-40">
+        <UsageGuideFab onClick={() => setShowGuideModal(true)} />
+      </div>
+
+      {/* POPUP CARA PENGGUNAAN */}
+      <UsageGuideModal
+        isOpen={showGuideModal}
+        onClose={() => setShowGuideModal(false)}
+        slides={VIDEO_USAGE_SLIDES}
+      />
 
       <BottomNav />
     </div>

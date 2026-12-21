@@ -24,10 +24,14 @@ import {
 } from "lucide-react";
 import { TheoryBanner } from "@/components/TheoryBanner";
 import BottomNav from "@/components/BottomNav";
+import UsageGuideFab from "@/components/guide/UsageGuideFab";
+import UsageGuideModal from "@/components/guide/UsageGuideModal";
+import { HOME_USAGE_SLIDES } from "@/components/guide/usageGuides";
 
 export default function DashboardPage() {
   const { token, user, logout } = useAuth();
   const [currentIdx, setCurrentIdx] = useState(0);
+  const [showGuideModal, setShowGuideModal] = useState(false);
   
   const [languages, setLanguages] = useState<any[]>([]);
   const [selectedLanguage, setSelectedLanguage] = useState<any>(null);
@@ -350,6 +354,18 @@ export default function DashboardPage() {
           )}
         </main>
       )}
+
+      {/* FLOATING USAGE GUIDE BUTTON */}
+      <div className="fixed bottom-20 right-4 sm:right-6 lg:bottom-6 lg:right-8 z-40">
+        <UsageGuideFab onClick={() => setShowGuideModal(true)} />
+      </div>
+
+      {/* POPUP CARA PENGGUNAAN */}
+      <UsageGuideModal
+        isOpen={showGuideModal}
+        onClose={() => setShowGuideModal(false)}
+        slides={HOME_USAGE_SLIDES}
+      />
 
       {/* MOBILE BOTTOM NAV */}
       <BottomNav />

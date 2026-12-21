@@ -10,6 +10,9 @@ import { useAuth } from "@/lib/auth";
 import { useAlert } from "@/components/ui/AlertConfirmProvider";
 import BottomNav from "@/components/BottomNav";
 import SpecialNoticeModal from "@/components/special/SpecialNoticeModal";
+import UsageGuideFab from "@/components/guide/UsageGuideFab";
+import UsageGuideModal from "@/components/guide/UsageGuideModal";
+import { SPECIAL_USAGE_SLIDES } from "@/components/guide/usageGuides";
 
 interface UserVideoProgress {
   is_completed: boolean;
@@ -39,6 +42,7 @@ export default function SpecialVideoPage() {
   const [loading, setLoading] = useState(true);
   const [togglingId, setTogglingId] = useState<string | null>(null);
   const [showNoticeModal, setShowNoticeModal] = useState(false);
+  const [showGuideModal, setShowGuideModal] = useState(false);
 
   useEffect(() => {
     if (authLoading) return;
@@ -328,8 +332,10 @@ export default function SpecialVideoPage() {
         </section>
       </main>
 
-      {/* FLOATING ACTION BUTTON (NOTIS) - TERAPUNG DI KANAN BAWAH */}
-      <div className="fixed bottom-20 right-4 sm:right-6 lg:bottom-6 lg:right-8 z-40">
+      {/* FLOATING ACTION BUTTONS: CARA PENGGUNAAN (ATAS) & NOTIS (BAWAH) */}
+      <div className="fixed bottom-20 right-4 sm:right-6 lg:bottom-6 lg:right-8 z-40 flex flex-col items-center gap-3">
+        <UsageGuideFab onClick={() => setShowGuideModal(true)} />
+
         <button
           type="button"
           onClick={() => setShowNoticeModal(true)}
@@ -350,10 +356,17 @@ export default function SpecialVideoPage() {
         </button>
       </div>
 
-      {/* POPUP NOTIS CIRI KHAS (DIPAPARKAN SETIAP KALI USER BUKA PAGE INI) */}
+      {/* POPUP NOTIS CIRI KHAS */}
       <SpecialNoticeModal
         isOpen={showNoticeModal}
         onClose={() => setShowNoticeModal(false)}
+      />
+
+      {/* POPUP CARA PENGGUNAAN */}
+      <UsageGuideModal
+        isOpen={showGuideModal}
+        onClose={() => setShowGuideModal(false)}
+        slides={SPECIAL_USAGE_SLIDES}
       />
 
       <BottomNav />
