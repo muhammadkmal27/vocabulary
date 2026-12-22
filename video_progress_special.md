@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -312,31 +312,31 @@
 | 10 | ✅ SIAP | wXZxTkGD_YQ | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 |
 | 11 | ✅ SIAP | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 |
 | 12 | ✅ SIAP | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
-| 13 | ⬜ BELUM | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
+| 13 | ✅ SIAP | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
 | 14 | ⬜ BELUM | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
-| 15 | ⬜ BELUM | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
+| 15 | ✅ SIAP | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
 | 78 | ✅ SIAP | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
-| 17 | ⬜ BELUM | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
+| 17 | ✅ SIAP | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
 | 18 | ⬜ BELUM | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
 | 67 | ✅ SIAP | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
-| 20 | ⬜ BELUM | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
+| 20 | ✅ SIAP | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
 | 21 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
 | 22 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
 | 23 | ⬜ BELUM | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised |
-| 24 | ⬜ BELUM | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
+| 24 | ✅ SIAP | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
 | 83 | ✅ SIAP | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
 | 26 | ⏭️ SKIP | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 | ⏭️ Bacaan Penuh Solat Tarawih (ayat Al-Quran, bukan ceramah) |
 | 80 | ✅ SIAP | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
 | 84 | ✅ SIAP | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
 | 29 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
-| 30 | ⬜ BELUM | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
+| 30 | ✅ SIAP | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
 | 31 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
-| 32 | ⬜ BELUM | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
-| 33 | ⬜ BELUM | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
-| 34 | ⬜ BELUM | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
+| 32 | ✅ SIAP | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
+| 33 | ✅ SIAP | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
+| 34 | ✅ SIAP | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
 | 79 | ✅ SIAP | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
 | 36 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
-| 37 | ⬜ BELUM | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
+| 37 | ✅ SIAP | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
 | 38 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
 | 39 | ⬜ BELUM | Cg656R3kY4Y | Podcast \| Mufti Menk's Hajj Experience after 24 years! Nusuk System and more... |
 | 40 | ⬜ BELUM | -qWRfVqhR6s | POV: MUFTI MENK DOESN'T SPEAK ON THE GENOCIDE? |
@@ -345,7 +345,7 @@
 | 85 | ✅ SIAP | k65lzGUI1M0 | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff |
 | 44 | ⬜ BELUM | 2WY3UpzsBNk | NEW \| The Ummah is Bleeding - Mufti Menk in Liverpool |
 | 45 | ⬜ BELUM | PRkkBaGXXKY | No. I didn't remove him, i didn't call the cops on him. I didn't mock at him, I didn't joke. |
-| 46 | ⬜ BELUM | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
+| 46 | ✅ SIAP | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
 | 81 | ✅ SIAP | O1kR9d634kw | NEW \| Are you ready for Marriage? Mufti Menk |
 | 48 | ⬜ BELUM | FI9I6KX8KQw | How, Why and When should I trust Allah? Mufti Menk |
 | 49 | ⬜ BELUM | _w0DHOfEXZI | NEW \| Will you forgive or just want to be forgiven? Mufti Menk - Light Upon Light Manchester |
@@ -398,7 +398,7 @@
 | 74 | ✅ SIAP | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
 | 97 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
 | 98 | ⬜ BELUM | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 |
-| 99 | ⬜ BELUM | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
+| 99 | ✅ SIAP | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
 | 75 | ✅ SIAP | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
 | 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
 | 102 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
@@ -424,11 +424,11 @@
 | 122 | ⬜ BELUM | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 |
 | 123 | ⬜ BELUM | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk |
 | 124 | ⬜ BELUM | FIg-P_8kL7A | Mufti Menk - Connect with the Prophet pbuh - Seerah Program |
-| 125 | ⬜ BELUM | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
+| 125 | ✅ SIAP | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
 | 126 | ⬜ BELUM | 8830_lTLEjY | NEW! Blessings from the beginning - Mufti Menk in Wembley - Light Upon Light |
 | 127 | ⬜ BELUM | mZ3Jc82kQXo | NEW-When the Poor pay for the Rich to Worship Allah \| Back to Basics \| Mufti Menk \| Light Upon Light |
 | 128 | ⬜ BELUM | SiIgVEHbJyo | He wants you to ponder - Light Upon Light - Mufti Menk \| Birmingham |
 
 ---
 
-**Progress: 40/128 selesai** — 40 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 53/128 selesai** — 53 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

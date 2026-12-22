@@ -974,6 +974,19 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo83Seeder::class); // Ceramah Pilihan: The Call to Goodness
         $this->call(SpecialVideo84Seeder::class); // Ceramah Pilihan: Agree to Disagree
         $this->call(SpecialVideo85Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo86Seeder::class); // Ceramah Pilihan: What I saw on Hajj - Dhul Hijjah
+        $this->call(SpecialVideo87Seeder::class); // Ceramah Pilihan: How Hajj Began
+        $this->call(SpecialVideo88Seeder::class); // Ceramah Pilihan: Why Did Allah Do This? Mufti Menk - Will Spain Really Win?
+        $this->call(SpecialVideo89Seeder::class); // Ceramah Pilihan: If your Heart is broken listen to this message! Mufti Menk
+        $this->call(SpecialVideo90Seeder::class); // Ceramah Pilihan: Curing the Heart
+        $this->call(SpecialVideo91Seeder::class); // Ceramah Pilihan: ASHURA: The Lesson Most Muslims Miss - Mufti Menk
+        $this->call(SpecialVideo92Seeder::class); // Ceramah Pilihan: You Are Being Deceived
+        $this->call(SpecialVideo93Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo94Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo95Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo96Seeder::class); // Ceramah Pilihan: How Hardship Comes With Ease!
+        $this->call(SpecialVideo97Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo98Seeder::class); // Ceramah Pilihan: When Gratitude Becomes Your Superpower
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
