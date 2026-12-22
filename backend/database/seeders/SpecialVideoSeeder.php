@@ -1002,6 +1002,7 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo111Seeder::class); // Ceramah Pilihan: Embracing Taqwa in Ramadan
         $this->call(SpecialVideo112Seeder::class); // Ceramah Pilihan: Loss Of Wealth & Life
         $this->call(SpecialVideo113Seeder::class); // Ceramah Pilihan: Revert Issues
+        $this->call(SpecialVideo114Seeder::class); // Ceramah Pilihan: Workplace
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }

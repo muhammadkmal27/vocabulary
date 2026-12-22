@@ -4346,6 +4346,11 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "shed": { base: "shed", category: "Past Tense (V2)", meaning: "menitiskan" },
   "bombard": { base: "bombard", category: "Base Form (V1)", meaning: "membombardir" },
   "conscientise": { base: "conscientise", category: "Base Form (V1)", meaning: "menyedarkan" },
+  "handling": { base: "handle", category: "Continuous / Gerund (-ing)", meaning: "menangani" },
+  "reprimand": { base: "reprimand", category: "Base Form (V1)", meaning: "memarahi" },
+  "dissatisfied": { base: "dissatisfy", category: "Past Participle (V3)", meaning: "tidak berpuas hati" },
+  "considerate": { base: "consider", category: "Adjective Form", meaning: "bertimbang rasa" },
+  "miserly": { base: "miser", category: "Adjective Form", meaning: "kedekut" },
 };
 
 /**

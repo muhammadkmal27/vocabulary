@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E, RhR8HtUbotw, dzbF1D84YSk, 5dEsX3DmXlQ, PqYlXERUT_o, 6b6o4QAvvwQ, L8sOk9rDckA, FIg-P_8kL7A, QRl7Qw5ecFQ, 0iHTqxttRQM, Zqg_ft2CSk4, _Dlqh6vUmko, UPgeOf7Ztjw, OJPCMpjEZ_E, Yk5u4FGWJpY, 0RaVy5k9DFk) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E, RhR8HtUbotw, dzbF1D84YSk, 5dEsX3DmXlQ, PqYlXERUT_o, 6b6o4QAvvwQ, L8sOk9rDckA, FIg-P_8kL7A, QRl7Qw5ecFQ, 0iHTqxttRQM, Zqg_ft2CSk4, _Dlqh6vUmko, UPgeOf7Ztjw, OJPCMpjEZ_E, Yk5u4FGWJpY, 0RaVy5k9DFk, MZDTuwMq4C8) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -401,7 +401,7 @@
 | 99 | ✅ SIAP | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
 | 75 | ✅ SIAP | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
 | 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
-| 102 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
+| 114 | ✅ SIAP | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
 | 66 | ✅ SIAP | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
 | 104 | ⬜ BELUM | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 |
 | 99 | ✅ SIAP | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 68/128 selesai** — 68 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 69/128 selesai** — 69 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
