@@ -3,7 +3,7 @@
 import { BroadcastRecord } from "./types";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, AlertCircle, Clock, RotateCw } from "lucide-react";
+import { CheckCircle2, AlertCircle, Clock, RotateCw, Loader2, Hourglass } from "lucide-react";
 
 interface BroadcastHistoryProps {
   history: BroadcastRecord[];
@@ -28,6 +28,18 @@ export default function BroadcastHistory({
         return (
           <Badge className="bg-amber-600 hover:bg-amber-600 text-black gap-1 text-[11px]">
             <AlertCircle className="w-3 h-3" /> Separa
+          </Badge>
+        );
+      case "queued":
+        return (
+          <Badge variant="secondary" className="gap-1 text-[11px]">
+            <Hourglass className="w-3 h-3" /> Baris Gilir
+          </Badge>
+        );
+      case "processing":
+        return (
+          <Badge className="bg-blue-600 hover:bg-blue-600 text-white gap-1 text-[11px]">
+            <Loader2 className="w-3 h-3 animate-spin" /> Menghantar
           </Badge>
         );
       default:
@@ -113,6 +125,22 @@ export default function BroadcastHistory({
                   </td>
                   <td className="py-2.5 px-3 text-center">
                     {getStatusBadge(item.status)}
+                    {(item.status === "queued" || item.status === "processing") &&
+                      item.total_recipients > 0 && (
+                        <div className="mt-1.5 h-1 w-16 mx-auto rounded-full bg-muted overflow-hidden">
+                          <div
+                            className="h-full bg-primary transition-all duration-500"
+                            style={{
+                              width: `${Math.min(
+                                100,
+                                Math.round(
+                                  ((item.sent_count + item.failed_count) / item.total_recipients) * 100
+                                )
+                              )}%`,
+                            }}
+                          />
+                        </div>
+                      )}
                   </td>
                   <td className="py-2.5 px-3 text-right text-muted-foreground whitespace-nowrap">
                     {new Date(item.created_at).toLocaleString("ms-MY", {

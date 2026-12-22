@@ -28,6 +28,7 @@ export default function AdminEmailsPage() {
   const [subject, setSubject] = useState<string>("");
   const [body, setBody] = useState<string>("");
   const [isSending, setIsSending] = useState<boolean>(false);
+  const [delaySeconds, setDelaySeconds] = useState<number>(10);
 
   const [history, setHistory] = useState<BroadcastRecord[]>([]);
   const [loadingHistory, setLoadingHistory] = useState<boolean>(false);
@@ -85,6 +86,19 @@ export default function AdminEmailsPage() {
     fetchHistory();
   }, [fetchUsers, fetchHistory]);
 
+  const hasActiveBroadcast = history.some(
+    (item) => item.status === "queued" || item.status === "processing"
+  );
+
+  // Semasa siaran masih berjalan dalam baris gilir, muat semula sejarah setiap 5 saat.
+  useEffect(() => {
+    if (!token || !hasActiveBroadcast) return;
+    const timer = setInterval(() => {
+      fetchHistory();
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [token, hasActiveBroadcast, fetchHistory]);
+
   const calculateTargetCount = () => {
     if (recipientType === "test") return 1;
     if (recipientType === "selected") return selectedUserIds.length;
@@ -92,6 +106,11 @@ export default function AdminEmailsPage() {
     if (recipientType === "free") return stats.total_free;
     return stats.total_all || users.length;
   };
+
+  const estimatedMinutes =
+    recipientType === "test"
+      ? 0
+      : Math.max(1, Math.ceil((calculateTargetCount() * (delaySeconds + 2.5)) / 60));
 
   const getTargetDescription = () => {
     if (recipientType === "test") return "alamat emel ujian (Admin Test)";
@@ -116,8 +135,13 @@ export default function AdminEmailsPage() {
       return;
     }
 
+    const slowNote =
+      recipientType === "test"
+        ? "Emel ujian dihantar serta-merta."
+        : `Emel akan dihantar satu per satu secara perlahan (jeda ${delaySeconds}–${delaySeconds + 5} saat setiap emel, anggaran ~${estimatedMinutes} minit) supaya tidak masuk folder spam.`;
+
     const confirmed = await showConfirm(
-      `Adakah anda pasti ingin menghantar emel ini kepada ${getTargetDescription()}? Emel akan dihantar terus dari saashouse.mail@gmail.com.`,
+      `Adakah anda pasti ingin menghantar emel ini kepada ${getTargetDescription()}? ${slowNote} Emel dihantar dari saashouse.mail@gmail.com.`,
       "Sahkan Penghantaran Emel"
     );
     if (!confirmed) return;
@@ -128,6 +152,7 @@ export default function AdminEmailsPage() {
         subject: subject.trim(),
         body: body.trim(),
         recipient_type: recipientType,
+        delay_seconds: delaySeconds,
       };
 
       if (recipientType === "selected") {
@@ -148,7 +173,7 @@ export default function AdminEmailsPage() {
 
       const data = await res.json();
       if (res.ok) {
-        toast(data.message || "Emel berjaya dihantar!", "success");
+        toast(data.message || "Emel dimasukkan ke dalam baris gilir.", "success");
         fetchHistory();
       } else {
         toast(data.message || "Gagal menghantar emel siaran.", "error");
@@ -205,6 +230,9 @@ export default function AdminEmailsPage() {
           onSend={handleSendBroadcast}
           isSending={isSending}
           totalTargetCount={calculateTargetCount()}
+          delaySeconds={delaySeconds}
+          setDelaySeconds={setDelaySeconds}
+          estimatedMinutes={estimatedMinutes}
         />
       </section>
 

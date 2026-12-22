@@ -51,6 +51,29 @@ services:
       QUEUE_CONNECTION: redis
     restart: unless-stopped
 
+  # === Laravel Queue Worker (penghantaran emel siaran berperingkat) ===
+  laravel-worker:
+    image: ghcr.io/muhammadkmal27/vocabulary-laravel-app:latest
+    container_name: vocabulary-worker-prod
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      APP_DEBUG: "false"
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      CACHE_STORE: redis
+      SESSION_DRIVER: redis
+      QUEUE_CONNECTION: redis
+    command: php artisan queue:work redis --sleep=3 --tries=3 --timeout=80 --max-time=3600
+    restart: unless-stopped
+
   # === Next.js Frontend App ===
   frontend-app:
     image: ghcr.io/muhammadkmal27/vocabulary-frontend-app:latest

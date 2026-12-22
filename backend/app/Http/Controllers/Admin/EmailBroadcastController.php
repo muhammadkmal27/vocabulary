@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
+use App\Jobs\SendBroadcastEmail;
 use App\Mail\BroadcastEmail;
 use App\Models\EmailBroadcast;
 use App\Models\User;
@@ -88,11 +89,15 @@ class EmailBroadcastController extends Controller
             'user_ids'       => 'required_if:recipient_type,selected|array',
             'user_ids.*'     => 'uuid|exists:users,id',
             'test_email'     => 'nullable|email|max:255',
+            'delay_seconds'  => 'nullable|integer|min:5|max:120',
         ], [
             'subject.required'        => 'Sila masukkan subjek emel.',
             'body.required'           => 'Sila masukkan kandungan emel.',
             'recipient_type.required' => 'Sila pilih jenis penerima emel.',
             'user_ids.required_if'    => 'Sila pilih sekurang-kurangnya seorang penerima.',
+            'delay_seconds.integer'   => 'Jeda antara emel mesti dalam saat (nombor bulat).',
+            'delay_seconds.min'       => 'Jeda minimum ialah 5 saat.',
+            'delay_seconds.max'       => 'Jeda maksimum ialah 120 saat.',
         ]);
 
         if ($validator->fails()) {
@@ -105,10 +110,6 @@ class EmailBroadcastController extends Controller
         $recipientType = $request->input('recipient_type');
         $subject = trim($request->input('subject'));
         $body = trim($request->input('body'));
-
-        // Prevent timeout for bulk mail processing
-        set_time_limit(600);
-        ignore_user_abort(true);
 
         $recipients = collect();
 
@@ -149,46 +150,110 @@ class EmailBroadcastController extends Controller
             ], 422);
         }
 
-        $sentCount = 0;
-        $failedCount = 0;
-        $failedEmails = [];
+        // Emel ujian: hantar terus tanpa baris gilir dan tanpa jeda.
+        if ($recipientType === 'test') {
+            $sentCount = 0;
+            $failedCount = 0;
+            $failedEmails = [];
 
-        foreach ($recipients as $recipient) {
-            try {
-                $subjectToSend = $recipientType === 'test'
-                    ? $subject . ' [Ujian ' . now()->format('h:i A') . ']'
-                    : $subject;
-
-                Mail::to($recipient->email)->send(
-                    new BroadcastEmail($subjectToSend, $body, $recipient->name ?? null)
-                );
-                $sentCount++;
-            } catch (\Throwable $e) {
-                $failedCount++;
-                $failedEmails[] = $recipient->email;
-                Log::error("Gagal menghantar emel broadcast ke {$recipient->email}: " . $e->getMessage());
+            foreach ($recipients as $recipient) {
+                try {
+                    $subjectToSend = $subject . ' [Ujian ' . now()->format('h:i A') . ']';
+                    Mail::to($recipient->email)->send(
+                        new BroadcastEmail($subjectToSend, $body, $recipient->name ?? null)
+                    );
+                    $sentCount++;
+                } catch (\Throwable $e) {
+                    $failedCount++;
+                    $failedEmails[] = $recipient->email;
+                    Log::error("Gagal menghantar emel broadcast ujian ke {$recipient->email}: " . $e->getMessage());
+                }
             }
+
+            $status = $failedCount === 0 && $sentCount > 0
+                ? 'completed'
+                : ($sentCount > 0 ? 'partial' : 'failed');
+
+            $broadcast = EmailBroadcast::create([
+                'sender_email'     => 'saashouse.mail@gmail.com',
+                'subject'          => $subject,
+                'body'             => $body,
+                'recipient_type'   => $recipientType,
+                'total_recipients' => $recipients->count(),
+                'sent_count'       => $sentCount,
+                'failed_count'     => $failedCount,
+                'status'           => $status,
+                'notes'            => count($failedEmails) > 0 ? 'Gagal: ' . implode(', ', array_slice($failedEmails, 0, 10)) : null,
+            ]);
+
+            $message = $sentCount > 0
+                ? "Emel ujian berjaya dihantar ke {$recipients->first()->email}."
+                : 'Gagal menghantar emel ujian. Sila semak log pelayan.';
+
+            return response()->json([
+                'message'          => $message,
+                'total_recipients' => $recipients->count(),
+                'sent_count'       => $sentCount,
+                'failed_count'     => $failedCount,
+                'broadcast'        => $broadcast,
+            ]);
         }
 
-        // Save broadcast record into database
-        $status = $failedCount === 0 ? 'completed' : ($sentCount > 0 ? 'partial' : 'failed');
+        // Siaran ramai: satu job queue untuk setiap penerima dengan jeda berperingkat.
+        $delaySeconds = (int) $request->input(
+            'delay_seconds',
+            config('broadcast.delay_seconds', 10)
+        );
+        $delaySeconds = max(5, min(120, $delaySeconds));
+        $jitterSeconds = max(0, (int) config('broadcast.jitter_seconds', 5));
+
         $broadcast = EmailBroadcast::create([
             'sender_email'     => 'saashouse.mail@gmail.com',
             'subject'          => $subject,
             'body'             => $body,
             'recipient_type'   => $recipientType,
             'total_recipients' => $recipients->count(),
-            'sent_count'       => $sentCount,
-            'failed_count'     => $failedCount,
-            'status'           => $status,
-            'notes'            => count($failedEmails) > 0 ? 'Gagal: ' . implode(', ', array_slice($failedEmails, 0, 10)) : null,
+            'sent_count'       => 0,
+            'failed_count'     => 0,
+            'status'           => 'queued',
+            'notes'            => null,
         ]);
 
+        try {
+            $offset = 0;
+            foreach ($recipients->values() as $recipient) {
+                // Setiap emel dihantar satu per satu: jeda asas + jitter rawak
+                // supaya corak penghantaran tidak seragam seperti robot.
+                $offset += $delaySeconds + ($jitterSeconds > 0 ? random_int(0, $jitterSeconds) : 0);
+
+                SendBroadcastEmail::dispatch(
+                    $broadcast->id,
+                    $recipient->email,
+                    $recipient->name ?? null,
+                    $subject,
+                    $body,
+                )->delay($offset);
+            }
+        } catch (\Throwable $e) {
+            Log::error('Gagal memasukkan emel siaran ke baris gilir: ' . $e->getMessage());
+            $broadcast->update([
+                'status' => 'failed',
+                'notes'  => 'Gagal memasukkan emel ke baris gilir: ' . $e->getMessage(),
+            ]);
+
+            return response()->json([
+                'message' => 'Gagal memulakan penghantaran emel siaran. Sila semak log pelayan.',
+            ], 500);
+        }
+
+        $count = $recipients->count();
+        $estimatedMinutes = max(1, (int) ceil($count * ($delaySeconds + $jitterSeconds / 2) / 60));
+
         return response()->json([
-            'message'          => "Penghantaran emel selesai. Berjaya: {$sentCount}, Gagal: {$failedCount}.",
-            'total_recipients' => $recipients->count(),
-            'sent_count'       => $sentCount,
-            'failed_count'     => $failedCount,
+            'message'          => "Emel dimasukkan ke dalam baris gilir untuk {$count} penerima. Setiap emel dihantar satu per satu dengan jeda {$delaySeconds}–" . ($delaySeconds + $jitterSeconds) . " saat (anggaran ~{$estimatedMinutes} minit). Pantau kemajuan di Sejarah Penghantaran.",
+            'total_recipients' => $count,
+            'estimated_minutes' => $estimatedMinutes,
+            'delay_seconds'    => $delaySeconds,
             'broadcast'        => $broadcast,
         ]);
     }

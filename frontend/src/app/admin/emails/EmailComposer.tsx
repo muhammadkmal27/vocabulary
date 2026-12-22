@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Send, Eye, Edit3, Sparkles, Loader2, MailCheck } from "lucide-react";
+import { Send, Eye, Edit3, Sparkles, Loader2, MailCheck, Timer } from "lucide-react";
 
 interface EmailComposerProps {
   subject: string;
@@ -15,6 +15,9 @@ interface EmailComposerProps {
   onSend: () => void;
   isSending: boolean;
   totalTargetCount: number;
+  delaySeconds: number;
+  setDelaySeconds: (val: number) => void;
+  estimatedMinutes: number;
 }
 
 const TEMPLATE_SPECIAL = `Assalamualaikum & Salam Sejahtera,
@@ -49,6 +52,9 @@ export default function EmailComposer({
   onSend,
   isSending,
   totalTargetCount,
+  delaySeconds,
+  setDelaySeconds,
+  estimatedMinutes,
 }: EmailComposerProps) {
   const [activeTab, setActiveTab] = useState<"edit" | "preview">("edit");
 
@@ -145,6 +151,39 @@ export default function EmailComposer({
         )}
       </div>
 
+      {/* Jeda Penghantaran (anti-spam) */}
+      <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 p-3 rounded-xl bg-muted/40 border text-xs">
+        <div className="flex items-center gap-2 shrink-0">
+          <Timer className="w-4 h-4 text-primary" />
+          <label htmlFor="delay-seconds" className="font-semibold">
+            Jeda antara emel:
+          </label>
+          <Input
+            id="delay-seconds"
+            type="number"
+            min={5}
+            max={120}
+            value={delaySeconds}
+            onChange={(e) =>
+              setDelaySeconds(Math.max(5, Math.min(120, Number(e.target.value) || 5)))
+            }
+            className="h-7 w-16 text-xs text-center"
+          />
+          <span className="text-muted-foreground">saat</span>
+        </div>
+        <p className="text-muted-foreground leading-relaxed">
+          Setiap emel dihantar satu per satu dengan jeda rawak supaya tidak kelihatan seperti robot dan
+          tidak masuk folder spam.
+          {estimatedMinutes > 0 && (
+            <>
+              {" "}
+              Anggaran masa siap:{" "}
+              <strong className="text-foreground">~{estimatedMinutes} minit</strong>.
+            </>
+          )}
+        </p>
+      </div>
+
       {/* Action Footer */}
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t">
         <div className="text-xs text-muted-foreground">
@@ -161,7 +200,7 @@ export default function EmailComposer({
         >
           {isSending ? (
             <>
-              <Loader2 className="w-4 h-4 animate-spin" /> Menghantar Emel...
+              <Loader2 className="w-4 h-4 animate-spin" /> Memproses...
             </>
           ) : (
             <>

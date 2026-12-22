@@ -34,6 +34,7 @@ class BroadcastEmail extends Mailable
         return new Headers(
             text: [
                 'X-Entity-Ref-ID' => uniqid('msg_', true),
+                'List-Unsubscribe' => '<mailto:saashouse.mail@gmail.com?subject=unsubscribe>',
             ],
         );
     }
