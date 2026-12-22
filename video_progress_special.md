@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **10 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ) = ✅ SIAP**
+> Video Siap Sedia di Web: **11 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -310,7 +310,7 @@
 | 8 | ✅ SIAP | gMc0jRygktg | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 |
 | 9 | ✅ SIAP | fEif1GIWhFg | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 |
 | 10 | ✅ SIAP | wXZxTkGD_YQ | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 |
-| 11 | ⬜ BELUM | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2014 |
+| 11 | ✅ SIAP | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 |
 | 12 | ⬜ BELUM | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
 | 13 | ⬜ BELUM | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
 | 14 | ⬜ BELUM | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 10/128 selesai** — 10 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 11/128 selesai** — 11 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

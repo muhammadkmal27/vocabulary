@@ -4080,6 +4080,14 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "blemished": { base: "blemish", category: "Past Participle (V3)", meaning: "tercela / ternoda / mempunyai aib" },
   "wildfires": { base: "wildfire", category: "Kata Nama Jamak (Plural -s)", meaning: "kebakaran hutan liar" },
 
+  "custodians": { base: "custodian", category: "Kata Nama Jamak (Plural -s)", meaning: "pemegang amanah / penjaga" },
+  "belied": { base: "belie", category: "Past Tense (V2)", meaning: "mendustakan / menyangkal" },
+  "floated": { base: "float", category: "Past Tense (V2)", meaning: "diapungkan / dibolehkan belayar" },
+  "prophesied": { base: "prophesy", category: "Past Tense (V2)", meaning: "bernubuat / meramalkan" },
+  "specialized": { base: "specialize", category: "Past Participle (V3)", meaning: "mengkhususkan diri" },
+  "shrouding": { base: "shroud", category: "Continuous / Gerund (-ing)", meaning: "mengkafankan jenazah" },
+  "solves": { base: "solve", category: "Kata Kerja Present (-s/-es)", meaning: "menyelesaikan" },
+  "surprises": { base: "surprise", category: "Kata Nama Jamak (Plural -s/-es)", meaning: "kejutan-kejutan" },
 };
 
 /**

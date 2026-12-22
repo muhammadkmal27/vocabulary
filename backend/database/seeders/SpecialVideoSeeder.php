@@ -943,6 +943,7 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo53Seeder::class); // Ceramah Pilihan: Ease Comes After Hardship - Perth
         $this->call(SpecialVideo54Seeder::class); // Ceramah Pilihan: Just One Piece of Advice - Lanarkshire
         $this->call(SpecialVideo55Seeder::class); // Ceramah Pilihan: Are the Men of Glasgow the Most Handsome? - Cumbernauld
+        $this->call(SpecialVideo56Seeder::class); // Ceramah Pilihan: Is Roberto Carlos Muslim? - Dewsbury
 
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);

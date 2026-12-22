@@ -3117,6 +3117,22 @@ export const phraseDictionary: Record<string, string> = {
   "house of allah": "rumah Allah / masjid",
   "day of qiyamah": "hari kiamat",
 
+  "pass away": "meninggal dunia",
+  "reach out": "menghulurkan bantuan / mendekati seseorang",
+  "pear-shaped": "menjadi rumit / tidak seperti diharapkan",
+  "out of frustration": "kerana rasa geram / kecewa",
+  "take home": "membawa pulang (sesuatu pengajaran)",
+  "on behalf of": "bagi pihak / mewakili",
+  "follow-up": "susulan / kesudahan",
+  "make dua": "berdoa / memohon doa",
+  "give aid": "memberi bantuan",
+  "leave it to Allah": "serahkan kepada Allah",
+  "in brief": "secara ringkas",
+  "at times": "kadangkala / ada kalanya",
+  "all along": "selama ini / dari awal lagi",
+  "bring to your knees": "menjadikan seseorang tidak berdaya / berlutut",
+  "out of his way": "bersungguh-sungguh / melakukan lebih daripada biasa",
+  "put up": "mengangkat / mendirikan",
 };
 
 /**
