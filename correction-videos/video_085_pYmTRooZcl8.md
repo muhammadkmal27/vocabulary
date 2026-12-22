@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 207 Baris
 **Jumlah Kosa Kata Unik:** 505 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 16 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=pYmTRooZcl8)
 
 ---
@@ -806,6 +807,31 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 104 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 105 | `woods` | `wood` | Kata Nama Jamak (Plural -s/-es) | kayu |
 | 106 | `worst` | `bad` | Paling / Tertinggi (Superlative -est) | teruk / buruk |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 16 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: And here we have here we have a hose with water that's coming out to fill up the pond.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Dan di sini kita ada hos dengan air yang mengalir keluar untuk mengisi kolam ini.* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: And here we have here we have a hose with water that's coming out to fill up the pond.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: Dan di sini kita ada hos dengan air yang mengalir keluar untuk mengisi kolam ini.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: And here you can see it's like this because it's a bunk bed. So this bed actually goes on top of here right here. And that's what you call a bunk bed. So, right now it's not. This looks handmade, is it?* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Dan di sini anda boleh lihat keadaannya begini kerana ia katil dua tingkat. Jadi katil ini sebenarnya diletakkan di bahagian atas tepat di sini. Dan itulah yang dipanggil katil dua tingkat. Jadi, sekarang ia diasingkan. Ini nampak macam buatan tangan, betul ke?* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: Okay. And this part of the house, this is interesting. What is What is this area? It's This is the terrace. And it's What's up there? Well, we could go up there right now if you want. Lead the way. Let's check it out.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Baiklah. Dan bahagian rumah yang ini, ini menarik. Apakah... apakah kawasan ini? Ini adalah teres. Dan ia Apa yang ada di atas sana? Kita boleh naik ke atas sana sekarang kalau awak nak. Tunjukkan jalan. Jom kita tengok.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: Let's go back inside.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Jom kita masuk semula ke dalam.* |
+| **put in** (Phrasal Verb) — to spend effort or time doing something, or to install. *Example: you putting inside that pot now? Now, I'm putting in some vinegar.* | **put in** (Phrasal Verb) — Mencurahkan usaha atau masa, atau memasang sesuatu. *Contoh: awak masukkan ke dalam periuk itu sekarang? Sekarang, saya masukkan sedikit cuka.* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: Um, sweet sour sauce to put on top of the meat.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Um, sos masam manis untuk dituangkan ke atas daging.* |
+| **daily life** (Collocation / Pasangan Kata Lazim) — the ordinary things that happen in your life every day. *Example: And also I need to do some chores around the house and show you my daily life, what I normally do. But before we get started, we need to make a checklist of what we need to accomplish today.* | **daily life** (Collocation / Pasangan Kata Lazim) — Kehidupan harian. *Contoh: Dan juga saya perlu buat sedikit kerja-kerja rumah dan tunjukkan kehidupan harian saya, apa yang biasanya saya buat. Tapi sebelum kita bermula, kita perlu buat senarai semak apa yang perlu kita selesaikan hari ini.* |
+| **back to normal** (Collocation / Pasangan Kata Lazim) — returning to the usual state or condition. *Example: So, this is my sock, and you could see it's inside out. So, now I'm going to turn it back to normal.* | **back to normal** (Collocation / Pasangan Kata Lazim) — Kembali kepada keadaan biasa. *Contoh: Jadi, ini stoking saya, dan anda boleh nampak ia terbalik. Jadi sekarang saya akan betulkannya semula ke bahagian luar.* |
+| **take care** (Collocation / Pasangan Kata Lazim) — to look after yourself or someone else; used as a farewell. *Example: Bye. Bye. Take care.* | **take care** (Collocation / Pasangan Kata Lazim) — Jaga diri. *Contoh: Bye. Bye. Jaga diri.* |
+| **sweep the floor** (Collocation / Pasangan Kata Lazim) — to clean the floor with a broom. *Example: Yeah, you are shorter. And I'm just sweeping the floor. What about you? What are you doing? I'm sweeping the floor, too.* | **sweep the floor** (Collocation / Pasangan Kata Lazim) — Menyapu lantai. *Contoh: Ya, awak pun lebih rendah. Dan saya cuma menyapu lantai. Bagaimana dengan awak pula? Awak tengah buat apa? Saya pun sedang menyapu lantai juga.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: Yeah. Half a cup of brown sugar as well. Is anyone here from Germany? Leave it in the comments. And do you eat this type of food, schnitle, in Germany? Let me know.* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Ya. Setengah cawan gula perang juga. Ada sesiapa di sini berasal dari Jerman? Tuliskan di ruangan komen. Dan adakah anda makan makanan jenis schnitzel ini di Jerman? Beritahu saya ya.* |
+| **cook dinner** (Collocation / Pasangan Kata Lazim) — to prepare the evening meal. *Example: I know. That looks good. And yeah, we're just cooking dinner.* | **cook dinner** (Collocation / Pasangan Kata Lazim) — Memasak makan malam. *Contoh: Ya. Nampak menyelerakan. Dan ya, kami cuma sedang memasak makan malam.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back everyone. In today's video, I'm going to teach you English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali semua. Dalam video hari ini, saya akan ajar anda Bahasa Inggeris menggunakan 'comprehensible input' (input yang mudah difahami).* |
+| **I have no idea** (Ungkapan Praktikal / Practical Expression) — I do not know at all. *Example: I have no idea. These are I think river rocks cuz they're nice and smooth.* | **I have no idea** (Ungkapan Praktikal / Practical Expression) — Saya tidak tahu langsung. *Contoh: Saya pun tak tahu. Ini saya rasa batu sungai sebab permukaannya licin dan cantik.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Yeah. Half a cup of brown sugar as well. Is anyone here from Germany? Leave it in the comments. And do you eat this type of food, schnitle, in Germany? Let me know.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Ya. Setengah cawan gula perang juga. Ada sesiapa di sini berasal dari Jerman? Tuliskan di ruangan komen. Dan adakah anda makan makanan jenis schnitzel ini di Jerman? Beritahu saya ya.* |
 
 ---
 

@@ -6,6 +6,7 @@
 **Kategori:** Vocabulary
 **Jumlah Baris Subtitle:** 79 Baris
 **Jumlah Kosa Kata Unik:** 273 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 8 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=NLEsrMms6mw)
 
 ---
@@ -429,6 +430,23 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 57 | `walking` | `walk` | Continuous / Gerund (-ing) | berjalan |
 | 58 | `went` | `go` | Past Tense (V2) | pergi |
 | 59 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 8 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **lie down** (Phrasal Verb) — to lie on a bed or surface to rest. *Example: down on you lay down on hammocks this is a wall with rocks these are rocks a rock* | **lie down** (Phrasal Verb) — Berbaring untuk berehat. *Contoh: santai di atasnya. Ini dinding batu, batuan alam semulajadi, dinding* |
+| **it depends** (Collocation / Pasangan Kata Lazim) — the answer depends on the situation. *Example: lot more things but also it depends on what you guys want to see do you want to see me just talk about different things or do you want to see like Vlogs or just* | **it depends** (Collocation / Pasangan Kata Lazim) — Bergantung kepada keadaan. *Contoh: banyak lagi barang lain, tetapi ia juga bergantung pada apa yang anda ingin tonton. Adakah anda ingin lihat saya bercakap tentang pelbagai topik, atau anda lebih suka video vlog, atau* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: lot more things but also it depends on what you guys want to see do you want to see me just talk about different things or do you want to see like Vlogs or just* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: banyak lagi barang lain, tetapi ia juga bergantung pada apa yang anda ingin tonton. Adakah anda ingin lihat saya bercakap tentang pelbagai topik, atau anda lebih suka video vlog, atau* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: or do you want lessons or anything leave it in the comments what you want and also maybe what words you want to hear what contexts you want to hear and stuff* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: atau anda mahukan kelas pembelajaran terperinci? Nyatakan di ruangan komen apa yang anda mahukan, dan mungkin juga perkataan apa yang anda ingin dengar, dalam konteks apa dan sebagainya.* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: take something away before we get started make sure to like subscribe and comment comment what words or what environment you want me to film in next* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: manfaatkannya. Sebelum kita mulakan, pastikan anda like, langgan (subscribe) dan komen. Komen perkataan atau persekitaran apa yang anda ingin saya rakamkan seterusnya.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: let's get started first things first inside the house this is a blanket this is a blanket behind me is a window and there on the window is is curtains* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mula! Perkara pertama di dalam rumah, ini adalah selimut (blanket). Ini selimut. Di belakang saya ada tingkap dan pada tingkap itu dipasang langsir (curtains).* |
+| **first things first** (Ungkapan Praktikal / Practical Expression) — important things must be dealt with before others. *Example: let's get started first things first inside the house this is a blanket this is a blanket behind me is a window and there on the window is is curtains* | **first things first** (Ungkapan Praktikal / Practical Expression) — Perkara yang paling penting hendaklah diutamakan dahulu. *Contoh: Jom kita mula! Perkara pertama di dalam rumah, ini adalah selimut (blanket). Ini selimut. Di belakang saya ada tingkap dan pada tingkap itu dipasang langsir (curtains).* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: roof and there's still a roof above us and this is where the oven is so the oven where you put stuff in to bake it but yeah let me know what videos* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: bumbung dan masih ada atap bumbung di atas kita. Dan di sinilah terletaknya ketuhar itu, ketuhar tempat anda membakar kek dan pastri. Beritahu saya video apa* |
 
 ---
 

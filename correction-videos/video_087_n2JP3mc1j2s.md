@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 159 Baris
 **Jumlah Kosa Kata Unik:** 409 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 13 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=n2JP3mc1j2s)
 
 ---
@@ -673,6 +674,28 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 89 | `wearing` | `wear` | Continuous / Gerund (-ing) | pakai |
 | 90 | `went` | `go` | Past Tense (V2) | pergi |
 | 91 | `worked` | `work` | Past Participle (V3) | kerja / berfungsi |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 13 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: Yo, Leon, do you want to go on a vacation? Okay, let's go.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Hei Leon, awak nak pergi bercuti tak? Baiklah, jom kita gerak.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: is the horizon, but the sun already set. So, it's it means the sun went down. But yeah, this is the beach at sunset. Pretty nice.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: adalah kaki langit, tapi matahari dah terbenam. Maksudnya matahari dah turun. Tetapi ya, inilah suasana pantai waktu matahari terbenam. Sangat cantik.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: walking around on the beach. Oh, this is a hairless dog. You can see it has no hair. But yeah, these are all like restaurants at night and they're* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: berjalan-jalan di tepi pantai. Oh, ini anjing tanpa bulu. Anda boleh nampak ia tiada bulu. Tapi ya, ini semua restoran waktu malam dan mereka* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: wearing life jackets. So, they have life jackets on. So, you put on a life jacket so you don't drown. A life jacket. Life jacket. Me and my boy. My boy is tired.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: memakai jaket keselamatan. Mereka memakai jaket keselamatan. Anda pakai jaket keselamatan supaya anda tidak lemas. Jaket keselamatan. Jaket keselamatan. Saya dan kawan saya. Dia kepenatan.* |
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: So, it's the first day we're going out again.* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: Jadi ini hari pertama kami keluar berjalan semula.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: So, this boy is coming out and so am I. And this right here is a bridge. This is a bridge. And right now, we are walking. We are going to be walking underneath* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Jadi kawan saya ini keluar dan saya pun sama. Dan yang di sini ialah sebuah jambatan. Ini ialah jambatan. Dan sekarang kami sedang berjalan. Kami akan berjalan di bawah* |
+| **think over** (Phrasal Verb) — to consider something carefully before deciding. *Example: Yeah, I think so. I think this area is pretty rocky. I think over there is a little bit better. It's really rocky all along here. So, I sent my brother to go* | **think over** (Phrasal Verb) — Mempertimbangkan sesuatu dengan teliti. *Contoh: Ya, saya rasa begitu. Kawasan ini agak berbatu. Saya rasa di sebelah sana sedikit lebih elok. Kawasan ini memang penuh batu di sepanjang tepian. Jadi saya minta abang saya pergi* |
+| **grocery store** (Collocation / Pasangan Kata Lazim) — a shop selling food and household goods. *Example: the ketchup out of the bottle. Okay, we just went to the grocery store and we got What did we get? Chips.* | **grocery store** (Collocation / Pasangan Kata Lazim) — Kedai runcit. *Contoh: sos tomato keluar dari botol. Baiklah, kami baru saja ke kedai runcit dan kami beli... Apa yang kita beli? Kerepek kentang.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: beach. Yeah, that kind of exactly what that beach looks like. So, we just got our entrance ticket. This is an entrance ticket and we just* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: pantai. Ya, persis macam rupa pantai itu. Jadi, kami baru saja dapat tiket masuk. Ini tiket masuk dan kami baru saja* |
+| **take a rest** (Collocation / Pasangan Kata Lazim) — to relax or rest. *Example: He's sleeping. He's worked hard today, so he's just taking a rest.* | **take a rest** (Collocation / Pasangan Kata Lazim) — Berehat. *Contoh: Dia sedang tidur. Dia dah bekerja keras hari ini, jadi dia cuma sedang berehat.* |
+| **ask for** (Collocation / Pasangan Kata Lazim) — to request something. *Example: These are my utensils. You call these utensils. So, if you're at a restaurant and you want to ask for utensils, you could just ask them, "Can I have* | **ask for** (Collocation / Pasangan Kata Lazim) — Meminta sesuatu. *Contoh: Ini perkakas makan saya. Anda panggil ini 'utensils'. Jadi kalau anda di restoran dan nak minta kutleri/perkakas makan, anda boleh tanya mereka, "Boleh saya minta* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: is still waiting for his food. So, this is the second course. This is like beef, beans, rice, and a salad. What do you get?* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: masih menunggu makanannya. Jadi ini hidangan kedua. Ini seperti daging lembu, kacang, nasi, dan salad. Awak dapat makanan apa?* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: you could swim with turtles. I'm not sure if we're going to go swimming with turtles. We'll see. But this is where you swim with turtles.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: anda boleh berenang bersama penyu. Saya tak pasti sama ada kami akan berenang dengan penyu. Kita tengok nanti. Tapi di sinilah tempat anda berenang dengan penyu.* |
 
 ---
 

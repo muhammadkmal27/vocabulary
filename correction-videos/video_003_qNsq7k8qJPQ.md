@@ -6,6 +6,7 @@
 **Kategori:** Beginner
 **Jumlah Baris Subtitle:** 324 Baris
 **Jumlah Kosa Kata Unik:** 462 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 20 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=qNsq7k8qJPQ)
 
 ---
@@ -769,6 +770,35 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 20 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: They're like, "Why is this path not smooth for people in wheelchairs?" If they really wanted to though, they could go on the road.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Mesti dorang terfikir, 'Kenapalah jalan ni tak dibuat rata untuk orang berkerusi roda?' Tapi kalau dorang nak juga, dorang boleh lalu ikut jalan raya.* |
+| **look forward to** (Phrasal Verb) — to wait for something with pleasure and excitement. *Example: I'm so I'm looking forward to it.* | **look forward to** (Phrasal Verb) — Menantikan sesuatu dengan penuh minat. *Contoh: 'Saya tak sabar-sabar menantikannya!'* |
+| **try out** (Phrasal Verb) — to test something to see if it works or is suitable. *Example: Try out some of them and put it in the comments.* | **try out** (Phrasal Verb) — Mencuba atau menguji sesuatu. *Contoh: Cuba bina ayat korang sendiri guna salah satu pola ni dan tulis kat ruangan komen.* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: Okay, now let's go over some common mistakes people make when talking about emotions.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Sekarang jom kita semak beberapa kesilapan biasa yang orang selalu buat bila bercakap pasal emosi.* |
+| **move on** (Phrasal Verb) — to move forward or to progress to something new. *Example: Now let's move on to the second dialogue talking before something important.* | **move on** (Phrasal Verb) — Meneruskan hidup atau beralih ke perkara lain. *Contoh: Sekarang jom kita beralih ke dialog kedua sebelum hadapi perkara penting.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Let's get into it.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Jom kita mulakan.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Yo, I'm working on my channel right now.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Aku tengah buat kerja untuk saluran YouTube aku sekarang ni.* |
+| **common mistakes** (Collocation / Pasangan Kata Lazim) — mistakes that many people often make. *Example: So, those are five different sentence structures, some common mistakes people make when talking about emotion.* | **common mistakes** (Collocation / Pasangan Kata Lazim) — Kesilapan lazim. *Contoh: Tadi tu lima pola ayat berbeza, dan beberapa kesilapan lazim bila orang bercakap pasal emosi.* |
+| **worry about** (Collocation / Pasangan Kata Lazim) — to feel anxious about something. *Example: I was a little worried about how it would taste, but this tastes really good, so I'm happy.* | **worry about** (Collocation / Pasangan Kata Lazim) — Risau tentang. *Contoh: Tadi risau juga takut tak sedap, tapi bila makan rasa sedap sangat, jadi hati pun rasa puas.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: Each PDF includes clear definitions, real examples, and simple organization to help you stop studying random words and focus on the vocabulary that actually matters.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Setiap PDF mengandungi maksud yang jelas, contoh sebenar, dan susunan kemas supaya anda tak buang masa hafal perkataan rawak dan fokus pada kosa kata yang benar-benar penting.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: But let's describe a little bit on the way there and talk about emotions.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Sambil jalan ke sana jom kita ceritakan serba sedikit suasana dan belajar sebut pasal emosi.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It looks like a very quiet road overall.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Nampak macam jalan yang sunyi dan lengang secara keseluruhannya.* |
+| **have fun** (Collocation / Pasangan Kata Lazim) — to enjoy yourself. *Example: I think they're just enjoying the beautiful weather and having fun with their family out here.* | **have fun** (Collocation / Pasangan Kata Lazim) — Berseronok. *Contoh: Rasanya dorang tengah seronok santai luangkan masa bersama keluarga sambil nikmati cuaca yang redup ni.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: That sounds like a caveman speaking.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Bunyi macam orang zaman batu bercakap.* |
+| **make sense** (Collocation / Pasangan Kata Lazim) — to be clear, logical or understandable. *Example: That makes sense.* | **make sense** (Collocation / Pasangan Kata Lazim) — Masuk akal atau dapat difahami. *Contoh: Patutlah.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mula.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure if you can see that monument in in the distance, but it is one of the most famous monuments here in Jakarta, Indonesia, and we are going to go look at it right now.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti korang boleh nampak monumen tu kat kejauhan sana ke tak, tapi itulah antara monumen paling terkenal di Jakarta, Indonesia, dan kita nak pergi tengok dekat-dekat sekarang.* |
+| **come on** (Ungkapan Praktikal / Practical Expression) — used to encourage someone or to ask them to hurry. *Example: People in wheelchairs probably get sad when they have to come on here because it's so bumpy and it probably hurts.* | **come on** (Ungkapan Praktikal / Practical Expression) — Ayuh atau cepatlah (digunakan untuk menyemangati seseorang). *Contoh: Orang yang berkerusi roda mesti rasa susah hati nak lalu jalan ni sebab berbonggol-bonggol dan boleh rasa sakit.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know if you're in Indonesia.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Komen kat bawah kalau korang tengah berada di Indonesia.* |
+| **don't forget to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: Don't forget to get my 3,000 most common English words PDF in the description.* | **don't forget to** (Ungkapan Praktikal / Practical Expression) — Jangan lupa untuk. *Contoh: Jangan lupa muat turun PDF 3,000 perkataan lazim Bahasa Inggeris melalui pautan di bawah.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

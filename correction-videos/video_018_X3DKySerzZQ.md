@@ -6,6 +6,7 @@
 **Kategori:** Comprehensible Input
 **Jumlah Baris Subtitle:** 457 Baris
 **Jumlah Kosa Kata Unik:** 708 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 27 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=X3DKySerzZQ)
 
 ---
@@ -1137,6 +1138,42 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 27 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: Now we're going to get in this bus and it's going to be like a 35-40 minute bus ride straight to Paju, which is kind of nice.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Sekarang kita akan naik bas ini dan perjalanan mengambil masa kira-kira 35 ke 40 minit terus ke Paju, agak selesa.* |
+| **come back** (Phrasal Verb) — to return. *Example: So, they have two buses that come back-to-back because I think they don't want people standing.* | **come back** (Phrasal Verb) — Kembali. *Contoh: Mereka sediakan dua bas berturut-turut sebab saya rasa mereka tak mahu penumpang berdiri.* |
+| **hold on to** (Phrasal Verb) — to keep holding something or keep something valuable. *Example: So, although they do have like hand railing to hold on to, they'll probably say, "Oh, just get on the next bus." because there's two buses that come back-to-back.* | **hold on to** (Phrasal Verb) — Berpegang teguh pada sesuatu. *Contoh: Jadi walaupun ada palang pemegang untuk berpaut, pemandu mungkin akan suruh, "Naik bas seterusnya," sebab ada dua buah bas yang datang berturut-turut.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: So, although they do have like hand railing to hold on to, they'll probably say, "Oh, just get on the next bus." because there's two buses that come back-to-back.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Jadi walaupun ada palang pemegang untuk berpaut, pemandu mungkin akan suruh, "Naik bas seterusnya," sebab ada dua buah bas yang datang berturut-turut.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Yo, I'm working on my channel right now.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Yo, aku tengah uruskan saluran YouTube aku sekarang.* |
+| **end up** (Phrasal Verb) — to finally be in a particular place or situation. *Example: So, we'll probably end up over there.* | **end up** (Phrasal Verb) — Akhirnya berada dalam keadaan atau tempat tertentu. *Contoh: Jadi kita mungkin akan berakhir di sana nanti.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: But, let's start inside and then we could go through the buildings in a warm area.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Tapi jom kita mula dari dalam dulu supaya dapat berjalan melalui bangunan yang lebih hangat.* |
+| **come over** (Phrasal Verb) — to come to someone's house or place. *Example: Come over here.* | **come over** (Phrasal Verb) — Datang ke rumah atau tempat seseorang. *Contoh: Jom ke sini.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Okay, guys, we have been into a couple stores like Columbia, Black Yak and stuff to look for a rain jacket, but I haven't found a rain jacket.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Kami dah masuk ke beberapa kedai seperti Columbia, Black Yak dan lain-lain untuk cari jaket kalis hujan, tapi saya belum jumpa jaket kalis hujan yang sesuai.* |
+| **think over** (Phrasal Verb) — to consider something carefully before deciding. *Example: I think over here is the passageway.* | **think over** (Phrasal Verb) — Mempertimbangkan sesuatu dengan teliti. *Contoh: Saya rasa laluan jejantas ada di sebelah sini.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: We're going to take a red line bus to get all the way to Paju, which is where the premium outlet mall is where we're going to be doing shopping.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Kita akan naik bas laluan merah untuk pergi sejauh Paju, iaitu lokasi pusat beli-belah outlet premium tempat kita akan membeli-belah.* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: So, we got to wait for the bus.* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: Jadi kita kena tunggu bas sampai.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: Depending on where you are, you could call it something different.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Bergantung kepada tempat anda, panggilannya mungkin berbeza.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: That's what a coach bus looks like.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Begitulah keadaannya di dalam bas ini.* |
+| **in between** (Collocation / Pasangan Kata Lazim) — in the space or time between two things. *Example: I think there's a street in between.* | **in between** (Collocation / Pasangan Kata Lazim) — Di antaranya atau di pertengahan. *Contoh: Saya rasa ada jalan raya di bahagian tengahnya.* |
+| **fitting room** (Collocation / Pasangan Kata Lazim) — a room in a shop where you try on clothes. *Example: Fitting room?* | **fitting room** (Collocation / Pasangan Kata Lazim) — Bilik persalinan. *Contoh: Bilik persalinan?* |
+| **good deal** (Collocation / Pasangan Kata Lazim) — an offer that gives good value for money. *Example: Is that a good deal?* | **good deal** (Collocation / Pasangan Kata Lazim) — Tawaran yang berbaloi. *Contoh: Tawaran tu berbaloi ke?* |
+| **the whole day** (Collocation / Pasangan Kata Lazim) — during the entire day. *Example: People make a trip to an outlet mall for like the whole day.* | **the whole day** (Collocation / Pasangan Kata Lazim) — Sepanjang hari. *Contoh: Orang biasanya luangkan masa seharian kalau datang ke outlet mall macam ni.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today, we're going to be learning English using comprehensible input while shopping at the biggest premium outlet mall in Korea.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ini, kita akan belajar bahasa Inggeris menggunakan input mudah faham sambil membeli-belah di pusat beli-belah outlet premium terbesar di Korea.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: So, I think the last store we'll go check out is Patagonia, but I don't think I'll be able to get the rain jacket today.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Kedai terakhir yang kami akan periksa ialah Patagonia, tapi saya rasa macam tak dapat beli jaket hujan hari ini.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: They look cuz look at all this foam.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Nampak empuk sebab tengoklah lapisan kusyen busanya.* |
+| **on top of that** (Ungkapan Praktikal / Practical Expression) — in addition to that; besides that. *Example: On top of that, Wait, did you say shoes?* | **on top of that** (Ungkapan Praktikal / Practical Expression) — Tambahan pula atau selain itu. *Contoh: Selain daripada itu, Kejap, kau kata nak beli kasut?* |
+| **good to know** (Ungkapan Praktikal / Practical Expression) — useful or reassuring information to learn. *Example: Okay, good to know.* | **good to know** (Ungkapan Praktikal / Practical Expression) — Bagus untuk diketahui atau maklumat yang berguna. *Contoh: Baguslah kalau macam tu.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: So as you can see out here, there are from what I can see like six different buildings.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Dari apa yang saya nampak di luar sini, ada kira-kira enam buah bangunan berbeza.* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: The link to my channel will be in the description, so make sure to subscribe and watch videos there.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Pautan ke saluran saya ada di ruangan penerangan, jadi pastikan anda langgan dan tonton video di sana.* |
+| **stick around** (Ungkapan Praktikal / Practical Expression) — to stay in a place for a while. *Example: So stick around, guys.* | **stick around** (Ungkapan Praktikal / Practical Expression) — Tunggu atau duduk sebentar di sini. *Contoh: Jadi jangan ke mana-mana semua.* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: Not really a big Nike fan, to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Sejujurnya aku bukan peminat tegar Nike.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 289 Baris
 **Jumlah Kosa Kata Unik:** 641 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 12 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=vBKBcenlI-s)
 
 ---
@@ -998,6 +999,27 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 130 | `weighted` | `weight` | Past Tense / Participle (-ed) | berat badan |
 | 131 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 132 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 12 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go ahead** (Phrasal Verb) — to proceed or to do what you planned. *Example: Yes. Go ahead.* | **go ahead** (Phrasal Verb) — Teruskan atau buatlah. *Contoh: Ya, nak. Teruskanlah mak.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: with a tube and that will help me run. So, I really want to get into shape. I want to get back into shape and hopefully this will help me. So, we have only a few packages left. I believe this one is also a suitcase.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: melalui tiub penyedut dan ia bantu aku terus berlari. Aku memang nak jaga bentuk badan balik. Aku nak cergas semula dan harapnya barang ni dapat bantu aku. Sekarang tinggal beberapa bungkusan je lagi. Bungkusan yang ni rasanya beg bagasi juga.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: with a tube and that will help me run. So, I really want to get into shape. I want to get back into shape and hopefully this will help me. So, we have only a few packages left. I believe this one is also a suitcase.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: melalui tiub penyedut dan ia bantu aku terus berlari. Aku memang nak jaga bentuk badan balik. Aku nak cergas semula dan harapnya barang ni dapat bantu aku. Sekarang tinggal beberapa bungkusan je lagi. Bungkusan yang ni rasanya beg bagasi juga.* |
+| **pack up** (Phrasal Verb) — to put things into bags or boxes. *Example: So, this is a tent, but the tent is packed up right now, but this is a tent.* | **pack up** (Phrasal Verb) — Mengemas barangan ke dalam beg atau kotak. *Contoh: Ya ini memang khemah, tapi khemah ni dibungkus kemas sekarang, tapi sah ini sebuah khemah.* |
+| **keep on** (Phrasal Verb) — to continue doing something. *Example: Okay, these are dads. And uh we bought these for a special reason. Do you want to say the reason or Well, I think the special reason is they need to keep on following you and see where your travels take you.* | **keep on** (Phrasal Verb) — Terus melakukan sesuatu. *Contoh: tiga pasang? Ada tiga barang. Okey yang ni ayah punya. Kita beli barang ni atas sebab yang istimewa. Mak nak beritahu sebabnya ke atau... Pada mak sebab istimewanya ialah penonton perlu terus ikuti kamu dan tengok ke mana pengembaraan kamu bawa kamu nanti.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It looks like a light. I'm going to put the light up so you can see us better.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Rupa bentuk dia macam lampu. Aku nak pasang lampu ni supaya korang nampak kita orang lebih jelas.* |
+| **ask for** (Collocation / Pasangan Kata Lazim) — to request something. *Example: This is a free backpack. I asked I asked for I reached out to uh my favorite backpack company Air and uh they sent me two free* | **ask for** (Collocation / Pasangan Kata Lazim) — Meminta sesuatu. *Contoh: Rasanya kita dapat hadiah kejutan yang istimewa kat sini. Ini beg galas percuma. Hari tu aku ada minta... aku ada hubungi* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: It feels like Christmas morning. It feels like Christmas morning.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Rasa macam suasana pagi hari Krismas. Memang rasa seronok macam pagi Krismas.* |
+| **keep learning** (Collocation / Pasangan Kata Lazim) — to continue learning. *Example: Keep watching. Keep learning. You will become fluent in English. Bye, guys.* | **keep learning** (Collocation / Pasangan Kata Lazim) — Terus belajar. *Contoh: Teruskan menonton. Teruskan belajar. Korang pasti akan fasih bahasa Inggeris. Selamat tinggal semua.* |
+| **first things first** (Ungkapan Praktikal / Practical Expression) — important things must be dealt with before others. *Example: We're surrounded by packages. We're surrounded by Amazon packages. First things first, I saw this. Can you guess what this is?* | **first things first** (Ungkapan Praktikal / Practical Expression) — Perkara yang paling penting hendaklah diutamakan dahulu. *Contoh: Kita dikelilingi bungkusan bungkusan parcel. Dikelilingi bungkusan Amazon. Yang pertama sekali, aku nampak benda ni. Boleh teka tak apa benda ni?* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: So, I'm going to cut it open. This package is not from Amazon. As you can see, it doesn't have the same packaging as the other boxes.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: teka macam tu sebab aku yang beli beg ni. Dan mak teka sebab kamu yang beritahu mak tadi. Sekarang biar aku potong buka kotak ni. Bungkusan yang ni bukan dari Amazon. Macam korang* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Yep, of course. Okay, so this right here, guys, this is a neck pillow. Let me see if I can figure this thing out. So, this is a* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Ya semestinya. Okey yang kat sini kawan-kawan, ini ialah bantal leher (neck pillow). Biar aku cuba pasang tengok macam mana rupa dia. Ini bantal* |
 
 ---
 

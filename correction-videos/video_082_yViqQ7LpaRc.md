@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 180 Baris
 **Jumlah Kosa Kata Unik:** 528 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 12 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=yViqQ7LpaRc)
 
 ---
@@ -799,6 +800,27 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 104 | `worst` | `bad` | Paling / Tertinggi (Superlative -est) | teruk / buruk |
 | 105 | `years` | `year` | Kata Nama Jamak (Plural -s/-es) | tahun |
 | 106 | `youngest` | `young` | Paling / Tertinggi (Superlative -est) | muda |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 12 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **pull out** (Phrasal Verb) — to withdraw or take something out. *Example: Okay, let's go. The car is pulling out of the garage.* | **pull out** (Phrasal Verb) — Menarik keluar atau menarik diri. *Contoh: Baiklah, jom kita gerak. Kereta sedang diundur keluar dari garaj.* |
+| **warm up** (Phrasal Verb) — to prepare your body for exercise or to heat something up. *Example: What is there to eat here? There is some steak. Yeah. Oh, lovely steak left from last night. Steak and salad for you, mister. And Okay, so we just went to the gym, me and my mom. And now I'm just warming up.* | **warm up** (Phrasal Verb) — Melakukan pemanasan atau memanaskan sesuatu. *Contoh: Ada apa makanan kat sini? Ada stik daging. Ya, ada stik sedap baki malam tadi. Stik daging dan salad untuk kamu, encik. Dan Baiklah, saya dan mak saya baru saja balik dari gim. Sekarang saya cuma panaskan makanan.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: I would have rather been sick. Yeah. Then when you're traveling, it's the worst when you're traveling, especially if you have deadlines and you have to do this get on a flight and you have to Good thing I Good thing I didn't have any deadline. What's wrong?* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Saya lebih rela sakit kat rumah. Ya. Bila sakit waktu mengembara, memang paling teruk rasanya, terutamanya jika anda ada tarikh akhir kerja (deadlines) dan anda kena buat urusan kena naik penerbangan kapal terbang dan anda kena Nasib baik saya tak ada tarikh akhir kerja mendesak. Kenapa tu?* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: The chicken is seasoned from head to toe or you could say from drumstick to wing* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Ayam ini diperap sebati dari hujung ke hujung, bak kata orang dari paha sampai ke kepak,* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: And now I'm getting in.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Dan sekarang saya masuk ke dalam kereta.* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: shop right now. So, let's go over there and bring it to him.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: bengkel sekarang. Jom kita ke sana dan serahkan padanya.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Now I'm in the shop where my dad is working on his camper van.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Sekarang saya berada di bengkel tempat ayah saya sedang mengubah suai van karavannya.* |
+| **daily life** (Collocation / Pasangan Kata Lazim) — the ordinary things that happen in your life every day. *Example: I'll reunite with my family, see my dogs again, and share my daily life in Canada with you guys. Join me. Leon and I just landed at the airport in Canada. Welcome home, lovey.* | **daily life** (Collocation / Pasangan Kata Lazim) — Kehidupan harian. *Contoh: Saya akan bertemu semula dengan keluarga saya, berjumpa anjing-anjing peliharaan saya, dan berkongsi kehidupan harian di Kanada bersama anda semua. Jom sertai saya! Leon dan saya baru mendarat di lapangan terbang di Kanada. Selamat pulang ke rumah, sayang.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: It's my first day back home and I really missed my dogs.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Ini hari pertama saya balik ke rumah dan saya betul-betul rindukan anjing-anjing saya.* |
+| **out of shape** (Collocation / Pasangan Kata Lazim) — not physically fit. *Example: I've got to do some cardio since I'm a little out of shape.* | **out of shape** (Collocation / Pasangan Kata Lazim) — Tidak cergas atau kurang sihat. *Contoh: Saya kena buat sedikit latihan kardio sebab badan dah agak kurang fit.* |
+| **grocery store** (Collocation / Pasangan Kata Lazim) — a shop selling food and household goods. *Example: There you go. Okay, we finished fueling up and now we're going to the grocery store to do some shopping.* | **grocery store** (Collocation / Pasangan Kata Lazim) — Kedai runcit. *Contoh: Selesai dah. Baiklah, kami dah selesai isi minyak dan sekarang kami nak ke kedai runcit untuk beli barang dapur.* |
+| **get ready** (Collocation / Pasangan Kata Lazim) — to prepare yourself for something. *Example: Okay, guys. I need to get ready. I'm going to go and chase some cows on the highway. So, let's go.* | **get ready** (Collocation / Pasangan Kata Lazim) — Bersiap sedia. *Contoh: Baiklah semua. Saya kena bersiap sedia. Saya nak pergi halau dan kepung lembu di tepi lebuh raya. Jom kita gerak.* |
 
 ---
 

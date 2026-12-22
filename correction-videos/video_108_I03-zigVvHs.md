@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 102 Baris
 **Jumlah Kosa Kata Unik:** 300 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 15 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=I03-zigVvHs)
 
 ---
@@ -496,6 +497,30 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 53 | `wants` | `want` | Kata Kerja Present (-s/-es) | mahu / nak |
 | 54 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 55 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 15 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: suit. And you swim in these watch put on the watch. A bathing* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: mandi. Dan anda berenang memakainya. Jam tangan, pakai jam tangan. Pakaian* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: The duck is eating corn. Now I'm getting in.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Itik itu sedang makan jagung. Sekarang saya masuk ke dalam kereta.* |
+| **fall down** (Phrasal Verb) — to fall to the ground. *Example: down. This is called a landslide. Landslide. When the mountain falls down,* | **fall down** (Phrasal Verb) — Jatuh ke bawah. *Contoh: ke bawah. Ini dipanggil tanah runtuh (landslide). Bila lereng bukit/gunung runtuh ke bawah,* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: This is a landslide when it all just slide slides away. a landslide. We go back, but I'm not sure how else we could get there to the swimming area because* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Inilah tanah runtuh (landslide) apabila tebing tanah runtuh menggelongsor semuanya. Kami berpatah balik, tapi saya tak pasti bagaimana lagi kami boleh sampai ke kawasan mandi-manda itu kerana* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: That's like my whole leg is in that. Jeez. Are you going with those shoes?* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: seluruh kaki saya tenggelam ke dalam air. Alamak! Awak nak harung pakai kasut itu ke?* |
+| **take away** (Phrasal Verb) — to remove something or to buy food to eat elsewhere. *Example: Okay, go first. You're taller. is cold. Cross it, buddy. If you get taken taken away, then not that fast. Yeah. Know it doesn't look that* | **take away** (Phrasal Verb) — Mengambil atau membawa pergi; membungkus makanan. *Contoh: Baiklah, awak jalan dulu sebab awak lebih tinggi. Airnya sejuk! Harunglah kawan. Kalau awak dihanyutkan arus... arus tak berapa deras. Ya, nampak macam tak berapa* |
+| **end up** (Phrasal Verb) — to finally be in a particular place or situation. *Example: No. No. Yeah. I don't know. We'll see. You don't want to get caught in there and then end up in the ocean, right? So you can see this is steep. It's steep.* | **end up** (Phrasal Verb) — Akhirnya berada dalam keadaan atau tempat tertentu. *Contoh: Tak mungkin. Tak boleh. Ya, saya pun tak tahu. Nanti kita tengok. Kita tak mahu dihanyutkan arus di situ dan akhirnya terdampar sampai ke lautan, betul tak? Anda boleh nampak tebing ini curam (steep). Sangat curam.* |
+| **keep an eye on** (Idiom / Simpulan Bahasa) — to watch or take care of someone or something. *Example: You guys keep an eye on* | **keep an eye on** (Idiom / Simpulan Bahasa) — Memerhati atau menjaga seseorang atau sesuatu. *Contoh: Awak semua tolong perhatikan* |
+| **get ready** (Collocation / Pasangan Kata Lazim) — to prepare yourself for something. *Example: landslide. Hello guys. Today we're going to go swimming in this river. It's really nice. So let's get ready. These are swim trunks, swimsuit or bathing* | **get ready** (Collocation / Pasangan Kata Lazim) — Bersiap sedia. *Contoh: tanah runtuh (landslide). Hai kawan-kawan! Hari ini kita nak pergi mandi-manda di sungai ini. Tempatnya sangat cantik. Jadi jom kita bersiap. Ini seluar renang (swim trunks), pakaian renang atau baju* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: side, it's called River Bank. But we made it. Super nice. Make sure you guys* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: tepinya dipanggil tebing sungai (river bank). Kami dah sampai, seronok sangat! Pastikan anda semua* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: tell me where you're from, what country you're from in the comments. And also subscribe, like, and comment. So, this is where you change the change room is* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: beritahu saya di ruangan komen dari mana anda berasal, dari negara mana. Dan juga langgan (subscribe), like, dan komen. Ini tempat menukar pakaian, bilik persalinan (change room)* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: Do you think we'll be able to swim there?* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Awak rasa kita boleh berenang di sana ke?* |
+| **supposed to** (Istilah Khas / Frasa Adjektif) — expected or required to do something. *Example: rocks. Here you can see there is supposed to be a bridge, but there's no bridge.* | **supposed to** (Istilah Khas / Frasa Adjektif) — Sepantutnya atau dijangka melakukan sesuatu. *Contoh: yang sangat cantik ini. Di sini sepatutnya ada jambatan, tapi jambatannya sudah tiada.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: This is a landslide when it all just slide slides away. a landslide. We go back, but I'm not sure how else we could get there to the swimming area because* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Inilah tanah runtuh (landslide) apabila tebing tanah runtuh menggelongsor semuanya. Kami berpatah balik, tapi saya tak pasti bagaimana lagi kami boleh sampai ke kawasan mandi-manda itu kerana* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: you guys for sticking till the end of this video. This is where you guys were from last video. Make sure to comment this video so I can see where you guys* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: kasih kepada anda semua kerana menonton sehingga ke penghujung video ini. Ini adalah negara asal anda pada video lepas. Pastikan anda tinggalkan komen pada video kali ini supaya saya tahu dari mana anda* |
 
 ---
 

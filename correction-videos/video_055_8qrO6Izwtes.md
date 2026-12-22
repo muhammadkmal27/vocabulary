@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 572 Baris
 **Jumlah Kosa Kata Unik:** 897 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 27 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=8qrO6Izwtes)
 
 ---
@@ -1448,6 +1449,42 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 27 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **head to** (Phrasal Verb) — to go towards a place. *Example: But right now, we're heading to a palace.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Tapi sekarang ni, kita menuju ke istana.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: Okay, so right now we are going down the escalators.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Okey, sekarang kita tengah turun eskalator.* |
+| **hold on to** (Phrasal Verb) — to keep holding something or keep something valuable. *Example: And I'm just holding on to the handrailing.* | **hold on to** (Phrasal Verb) — Berpegang teguh pada sesuatu. *Contoh: Dan saya cuma pegang pemegang tangan.* |
+| **bring up** (Phrasal Verb) — to raise a child or to mention a topic. *Example: I didn't even bring up the map.* | **bring up** (Phrasal Verb) — Membesarkan anak atau menyebut sesuatu topik. *Contoh: Saya tak buka peta lagi pun.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: So, we go on the green line and then we transfer to line five, the purple line.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Jadi, kita naik laluan hijau dan kemudian kita tukar ke laluan lima, laluan ungu.* |
+| **get out** (Phrasal Verb) — to leave a place or vehicle. *Example: I just got out of the subway.* | **get out** (Phrasal Verb) — Keluar atau keluar dari kenderaan atau tempat. *Contoh: Dan ya, ini stesen-stesennya, pelbagai stesen berbeza.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: So, we have to go up the escalators to transfer.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Jadi, kita kena naik eskalator untuk bertukar tren.* |
+| **catch up** (Phrasal Verb) — to reach the same level or speed as someone or something. *Example: Now, I'm not really caught up on the news.* | **catch up** (Phrasal Verb) — Menyusul atau mencapai tahap yang sama. *Contoh: Tapi saya taklah ikuti rapat sangat perkembangan berita tu.* |
+| **find out** (Phrasal Verb) — to discover or learn a fact. *Example: Well, we're about to find out if this market's open.* | **find out** (Phrasal Verb) — Mengetahui atau mendapat maklumat tentang sesuatu. *Contoh: Kita bakal tahu sama ada pasar ni buka ke tak sekejap lagi.* |
+| **dish up** (Phrasal Verb) — to serve food onto a plate. *Example: I'm going to use this ladle to dish up some of this soup.* | **dish up** (Phrasal Verb) — Menghidangkan atau mencedok makanan ke dalam pinggan. *Contoh: Saya akan guna senduk ni untuk cedok sup ni.* |
+| **pay for** (Collocation / Pasangan Kata Lazim) — to give money for something. *Example: When you tap, you pay for it and then you could walk right through.* | **pay for** (Collocation / Pasangan Kata Lazim) — Membayar sesuatu. *Contoh: Bila awak sentuh kad, bayaran dipotong dan awak boleh terus jalan masuk.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: So, we have to walk all the way down to door 72 for fast transfer.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Dan itu cuma nombor pada lantai.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: So now, I don't know if you're Korean, you could let me know what you think of that, but I feel like a lot of Koreans are mad about that.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Jadi sekarang, kalau korang orang Korea, boleh beritahu pandangan korang tapi saya rasa ramai orang Korea marah pasal isu tu.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: So, we're going to walk around here and see if we could show you guys what this palace looks like.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Jadi, kita akan jalan pusing-pusing kat sini dan tunjukkan pada korang macam mana rupa istana ni.* |
+| **in the middle of** (Collocation / Pasangan Kata Lazim) — in the central part of something or while doing something. *Example: There's also a house in the middle of a pond here that I would like to show you guys as well.* | **in the middle of** (Collocation / Pasangan Kata Lazim) — Di tengah-tengah atau sedang melakukan sesuatu. *Contoh: Ada juga sebuah pavilion di tengah kolam kat sini yang saya nak tunjukkan pada korang juga.* |
+| **take a picture** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: Let me use my new iPhone 18 Pro Max to take a picture.* | **take a picture** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Biar saya guna iPhone 18 Pro Max baharu saya untuk tangkap gambar.* |
+| **for free** (Collocation / Pasangan Kata Lazim) — without paying any money. *Example: This soup comes with it for free, but if you want to get it refilled, it cost 15,0001.* | **for free** (Collocation / Pasangan Kata Lazim) — Secara percuma. *Contoh: Sup ni dapat percuma sekali hidangan, tapi kalau nak tambah kena bayar 15,000 won.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: Now we're going to head back home.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Sekarang kita nak balik ke penginapan.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: And then I think we might be able to see the palace from there.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Lepas tu rasanya kita mungkin boleh nampak istana dari situ.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: It's not cloudy at all.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Langsung tak ada awan mendung.* |
+| **allowed to** (Istilah Khas / Frasa Adjektif) — having permission to do something. *Example: You know, even though they were allowed to be there, they had visas, working visas and stuff, but they all got deported by the US government.* | **allowed to** (Istilah Khas / Frasa Adjektif) — Dibenarkan atau diizinkan melakukan sesuatu. *Contoh: Walaupun dorang dibenarkan berada kat situ, ada visa kerja dan segalanya, tapi dorang semua diusir oleh kerajaan Amerika Syarikat.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: What do you think of the subways in Korea?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Apa pendapat awak tentang subway di Korea?* |
+| **are you serious** (Ungkapan Praktikal / Practical Expression) — used to ask if something is really true. *Example: Are you serious?* | **are you serious** (Ungkapan Praktikal / Practical Expression) — Awak serius ke? *Contoh: Biar betul?* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: So now, I don't know if you're Korean, you could let me know what you think of that, but I feel like a lot of Koreans are mad about that.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Jadi sekarang, kalau korang orang Korea, boleh beritahu pandangan korang tapi saya rasa ramai orang Korea marah pasal isu tu.* |
+| **stick around** (Ungkapan Praktikal / Practical Expression) — to stay in a place for a while. *Example: We still have a lot of stuff planned today, so stick around.* | **stick around** (Ungkapan Praktikal / Practical Expression) — Tunggu atau duduk sebentar di sini. *Contoh: Banyak lagi rancangan kita hari ini, jadi teruskan menonton.* |
+| **I have no idea** (Ungkapan Praktikal / Practical Expression) — I do not know at all. *Example: I have no idea where it is, but I know it's in this area.* | **I have no idea** (Ungkapan Praktikal / Practical Expression) — Saya tidak tahu langsung. *Contoh: Saya tak tahu kat mana tempatnya, tapi saya tahu ia dalam kawasan ni.* |
+| **for sure** (Ungkapan Praktikal / Practical Expression) — definitely; certainly. *Example: You could walk along the whole thing and it'll take you like over an hour for sure.* | **for sure** (Ungkapan Praktikal / Practical Expression) — Sudah pasti atau memang. *Contoh: Awak boleh jalan kaki sepanjang tebing sungai ni dan memang ambil masa lebih sejam.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

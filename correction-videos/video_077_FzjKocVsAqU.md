@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 124 Baris
 **Jumlah Kosa Kata Unik:** 452 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 11 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=FzjKocVsAqU)
 
 ---
@@ -698,6 +699,26 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 138 | `wounds` | `wound` | Kata Nama Jamak (Plural -s/-es) | luka |
 | 139 | `wrapped` | `wrap` | Past Tense (V2) | bungkus |
 | 140 | `wrapping` | `wrap` | Continuous / Gerund (-ing) | bungkus |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 11 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: I just ra these leaves. Let's go on to the next verb. To hug. I'm going to hug* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Aku baru je siap mengaut daun-daun ni. Jom kita beralih ke kata kerja seterusnya. Memeluk (to hug). Aku nak peluk* |
+| **work out** (Phrasal Verb) — to exercise or to develop a solution. *Example: very common to lift weights. When you're working out, you lift weights. I'm going to erase my stickman. I'm erasing my stickman. I just erased my stickman with* | **work out** (Phrasal Verb) — Bersenam atau menemui penyelesaian. *Contoh: beban berat juga sangat biasa disebut lift weights. Bila korang bersenam, korang angkat berat. Sekarang aku nak padam figura magnet aku (to erase). Aku tengah padam figura aku. Aku baru je padam guna* |
+| **pick up** (Phrasal Verb) — to lift something, collect someone, or learn something informally. *Example: So, you can ring a doorbell, but you could also ring a bicycle bell. Bicycles have little bells you can ring. I'm going to bend over to pick up this watering can. I'm bending over. I just bent over to pick up this watering can.* | **pick up** (Phrasal Verb) — Mengangkat sesuatu, menjemput seseorang, atau mempelajari sesuatu secara tidak formal. *Contoh: Korang boleh bunyikan loceng pintu, dan boleh juga bunyikan loceng basikal. Basikal ada loceng kecil yang korang boleh bunyikan. Sekarang aku nak membongkok (to bend over) untuk kutip bekas penyiram pokok ni. Aku tengah membongkok. Aku baru je membongkok untuk ambil bekas penyiram ni.* |
+| **hard work** (Collocation / Pasangan Kata Lazim) — work that requires a lot of effort. *Example: And now after doing some hard work, I'm going to pour myself some water. I'm pouring water. I just poured water into my glass.* | **hard work** (Collocation / Pasangan Kata Lazim) — Kerja keras. *Contoh: Dan sekarang lepas buat kerja berat, aku nak tuang air untuk diri aku sendiri (to pour). Aku tengah tuangkan air. Aku baru je tuang air ke dalam gelas aku.* |
+| **sweep the floor** (Collocation / Pasangan Kata Lazim) — to clean the floor with a broom. *Example: Fire. Now I'm going to sweep. I'm sweeping. I've swept the floor. Now I* | **sweep the floor** (Collocation / Pasangan Kata Lazim) — Menyapu lantai. *Contoh: Lega. Sekarang aku nak menyapu lantai (to sweep). Aku tengah menyapu. Aku dah sapu lantai. Sekarang aku* |
+| **mop the floor** (Collocation / Pasangan Kata Lazim) — to clean the floor with a mop. *Example: have to mop the floor. After you sweep, you have to mop.* | **mop the floor** (Collocation / Pasangan Kata Lazim) — Mengemop lantai. *Contoh: kena mop lantai (to mop). Lepas menyapu, korang kena mop lantai.* |
+| **get home** (Collocation / Pasangan Kata Lazim) — to arrive at home. *Example: They are. You are the short. Okay. My brother just got home. So, I'm going to pat him. Pat him on the back.* | **get home** (Collocation / Pasangan Kata Lazim) — Sampai ke rumah. *Contoh: Mestilah, kau kan memang rendah. Okey, abang aku baru balik rumah. Jadi aku nak tepuk dia (to pat). Tepuk belakang dia.* |
+| **listen to** (Collocation / Pasangan Kata Lazim) — to pay attention to sounds or someone speaking. *Example: untangled my earbuds. And now I can listen to music. I'm going to cough into my arm. I'm coughing into my arm.* | **listen to** (Collocation / Pasangan Kata Lazim) — Mendengar sesuatu. *Contoh: leraikan simpulan wayar fon telinga aku. Sekarang aku dah boleh dengar muzik. Sekarang aku nak batuk sambil tekup lengan aku (to cough). Aku tengah batuk tekup lengan aku.* |
+| **go for a walk** (Collocation / Pasangan Kata Lazim) — to go outside for a walk. *Example: Hey, Dexter. Ow. Hey, Dexter. You want to go for a walk? I'm whispering.* | **go for a walk** (Collocation / Pasangan Kata Lazim) — Pergi berjalan-jalan. *Contoh: Hai Dexter. Hai Dexter, kamu nak pergi jalan-jalan? Aku tengah berbisik.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You need to plant the seeds. So, I just planted that carrot that we will be harvesting right away. So, what do you usually plant then?* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Kena tanam biji benihlah. Aku baru je tanam lobak merah tadi yang kita akan tuai sekejap lagi. Biasanya apa yang orang tanam?* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Oh, it looks delicious. Did you make it? Of course. Who else can make a brownie that good? I know of one person.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Nampak sedap sangat. Kamu yang buat ke? Mestilah. Siapa lagi boleh buat brownies sedap macam ni? Mak tahu ada seorang lagi pandai buat.* |
 
 ---
 

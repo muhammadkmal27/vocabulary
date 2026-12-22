@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 311 Baris
 **Jumlah Kosa Kata Unik:** 365 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 16 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=p8MgSH-0G8c)
 
 ---
@@ -562,6 +563,31 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 16 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: If you want to get my 3,000 most common English words PDF to help you understand up to 95% of spoken English with real, clear definitions and examples organized by CEFR level and topic, then check out the link in my description to get it.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Kalau anda nak dapatkan PDF 3,000 perkataan lazim bahasa Inggeris saya untuk bantu anda faham sehingga 95% perbualan harian berserta maksud jelas dan contoh situasi yang disusun mengikut tahap CEFR dan topik, lihat pautan di ruangan penerangan.* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: Now, we'll go over three common mistakes English learners make and the correct version.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Sekarang, kita akan teliti tiga kesilapan biasa pelajar bahasa Inggeris dan versi yang betul.* |
+| **move on** (Phrasal Verb) — to move forward or to progress to something new. *Example: Now, let's move on to the expansion trick.* | **move on** (Phrasal Verb) — Meneruskan hidup atau beralih ke perkara lain. *Contoh: Sekarang, mari kita beralih ke teknik peluasan (expansion trick).* |
+| **listen to** (Collocation / Pasangan Kata Lazim) — to pay attention to sounds or someone speaking. *Example: Now, listen to a full introduction.* | **listen to** (Collocation / Pasangan Kata Lazim) — Mendengar sesuatu. *Contoh: Sekarang, dengarkan satu contoh perkenalan penuh.* |
+| **every time** (Collocation / Pasangan Kata Lazim) — whenever something happens. *Example: Don't say I am Volkan every time.* | **every time** (Collocation / Pasangan Kata Lazim) — Setiap kali. *Contoh: Jangan asyik sebut "I am Volkan" setiap kali.* |
+| **common mistakes** (Collocation / Pasangan Kata Lazim) — mistakes that many people often make. *Example: Now, we'll go over three common mistakes English learners make and the correct version.* | **common mistakes** (Collocation / Pasangan Kata Lazim) — Kesilapan lazim. *Contoh: Sekarang, kita akan teliti tiga kesilapan biasa pelajar bahasa Inggeris dan versi yang betul.* |
+| **talk to** (Collocation / Pasangan Kata Lazim) — to speak to someone. *Example: Nice talking to you, Leon.* | **talk to** (Collocation / Pasangan Kata Lazim) — Bercakap dengan seseorang. *Contoh: Seronok berbual dengan anda, Leon.* |
+| **step by step** (Collocation / Pasangan Kata Lazim) — gradually, one stage at a time. *Example: If you're serious about becoming fluent in English, I've built a full speaking, shadowing, and pronunciation course you can follow step by step.* | **step by step** (Collocation / Pasangan Kata Lazim) — Langkah demi langkah. *Contoh: Jika anda serius ingin fasih berbahasa Inggeris, saya telah bina kursus pertuturan, shadowing, dan sebutan lengkap yang anda boleh ikuti langkah demi langkah.* |
+| **practice English** (Collocation / Pasangan Kata Lazim) — to use and exercise your English skills. *Example: I'm here to practice English and meet new people.* | **practice English** (Collocation / Pasangan Kata Lazim) — Berlatih Bahasa Inggeris. *Contoh: Saya ke sini untuk berlatih bahasa Inggeris dan berkenalan dengan orang baharu.* |
+| **plan for** (Collocation / Pasangan Kata Lazim) — to arrange for something in the future. *Example: Here is a practice plan for the next 7 days.* | **plan for** (Collocation / Pasangan Kata Lazim) — Merancang untuk. *Contoh: Ini pelan latihan untuk 7 hari akan datang.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: After that, I want you to add one detail every day and really try to focus on your pronunciation.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Selepas itu, saya mahu anda tambah satu butiran setiap hari dan benar-benar fokus pada sebutan anda.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: By the end of this video, you will be able to introduce yourself three ways.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Menjelang akhir video ini, anda akan mampu perkenalkan diri melalui tiga cara.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to over 60 video lessons right away, and I add three to five brand new lessons every week to keep the content fresh.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda dapat akses serta-merta ke lebih 60 pelajaran video sekarang, dan saya menambah tiga hingga lima pelajaran baharu setiap minggu agar kandungannya sentiasa segar.* |
+| **next time** (Ungkapan Praktikal / Practical Expression) — on the next occasion. *Example: And most importantly, you'll know what to say next time to keep the conversation going.* | **next time** (Ungkapan Praktikal / Practical Expression) — Lain kali. *Contoh: Dan paling penting, anda akan tahu apa nak cakap seterusnya untuk teruskan perbualan.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **you did well** (Ungkapan Praktikal / Practical Expression) — used to praise someone for doing something well. *Example: If you guys want more practice, write your introduction in the comments and I will tell you if you did good or if you need some improvement.* | **you did well** (Ungkapan Praktikal / Practical Expression) — Kamu melakukannya dengan baik. *Contoh: Jika anda mahu lebih banyak latihan, tulis pengenalan diri anda di ruangan komen dan saya akan beritahu jika anda buat dengan baik atau jika perlukan sedikit penambahbaikan.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 368 Baris
 **Jumlah Kosa Kata Unik:** 596 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 19 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=JcqSO5Ofnsc)
 
 ---
@@ -961,6 +962,34 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 19 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: If you want to get my 3,000 most common English words PDF to help you understand up to 95% of spoken English with real, clear definitions and examples organized by separate level and topic, then check out the link in my description to get it.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jika anda ingin dapatkan PDF 3,000 perkataan Inggeris paling lazim untuk bantu anda faham sehingga 95% bahasa Inggeris harian berserta definisi jelas dan contoh mengikut tahap serta topik berasingan, sila semak pautan di ruangan penerangan saya untuk mendapatkannya.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: So, you can walk around this whole lake, and if you go further that way, you will find more lakes.* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: Jadi, anda boleh berjalan mengelilingi keseluruhan tasik ini, dan jika anda pergi lebih jauh ke arah sana, anda akan jumpa lebih banyak tasik.* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: So, when it rains, the ditch will fill up, and the water will flow into the lake instead of flowing onto the path where people are walking.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: Jadi, apabila hujan, parit akan dipenuhi air, dan air akan mengalir masuk ke dalam tasik berbanding melimpah ke atas laluan pejalan kaki orang ramai.* |
+| **clean up** (Phrasal Verb) — to tidy or clean a place. *Example: Maybe to defend themselves or clean up.* | **clean up** (Phrasal Verb) — Mengemas atau membersihkan. *Contoh: Mungkin untuk pertahankan diri atau untuk bersihkan kawasan.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: Now, I want you guys to make one sentence and put it in the comments to describe the grass.* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Sekarang, saya nak anda bina satu ayat dan tulis di ruangan komen untuk gambarkan rumput ini.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: This looks like a palm tree or a coconut tree.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Ini kelihatan seperti pokok palma atau pokok kelapa.* |
+| **agree with** (Collocation / Pasangan Kata Lazim) — to have the same opinion as someone. *Example: I agree with that.* | **agree with** (Collocation / Pasangan Kata Lazim) — Bersetuju dengan. *Contoh: Saya setuju dengan pandangan itu.* |
+| **make sense** (Collocation / Pasangan Kata Lazim) — to be clear, logical or understandable. *Example: So, it makes sense why people call them rats of the sky.* | **make sense** (Collocation / Pasangan Kata Lazim) — Masuk akal atau dapat difahami. *Contoh: Jadi, memang masuk akal mengapa orang memanggil mereka tikus langit.* |
+| **go for a walk** (Collocation / Pasangan Kata Lazim) — to go outside for a walk. *Example: When you walk through a park, you can either say you're going for a walk or it sounds a little bit better if you say you're going for a stroll.* | **go for a walk** (Collocation / Pasangan Kata Lazim) — Pergi berjalan-jalan. *Contoh: Apabila anda bersiar-siar di taman, anda boleh sebut "going for a walk" atau bunyinya lebih menarik kalau sebut "going for a stroll".* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Did you know that comprehensible input is four times more effective than traditional learning methods?* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Tahukah anda bahawa input yang mudah difahami (comprehensible input) adalah empat kali ganda lebih berkesan berbanding kaedah pembelajaran tradisional?* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: Look at all of them.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Tengok betapa banyaknya mereka.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: Well, from what I understand, monsoon season is right away.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Mengikut pemahaman saya, musim monsun akan tiba tak lama lagi.* |
+| **supposed to** (Istilah Khas / Frasa Adjektif) — expected or required to do something. *Example: This time of the year is supposed to be dry and hot.* | **supposed to** (Istilah Khas / Frasa Adjektif) — Sepantutnya atau dijangka melakukan sesuatu. *Contoh: Waktu-waktu begini sepatutnya cuaca kering dan panas.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **have no idea** (Ungkapan Praktikal / Practical Expression) — to not know or understand something at all. *Example: I had no idea.* | **have no idea** (Ungkapan Praktikal / Practical Expression) — Langsung tidak tahu atau tidak faham. *Contoh: Saya langsung tiada idea.* |
+| **in my case** (Ungkapan Praktikal / Practical Expression) — as it happened to me; in my situation. *Example: Legend has multiple meanings in English, but in this case, it is just a place that has all the items on the map listed.* | **in my case** (Ungkapan Praktikal / Practical Expression) — Dalam kes saya atau bagi diri saya. *Contoh: "Legend" ada banyak maksud dalam bahasa Inggeris, tapi dalam kes ini, ia cuma senarai yang memaparkan semua tempat pada peta.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: The first and most obvious, in my opinion, is this is organic and this is inorganic.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Yang pertama dan paling ketara, pada pandangan saya, bahagian ini organik dan bahagian ini bukan organik.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I am not sure if you can see them all on your screen.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tidak pasti sama ada anda boleh nampak kesemuanya pada skrin anda.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: If you guys liked this slow English podcast, and you want to see more videos like these, let me know in the comments.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Jika anda semua sukakan podcast bahasa Inggeris santai ini, dan ingin tonton lebih banyak video seperti ini, beritahu saya di ruangan komen.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

@@ -6,6 +6,7 @@
 **Kategori:** Vlog
 **Jumlah Baris Subtitle:** 464 Baris
 **Jumlah Kosa Kata Unik:** 813 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 23 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=xmsXFQxWcG8)
 
 ---
@@ -1305,6 +1306,38 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 23 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **look up** (Phrasal Verb) — to look for information in a dictionary, book or phone. *Example: You could look up.* | **look up** (Phrasal Verb) — Mencari maklumat dalam kamus, buku atau telefon. *Contoh: Bila dongak ke atas nampak saujana.* |
+| **figure out** (Phrasal Verb) — to understand or solve something after thinking about it. *Example: I'm trying to figure out what that is.* | **figure out** (Phrasal Verb) — Memahami atau menyelesaikan sesuatu setelah berfikir. *Contoh: Saya sedang cuba teka binatang apa tu.* |
+| **get out** (Phrasal Verb) — to leave a place or vehicle. *Example: If we get out of this uh pit area.* | **get out** (Phrasal Verb) — Keluar atau keluar dari kenderaan atau tempat. *Contoh: Kalau kita keluar dari kawasan cerun lekuk ini.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: That's what the toilet bowl feels like going down.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Macam tu lah rasa bila meluncur turun dalam mangkuk tu.* |
+| **take care of** (Phrasal Verb) — to look after and be responsible for someone or something. *Example: It doesn't look that well taken care of, but it might just be the species of plant that just grows like that.* | **take care of** (Phrasal Verb) — Menjaga dan mengurus seseorang atau sesuatu. *Contoh: Nampak macam kurang dijaga rapi, tapi mungkin memang spesies tumbuhan itu yang tumbuh macam tu.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Inside, we work on pronunciation, accent, rhythm, and natural speaking.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Di dalam kursus ini kita asah sebutan, aksen, intonasi, dan pertuturan semula jadi.* |
+| **go ahead** (Phrasal Verb) — to proceed or to do what you planned. *Example: Now, we're going to go ahead somewhere else, probably head to grab a bite to eat, have some lunch.* | **go ahead** (Phrasal Verb) — Teruskan atau buatlah. *Contoh: Sekarang kami nak bergerak ke tempat lain, mungkin cari kedai makan untuk makan tengah hari.* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: Now, we're going to go ahead somewhere else, probably head to grab a bite to eat, have some lunch.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Sekarang kami nak bergerak ke tempat lain, mungkin cari kedai makan untuk makan tengah hari.* |
+| **keep practicing** (Collocation / Pasangan Kata Lazim) — to continue practising. *Example: I also have workbooks for past videos, so you can keep practicing and improving every lesson.* | **keep practicing** (Collocation / Pasangan Kata Lazim) — Terus berlatih. *Contoh: Saya juga sediakan buku latihan untuk video-video sebelum ini supaya anda boleh terus mengulang kaji dan maju.* |
+| **make sense** (Collocation / Pasangan Kata Lazim) — to be clear, logical or understandable. *Example: Yeah, I mean it mean it makes sense.* | **make sense** (Collocation / Pasangan Kata Lazim) — Masuk akal atau dapat difahami. *Contoh: Ya, memang logik pun.* |
+| **think about** (Collocation / Pasangan Kata Lazim) — to consider something in your mind. *Example: Actually, now that I think about it, most national museums I've had to pay, even in like Japan.* | **think about** (Collocation / Pasangan Kata Lazim) — Berfikir tentang. *Contoh: Sebenarnya bila fikir balik, kebanyakan muzium negara memang kena bayar tiket, termasuklah di Jepun.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It looks like some sort of buffalo or or that's correct.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Nampak macam sejenis kerbau atau ya tepat sekali.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: What it is, what does it look like, where it is, what it's doing, and what does it feel like or seem like.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Apakah ia, apa rupanya, di mana kedudukannya, apa yang dibuatnya, dan apa rasa atau gambarannya.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: And in English, depending on what country you live in and what country you're from, you say this word differently.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Dan dalam bahasa Inggeris, bergantung pada negara mana anda tinggal dan asal usul anda, perkataan ini disebut berbeza.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: You'll get an exclusive ChatGPT prompt that allows you to master the pronunciation of any word, plus a clear practice structure, so you always know exactly how to study, what to focus on, and how to make real progress.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Anda akan dapat prompt khas ChatGPT untuk kuasai sebutan mana-mana perkataan berserta jadual latihan yang jelas, supaya anda sentiasa tahu cara berlatih, apa nak difokuskan, dan capai kemajuan sebenar.* |
+| **take a photo** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: So, I'm not sure if you guys remember from one of my previous videos, but uh this is how you ask someone politely to take a photo of you.* | **take a photo** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Saya tak pasti sama ada anda masih ingat video lepas saya, tapi begini cara sopan minta tolong orang ambilkan gambar anda.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to 80-plus video lessons right away, and I add three to five brand new lessons every week, so you can keep improving consistently.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda dapat akses serta-merta ke 80 lebih video pelajaran, dan saya tambah tiga hingga lima pelajaran baru setiap minggu supaya anda terus konsisten meningkat maju.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: However, tombstones, texture, hot, watering, skull, herbs, mud, tall, rug is Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Walau bagaimanapun, batu nisan, tekstur, panas, menyiram, tengkorak, herba, lumpur, tinggi, permaidani... Jom kita mulakan.* |
+| **in my case** (Ungkapan Praktikal / Practical Expression) — as it happened to me; in my situation. *Example: So in this case, it's like a roof, and in this case, it's also kind of like a roof.* | **in my case** (Ungkapan Praktikal / Practical Expression) — Dalam kes saya atau bagi diri saya. *Contoh: Macam dalam situasi ini ia sokong bumbung, dan di sebelah sini pun nampaknya sokong bumbung juga.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: So, first of all, I don't know if you can see on my face, but it is hot out here.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Pertama sekali, saya tak tahu kalau awak boleh nampak muka saya, tapi cuaca di luar ni panas betul.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: So, I'm not sure if you guys remember from one of my previous videos, but uh this is how you ask someone politely to take a photo of you.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti sama ada anda masih ingat video lepas saya, tapi begini cara sopan minta tolong orang ambilkan gambar anda.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: In my opinion, it was a little small.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Pada pendapat saya, muziumnya agak kecil sedikit.* |
+| **next time** (Ungkapan Praktikal / Practical Expression) — on the next occasion. *Example: Remember, guys, the framework on how to describe things in English, and use that next time you want to describe something.* | **next time** (Ungkapan Praktikal / Practical Expression) — Lain kali. *Contoh: Ingat panduan cara menggambarkan benda dalam bahasa Inggeris tadi, dan gunakannya bila anda nak bercerita nanti.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

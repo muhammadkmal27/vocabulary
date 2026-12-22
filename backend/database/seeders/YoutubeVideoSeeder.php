@@ -39544,5 +39544,6 @@ class YoutubeVideoSeeder extends Seeder
             ]);
         }
 
+        $this->call(VideoExpressionSeeder::class);
     }
 }

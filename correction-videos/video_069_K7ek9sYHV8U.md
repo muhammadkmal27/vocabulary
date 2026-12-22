@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 413 Baris
 **Jumlah Kosa Kata Unik:** 709 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 19 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=K7ek9sYHV8U)
 
 ---
@@ -1070,6 +1071,34 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 162 | `wore` | `wear` | Past Tense (V2) | pakai |
 | 163 | `workers` | `worker` | Kata Nama Jamak (Plural -s/-es) | pekerja |
 | 164 | `worse` | `bad` | Perbandingan (Comparative -er) | teruk / buruk |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 19 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **break down** (Phrasal Verb) — to stop working or to lose control emotionally. *Example: So, the foam you see along the shoreline is natural lake foam forms when organic material in the water like decomposed plants, algae, and other natural matter breaks down and releases compounds called surfactants.* | **break down** (Phrasal Verb) — Rosak atau gagal; menangis. *Contoh: Buih yang korang nampak kat tepi tasik ni ialah buih semula jadi tasik, terbentuk bila bahan organik macam tumbuhan reput, alga, dan bahan semula jadi lain terurai dan lepaskan sebatian surfaktan.* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: And they just bring the warm water and fill up this pool.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: Diorang salurkan air suam tu untuk penuhkan kolam ni.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: I don't see any steam coming out.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Aku tak nampak sebarang wap keluar.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: You can see here the highway goes on top and we walk under it.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Korang boleh tengok lebuh raya ada kat atas dan kita jalan ikut bawah.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: So technically this is called a wildlife crossing and it's just for animals to cross the highway without getting in the way of vehicles and getting hit.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Secara teknikalnya benda ni dipanggil lintasan hidupan liar (wildlife crossing) khas untuk haiwan melintas lebuh raya tanpa menghalang kenderaan atau dilanggar kereta.* |
+| **come back** (Phrasal Verb) — to return. *Example: It's $2 to come back and free to go, I guess.* | **come back** (Phrasal Verb) — Kembali. *Contoh: Tambang balik $2 dolar tapi masa pergi percuma rasanya.* |
+| **get off** (Phrasal Verb) — to leave a vehicle or to stop using a phone. *Example: So, we should get off like Moose Muskrat North and then then this is the beginning of town.* | **get off** (Phrasal Verb) — Turun dari kenderaan atau menamatkan panggilan. *Contoh: Jadi kita patut turun kat... Moose Muskrat North lepas tu dari situ permulaan jalan pekan.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Can we get into the front?* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Boleh naik ikut pintu depan ke?* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: If you guys want to become more confident and sound more natural when you speak English, check out my Patreon.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Kalau korang nak lebih berkeyakinan dan bertutur lebih semula jadi dalam bahasa Inggeris, jom sertai Patreon aku.* |
+| **all over the place** (Idiom / Simpulan Bahasa) — everywhere or in a disorganised way. *Example: Uh their coffee gets sold in Alberta and I'm presuming all over all over the place.* | **all over the place** (Idiom / Simpulan Bahasa) — Di merata-rata tempat atau bersepah. *Contoh: Kopi diorang dijual kat Alberta dan rasanya ada kat merata-rata tempat lain juga.* |
+| **have a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: Here you can have a look at it.* | **have a look** (Collocation / Pasangan Kata Lazim) — Melihat sekejap. *Contoh: Nah, kamu boleh tengok rupa dia.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: They focus on real life skills like travel, health conversations, and real life chats you actually use.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Fokus pada kemahiran hidup sebenar macam melancong, kesihatan, dan perbualan harian yang memang kita guna.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: This feels like a real conversation.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Rasa macam berbual dalam situasi sebenar.* |
+| **build confidence** (Collocation / Pasangan Kata Lazim) — to increase your belief in your own abilities. *Example: The tutor responds naturally, corrects you fast, and builds confidence every session.* | **build confidence** (Collocation / Pasangan Kata Lazim) — Membina keyakinan. *Contoh: Tutor AI balas dengan natural, betulkan kesilapan dengan cepat, dan tingkatkan keyakinan setiap sesi.* |
+| **catch a bus** (Collocation / Pasangan Kata Lazim) — to get on a bus in time. *Example: Okay, we're uh we're walking to the bus stop right here to catch a bus into town because we don't really want to drive our camper van into town.* | **catch a bus** (Collocation / Pasangan Kata Lazim) — Menaiki bas. *Contoh: Okey, kita tengah jalan ke perhentian bas kat sini nak naik bas masuk ke pekan sebab kita tak nak pandu van karavan kita masuk ke dalam pekan.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: Well, on the way back, $2 for the total of the trip pretty much.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Masa balik nanti cuma bayar $2 dolar untuk keseluruhan perjalanan.* |
+| **souvenir shop** (Collocation / Pasangan Kata Lazim) — a shop selling gifts and keepsakes. *Example: So this is a this is a souvenir shop we're in right now and they just sell all these little things are called souvenirs.* | **souvenir shop** (Collocation / Pasangan Kata Lazim) — Kedai cenderamata. *Contoh: Sekarang kita ada dalam kedai cenderamata, dan semua barang kecil yang diorang jual ni dipanggil cenderamata (souvenirs).* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: What you waiting for?* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: Tengah tunggu apa tu?* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: If the water was smoother and calmer, I would be able to skip this.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Kalau air tasik tenang dan licin, aku boleh buat batu ni melantun atas air.* |
 
 ---
 

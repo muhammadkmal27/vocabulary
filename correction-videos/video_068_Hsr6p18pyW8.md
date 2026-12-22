@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 551 Baris
 **Jumlah Kosa Kata Unik:** 771 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 19 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=Hsr6p18pyW8)
 
 ---
@@ -1201,6 +1202,34 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 167 | `wrinkled` | `wrinkle` | Past Participle (V3) | kedut |
 | 168 | `yachts` | `yacht` | Kata Nama Jamak (Plural -s/-es) | kapal layar |
 | 169 | `years` | `year` | Kata Nama Jamak (Plural -s/-es) | tahun |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 19 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: So, they said there was another one way down there, but we have to go down there anyways to drop off this bag.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Diorang kata ada satu lagi cawangan jauh kat hujung sana, tapi kita memang kena pergi sana pun nak pulangkan beg ni.* |
+| **drop off** (Phrasal Verb) — to deliver someone or something, or to fall asleep. *Example: So, they said there was another one way down there, but we have to go down there anyways to drop off this bag.* | **drop off** (Phrasal Verb) — Menghantar seseorang atau sesuatu, atau tertidur. *Contoh: Diorang kata ada satu lagi cawangan jauh kat hujung sana, tapi kita memang kena pergi sana pun nak pulangkan beg ni.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: I think that's like some school activity or something going on over there.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Aku rasa ada aktiviti sekolah tengah berjalan kat sebelah sana tu.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: And this is where like boats come and you can get on like disembark or embark from here.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Kat sinilah bot-bot datang dan korang boleh naik atau turun dari bot kat sini.* |
+| **point out** (Phrasal Verb) — to show or tell someone something important. *Example: We can point out if I see one.* | **point out** (Phrasal Verb) — Menunjukkan atau menegaskan sesuatu perkara. *Contoh: Nanti aku tunjukkan kalau nampak mana-mana bot feri.* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: I usually hate putting on sunscreen.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Selalunya aku benci pakai krim pelindung matahari ni.* |
+| **go ahead** (Phrasal Verb) — to proceed or to do what you planned. *Example: So, okay, go ahead.* | **go ahead** (Phrasal Verb) — Teruskan atau buatlah. *Contoh: Jadi... okey, silakan.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Looking for keychains.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Tengah cari rantai kunci.* |
+| **hang out** (Phrasal Verb) — to spend time relaxing or socialising with someone. *Example: We're going to make a sandwich or something and then we'll go and hang out there.* | **hang out** (Phrasal Verb) — Meluangkan masa bersama secara santai. *Contoh: Kita buat sandwic ke apa, lepas tu kita pergi lepak santai kat sana.* |
+| **get back to** (Phrasal Verb) — to reply to someone or return to something earlier. *Example: Okay guys, so we just got back to our hotel room and I'm pretty tired.* | **get back to** (Phrasal Verb) — Membalas atau kembali kepada sesuatu. *Contoh: Okey korang, kita baru balik bilik hotel dan aku rasa penat sangat.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: But I feel like a lot of people move to the like mainland, right?* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Tapi rasa macam ramai orang pindah ke kawasan tanah besar kan?* |
+| **have a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: I will have a look if I can see.* | **have a look** (Collocation / Pasangan Kata Lazim) — Melihat sekejap. *Contoh: Aku nak tengok kalau-kalau nampak apa diorang buat.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It doesn't look like a traditional big ferry, but that's these these fairies are just small.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Itulah bot feri.* |
+| **souvenir shop** (Collocation / Pasangan Kata Lazim) — a shop selling gifts and keepsakes. *Example: So, now we are in a souvenir shop.* | **souvenir shop** (Collocation / Pasangan Kata Lazim) — Kedai cenderamata. *Contoh: Sekarang kita ada dalam kedai cenderamata.* |
+| **by hand** (Collocation / Pasangan Kata Lazim) — manually, not using a machine. *Example: These are all woven by hand.* | **by hand** (Collocation / Pasangan Kata Lazim) — Dengan tangan atau secara manual. *Contoh: Semua ni ditenun tangan.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: So, we started we started here and then we went there and we went all around here all around all the way down here and then here and then back to here.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Kita mula dari sini lepas tu kita pergi sana dan pusing keliling semua ni, sampai ke bawah sini lepas tu ke sini dan patah balik ke sini.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: So, if you want to become fluent in English and sound like a native English speaker, check out my Patreon and I'll see you guys there.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Jadi kalau korang nak fasih berbahasa Inggeris dan bercakap macam penutur jati, langgan Patreon aku dan kita jumpa kat sana nanti.* |
+| **famous for** (Istilah Khas / Frasa Adjektif) — known by many people because of something. *Example: That is what he is famous for.* | **famous for** (Istilah Khas / Frasa Adjektif) — Terkenal kerana sesuatu. *Contoh: Itulah sebab dia terkenal.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Of course, I don't think we're going to swim here because I don't even have my swim trunks on.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Lagipun rasa tak mandi kot kat sini sebab aku tak pakai seluar renang pun.* |
 
 ---
 

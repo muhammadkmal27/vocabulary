@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 273 Baris
 **Jumlah Kosa Kata Unik:** 471 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 11 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=gLdgEYAxJ8A)
 
 ---
@@ -748,6 +749,26 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 103 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 104 | `workers` | `worker` | Kata Nama Jamak (Plural -s/-es) | pekerja |
 | 105 | `working` | `work` | Continuous / Gerund (-ing) | kerja / berfungsi |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 11 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **put down** (Phrasal Verb) — to stop holding something or to criticise someone. *Example: I just put down the watermelons in my shopping cart.* | **put down** (Phrasal Verb) — Meletakkan sesuatu atau merendah-rendahkan seseorang. *Contoh: Aku baru je letak tembikai dalam troli beli-belah aku.* |
+| **pick up** (Phrasal Verb) — to lift something, collect someone, or learn something informally. *Example: So, we just picked up a piece of cheese that we're going to buy.* | **pick up** (Phrasal Verb) — Mengangkat sesuatu, menjemput seseorang, atau mempelajari sesuatu secara tidak formal. *Contoh: Kita baru je ambil seketul keju yang kita nak beli.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: We can look for a roasted chicken over there.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Kita boleh cari ayam panggang kat belah sana tu.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: If you guys want to practice your speaking and you don't have anyone to speak with, check out my Patreon in the description.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Kalau korang nak asah kemahiran bertutur dan tak ada teman bercakap, jenguk Patreon aku kat ruangan penerangan.* |
+| **bring out** (Phrasal Verb) — to release a product or to make a quality visible. *Example: I was wondering why she brought out a big box and then she brought out that bun.* | **bring out** (Phrasal Verb) — Mengeluarkan produk atau menonjolkan sesuatu sifat. *Contoh: Aku hairan tadi kenapa mak cik tu bawa keluar kotak besar lepas tu bawa keluar roti bun tu.* |
+| **grocery store** (Collocation / Pasangan Kata Lazim) — a shop selling food and household goods. *Example: Today we are learning beginner English at the grocery store.* | **grocery store** (Collocation / Pasangan Kata Lazim) — Kedai runcit. *Contoh: Hari ni kita belajar bahasa Inggeris tahap pemula kat pasar raya.* |
+| **shopping cart** (Collocation / Pasangan Kata Lazim) — a metal or plastic cart used in a supermarket. *Example: And I'm going to place this into my shopping cart.* | **shopping cart** (Collocation / Pasangan Kata Lazim) — Troli beli-belah. *Contoh: Dan aku nak masukkan tembikai ni ke dalam troli aku.* |
+| **local food** (Collocation / Pasangan Kata Lazim) — food from a particular area or country. *Example: So, they sell local food as well.* | **local food** (Collocation / Pasangan Kata Lazim) — Makanan tempatan. *Contoh: Diorang ada jual makanan tempatan juga.* |
+| **have a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: Have a look what you guys want there.* | **have a look** (Collocation / Pasangan Kata Lazim) — Melihat sekejap. *Contoh: Tengoklah apa yang korang teringin nak makan kat situ.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: They usually look like this.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Biasanya lurus macam biasa je.* |
+| **improve your English** (Collocation / Pasangan Kata Lazim) — to make your English better. *Example: So, if you guys want to improve your English, check out my Patreon in the description.* | **improve your English** (Collocation / Pasangan Kata Lazim) — Meningkatkan bahasa Inggeris anda. *Contoh: Jadi, kalau korang nak mantapkan bahasa Inggeris korang, layari Patreon aku kat penerangan.* |
 
 ---
 

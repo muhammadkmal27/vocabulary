@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 435 Baris
 **Jumlah Kosa Kata Unik:** 642 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 23 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=R0BaGXVG29o)
 
 ---
@@ -1027,6 +1028,38 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 23 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **fill out** (Phrasal Verb) — to complete a form by writing information. *Example: So, I'm going to fill out this form and then hand it back to the receptionist.* | **fill out** (Phrasal Verb) — Mengisi borang. *Contoh: Jadi saya akan isi borang ni lepas tu serahkan semula kepada penyambut tetamu.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, if you guys want to become more confident in English and become truly fluent, check out my Patreon in the description where I give you guys three new videos every week to practice your pronunciation, your accent and most importantly your confidence.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jadi kalau korang nak jadi lebih yakin berbahasa Inggeris dan benar-benar fasih, lawati Patreon saya di ruang penerangan di mana saya sediakan tiga video baru setiap minggu untuk korang latih sebutan, slanga dan yang paling utama sekali, keyakinan diri korang.* |
+| **clean up** (Phrasal Verb) — to tidy or clean a place. *Example: We are going to be learning English as I clean up my pronunciation, your accent, your rhythm and your confidence.* | **clean up** (Phrasal Verb) — Mengemas atau membersihkan. *Contoh: Kita akan belajar bahasa Inggeris sambil memantapkan sebutan saya, slanga, intonasi dan keyakinan diri korang.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: They suggested some treatments that we're going to go with.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Mereka cadangkan beberapa rawatan yang kami setuju untuk buat.* |
+| **back up** (Phrasal Verb) — to support someone, to make a copy of data, or to move backwards (a vehicle). *Example: This truck is backing up into this building.* | **back up** (Phrasal Verb) — Menyokong, membuat salinan sandaran, atau berundur (kenderaan). *Contoh: Lori ni tengah mengundur masuk ke dalam bangunan ni.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Uh, so, I want to looking for you, but I don't know where you are.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Saya nak cari awak kat sana tapi tak tahu awak kat mana.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: But, after winter, popularity is going down.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Tapi lepas habis musim sejuk, sambutannya mula menurun.* |
+| **end up** (Phrasal Verb) — to finally be in a particular place or situation. *Example: And I thought they were going to stay, but then they ended up leaving.* | **end up** (Phrasal Verb) — Akhirnya berada dalam keadaan atau tempat tertentu. *Contoh: Dan saya ingatkan mereka nak tunggu tapi lepas tu mereka terus beredar.* |
+| **have a seat** (Collocation / Pasangan Kata Lazim) — to sit down. *Example: Please have a seat in the waiting room.* | **have a seat** (Collocation / Pasangan Kata Lazim) — Duduk. *Contoh: Sila duduk di ruang menunggu ya.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: Yeah, my skin feels tight too but it feels like moisturized as well.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Ya, kulit saya pun rasa tegang tapi dalam masa yang sama rasa sangat lembap.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: We just came from Hongdae all the way to Gangnam Station and we just walked here.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Kami baru saja datang dari Hongdae terus ke Stesen Gangnam dan jalan kaki saja ke sini.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: I saw this on the way there and I thought to myself I kind of want to come in see this.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Saya nampak tempat ni masa lalu tadi dan terdetik dalam hati nak masuk tengok.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: So, I guess this is probably what the assembly line of the future will look like.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Jadi saya rasa macam nilah rupa barisan pemasangan kilang pada masa hadapan.* |
+| **talk to** (Collocation / Pasangan Kata Lazim) — to speak to someone. *Example: So, you like connections, talking to people.* | **talk to** (Collocation / Pasangan Kata Lazim) — Bercakap dengan seseorang. *Contoh: Maksudnya awak suka jalin persahabatan dan berborak dengan orang ramai.* |
+| **make friends** (Collocation / Pasangan Kata Lazim) — to become friends with someone. *Example: And I wanted to make friends with Koreans.* | **make friends** (Collocation / Pasangan Kata Lazim) — Berkawan atau menjalin persahabatan. *Contoh: Dan masa tu saya teringin sangat nak berkawan dengan orang tempatan Korea.* |
+| **the first time** (Collocation / Pasangan Kata Lazim) — on the first occasion. *Example: That was actually the first time someone has come up and spoke to me in public.* | **the first time** (Collocation / Pasangan Kata Lazim) — Kali pertama. *Contoh: Itu sebenarnya kali pertama ada penonton datang tegur dan bersembang dengan saya di tempat awam.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Let's learn English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Jom kita belajar bahasa Inggeris menggunakan kaedah input yang mudah difahami.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: The most important part of learning a language and the reason why everyone learns a language is to be able to speak the language.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Bahagian paling utama dalam belajar bahasa dan sebab kenapa semua orang belajar sesuatu bahasa adalah untuk mampu bertutur bahasa tersebut.* |
+| **exchange student** (Istilah Khas / Frasa Adjektif) — a student who studies in another country or university for a period. *Example: Cuz I was an exchange student in Korea three years ago.* | **exchange student** (Istilah Khas / Frasa Adjektif) — Pelajar pertukaran yang menuntut di negara atau universiti lain buat sementara waktu. *Contoh: Sebab saya sendiri pernah jadi pelajar pertukaran di Korea tiga tahun lepas.* |
+| **in public** (Istilah Khas / Frasa Adjektif) — in front of other people. *Example: That was actually the first time someone has come up and spoke to me in public.* | **in public** (Istilah Khas / Frasa Adjektif) — Di khalayak ramai. *Contoh: Itu sebenarnya kali pertama ada penonton datang tegur dan bersembang dengan saya di tempat awam.* |
+| **cooked** (Ungkapan Praktikal / Practical Expression) — in trouble or doomed (slang). *Example: So, the verdict is we're cooked.* | **cooked** (Ungkapan Praktikal / Practical Expression) — Tersilap langkah atau dalam masalah (slang). *Contoh: Jadi keputusannya ialah kita dua-dua dah habis.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: First of all, thank you to them.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Pertama sekali, terima kasih banyak-banyak kepada mereka.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure if you can tell but that bottom part is a big battery.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti sama ada korang perasan tapi bahagian bawah tu ialah bateri bersaiz besar.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

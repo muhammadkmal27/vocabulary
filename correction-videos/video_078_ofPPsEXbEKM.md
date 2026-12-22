@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 290 Baris
 **Jumlah Kosa Kata Unik:** 647 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 12 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=ofPPsEXbEKM)
 
 ---
@@ -1024,6 +1025,27 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 156 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 157 | `working` | `work` | Continuous / Gerund (-ing) | kerja / berfungsi |
 | 158 | `years` | `year` | Kata Nama Jamak (Plural -s/-es) | tahun |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 12 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: Burks. Oh, I'm putting on my Burks. So, from now on, I'll just call them Burks.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Burks. Oh, saya tengah pakai Burks saya. Jadi mulai sekarang saya panggil Burks sajalah.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: And now the cows are going to come out. You can see they're very the cows are very tame. They're very tame. They're not crazy. They're not jumping around.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Dan sekarang lembu-lembu ni akan keluar. Anda boleh nampak lembu-lembu ni sangat sangat jinak. Mereka sangat jinak. Tak mengganas langsung. Tak melompat-lompat ke sana sini.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: parts. Yeah, it's a workbench and it is full of stuff because your dad is working on his project. So he's always looking for bits* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: alat ganti. Ya, ini meja kerja tukang dan penuh dengan barang sebab ayah kamu tengah buat projek dia. Jadi dia sentiasa cari serpihan* |
+| **pull out** (Phrasal Verb) — to withdraw or take something out. *Example: So, if you pull it, they're so knotted up cuz you see they're all tied together. So, if I pull it, I'm going to pull out more. So, I'm going to break it here. Mhm.* | **pull out** (Phrasal Verb) — Menarik keluar atau menarik diri. *Contoh: Sebab kalau tarik, akarnya bersimpul sebab anda tengok semuanya terbelit sekali. Jadi kalau saya tarik, lagi banyak akan terikut. Jadi saya patahkan je kat sini. Mhm.* |
+| **fall asleep** (Phrasal Verb) — to start sleeping, or (of a body part) to become numb. *Example: closing the water. My leg kind of fell asleep. So, we have the pale, the silver pale filled with vegetables like carrots,* | **fall asleep** (Phrasal Verb) — Tertidur, atau (anggota badan) menjadi kebas. *Contoh: tutup pili air. Kaki saya rasa macam kebas semut-semut sikit. Jadi kita ada baldi perak ni dipenuhi dengan sayur-sayuran seperti lobak merah,* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: Oh, that look good. So just waiting for the clips for that.* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: Oh, nampak kemas tu. Jadi sekarang cuma tunggu klip pengikat untuk benda tu.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: Wow. Looks like you haven't you haven't forgotten how to uh ride the unicycle.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Wah. Nampaknya kamu belum lupa cara nak tunggang basikal roda satu tu.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: I guess not. You used to ride it all the way up to the driveway to the road on the gravel. That would be harder.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Rasanya belum lagi. Dulu kamu selalu tunggang sampai ke atas laluan masuk ke jalan berbatu kelikir tu. Yang tu patutnya lagi susah.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: If you're from Thailand, write that in the comments. Anyways, before we go there, let's uh pick some cherries. You want to pick some cherries?* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Kalau anda dari Thailand, tulis di ruangan komen. Apa-apa pun, sebelum kita ke sana, jom petik buah ceri sikit. Mak nak petik ceri sikit?* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: rule on a farm? The most important rule is to always close the gates. If you open a gate, always close it right away. You open it, you close it. Perfect.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: di ladang? Peraturan paling utama ialah sentiasa tutup pintu pagar. Kalau buka pintu pagar, sentiasa tutup balik dengan segera. Dah buka, kena tutup balik. Sempurna.* |
+| **full of** (Istilah Khas / Frasa Adjektif) — containing a lot of something. *Example: parts. Yeah, it's a workbench and it is full of stuff because your dad is working on his project. So he's always looking for bits* | **full of** (Istilah Khas / Frasa Adjektif) — Penuh dengan sesuatu. *Contoh: alat ganti. Ya, ini meja kerja tukang dan penuh dengan barang sebab ayah kamu tengah buat projek dia. Jadi dia sentiasa cari serpihan* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Okay. I'm not sure which gate cuz my mom uh didn't really tell me, but maybe I'm going to assume it's this gate.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Okey. Saya tak pasti pintu pagar mana sebab mak saya tak beritahu secara jelas, tapi mungkin saya rasa pintu pagar yang ini.* |
 
 ---
 

@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 161 Baris
 **Jumlah Kosa Kata Unik:** 341 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 17 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=YKdnI4KjsCY)
 
 ---
@@ -556,6 +557,32 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 17 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **move on** (Phrasal Verb) — to move forward or to progress to something new. *Example: Now we'll move on to the questions about daily conversations.* | **move on** (Phrasal Verb) — Meneruskan hidup atau beralih ke perkara lain. *Contoh: Sekarang kita beralih ke soalan-soalan perbualan seharian.* |
+| **look forward to** (Phrasal Verb) — to wait for something with pleasure and excitement. *Example: I'm not looking forward to go back to work.* | **look forward to** (Phrasal Verb) — Menantikan sesuatu dengan penuh minat. *Contoh: Rasa malas betul nak masuk kerja balik.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: I'm not looking forward to go back to work.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Rasa malas betul nak masuk kerja balik.* |
+| **get around** (Phrasal Verb) — to travel from place to place or to spread news. *Example: Now the questions about shopping and getting around.* | **get around** (Phrasal Verb) — Bergerak dari satu tempat ke tempat lain atau tersebar. *Contoh: Sekarang soalan tentang membeli-belah dan mencari jalan.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: I'm looking for a new pair of shoes, something I can go running with.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Saya tengah cari sepasang kasut baru, yang sesuai untuk buat berjoging.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: Now we'll go on to the last set of questions about socializing and communication.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Sekarang kita ke kumpulan soalan terakhir tentang bergaul dan komunikasi.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Inside, we work on pronunciation, accent, rhythm, and natural speaking.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Di dalam kursus ini kita asah sebutan, aksen, ritma dan pertuturan semula jadi.* |
+| **listen to** (Collocation / Pasangan Kata Lazim) — to pay attention to sounds or someone speaking. *Example: So, just listen to how a native English speaker would answer these questions.* | **listen to** (Collocation / Pasangan Kata Lazim) — Mendengar sesuatu. *Contoh: Jadi dengarkan bagaimana penutur jati menjawab soalan-soalan ini secara bersahaja.* |
+| **everyday English** (Collocation / Pasangan Kata Lazim) — the English used in daily life. *Example: You'll learn the most important words that cover up to 95% of everyday English with clear definitions, real examples, and easy organization by topic and CEFR level.* | **everyday English** (Collocation / Pasangan Kata Lazim) — Bahasa Inggeris harian. *Contoh: Anda akan pelajari perkataan penting yang merangkumi 95% bahasa Inggeris harian berserta maksud jelas, contoh situasi sebenar, dan disusun kemas mengikut topik serta tahap CEFR yang bersesuaian.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: Today it's cloudy and it feels like it wants to rain.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Hari ini mendung dan rasa macam nak hujan.* |
+| **free time** (Collocation / Pasangan Kata Lazim) — time when you are not working or studying. *Example: What do you like to do in your free time?* | **free time** (Collocation / Pasangan Kata Lazim) — Masa lapang. *Contoh: Apa yang awak suka buat masa lapang? (What do you like to do in your free time?)* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: You'll get an exclusive ChatGPT prompt that allows you to master the pronunciation of any word, plus a clear practice structure, so you always know exactly how to study, what to focus on, and how to make real progress.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Anda akan dapat prompt khas ChatGPT untuk kuasai sebutan mana-mana perkataan serta struktur latihan yang jelas, supaya anda sentiasa tahu cara belajar, apa nak difokuskan dan capai kemajuan yang nyata.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to 80 plus video lessons right away, and I add three to five brand new lessons every week, so you can keep improving consistently.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda dapat akses segera ke 80 lebih video pelajaran dan saya tambah tiga hingga lima pelajaran baru setiap minggu supaya anda terus konsisten meningkat maju.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Yes, of course.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Ya, boleh saja.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: It's the second biggest country in the world and in my opinion, it's the most beautiful.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Ia negara kedua terbesar di dunia dan pada pandangan saya, antara yang paling indah pemandangannya.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know if you guys like this type of video.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya sama ada anda semua suka video jenis format begini.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

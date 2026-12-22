@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 463 Baris
 **Jumlah Kosa Kata Unik:** 763 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 26 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=u3K80xEDj68)
 
 ---
@@ -1263,6 +1264,41 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 26 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get off** (Phrasal Verb) — to leave a vehicle or to stop using a phone. *Example: We just got off that one and now we're transferring to this next one.* | **get off** (Phrasal Verb) — Turun dari kenderaan atau menamatkan panggilan. *Contoh: Kita baru je turun dari yang tadi dan sekarang kita tukar ke kereta api yang seterusnya ni.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Okay, so now we're in Nepa and I'm looking for winter jackets.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Okey, sekarang kita dalam kedai Nepa dan saya sedang mencari jaket musim sejuk.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: They were pretty tight on me but we have more stores to go check out so I'm not really going to buy something from the first store.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jaket-jaket tu agak ketat pada badan saya tapi kita ada banyak lagi kedai nak tengok, jadi saya takkan beli terus dari kedai pertama ni.* |
+| **try on** (Phrasal Verb) — to put on clothes to see if they fit. *Example: I'll probably check out all the stores, you know, try on jackets, see the price and then decide.* | **try on** (Phrasal Verb) — Mencuba pakaian. *Contoh: Mungkin saya akan tengok semua kedai, cuba pakai jaket, tengok harga dulu baru buat keputusan.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: Well, we can check out we can check out Eider or we can go down this street.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Kita boleh pergi tengok Eider atau kita boleh teruskan jalan susur jalan ni.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: But, Gore-Tex is so loud when you walk around, so I don't know I don't know if I'd recommend it.* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: Tapi Gore-Tex berbunyi geseran kuat bila berjalan, jadi saya tak pasti nak syorkan ke tak.* |
+| **walk along** (Phrasal Verb) — to walk beside or along something such as a road, beach or river. *Example: They're walking along the river there.* | **walk along** (Phrasal Verb) — Berjalan sepanjang sesuatu (pantai, jalan, sungai). *Contoh: Dorang berjalan di sepanjang tepi anak sungai tu.* |
+| **stand up for** (Phrasal Verb) — to defend or support someone or something. *Example: She stood up for herself.* | **stand up for** (Phrasal Verb) — Mempertahankan atau menyokong seseorang atau sesuatu prinsip. *Contoh: Dia berani mempertahankan dirinya sendiri.* |
+| **hold on to** (Phrasal Verb) — to keep holding something or keep something valuable. *Example: And you can hold on to this for support, and they're spread out throughout the bus.* | **hold on to** (Phrasal Verb) — Berpegang teguh pada sesuatu. *Contoh: Dan korang boleh pegang pemegang ni untuk imbangkan badan, dorang sediakan sepanjang dalam bas.* |
+| **look through** (Phrasal Verb) — to examine or read something carefully. *Example: Here we looked through all of the stores here, and I didn't even find like one I really like.* | **look through** (Phrasal Verb) — Meneliti atau menyemak sesuatu dengan teliti. *Contoh: Dekat sini kita dah tengok semua kedai, tapi saya langsung tak jumpa satu pun yang saya betul-betul minat.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: I haven't heard of any of these brands, but they do have Gore-Tex, too, so Those look like European brands.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Saya tak pernah dengar jenama-jenama ni, tapi dorang ada fabrik Gore-Tex juga, nampak macam jenama Eropah.* |
+| **get cold** (Collocation / Pasangan Kata Lazim) — to become cold. *Example: Kind of getting cold.* | **get cold** (Collocation / Pasangan Kata Lazim) — Menjadi sejuk. *Contoh: Udara mula rasa makin sejuk.* |
+| **good deal** (Collocation / Pasangan Kata Lazim) — an offer that gives good value for money. *Example: Honestly, I could probably buy a scarf here for a pretty good deal.* | **good deal** (Collocation / Pasangan Kata Lazim) — Tawaran yang berbaloi. *Contoh: Sejujurnya, saya rasa boleh dapat mafla leher kat sini dengan tawaran harga yang berpatutan.* |
+| **shopping mall** (Collocation / Pasangan Kata Lazim) — a large building with many shops. *Example: And this isn't a subway station, this is just an underground shopping mall.* | **shopping mall** (Collocation / Pasangan Kata Lazim) — Pusat beli-belah. *Contoh: Dan tempat ni bukan stesen kereta api bawah tanah, ini sekadar pusat beli-belah bawah tanah biasa.* |
+| **worry about** (Collocation / Pasangan Kata Lazim) — to feel anxious about something. *Example: You the guy she told you not to worry about.* | **worry about** (Collocation / Pasangan Kata Lazim) — Risau tentang. *Contoh: Awak lelaki yang dia suruh jangan risaukan tu.* |
+| **in a row** (Collocation / Pasangan Kata Lazim) — one after another without interruption. *Example: It's like the most popular one, number one for many years in a row.* | **in a row** (Collocation / Pasangan Kata Lazim) — Berturut-turut. *Contoh: Jenama ni paling laris dan dapat nombor satu bertahun-tahun berturut-turut.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: so I think we should head back home.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: jadi saya rasa eloklah kita balik ke penginapan sekarang.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: If you come to Korea, make sure you you try dak galbi.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Kalau korang datang ke Korea, pastikan korang cuba makanan dak-galbi ni.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Going to be learning easy English with comprehensible input transfer.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Kita akan belajar bahasa Inggeris mudah dengan kaedah input yang mudah difahami.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to over 60 video lessons right away, and I add three to five brand new lessons every week to keep the content fresh.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Korang akan dapat akses serta-merta ke lebih 60 pelajaran video, dan saya tambah tiga hingga lima pelajaran baharu setiap minggu untuk pastikan kandungan sentiasa segar dan terkini.* |
+| **mid** (Ungkapan Praktikal / Practical Expression) — mediocre or not impressive (slang). *Example: Like, a mid-layer.* | **mid** (Ungkapan Praktikal / Practical Expression) — Biasa sahaja atau tidak hebat (slang). *Contoh: Macam lapisan tengah pakaian.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: So we got one of each, of course.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Jadi mestilah kita beli satu untuk setiap jenis perisa.* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: Well, red bean, not a fan to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Apa pun, kacang merah ni, sejujurnya saya kurang minat.* |
+| **come on** (Ungkapan Praktikal / Practical Expression) — used to encourage someone or to ask them to hurry. *Example: Come on, guys.* | **come on** (Ungkapan Praktikal / Practical Expression) — Ayuh atau cepatlah (digunakan untuk menyemangati seseorang). *Contoh: Jom semua.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: One of my favorite top five top five Korean foods, in my opinion.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Pada pendapat saya, ini salah satu daripada lima makanan Korea kegemaran saya.* |
+| **for sure** (Ungkapan Praktikal / Practical Expression) — definitely; certainly. *Example: Say it's com- comparable to like It's a vibe and a half, that's for sure.* | **for sure** (Ungkapan Praktikal / Practical Expression) — Sudah pasti atau memang. *Contoh: Kata ia setanding macam Suasana dia memang berganda santai, itu pasti.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

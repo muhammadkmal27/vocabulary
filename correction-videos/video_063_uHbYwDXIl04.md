@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 515 Baris
 **Jumlah Kosa Kata Unik:** 768 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 26 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=uHbYwDXIl04)
 
 ---
@@ -1251,6 +1252,41 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 177 | `wiped` | `wipe` | Past Participle (V3) | lap |
 | 178 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 179 | `years` | `year` | Kata Nama Jamak (Plural -s/-es) | tahun |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 26 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **come back** (Phrasal Verb) — to return. *Example: They said to come back tomorrow.* | **come back** (Phrasal Verb) — Kembali. *Contoh: Diorang suruh datang balik esok.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: Obviously, the skates are not sharp enough to go through your shoe, but still that would suck.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Mestilah mata kasut tu tak cukup tajam sampai tembus kasut kau, tapi tetap sakit dan pedih juga.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: But let's go check out this uh this stream.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Tapi jom kita tengok kawasan anak sungai ni.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: really popular stream and they have like holiday Christmas events going on here.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Anak sungai ni memang popular gila dan ada sambutan acara Krismas kat sini.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: Now, we're going down into the stream.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Sekarang kita turun ke kawasan anak sungai.* |
+| **clean up** (Phrasal Verb) — to tidy or clean a place. *Example: We are going to be learning English as I clean up my pronunciation, your accent, your rhythm, and your confidence.* | **clean up** (Phrasal Verb) — Mengemas atau membersihkan. *Contoh: Kita akan belajar bahasa Inggeris sambil aku perkemaskan sebutan, loghat, rentak, dan keyakinan korang.* |
+| **get off** (Phrasal Verb) — to leave a vehicle or to stop using a phone. *Example: So, we just got off the bus and now we're going to the market.* | **get off** (Phrasal Verb) — Turun dari kenderaan atau menamatkan panggilan. *Contoh: Kita baru je turun dari bas dan sekarang kita nak pergi pasar.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: This is the line to get into the market, bro.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Ni barisan nak masuk pasar tu bro.* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: And I think now we're going to go over here to get our skates.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Dan sekarang kita pergi sini nak ambil kasut luncur kita.* |
+| **pick up** (Phrasal Verb) — to lift something, collect someone, or learn something informally. *Example: So, yeah, he's just picking up the snow.* | **pick up** (Phrasal Verb) — Mengangkat sesuatu, menjemput seseorang, atau mempelajari sesuatu secara tidak formal. *Contoh: Ya, mesin tu tengah kaut serpihan salji.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: The jeans and one hoodie, which And there are people like probably making sure you don't get too close to the water and fall in.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Seluar jean dan satu hoodie, dan kat situ ada orang yang pastikan korang tak terlalu dekat dengan air sampai terjatuh.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: I don't see an end to this, but you know, we're going to have to walk all the way down and then walk all the way back.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Aku tak nampak hujung dia lagi, tapi kita kena jalan sampai habis dan patah balik semula.* |
+| **spend time** (Collocation / Pasangan Kata Lazim) — to use your time doing something. *Example: Well, people aren't spending time here.* | **spend time** (Collocation / Pasangan Kata Lazim) — Meluangkan masa. *Contoh: Yelah, orang tak lepak lama kat sini.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I felt like my calf my calf was like almost starting to cramp.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Aku rasa betis aku macam dah nak mula kejang.* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: The moment we've been waiting for.* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: Detik yang kita tunggu-tunggu.* |
+| **every time** (Collocation / Pasangan Kata Lazim) — whenever something happens. *Example: Every time I recommend it, it becomes their favorite Korean food.* | **every time** (Collocation / Pasangan Kata Lazim) — Setiap kali. *Contoh: Setiap kali aku cadangkan kedai ni, terus jadi makanan Korea kegemaran diorang.* |
+| **by hand** (Collocation / Pasangan Kata Lazim) — manually, not using a machine. *Example: But here they're just doing it by hand.* | **by hand** (Collocation / Pasangan Kata Lazim) — Dengan tangan atau secara manual. *Contoh: Tapi kat sini diorang cuma ratakan ais secara manual je.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: This is what a figure skate looks like.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Macam ni rupa kasut luncur berirama.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today we're going to be learning English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ni kita akan belajar bahasa Inggeris guna input yang mudah difahami.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: And the reason why everyone learns a language is to be able to speak the language.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Dan sebab kenapa semua orang belajar bahasa adalah supaya boleh bercakap bahasa tu.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: Like look at all those people moving.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Tengoklah ramai orang tengah berpusing tu.* |
+| **exchange student** (Istilah Khas / Frasa Adjektif) — a student who studies in another country or university for a period. *Example: When I was an exchange student 3 years ago in Korea, I had this every week, at least once a week.* | **exchange student** (Istilah Khas / Frasa Adjektif) — Pelajar pertukaran yang menuntut di negara atau universiti lain buat sementara waktu. *Contoh: Masa aku jadi pelajar pertukaran 3 tahun lepas kat Korea, aku makan ni setiap minggu, paling kurang seminggu sekali.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: Merry Christmas, first of all, everyone.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Pertama sekali, selamat Hari Krismas untuk semua.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Here, I'm not sure.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Kat sini aku tak pasti.* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: I'm going to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Sejujurnya lah.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: What do you think of the ice?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Apa pendapat kau pasal ais ni?* |
 
 ---
 

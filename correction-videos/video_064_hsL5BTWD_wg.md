@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 564 Baris
 **Jumlah Kosa Kata Unik:** 865 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 24 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=hsL5BTWD_wg)
 
 ---
@@ -1349,6 +1350,39 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 180 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 181 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 182 | `wrapped` | `wrap` | Past Tense (V2) | bungkus |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 24 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **come back** (Phrasal Verb) — to return. *Example: So, we'll come back after we go to Daiso.* | **come back** (Phrasal Verb) — Kembali. *Contoh: Jadi kita datang balik lepas pergi Daiso nanti.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Now, look for the gates where you tap your card to enter.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Sekarang, cari pintu pagar di mana awak perlu imbas kad untuk masuk.* |
+| **check in** (Phrasal Verb) — to register at a hotel or airport. *Example: I'm going to check in here.* | **check in** (Phrasal Verb) — Mendaftar masuk (hotel atau lapangan terbang). *Contoh: Aku nak masuk imbas kat sini.* |
+| **come up** (Phrasal Verb) — to arise or be mentioned. *Example: They're like platformed up, but I prefer ones that would be closed at the bottom so that water doesn't come up.* | **come up** (Phrasal Verb) — Timbul atau dibangkitkan. *Contoh: Tapak dia tebal bertingkat, tapi aku lebih suka jenis yang tertutup kat bawah supaya air tak terpercik masuk.* |
+| **fit in** (Phrasal Verb) — to be accepted by other people or to be suitable. *Example: I don't think my feet would fit in these.* | **fit in** (Phrasal Verb) — Sesuai atau diterima dalam kumpulan. *Contoh: Aku rasa kaki aku tak muat ni.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, we're going to go check out those shoes.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jadi kita nak pergi tengok kasut tu.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: So, we're going to go up right now to Chingu Mobile and get a phone plan so we can have data while we're in Korea.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Sekarang kita nak naik ke Chingu Mobile nak ambil pelan telefon supaya ada kuota internet masa kat Korea.* |
+| **drop off** (Phrasal Verb) — to deliver someone or something, or to fall asleep. *Example: We're in home day right now as you can see, but we're gonna head back to our accommodation to drop off all our stuff.* | **drop off** (Phrasal Verb) — Menghantar seseorang atau sesuatu, atau tertidur. *Contoh: Kita sekarang ada kat Hongdae macam korang nampak, tapi kita nak balik tempat penginapan nak letak semua barang ni.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: We just got back from the whole morning of shopping.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Kita baru je balik lepas habiskan satu pagi membeli-belah.* |
+| **find out** (Phrasal Verb) — to discover or learn a fact. *Example: When I found out I was hurt, but I tried to let it go.* | **find out** (Phrasal Verb) — Mengetahui atau mendapat maklumat tentang sesuatu. *Contoh: Bila aku dapat tahu, aku rasa terkilan, tapi aku cuba lepaskan dan lupakan.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: So, I feel like it's the same here.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Rasa macam kat sini pun harga lebih kurang sama.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: Okay, maybe I'll get that cuz it looks like spam and then rice, right?* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Okey, mungkin aku ambil tu sebab nampak macam ada spam dengan nasi kan?* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: The tuna mayo one is good, but to open it, you have to pull down on that and then pull it all the way around.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Tuna mayo memang sedap, tapi nak buka dia, kau kena tarik jalur tengah ni ke bawah lepas tu pusing keliling.* |
+| **make sense** (Collocation / Pasangan Kata Lazim) — to be clear, logical or understandable. *Example: Yeah, it does make sense cuz it would be soggy.* | **make sense** (Collocation / Pasangan Kata Lazim) — Masuk akal atau dapat difahami. *Contoh: Ya, memang masuk akal sebab kalau tak nanti rumpai laut jadi lembik.* |
+| **these days** (Collocation / Pasangan Kata Lazim) — nowadays; in the present period. *Example: So one of these days we'll go to Burgery.* | **these days** (Collocation / Pasangan Kata Lazim) — Pada masa kini. *Contoh: Nanti bila-bila ada masa kita pergi makan kat Burgery.* |
+| **one-way ticket** (Collocation / Pasangan Kata Lazim) — a ticket for a journey to one place only. *Example: Selecting English and one-way ticket is exactly right.* | **one-way ticket** (Collocation / Pasangan Kata Lazim) — Tiket sehala. *Contoh: Pilih bahasa Inggeris dan tiket sehala adalah langkah yang tepat.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: Okay, I'm going to try these on to make sure they fit my feet.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Okey, aku nak cuba sarung dulu nak pastikan muat dengan kaki aku.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: I think I broke it in half accidentally on the way there walking.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Rasa macam coklat ni dah patah dua masa aku jalan tadi.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: So, if you guys are here, let me know.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Jadi, kalau korang ada kat sini, bagitahu lah aku.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: What do you think of that?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Apa pendapat kau pasal tu?* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: I never knew that about the seaweed to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Sejujurnya aku tak pernah tahu pun pasal fungsi asingkan rumpai laut tu.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: The best burger place I found in my opinion is Burgery.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Kedai burger paling sedap pada pandangan aku ialah Burgery.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: We're going to buy some uh essentials like I need a towel first of all.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Kita nak beli barang keperluan asas... macam pertama sekali aku perlukan tuala mandi.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: We're in home day right now as you can see, but we're gonna head back to our accommodation to drop off all our stuff.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Kita sekarang ada kat Hongdae macam korang nampak, tapi kita nak balik tempat penginapan nak letak semua barang ni.* |
 
 ---
 

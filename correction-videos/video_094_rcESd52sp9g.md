@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 133 Baris
 **Jumlah Kosa Kata Unik:** 426 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 10 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=rcESd52sp9g)
 
 ---
@@ -668,6 +669,25 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 103 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 104 | `worked` | `work` | Past Tense (V2) | kerja / berfungsi |
 | 105 | `working` | `work` | Continuous / Gerund (-ing) | kerja / berfungsi |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 10 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: together. And if you guys are from China, then make sure to check out my Billy Billy account. Now, let's get into the video. This is like a hardware* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: bersama-sama. Dan jika anda dari China, pastikan lihat akaun Bilibili saya. Sekarang, jom kita mulakan videonya. Ini kedai perkakasan* |
+| **break out** (Phrasal Verb) — to start suddenly or escape. *Example: Fire extinguishers. Fire extinguishers. These are fire extinguishers and they're used when there's a fire that breaks out, you use it to extinguish the fire* | **break out** (Phrasal Verb) — Meletus atau terlerai keluar. *Contoh: Alat pemadam api (fire extinguishers). Alat pemadam api. Ini alat pemadam api dan ia digunakan bila berlaku kebakaran, anda gunakannya untuk padamkan api (extinguish the fire)* |
+| **turn off** (Phrasal Verb) — to switch off a light, machine or device. *Example: or to use it to kill the fire or to turn off the fire. There's small fire extinguishers and big fire extinguishers. And the fire* | **turn off** (Phrasal Verb) — Mematikan suis, lampu atau peralatan. *Contoh: atau mematikan kebakaran tersebut. Ada alat pemadam api bersaiz kecil dan juga bersaiz besar. Dan alat pemadam* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: extinguishers are always red. These are hard hats, hard hats. Hard hats that you put on your head, you put the hard hats on your head when you're working for* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: api sentiasa berwarna merah. Ini topi keselamatan (hard hats). Topi keledar keselamatan yang anda pakai atas kepala semasa bekerja demi menjaga* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: look like different styles. Okay, these are all faucets. Faucets or taps for your kitchen sink or your bathroom sink. These are the shower heads. Toilets.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: sesuatu benda. Okey, ini semua kepala paip (faucets / taps). Kepala paip untuk sinki dapur atau sinki bilik air anda. Ini kepala pancuran mandian (shower heads). Mangkuk tandas (toilets).* |
+| **the other day** (Collocation / Pasangan Kata Lazim) — a few days ago. *Example: to have. We learned this the other day. Gas cylinder. These are gas cylinders.* | **the other day** (Collocation / Pasangan Kata Lazim) — Suatu hari tempoh hari. *Contoh: ada di sini. Kita dah pelajari benda ni tempoh hari: tong gas (gas cylinder). Ini tong gas.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: If it's not, you can just return it. So yeah, I do I buy stuff all the time and I return it if I don't need it. But depending but depends on some stuff.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Kalau tak sesuai, kita pulangkan je. Jadi ya, aku memang selalu beli barang dan pulangkan semula kalau tak diperlukan. Tapi bergantung pada jenis barang juga.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: today in this video in the comments. This was my favorite comment from last video. And now here is the word summary. This is like a hardware store. Here you* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: hari ini di ruangan komen. Ini ialah komen kegemaran saya daripada video lepas. Dan sekarang ini ringkasan perkataannya. Ini kedai perkakasan. Di sini ada* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: teach you all 3,000 of these words using the most powerful method out there, comprehensible input. The first part of today's video will be learning all of* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: ajar anda kesemua 3,000 perkataan ini menggunakan kaedah paling berkesan, iaitu 'comprehensible input' (input yang mudah difahami). Bahagian pertama video hari ini kita akan belajar semua* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: together. And if you guys are from China, then make sure to check out my Billy Billy account. Now, let's get into the video. This is like a hardware* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: bersama-sama. Dan jika anda dari China, pastikan lihat akaun Bilibili saya. Sekarang, jom kita mulakan videonya. Ini kedai perkakasan* |
 
 ---
 

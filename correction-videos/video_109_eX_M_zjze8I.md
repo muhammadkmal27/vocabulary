@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 123 Baris
 **Jumlah Kosa Kata Unik:** 335 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 14 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=eX_M_zjze8I)
 
 ---
@@ -545,6 +546,29 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 70 | `went` | `go` | Past Tense (V2) | pergi |
 | 71 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 72 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 14 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **turn in** (Phrasal Verb) — to submit something or to go to bed. *Example: we're are currently driving and there is a lot of turns in the mountains. So, I cannot go very fast. It is now the sun is starting to come out, but it is* | **turn in** (Phrasal Verb) — Menyerahkan atau pulang tidur. *Contoh: kami kini sedang memandu dan terdapat banyak selekoh di kawasan pergunungan ini, jadi saya tak boleh memandu terlalu laju. Sekarang matahari mulai terbit, tetapi cuaca masih* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: we're are currently driving and there is a lot of turns in the mountains. So, I cannot go very fast. It is now the sun is starting to come out, but it is* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: kami kini sedang memandu dan terdapat banyak selekoh di kawasan pergunungan ini, jadi saya tak boleh memandu terlalu laju. Sekarang matahari mulai terbit, tetapi cuaca masih* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: shopping cart, and when you get to the check out, when you go to check out, you go to the cashier and you pay at the cashier with cash or with credit card at* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: troli anda, dan apabila tiba di bahagian pembayaran keluar (checkout), anda pergi ke juruwang (cashier) dan bayar di kaunter dengan tunai atau kad kredit.* |
+| **come over** (Phrasal Verb) — to come to someone's house or place. *Example: You see that mist? The mist is coming over the mountain* | **come over** (Phrasal Verb) — Datang ke rumah atau tempat seseorang. *Contoh: Anda nampak kabus itu? Kabus sedang turun menyelubungi lereng pergunungan* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: Pouring the yogurt. I filled up the glass. Almost full. Almost full. Not full.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: Menuangkan yogurt. Saya mengisi cawan kaca ini. Hampir penuh, hampir penuh tapi belum penuh sepenuhnya.* |
+| **turn on** (Phrasal Verb) — to switch on a light, machine or device. *Example: India, South America. Turn on notifications. Notifications so that you could see when I post new videos. Okay. Thank you. So anyways guys, thank you* | **turn on** (Phrasal Verb) — Menghidupkan suis, lampu atau peralatan. *Contoh: India, Amerika Selatan. Aktifkan loceng pemberitahuan (notifications) supaya anda boleh tahu setiap kali saya muat naik video baru. Terima kasih semua kerana* |
+| **get ready** (Collocation / Pasangan Kata Lazim) — to prepare yourself for something. *Example: So, let's get ready. Let's get ready. Let's go.* | **get ready** (Collocation / Pasangan Kata Lazim) — Bersiap sedia. *Contoh: Jadi jom kita bersiap. Mari bersiap, jom!* |
+| **get dressed** (Collocation / Pasangan Kata Lazim) — to put on clothes. *Example: shaving. My face is now shaved. I'm clean. So, now let's get dressed. This* | **get dressed** (Collocation / Pasangan Kata Lazim) — Berpakaian. *Contoh: bercukur. Muka saya dah siap dicukur dan bersih. Sekarang mari pakai baju. Ini* |
+| **food court** (Collocation / Pasangan Kata Lazim) — an area with many food stalls or restaurants. *Example: ones. Glasses store. And this is like a food court. A food* | **food court** (Collocation / Pasangan Kata Lazim) — Medan selera. *Contoh: yang berbeza. Kedai cermin mata, dan ini seperti medan selera (food court).* |
+| **grocery store** (Collocation / Pasangan Kata Lazim) — a shop selling food and household goods. *Example: supertore. You can call it grocery store or supertore. Either one. In English, it's more normal to call it the supertore. That's the* | **grocery store** (Collocation / Pasangan Kata Lazim) — Kedai runcit. *Contoh: pasar raya besar (superstore). Anda boleh panggil kedai runcit (grocery store) atau superstore, mana-mana pun boleh. Dalam Bahasa Inggeris, lebih lazim dipanggil superstore. Di sana bahagian* |
+| **shopping cart** (Collocation / Pasangan Kata Lazim) — a metal or plastic cart used in a supermarket. *Example: deli. This is a shopping cart. You push the shopping cart.* | **shopping cart** (Collocation / Pasangan Kata Lazim) — Troli beli-belah. *Contoh: deli (makanan siap/daging). Ini troli beli-belah (shopping cart). Anda menolak troli beli-belah.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: the cashier. And now I'm in my vehicle. So, let's start driving back home. Okay, so we're driving right now and we're leaving the city.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Sekarang saya dah berada di dalam kenderaan saya. Jadi mari kita mula memandu pulang ke rumah. Baiklah, kami sedang memandu sekarang dan kami sedang meninggalkan kawasan bandar.* |
+| **get home** (Collocation / Pasangan Kata Lazim) — to arrive at home. *Example: Okay, so we got home. I have all my stuff here. I want to check the oil in* | **get home** (Collocation / Pasangan Kata Lazim) — Sampai ke rumah. *Contoh: Baiklah, kami dah sampai di rumah. Semua barang saya ada di sini. Saya nak periksa minyak enjin* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: So the words you learned today were you want to see that? Make sure to like, comment, and subscribe. And also, I really like when you guys tell me when* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Perkataan yang anda pelajari hari ini, anda nak tengok senarainya? Pastikan anda like, komen, dan langgan. Dan saya juga sangat suka apabila anda* |
 
 ---
 

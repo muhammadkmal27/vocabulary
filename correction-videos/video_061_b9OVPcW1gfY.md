@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 158 Baris
 **Jumlah Kosa Kata Unik:** 438 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 15 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=b9OVPcW1gfY)
 
 ---
@@ -697,6 +698,30 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 15 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get around** (Phrasal Verb) — to travel from place to place or to spread news. *Example: So, it was very very difficult for me to navigate and get around South Korea, but I figured it out and now I am a professional.* | **get around** (Phrasal Verb) — Bergerak dari satu tempat ke tempat lain atau tersebar. *Contoh: Jadi memang sangat-sangat susah untuk saya bergerak ke sana ke mari di Korea Selatan, tapi akhirnya saya berjaya faham dan sekarang saya dah pakar.* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: A big puffy winter jacket to cover my whole body from head to toe.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Jaket tebal musim sejuk yang besar untuk tutup seluruh badan saya dari hujung rambut sampai ke hujung kaki.* |
+| **end up** (Phrasal Verb) — to finally be in a particular place or situation. *Example: I ended up buying the one on the left since I thought it looked more unique.* | **end up** (Phrasal Verb) — Akhirnya berada dalam keadaan atau tempat tertentu. *Contoh: Akhirnya saya beli kasut di sebelah kiri sebab nampak lebih unik pada pandangan saya.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: If you guys want to get more videos like these, check out my Patreon because I post there three times a week.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Kalau korang nak dapatkan lebih banyak video macam ni, sertai Patreon saya kerana saya memuat naik video di sana tiga kali seminggu.* |
+| **clean up** (Phrasal Verb) — to tidy or clean a place. *Example: We are going to be learning English as I clean up my pronunciation, your accent, your rhythm, and your confidence.* | **clean up** (Phrasal Verb) — Mengemas atau membersihkan. *Contoh: Kita akan belajar bahasa Inggeris sambil memantapkan sebutan, slanga, intonasi, dan keyakinan diri korang.* |
+| **make a sentence** (Collocation / Pasangan Kata Lazim) — to form a complete sentence, usually in language learning. *Example: Make a sentence in the comments.* | **make a sentence** (Collocation / Pasangan Kata Lazim) — Membina ayat. *Contoh: Bina satu ayat di ruangan komen.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: If you guys want to hear about my trip to Bangkok or more about my trip to Korea, make sure to let me know in the comments that you want more slow English podcasts.* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Kalau korang nak dengar kisah perjalanan saya ke Bangkok atau lebih lanjut pasal percutian saya ke Korea, pastikan beritahu saya di ruangan komen yang korang nakkan lebih banyak episod audio siar bahasa Inggeris perlahan.* |
+| **talk about** (Collocation / Pasangan Kata Lazim) — to speak about something. *Example: Now, your final task for today is take out your phone, open up your camera, and record yourself talking about what you learned today.* | **talk about** (Collocation / Pasangan Kata Lazim) — Bercakap tentang. *Contoh: Sekarang, tugasan terakhir korang hari ini ialah keluarkan telefon, buka kamera, dan rakam diri korang bercakap tentang apa yang dipelajari hari ini.* |
+| **exchange student** (Istilah Khas / Frasa Adjektif) — a student who studies in another country or university for a period. *Example: Around three years ago, I was an exchange student in South Korea.* | **exchange student** (Istilah Khas / Frasa Adjektif) — Pelajar pertukaran yang menuntut di negara atau universiti lain buat sementara waktu. *Contoh: Kira-kira tiga tahun lepas, saya pernah jadi pelajar pertukaran di Korea Selatan.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: We also were able to see the changing of the guard.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Kami juga berpeluang menyaksikan upacara pertukaran pengawal istana.* |
+| **repeat after me** (Ungkapan Praktikal / Practical Expression) — used in a lesson to ask learners to say the same words. *Example: In this podcast, you will listen and then you will repeat after me.* | **repeat after me** (Ungkapan Praktikal / Practical Expression) — Ulangi selepas saya. *Contoh: Dalam audio siar ini, korang akan dengar dan kemudian ikut sebut selepas saya.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **in my case** (Ungkapan Praktikal / Practical Expression) — as it happened to me; in my situation. *Example: An exchange student is a student that studies in a different university, usually in a different country for one semester or even two, like in my case.* | **in my case** (Ungkapan Praktikal / Practical Expression) — Dalam kes saya atau bagi diri saya. *Contoh: Pelajar pertukaran ialah pelajar yang menyambung pelajaran di universiti lain, biasanya di negara berbeza selama satu semester atau malah dua semester, macam dalam situasi saya.* |
+| **have no idea** (Ungkapan Praktikal / Practical Expression) — to not know or understand something at all. *Example: My first time in South Korea, I had no idea how public transit worked.* | **have no idea** (Ungkapan Praktikal / Practical Expression) — Langsung tidak tahu atau tidak faham. *Contoh: Kali pertama saya sampai di Korea Selatan dulu, saya langsung tak tahu macam mana sistem pengangkutan awam berfungsi.* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: If you guys want to hear about my trip to Bangkok or more about my trip to Korea, make sure to let me know in the comments that you want more slow English podcasts.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Kalau korang nak dengar kisah perjalanan saya ke Bangkok atau lebih lanjut pasal percutian saya ke Korea, pastikan beritahu saya di ruangan komen yang korang nakkan lebih banyak episod audio siar bahasa Inggeris perlahan.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

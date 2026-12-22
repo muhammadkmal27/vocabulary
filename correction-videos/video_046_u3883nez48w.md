@@ -6,6 +6,7 @@
 **Kategori:** Daily Life
 **Jumlah Baris Subtitle:** 470 Baris
 **Jumlah Kosa Kata Unik:** 752 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 24 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=u3883nez48w)
 
 ---
@@ -1221,6 +1222,39 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 24 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **pull out** (Phrasal Verb) — to withdraw or take something out. *Example: Okay, so let me pull out the list.* | **pull out** (Phrasal Verb) — Menarik keluar atau menarik diri. *Contoh: Baiklah, biar saya keluarkan senarai barang.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, when we go to check out, they'll scan this barcode.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jadi, bila kita pergi ke kaunter bayaran nanti, mereka cuma akan imbas kod bar ini.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: Yeah, I guess we could go with that one.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Ya, saya rasa kita boleh ambil yang itu.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: That's what you want to look for.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Itu yang patut awak cari.* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: Uh I mean, I usually drink one a day, so Okay, we'll divide it in half, and then if these are up, you're going to have to go and fill these up cuz we do have a area to fill up the water bottles up a couple floors.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: pergi isi semula botol-botol ini sebab ada tempat isi air di tingkat atas. Jadi, kita tidak semestinya perlu pergi beli lagi.* |
+| **turn into** (Phrasal Verb) — to become something different. *Example: And all of a sudden, this video is turning into like me roasting Dasani, but I'm just telling you guys the facts.* | **turn into** (Phrasal Verb) — Bertukar menjadi sesuatu yang lain. *Contoh: Dan tiba-tiba video ini bertukar jadi sesi saya membahan Dasani, tapi saya cuma beritahu anda semua fakta sebenar.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: The other thing I noticed is that these bananas, this bunch of bananas, look completely different than the bananas that we get in North America.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Satu lagi perkara yang saya perasan ialah pisang-pisang ini, sesikat pisang ini, nampak berbeza sama sekali dengan pisang yang kami dapat di Amerika Utara.* |
+| **grocery store** (Collocation / Pasangan Kata Lazim) — a shop selling food and household goods. *Example: That means we need to go do some shopping at the grocery store.* | **grocery store** (Collocation / Pasangan Kata Lazim) — Kedai runcit. *Contoh: Ini bermakna kita perlu pergi membeli-belah di kedai runcit.* |
+| **shopping cart** (Collocation / Pasangan Kata Lazim) — a metal or plastic cart used in a supermarket. *Example: No, but we'll just grab a shopping cart.* | **shopping cart** (Collocation / Pasangan Kata Lazim) — Troli beli-belah. *Contoh: Tak, tapi kita ambil sahaja troli beli-belah.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: This looks like a melon, doesn't it?* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Ini nampak macam tembikai (melon), bukan?* |
+| **pay for** (Collocation / Pasangan Kata Lazim) — to give money for something. *Example: So, you kind of paying for a skin.* | **pay for** (Collocation / Pasangan Kata Lazim) — Membayar sesuatu. *Contoh: Jadi, macam bayar untuk kulit buah sajalah.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: And we're going to carry this all the way back.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Dan kita kena angkat benda ini sepanjang jalan balik nanti.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: But these bags feel like Feel that.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Tapi beg plastik ini terasa Rasa benda ini.* |
+| **all of a sudden** (Collocation / Pasangan Kata Lazim) — suddenly and unexpectedly. *Example: And all of a sudden, this video is turning into like me roasting Dasani, but I'm just telling you guys the facts.* | **all of a sudden** (Collocation / Pasangan Kata Lazim) — Tiba-tiba. *Contoh: Dan tiba-tiba video ini bertukar jadi sesi saya membahan Dasani, tapi saya cuma beritahu anda semua fakta sebenar.* |
+| **take a picture** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: me take a picture.* | **take a picture** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Biar saya ambil gambar.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: Look at all these different roots here.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Tengok pelbagai jenis ubi dan akar di sini.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: So let me know, do you guys want to see more videos with that camera from my POV and then explaining stuff in English using comprehensible input and also talking clearly and slowly.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Jadi beritahu saya, adakah anda nak tonton lebih banyak video menggunakan kamera itu dari POV saya sambil menerangkan sesuatu dalam bahasa Inggeris menggunakan kaedah input mudah difahami dan bercakap secara perlahan serta jelas.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to over 60 video lessons right away and I add three to five brand new lessons every week to keep the content fresh.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda mendapat akses serta-merta kepada lebih 60 pelajaran video dan saya menambah tiga hingga lima pelajaran baharu setiap minggu untuk memastikan kandungannya sentiasa segar.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: As you can see, there's nothing in my freezer and almost nothing in my fridge.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Seperti yang anda boleh lihat, tiada apa-apa di dalam peti beku saya dan hampir tiada apa-apa langsung di dalam peti sejuk saya.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know if you're from Brazil.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya jika anda berasal dari Brazil.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: It's low-key kind of heavy.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Sejujurnya agak berat juga.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure what these bananas are called.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti apa nama pisang ini.* |
+| **for now** (Ungkapan Praktikal / Practical Expression) — for the present time; temporarily. *Example: But for now, I'll just show you our beautiful view.* | **for now** (Ungkapan Praktikal / Practical Expression) — Buat masa sekarang atau sementara waktu. *Contoh: Tapi buat masa ini, saya tunjukkan dulu pemandangan indah kami.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: Let me know guys, what do you think of the POV?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Beritahu saya kawan-kawan, apa pendapat anda tentang sudut pandang kamera (POV) ini?* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

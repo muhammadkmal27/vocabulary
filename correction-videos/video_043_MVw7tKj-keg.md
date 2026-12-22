@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 325 Baris
 **Jumlah Kosa Kata Unik:** 605 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 24 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=MVw7tKj-keg)
 
 ---
@@ -977,6 +978,39 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 24 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **head to** (Phrasal Verb) — to go towards a place. *Example: Okay guys, so we're heading to Lumpini Park which is the biggest park in Bangkok, right?* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Baiklah semua, kita tengah menuju ke Taman Lumphini yang merupakan taman terbesar di Bangkok, kan?* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: We're about to get on the train there.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Kita dah nak naik kereta api ke sana.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: What do you think if I jump down there I'll be able to come out?* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Apa awak rasa kalau saya terjun ke bawah landasan tu, boleh panjat keluar balik tak?* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: Usually have to buy a drink to go up there.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Biasanya kena beli sekurang-kurangnya satu minuman untuk naik ke atas.* |
+| **look down on** (Phrasal Verb) — to think that someone or something is not as good as you. *Example: You can look down on it.* | **look down on** (Phrasal Verb) — Memandang rendah terhadap seseorang. *Contoh: Boleh pandang terus ke bawah dari atas kaca.* |
+| **look around** (Phrasal Verb) — to explore or inspect a place. *Example: Look around me and think of some adjectives to describe my environment, to describe the people, to describe me.* | **look around** (Phrasal Verb) — Melihat-lihat sekeliling atau meneroka tempat. *Contoh: Pandang sekeliling saya dan fikirkan kata sifat yang sesuai untuk gambarkan suasana, orang ramai dan diri saya.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: And then you have those lizards, the monitor lizards just walking around.* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: Dan kemudian ada biawak-biawak air yang merayap bebas di sekitar sini.* |
+| **blend in** (Phrasal Verb) — to resemble the people or things around you. *Example: They blend in very well with the ground here and their surroundings.* | **blend in** (Phrasal Verb) — Sebati atau menyamar dalam persekitaran. *Contoh: Warnanya sepadan dengan tanah dan persekitaran sekeliling.* |
+| **fall down** (Phrasal Verb) — to fall to the ground. *Example: As long as they don't like fall down a hill after or something or off a house.* | **fall down** (Phrasal Verb) — Jatuh ke bawah. *Contoh: Asalkan mereka tak jatuh terguling masuk gaung atau jatuh dari bangunan sudahlah.* |
+| **keep on** (Phrasal Verb) — to continue doing something. *Example: But I think we're going to keep on walking through this this really beautiful park cuz it's like a nice time of day to come.* | **keep on** (Phrasal Verb) — Terus melakukan sesuatu. *Contoh: Tapi rasanya kami nak teruskan berjalan menikmati taman yang indah ini sebab waktu sekarang memang sangat sesuai.* |
+| **everyday English** (Collocation / Pasangan Kata Lazim) — the English used in daily life. *Example: You'll learn the most important words that cover up to 95% of everyday English with clear definitions, real examples, and easy organization by topic and CEFR level.* | **everyday English** (Collocation / Pasangan Kata Lazim) — Bahasa Inggeris harian. *Contoh: Anda akan pelajari perkataan penting yang merangkumi sehingga 95% bahasa Inggeris harian berserta maksud jelas, contoh situasi sebenar, dan disusun kemas mengikut topik serta tahap CEFR yang bersesuaian.* |
+| **pay for** (Collocation / Pasangan Kata Lazim) — to give money for something. *Example: Yeah, I mean you pay for the view and also if you want food they have food as well.* | **pay for** (Collocation / Pasangan Kata Lazim) — Membayar sesuatu. *Contoh: Yalah, kita bayar untuk nikmati pemandangannya dan kalau nak makanan mereka ada sediakan juga.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It kind of looks like a snake when it swims like that.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Bila dia berenang macam tu nampak macam ular.* |
+| **have dinner** (Collocation / Pasangan Kata Lazim) — to eat the evening meal. *Example: Okay, so we're having dinner now.* | **have dinner** (Collocation / Pasangan Kata Lazim) — Makan malam. *Contoh: Baiklah, sekarang kita nak makan malam.* |
+| **good deal** (Collocation / Pasangan Kata Lazim) — an offer that gives good value for money. *Example: That seems like a good deal.* | **good deal** (Collocation / Pasangan Kata Lazim) — Tawaran yang berbaloi. *Contoh: Sangat berbaloi dan murah.* |
+| **step by step** (Collocation / Pasangan Kata Lazim) — gradually, one stage at a time. *Example: If you're serious about becoming fluent in English, I've built a full speaking and pronunciation course that shows you exactly what to do step by step.* | **step by step** (Collocation / Pasangan Kata Lazim) — Langkah demi langkah. *Contoh: Kalau anda serius nak fasih berbahasa Inggeris, saya dah bina kursus pertuturan dan sebutan lengkap yang tunjukkan apa yang perlu dibuat langkah demi langkah.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: You'll get an exclusive chat GPT prompt that allows you to master the pronunciation of any word, plus a clear practice structure, so you always know exactly how to study, what to focus on, and how to make real progress.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Anda akan dapat prompt khas ChatGPT untuk kuasai sebutan mana-mana perkataan serta struktur latihan yang teratur, supaya anda sentiasa tahu cara belajar, apa nak difokuskan dan capai kemajuan yang nyata.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: It all kind of all looks like pork to me, but And if you guys know what kind of meat these are, put it down in the comments.* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Semuanya nampak macam daging babi bagi saya, tapi kalau anda tahu jenis daging apa ni tulis di ruangan komen ya.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today we're going to be learning English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ini kita akan belajar bahasa Inggeris menggunakan kaedah input mudah faham (comprehensible input).* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: What do you think if I jump down there I'll be able to come out?* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Apa awak rasa kalau saya terjun ke bawah landasan tu, boleh panjat keluar balik tak?* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: Like I'm I'm not hot at all.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Saya langsung tak rasa panas.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to 80 plus video lessons right away, and I add three to five brand new lessons every week, so you can keep improving consistently.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda dapat akses segera ke 80 lebih video pelajaran dan saya tambah tiga hingga lima pelajaran baru setiap minggu supaya anda terus konsisten meningkat maju.* |
+| **I have no idea** (Ungkapan Praktikal / Practical Expression) — I do not know at all. *Example: You don't know how big this park is, how many square No, I have no idea.* | **I have no idea** (Ungkapan Praktikal / Practical Expression) — Saya tidak tahu langsung. *Contoh: Awak tak tahu ke berapa keluasan taman ini, berapa kilometer persegi... Tak, saya langsung tak tahu.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure what this is called.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti apa nama hidangan ini dipanggil.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 108 Baris
 **Jumlah Kosa Kata Unik:** 436 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 13 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=Dkg-9bQm7k8)
 
 ---
@@ -686,6 +687,28 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 104 | `wanted` | `want` | Past Tense (V2) | mahu / nak |
 | 105 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 106 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 13 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: It is night time out. Let me show you. So, you see now it's dark and it's night and there's like festivals going on in the historical center. So, that's where* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Hari sudah malam di luar. Mari saya tunjukkan kepada anda. Jadi anda boleh lihat sekarang hari dah gelap dan malam, dan nampaknya ada festival sedang berlangsung di pusat bersejarah. Jadi ke situlah* |
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: you don't have to worry about going out at night. Going out at night it's safe.* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: anda tak perlu bimbang untuk keluar pada waktu malam. Keluar waktu malam di sini selamat,* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, we just checked out checked out of the Airbnb. So, we gave the keys to the security and now we're driving. You can see it's kind of it's raining out.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: kami baru saja mendaftar keluar (checked out) dari Airbnb. Kami dah serahkan kunci kepada pengawal keselamatan dan sekarang kami sedang memandu. Anda boleh nampak cuaca di luar sedang hujan.* |
+| **set up** (Phrasal Verb) — to establish or arrange something. *Example: Pineapple papaya, watermelon. So people here at these markets set up stalls to sell fruit, vegetables, and other things. So you* | **set up** (Phrasal Verb) — Menyediakan atau menubuhkan. *Contoh: Nanas, betik, tembikai. Peniaga-peniaga di pasar ini membuka gerai (set up stalls) untuk menjual buah-buahan, sayur-sayuran, dan barangan lain. Anda* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: So this is a pallet, a wood palette. So these are all paintings. So we just finished going through the whole market. So now we're* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Ini adalah palet kayu. Dan ini semua lukisan karya seni (paintings). Kami baru saja selesai meredah seluruh pasar ini, dan sekarang kami* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: leaving. We just wanted to walk around and see it. We didn't really need to buy anything, but we ate breakfast here. But yeah, now we're leaving and we're* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: beredar keluar. Kami cuma nak berjalan-jalan melihat suasana, bukan nak beli apa-apa sangat kecuali bersarapan pagi di sini tadi. Sekarang kami nak keluar dan* |
+| **catch up** (Phrasal Verb) — to reach the same level or speed as someone or something. *Example: from, why you want to learn English, and watch this playlist to catch up on any words you've missed. Thank you. Bye.* | **catch up** (Phrasal Verb) — Menyusul atau mencapai tahap yang sama. *Contoh: berasal, kenapa anda mahu belajar bahasa Inggeris, dan tonton senarai main ini untuk pelajari mana-mana perkataan yang anda terlepas. Terima kasih dan selamat tinggal!* |
+| **worry about** (Collocation / Pasangan Kata Lazim) — to feel anxious about something. *Example: you don't have to worry about going out at night. Going out at night it's safe.* | **worry about** (Collocation / Pasangan Kata Lazim) — Risau tentang. *Contoh: anda tak perlu bimbang untuk keluar pada waktu malam. Keluar waktu malam di sini selamat,* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: We're going to a market now to just go and show you guys what a big big market looks like. This market is really one of the biggest I've seen and they have* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Sekarang kami menuju ke pasar untuk tunjukkan kepada anda semua bagaimana rupa pasar yang sangat besar. Pasar ini antara yang terbesar pernah saya lihat dan mereka menjual pelbagai* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: It's a coconut juice and I'm drinking it now. It's really good. And here I'm not sure what they're selling, but it looks like pig skin and it looks like a lot of* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: jus kelapa dan saya sedang meminumnya sekarang, sangat menyegarkan. Di sini saya tak berapa pasti apa yang dijual, tetapi nampak seperti kulit rangup dan nampaknya ramai* |
+| **I have no idea** (Ungkapan Praktikal / Practical Expression) — I do not know at all. *Example: ribs. These are all vegetables. You have peppers, cucumbers, carrots, oranges, I think, small onions, garlic. Oh, she also says those peas. I have no idea* | **I have no idea** (Ungkapan Praktikal / Practical Expression) — Saya tidak tahu langsung. *Contoh: dan tulang rusuk. Ini semua sayur-sayuran: ada cili lada, timun, lobak merah, limau, bawang kecil, bawang putih. Peniaga itu kata itu kacang pis. Saya tak pasti* |
+| **do the same** (Ungkapan Praktikal / Practical Expression) — to do the same thing as someone else. *Example: shelling. Everyone here is doing the same thing. This is a cart that you push. These are all carts that are used to carry like the vegetables and stuff* | **do the same** (Ungkapan Praktikal / Practical Expression) — Lakukan perkara yang sama. *Contoh: mengupas kulit kacang (shelling). Semua orang di sini melakukan perkara yang sama. Ini kereta tolak (cart) yang anda tolak, digunakan untuk mengangkut sayur-sayuran dan barangan* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: walking out. This is the exit. These are the top three countries you were from last video. Make sure to tell me which country you're from this video as well.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: sedang berjalan ke pintu keluar (exit). Ini tiga negara teratas penonton saya pada video lepas. Pastikan anda beritahu dari negara mana anda menonton video ini juga.* |
 
 ---
 

@@ -6,6 +6,7 @@
 **Kategori:** Beginner
 **Jumlah Baris Subtitle:** 480 Baris
 **Jumlah Kosa Kata Unik:** 846 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 25 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=E0bdcoSj9Q8)
 
 ---
@@ -1358,6 +1359,40 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 25 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: I think I'm going to go with this one.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Rasa macam nak ambil yang ini.* |
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: Leon is looking for some spoons, but I'm looking for a metal bowl.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Leon tengah cari sudu makan, tapi aku tengah cari mangkuk besi.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: Okay, so we've almost gone through the whole grocery store here.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Baiklah, kita dah hampir selesai pusing satu pasar raya ni.* |
+| **pick up** (Phrasal Verb) — to lift something, collect someone, or learn something informally. *Example: Okay, so I just uh picked up three 1 kilo containers of yogurt.* | **pick up** (Phrasal Verb) — Mengangkat sesuatu, menjemput seseorang, atau mempelajari sesuatu secara tidak formal. *Contoh: Okay, aku baru je ambil tiga bekas yogurt saiz 1 kilogram.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Just got into the taxi.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Dah selamat masuk dalam kereta teksi.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: Yeah, we're just going back home.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Tengah santai naik kereta balik ke apartmen.* |
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: It's a busier time since people are probably going out to eat or going home for lunch.* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: Waktu puncak sebab orang ramai keluar pergi makan tengah hari atau balik rumah waktu rehat.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: We just got back home.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Kita baru je sampai balik ke rumah.* |
+| **set up** (Phrasal Verb) — to establish or arrange something. *Example: Okay, you guys, I have set up my blender here.* | **set up** (Phrasal Verb) — Menyediakan atau menubuhkan. *Contoh: Baiklah kawan-kawan, saya dah pasang mesin pengisar baharu saya kat sini.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: And yeah, I'll show you guys what I got in a second here.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Sekejap lagi saya tunjuk apa makanan yang saya pesan.* |
+| **behind the scenes** (Idiom / Simpulan Bahasa) — in private, away from the public. *Example: Although the store looks calm and orderly, a great deal of work is required behind the scenes to keep the shelves stocked and the business operating efficiently.* | **behind the scenes** (Idiom / Simpulan Bahasa) — Di belakang tabir. *Contoh: Walaupun suasana pasar raya kelihatan tenang dan teratur, banyak kerja keras dilakukan di sebalik tabir untuk memastikan rak sentiasa dipenuhi stok dan urusan perniagaan berjalan dengan lancar dan cekap.* |
+| **the whole time** (Collocation / Pasangan Kata Lazim) — during the entire period of time. *Example: So these wheels are pointed like this the whole time.* | **the whole time** (Collocation / Pasangan Kata Lazim) — Sepanjang masa itu. *Contoh: Roda belakang menghala ke satu arah je sepanjang masa.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: Feel like that's pretty expensive for granola.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Tapi rasa macam agak mahal pula harga granola ni.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: And it looks like a good blender.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dan nampak macam pengisar yang berkualiti elok.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: And focus on the vocabulary that actually matters.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: dan terus fokus pada kosa kata yang betul-betul berguna dan praktikal.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: So, make sure you watch the whole video.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Pastikan korang tonton sampai habis ya.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: And now we're heading back home and we're leaving the grocery store.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Dan sekarang kita tinggalkan pasar raya untuk gerak pulang ke rumah.* |
+| **get home** (Collocation / Pasangan Kata Lazim) — to arrive at home. *Example: We've just got home.* | **get home** (Collocation / Pasangan Kata Lazim) — Sampai ke rumah. *Contoh: Kita dah selamat sampai kat rumah.* |
+| **take a break** (Collocation / Pasangan Kata Lazim) — to stop working for a short rest. *Example: Scenes like this are common when people share a meal, take a break from shopping, or enjoy convenient, ready-made food at home [clears throat] or in a dining area.* | **take a break** (Collocation / Pasangan Kata Lazim) — Berehat seketika. *Contoh: Pemandangan sebegini adalah perkara biasa apabila seseorang berkongsi hidangan, berehat selepas membeli-belah, atau menikmati makanan segera di rumah [berdehem] atau di ruang makan.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: You used to only be able to fill it up like right here, right?* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Dulu kau cuma boleh isi sampai paras ni je kan?* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: Greek yogurt, in my opinion, doesn't have like the best taste at all, but I don't eat it by itself.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Yogurt Greek ni pada pandangan saya rasa dia bukanlah sedap sangat kalau makan begitu sahaja, tapi saya memang tak makan kosong macam tu.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mula sekarang.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: Greek yogurt, in my opinion, doesn't have like the best taste at all, but I don't eat it by itself.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Yogurt Greek ni pada pandangan saya rasa dia bukanlah sedap sangat kalau makan begitu sahaja, tapi saya memang tak makan kosong macam tu.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: Low key, I'm kind of thirsty.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Tekak rasa dahaga betul sekarang ni.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know in the comments what you are having for dinner tonight.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Cuba beritahu saya kat ruangan komen apa menu makan malam korang hari ini.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

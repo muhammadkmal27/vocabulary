@@ -6,6 +6,7 @@
 **Kategori:** Comprehensible Input
 **Jumlah Baris Subtitle:** 232 Baris
 **Jumlah Kosa Kata Unik:** 411 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 22 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=ryHUL_7aAew)
 
 ---
@@ -684,6 +685,37 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 22 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **look up** (Phrasal Verb) — to look for information in a dictionary, book or phone. *Example: When I look up at it, I hurt my neck looking at it because it is so tall.* | **look up** (Phrasal Verb) — Mencari maklumat dalam kamus, buku atau telefon. *Contoh: Bila aku mendongak tengok atas, sampai sakit leher dibuatnya sebab terlalu tinggi.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: But yeah, let's walk around and see if we can get a different view of this building.* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: Tapi ya, jom kita jalan-jalan dan tengok sudut pemandangan lain bangunan ini.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: There might be multiple ways to get in.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Mungkin ada beberapa laluan untuk masuk.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Yo, I'm working on my channel right now.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Yo, aku tengah uruskan saluran aku sekarang.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: So, after you go up to someone and ask them for directions and they tell you the directions, you want to confirm the directions so you know where you're going.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Jadi selepas anda pergi bertanya arah kepada seseorang dan mereka menerangkannya, anda perlu sahkan semula arah tersebut supaya anda tahu hala tuju anda.* |
+| **take to** (Phrasal Verb) — to start to like someone or something. *Example: About how long will it take to walk there?* | **take to** (Phrasal Verb) — Mula menyukai seseorang atau sesuatu. *Contoh: Kira-kira berapa lama masa yang diambil untuk berjalan kaki ke sana?* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: Now, let's go on to the second scenario.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Sekarang, jom kita beralih ke situasi kedua.* |
+| **turn to** (Phrasal Verb) — to turn towards someone or to seek help from someone. *Example: And the final common mistake is turn left verse turn to left.* | **turn to** (Phrasal Verb) — Berpaling atau meminta pertolongan daripada seseorang. *Contoh: Dan kesilapan lazim terakhir ialah 'turn left' berbanding 'turn to left'.* |
+| **ask for** (Collocation / Pasangan Kata Lazim) — to request something. *Example: Today, we're going to be learning how to ask for directions and give directions in English.* | **ask for** (Collocation / Pasangan Kata Lazim) — Meminta sesuatu. *Contoh: Hari ini, kita akan belajar cara bertanyakan arah dan memberikan panduan arah dalam bahasa Inggeris.* |
+| **common mistakes** (Collocation / Pasangan Kata Lazim) — mistakes that many people often make. *Example: Then you will learn how to give directions, pronunciation for difficult words, common mistakes to avoid, and at the end, you'll have shadowing practice with me to improve your confidence in English.* | **common mistakes** (Collocation / Pasangan Kata Lazim) — Kesilapan lazim. *Contoh: Kemudian anda akan belajar cara memberi arah jalan, sebutan perkataan sukar, kesilapan lazim yang perlu dielakkan, dan di bahagian akhir, anda akan buat latihan teknik 'shadowing' bersama saya untuk tingkatkan keyakinan berbahasa Inggeris anda.* |
+| **everyday English** (Collocation / Pasangan Kata Lazim) — the English used in daily life. *Example: Get my 3,000 most common English words PDF and learn the words that help you understand everyday English.* | **everyday English** (Collocation / Pasangan Kata Lazim) — Bahasa Inggeris harian. *Contoh: Dapatkan PDF 3,000 perkataan bahasa Inggeris paling lazim saya dan pelajari perkataan yang membantu anda memahami pertuturan harian.* |
+| **talk about** (Collocation / Pasangan Kata Lazim) — to speak about something. *Example: After we have a slow English comprehensible input lesson, we will talk about directions.* | **talk about** (Collocation / Pasangan Kata Lazim) — Bercakap tentang. *Contoh: Selepas sesi input mudah faham bahasa Inggeris yang santai ini, kita akan bincangkan panduan arah.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: So make sure you stick around for that.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Jadi pastikan anda kekal menonton untuk bahagian itu nanti.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: And it looks like this area is under construction.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dan nampaknya kawasan ini masih dalam pembinaan.* |
+| **straight ahead** (Collocation / Pasangan Kata Lazim) — directly in front of you in the direction you are going. *Example: And you can also say go straight ahead, but you can never say go straightly ahead.* | **straight ahead** (Collocation / Pasangan Kata Lazim) — Terus ke hadapan. *Contoh: Dan anda juga boleh sebut 'go straight ahead', tetapi jangan sekali-kali sebut 'go straightly ahead'.* |
+| **keep practicing** (Collocation / Pasangan Kata Lazim) — to continue practising. *Example: Join my Patreon to keep practicing with extra English lessons and resources that help you improve faster.* | **keep practicing** (Collocation / Pasangan Kata Lazim) — Terus berlatih. *Contoh: Sertai Patreon saya untuk terus berlatih dengan pelajaran tambahan dan bahan rujukan yang membantu anda maju lebih cepat.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: In this video, we'll have a slow English comprehensible input vlog.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Dalam video ini, kita akan mulakan dengan vlog input mudah faham bahasa Inggeris secara santai.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure if you can hear the sounds of that machine working, but that building is being demolished.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti sama ada anda boleh dengar bunyi jentera itu bekerja, tapi bangunan itu memang sedang dirobohkan.* |
+| **stick around** (Ungkapan Praktikal / Practical Expression) — to stay in a place for a while. *Example: So make sure you stick around for that.* | **stick around** (Ungkapan Praktikal / Practical Expression) — Tunggu atau duduk sebentar di sini. *Contoh: Jadi pastikan anda kekal menonton untuk bahagian itu nanti.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: As you can see, the vehicles are too big to fit within the shoulder, so they are parked a little bit on the road.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Seperti yang anda lihat, kenderaan terlalu besar untuk muat dalam bahu jalan, jadi ia diparkir sedikit memakan jalan.* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: The link to my channel will be in the description, so make sure to subscribe and watch the videos there.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Pautan ke saluran saya ada di ruangan penerangan, jadi pastikan anda melanggan dan menonton video di sana.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

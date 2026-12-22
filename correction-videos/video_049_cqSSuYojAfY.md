@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 507 Baris
 **Jumlah Kosa Kata Unik:** 776 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 23 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=cqSSuYojAfY)
 
 ---
@@ -1238,6 +1239,38 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 23 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: But, we are not looking for ice.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Tapi, kita bukan mencari ais.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: I think I want something not carbonated, so I'm going to go with OJ.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Saya rasa saya nak sesuatu yang tidak berkarbonat, jadi saya mungkin pilih jus oren (OJ).* |
+| **warm up** (Phrasal Verb) — to prepare your body for exercise or to heat something up. *Example: These are lunches you can warm up and these you can probably eat cold, but I think they taste better warmed up and these are toasties, like sandwiches.* | **warm up** (Phrasal Verb) — Melakukan pemanasan atau memanaskan sesuatu. *Contoh: Ini adalah set makan tengah hari yang boleh anda panaskan dan yang ini mungkin boleh dimakan sejuk, tapi saya rasa lebih sedap dipanaskan dahulu dan ini adalah sandwic bakar (toasties).* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: We have our stuff, so we're about to check out.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Kita dah dapat barang-barang kita, jadi kita nak pergi bayar sekarang.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: Okay, guys, we just got back from the convenience store.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Baiklah semua, kita baru sahaja kembali dari kedai serbaneka.* |
+| **move on** (Phrasal Verb) — to move forward or to progress to something new. *Example: Now let's move on to the dessert.* | **move on** (Phrasal Verb) — Meneruskan hidup atau beralih ke perkara lain. *Contoh: Sekarang jom kita beralih ke pencuci mulut pula.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: They kind of look like onion rings.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Rupa bentuknya macam gegelang bawang (onion rings).* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: Each topic has beginner, intermediate, and advanced versions, and you can now learn English and Spanish depending on your goals.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Setiap topik mempunyai versi pemula, pertengahan, dan lanjutan, dan kini anda boleh belajar bahasa Inggeris serta bahasa Sepanyol mengikut matlamat anda.* |
+| **build confidence** (Collocation / Pasangan Kata Lazim) — to increase your belief in your own abilities. *Example: Over time, you can build confidence, have smoother conversations, and hesitate less when it really matters.* | **build confidence** (Collocation / Pasangan Kata Lazim) — Membina keyakinan. *Contoh: Lama-kelamaan, anda boleh bina keyakinan, berbual dengan lebih lancar, dan kurang teragak-agak apabila tiba waktu penting.* |
+| **convenience store** (Collocation / Pasangan Kata Lazim) — a small shop open long hours selling daily goods. *Example: Okay, guys, we just got back from the convenience store.* | **convenience store** (Collocation / Pasangan Kata Lazim) — Kedai serbaneka. *Contoh: Baiklah semua, kita baru sahaja kembali dari kedai serbaneka.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: Hopefully, it's cooked all the way.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Harap-harap ia masak sepenuhnya.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: You have to respect food and you have to make sure everything is cooked and all bacteria and stuff is dead before you eat it.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Awak kena hargai makanan dan pastikan semuanya dimasak elok dan semua bakteria mati sebelum awak makan makanan tersebut.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I feel like some sort of berry would have been nicer.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Saya rasa kalau perisa buah beri mungkin lebih sedap.* |
+| **in a rush** (Collocation / Pasangan Kata Lazim) — hurrying to do something. *Example: I think if you're in a rush or something or if you have a short break or short lunch, this is a good option cuz there's so much selection there.* | **in a rush** (Collocation / Pasangan Kata Lazim) — Terburu-buru atau tergesa-gesa. *Contoh: Saya rasa kalau anda tergesa-gesa atau ada waktu rehat pendek untuk makan tengah hari, ini pilihan yang baik sebab ada terlalu banyak pilihan di sana.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today, we're going to be learning easy English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ini, kita akan belajar bahasa Inggeris mudah menggunakan input yang mudah difahami (comprehensible input).* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: I'm calling because the air conditioning isn't working at all, and the room is uncomfortably hot.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Saya menelefon kerana penyaman udara langsung tidak berfungsi, dan bilik ini terasa sangat panas dan tidak selesa.* |
+| **make it easy** (Istilah Khas / Frasa Adjektif) — to make something easier to do or understand. *Example: So that made it easier to eat.* | **make it easy** (Istilah Khas / Frasa Adjektif) — Memudahkan sesuatu perkara. *Contoh: Jadi itu menjadikannya lebih mudah dimakan.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: You get instant access to over 60 video lessons right away, and I add three to five brand new lessons every week to keep the content fresh.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Anda mendapat akses serta-merta kepada lebih 60 pelajaran video, dan saya menambah tiga hingga lima pelajaran baharu setiap minggu untuk memastikan kandungannya sentiasa segar.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: There are many choices, so I'm not sure what I want, but I'll choose one and you guys will see me eat it, try it, and rate it.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Ada banyak pilihan, jadi saya tak pasti apa yang saya nak, tapi saya akan pilih satu dan anda semua akan lihat saya makan, cuba, dan beri penilaian padanya.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Yes, of course.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Ya, sudah tentu.* |
+| **sounds good** (Ungkapan Praktikal / Practical Expression) — used to agree with a suggestion. *Example: Sounds good.* | **sounds good** (Ungkapan Praktikal / Practical Expression) — Bunyinya bagus. *Contoh: Kedengaran menyelerakan.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: But right now, it's just It is too sweet for me, in my opinion.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Tapi sekarang ini ia terlalu manis untuk tekak saya, pada pandangan saya.* |
+| **for sure** (Ungkapan Praktikal / Practical Expression) — definitely; certainly. *Example: This is like I would eat this again, for sure.* | **for sure** (Ungkapan Praktikal / Practical Expression) — Sudah pasti atau memang. *Contoh: Hidangan ini memang saya akan makan lagi, pasti.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

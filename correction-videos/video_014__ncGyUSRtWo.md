@@ -6,6 +6,7 @@
 **Kategori:** Comprehensible Input
 **Jumlah Baris Subtitle:** 319 Baris
 **Jumlah Kosa Kata Unik:** 634 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 25 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=_ncGyUSRtWo)
 
 ---
@@ -1034,6 +1035,40 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 25 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **head to** (Phrasal Verb) — to go towards a place. *Example: But yeah, let's head to the mountain, Mount Mua.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Tapi ya, mari kita menuju ke gunung, Gunung Mua.* |
+| **come up** (Phrasal Verb) — to arise or be mentioned. *Example: I think he's coming up maybe after, but he's having crapping issues.* | **come up** (Phrasal Verb) — Timbul atau dibangkitkan. *Contoh: Saya rasa dia mungkin naik selepas ini, tetapi dia mengalami kekejangan otot (cramping).* |
+| **get up** (Phrasal Verb) — to get out of bed or stand up. *Example: At the top here, it was a little difficult to get up here.* | **get up** (Phrasal Verb) — Bangun dari katil atau tempat duduk. *Contoh: Di bahagian puncak ini, agak sukar sedikit untuk naik ke sini.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: I had to go through there, but uh yeah, now I'm up here.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Saya terpaksa melalui celah batu di situ, tetapi ya, sekarang saya sudah sampai di atas.* |
+| **walk along** (Phrasal Verb) — to walk beside or along something such as a road, beach or river. *Example: Many people are climbing up and down the stone stairs while carefully walking along the edge of the mountain.* | **walk along** (Phrasal Verb) — Berjalan sepanjang sesuatu (pantai, jalan, sungai). *Contoh: Ramai orang mendaki naik dan turun anak tangga batu sambil berhati-hati berjalan di sepanjang pinggir gunung.* |
+| **stand out** (Phrasal Verb) — to be very noticeable or different from others. *Example: The pagoda looks small from far away, but it stands out clearly against the bright sky.* | **stand out** (Phrasal Verb) — Menonjol atau mudah dilihat. *Contoh: Pagoda itu kelihatan kecil dari kejauhan, tetapi ia terserlah jelas dilatari langit yang cerah.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: I think we should go back.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Saya rasa kita patut pulang.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: He needs to get in the gym again.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Dia kena mula pergi ke gim semula.* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: And now, I am going to put on my hat because it is super sunny.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Dan sekarang mak nak pakai topi sebab cuaca sangat panas terik.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: Yeah, now we're ready to go on the boat here.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Ya, sekarang kami sudah bersedia untuk menaiki bot di sini.* |
+| **take a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: But right now we stopped to take a look at these boats.* | **take a look** (Collocation / Pasangan Kata Lazim) — Melihat atau memeriksa sesuatu. *Contoh: Tetapi sekarang kami berhenti seketika untuk melihat bot-bot ini.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: And Leon didn't make it up, so we'll see if we find him on the way down.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Dan Leon tidak sempat sampai ke atas, jadi kita tengok sama ada kita akan jumpa dia dalam perjalanan turun.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: So, read along and really focus on your accent and pronunciation.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Jadi, baca bersama-sama dan beri tumpuan sepenuhnya pada aksen dan sebutan anda.* |
+| **up and down** (Collocation / Pasangan Kata Lazim) — moving between higher and lower positions. *Example: Many people are climbing up and down the stone stairs while carefully walking along the edge of the mountain.* | **up and down** (Collocation / Pasangan Kata Lazim) — Naik turun atau ke atas dan ke bawah. *Contoh: Ramai orang mendaki naik dan turun anak tangga batu sambil berhati-hati berjalan di sepanjang pinggir gunung.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: So, that is what the lotus flowers look like when they bloom.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Jadi, begitulah rupanya bunga teratai apabila ia mekar.* |
+| **out of shape** (Collocation / Pasangan Kata Lazim) — not physically fit. *Example: He I didn't know he was that out of shape.* | **out of shape** (Collocation / Pasangan Kata Lazim) — Tidak cergas atau kurang sihat. *Contoh: Saya tak sangka stamina dia seteruk itu.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: Feel like you can see me from a mile away.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Rasa macam orang boleh nampak saya dari jarak satu batu.* |
+| **all of a sudden** (Collocation / Pasangan Kata Lazim) — suddenly and unexpectedly. *Example: Isn't it like like how can you go like most of your life don't burn your scalp and then all of a sudden you burn your scalp?* | **all of a sudden** (Collocation / Pasangan Kata Lazim) — Tiba-tiba. *Contoh: Bukankan pelik, macam mana sepanjang hidup kita tak pernah terbakar kulit kepala dan tiba-tiba saja ia terbakar?* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back everyone to another comprehensible input blog.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali semua ke satu lagi vlog input mudah difahami.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: Unfortunately, Leon was not able to make it this high.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Malangnya, Leon tidak mampu mendaki setinggi ini.* |
+| **on my way** (Ungkapan Praktikal / Practical Expression) — travelling or about to arrive. *Example: Okay, so we just stopped on the side of the road on our way to Mua Cave and Mua Mountain.* | **on my way** (Ungkapan Praktikal / Practical Expression) — Sedang dalam perjalanan atau hampir tiba. *Contoh: Baiklah, jadi kami baru sahaja berhenti di tepi jalan dalam perjalanan ke Gua Mua dan Gunung Mua.* |
+| **make it to** (Ungkapan Praktikal / Practical Expression) — to manage to arrive at a place or event. *Example: You can see a lot of people down there walking, but we need to make it to the top up there.* | **make it to** (Ungkapan Praktikal / Practical Expression) — Berjaya sampai ke sesuatu tempat atau acara. *Contoh: Anda boleh nampak ramai orang berjalan di bawah sana, tetapi kita perlu sampai ke puncaknya di atas sana.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: And I believe that they are not in bloom at the moment, as you can see, but that pink one over there is Yeah, is a lotus.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Dan saya percaya bunga-bunga ini belum mekar buat masa sekarang seperti yang anda lihat, tetapi yang berwarna merah jambu di sana itu ya, adalah bunga teratai.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure if you can hear that creaking, but that bench is creaking a lot.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tidak pasti jika anda boleh mendengar bunyi berkeriut itu, tetapi bangku itu berkeriut kuat.* |
+| **for now** (Ungkapan Praktikal / Practical Expression) — for the present time; temporarily. *Example: Yeah, for now we're on the on the river.* | **for now** (Ungkapan Praktikal / Practical Expression) — Buat masa sekarang atau sementara waktu. *Contoh: Ya, buat masa ini kami sudah berada di atas sungai.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

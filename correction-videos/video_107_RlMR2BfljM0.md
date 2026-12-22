@@ -6,6 +6,7 @@
 **Kategori:** Vocabulary
 **Jumlah Baris Subtitle:** 110 Baris
 **Jumlah Kosa Kata Unik:** 360 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 17 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=RlMR2BfljM0)
 
 ---
@@ -554,6 +555,32 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 79 | `writing` | `write` | Continuous / Gerund (-ing) | menulis |
 | 80 | `wrote` | `write` | Past Tense (V2) | menulis |
 | 81 | `yawning` | `yawn` | Continuous / Gerund (-ing) | menguap |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 17 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go together** (Phrasal Verb) — to match each other or to happen together. *Example: close. Close. Close. Remember, if you open something, you usually have to close it. So, they usually go together. Open and close.* | **go together** (Phrasal Verb) — Sepadan atau sesuai bersama; berlaku serentak. *Contoh: menutup (to close). Tutup, tutup. Ingat, kalau anda buka sesuatu, biasanya anda kena tutupkannya semula. Jadi kedua-duanya berpasangan: buka (open) dan tutup (close).* |
+| **go to sleep** (Phrasal Verb) — to start sleeping. *Example: hammock. Going to sleep. And this is waking* | **go to sleep** (Phrasal Verb) — Pergi tidur atau mula tidur. *Contoh: buaian buai (hammock). Masuk tidur. Dan ini pula bangun* |
+| **wake up** (Phrasal Verb) — to stop sleeping or to become aware of something. *Example: Waking up. I am waking up now. Now let's learn to wash. To wash. So you could* | **wake up** (Phrasal Verb) — Bangun daripada tidur atau sedar. *Contoh: Bangun tidur. Saya sedang bangun sekarang. Sekarang mari belajar membasuh/mencuci (to wash). Anda boleh* |
+| **lie down** (Phrasal Verb) — to lie on a bed or surface to rest. *Example: down. Lying down. It's not sleeping, but it's just lying* | **lie down** (Phrasal Verb) — Berbaring untuk berehat. *Contoh: (lying down). Baring. Bukan tidur, cuma sekadar berbaring rehat* |
+| **turn that frown upside down** (Idiom / Simpulan Bahasa) — to change a sad or angry expression into a smile. *Example: frown. Frown. And there's also a very popular saying, turn that frown upside down. So, turn that frown into a smile. Frown. Another emotion is laughing. An* | **turn that frown upside down** (Idiom / Simpulan Bahasa) — Menukar wajah muram atau sedih menjadi senyuman. *Contoh: muka masam/berkerut (frown). Ada peribahasa Inggeris yang sangat popular: 'turn that frown upside down', maksudnya ubah muka masam itu menjadi senyuman. Emosi seterusnya ialah ketawa (laughing). Satu* |
+| **in between** (Collocation / Pasangan Kata Lazim) — in the space or time between two things. *Example: jogging. It's a little bit different than running or walking. Jogging. It's in between running. Walking.* | **in between** (Collocation / Pasangan Kata Lazim) — Di antaranya atau di pertengahan. *Contoh: berjoging (jogging). Ia agak berbeza sedikit daripada berlari atau berjalan. Joging kelajuannya di pertengahan antara berlari dan berjalan.* |
+| **listen to** (Collocation / Pasangan Kata Lazim) — to pay attention to sounds or someone speaking. *Example: listening. I am listening to music. I'm listening to music. Okay, so this is* | **listen to** (Collocation / Pasangan Kata Lazim) — Mendengar sesuatu. *Contoh: mendengar (listening). Saya sedang mendengar muzik. Mendengar muzik. Baiklah, yang ini pula* |
+| **watch TV** (Collocation / Pasangan Kata Lazim) — to watch television. *Example: watching TV. I'm watching the television. TV. The TV. I'm watching.* | **watch TV** (Collocation / Pasangan Kata Lazim) — Menonton televisyen. *Contoh: menonton televisyen (watching TV). Saya sedang menonton TV. Menonton (watching).* |
+| **free time** (Collocation / Pasangan Kata Lazim) — time when you are not working or studying. *Example: very sunny. And what is one of your favorite hobbies to do? What do you like doing on your free time? I literally can only sleep. You hear that? That's him.* | **free time** (Collocation / Pasangan Kata Lazim) — Masa lapang. *Contoh: sangat cerah. Dan apakah antara hobi kegemaran yang awak suka buat pada masa lapang? Saya betul-betul cuma boleh tidur saja'. Nampak kan, anak patung itu bersuara!* |
+| **talk to** (Collocation / Pasangan Kata Lazim) — to speak to someone. *Example: day to the camera when I talk to you guys is talking to I'm talking. Talk.* | **talk to** (Collocation / Pasangan Kata Lazim) — Bercakap dengan seseorang. *Contoh: hari di hadapan kamera bila saya bercakap dengan anda semua adalah bercakap (talk).* |
+| **talk about** (Collocation / Pasangan Kata Lazim) — to speak about something. *Example: Now let's talk about buying and selling. Buy and sell. Here you could see I'm on* | **talk about** (Collocation / Pasangan Kata Lazim) — Bercakap tentang. *Contoh: Sekarang mari pelajari membeli dan menjual (buy and sell). Anda boleh lihat saya sedang melayari laman* |
+| **daily life** (Collocation / Pasangan Kata Lazim) — the ordinary things that happen in your life every day. *Example: And also do you guys want more traveling videos of me traveling places or just daily life vlogging? And also what level of English are you so I can make videos* | **daily life** (Collocation / Pasangan Kata Lazim) — Kehidupan harian. *Contoh: Dan juga adakah anda mahukan lebih banyak video kembara saya ke pelbagai tempat atau sekadar vlog kehidupan seharian? Serta apakah tahap penguasaan Bahasa Inggeris anda supaya saya dapat hasilkan video* |
+| **good at** (Istilah Khas / Frasa Adjektif) — skilled at something. *Example: Oh, Canada. Now I am drawing. I'm drawing. I am not good at drawing. I'm* | **good at** (Istilah Khas / Frasa Adjektif) — Pandai atau mahir dalam sesuatu. *Contoh: O Canada... Sekarang saya sedang melukis (drawing). Saya sedang melukis. Saya tak berapa pandai melukis, saya* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: of comprehensible input, make sure to follow my English Instagram. And if you want to just see me, my personal life, make sure to follow my personal* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: 'comprehensible input', pastikan anda ikuti akaun Instagram Bahasa Inggeris saya. Dan jika anda ingin melihat kehidupan peribadi saya, bolehlah ikuti Instagram peribadi* |
+| **you did well** (Ungkapan Praktikal / Practical Expression) — used to praise someone for doing something well. *Example: movie, a speech. You clap. Clapping means good job. You did well. Clapping* | **you did well** (Ungkapan Praktikal / Practical Expression) — Kamu melakukannya dengan baik. *Contoh: tayangan filem atau ucapan. Tepukan bermaksud 'syabas' dan 'tahniah'. Namun tepuk tangan* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: bit tired, but I'm okay. What do you think of the weather today? Is it nice?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: sedikit tapi tak mengapa. Apa pendapat awak tentang cuaca hari ini? Elok tak?* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: watching. Make sure to like, comment, subscribe. I'll see you guys in the next video. Bye.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: menonton. Pastikan anda tekan like, komen, dan langgan. Jumpa anda semua dalam video akan datang. Selamat tinggal!* |
 
 ---
 

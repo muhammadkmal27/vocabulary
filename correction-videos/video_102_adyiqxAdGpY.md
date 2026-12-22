@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 148 Baris
 **Jumlah Kosa Kata Unik:** 530 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 13 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=adyiqxAdGpY)
 
 ---
@@ -846,6 +847,28 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 136 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 137 | `working` | `work` | Continuous / Gerund (-ing) | kerja / berfungsi |
 | 138 | `works` | `work` | Kata Kerja Present (-s/-es) | kerja / berfungsi |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 13 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: with water. We're just looking for somewhere to park the car and then we'll go and look at the view. Check out this view. Then I took my coat off cuz it's* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: yang berair. Kami cuma sedang mencari tempat letak kereta dan selepas itu kami akan pergi menikmati pemandangan. Lihatlah pemandangan ini! Saya dah buka kot saya kerana cuaca* |
+| **fall over** (Phrasal Verb) — to trip or fall to the ground. *Example: This is a rail, a guard rail to keep you from falling over or going over. But this is a bench, and you could sit down on the bench. So, you could say, "I'm* | **fall over** (Phrasal Verb) — Tersungkur atau terjatuh. *Contoh: Ini adalah susur penghadang (guard rail) bagi mengelakkan anda daripada terjatuh. Dan ini sebuah bangku, dan anda boleh duduk di atas bangku ini. Anda boleh sebut, 'I'm* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: This is a rail, a guard rail to keep you from falling over or going over. But this is a bench, and you could sit down on the bench. So, you could say, "I'm* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Ini adalah susur penghadang (guard rail) bagi mengelakkan anda daripada terjatuh. Dan ini sebuah bangku, dan anda boleh duduk di atas bangku ini. Anda boleh sebut, 'I'm* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: to go maybe grab something to eat again and just check out what's in the mall.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: pergi cari makanan lagi dan lihat apa yang menarik di dalam kompleks beli-belah ini.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: is called an escalator. It's an escalator that goes up. And these are different stores in the mall. This is all glass. So, this is a glass a glass* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: ini dipanggil eskalator (escalator). Eskalator yang bergerak ke atas. Dan ini adalah pelbagai kedai di dalam kompleks beli-belah. Ini cermin kaca, iaitu dinding* |
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: $151 for a JBL Flip. That's a lot. The power. The power. It's all dark. The power went out. So now there's no more power. Hopefully it comes back or else* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: 151 dolar untuk sebuah JBL Flip, agak mahal! Bekalan elektrik... elektrik terputus! Semuanya gelap gelita. Bekalan elektrik terputus ('power went out'). Tiada lagi elektrik. Harap-harap bekalan pulih semula, jika tidak* |
+| **come back** (Phrasal Verb) — to return. *Example: $151 for a JBL Flip. That's a lot. The power. The power. It's all dark. The power went out. So now there's no more power. Hopefully it comes back or else* | **come back** (Phrasal Verb) — Kembali. *Contoh: 151 dolar untuk sebuah JBL Flip, agak mahal! Bekalan elektrik... elektrik terputus! Semuanya gelap gelita. Bekalan elektrik terputus ('power went out'). Tiada lagi elektrik. Harap-harap bekalan pulih semula, jika tidak* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: now we're done in the mall and we saw the stuff we needed to see. We just walked around, saw a few s few shops, and now we're heading back out back to* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: sekarang kami selesai di pusat beli-belah dan dah lihat apa yang ingin dilihat. Kami cuma berjalan-jalan melihat beberapa buah kedai, dan sekarang kami menuju keluar ke* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: the car to go back to the Airbnb. Okay, so we're in the Airbnb now. So, we could learn a few words while you're here. Again, we've covered this. This is a* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: kereta untuk pulang ke Airbnb kami. Sekarang kami dah sampai di Airbnb, jadi kita boleh belajar beberapa perkataan sementara berada di sini. Sekali lagi kita ulang kaji: ini sebuah* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: of hot dogs here, but I went with the foot long original hot dog. And there's also onions and other sauces she puts on it at the end. And what you got? You got* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: hot dog di sini, tetapi saya pilih 'foot-long original hot dog'. Dan terdapat juga bawang dan sos-sos lain yang diletakkan di atasnya. Dan kau beli apa? Kau beli* |
+| **food court** (Collocation / Pasangan Kata Lazim) — an area with many food stalls or restaurants. *Example: little small restaurants. And in the middle is where you eat the food court.* | **food court** (Collocation / Pasangan Kata Lazim) — Medan selera. *Contoh: merupakan restoran-restoran kecil, dan bahagian tengah ialah tempat duduk medan selera.* |
+| **supposed to** (Istilah Khas / Frasa Adjektif) — expected or required to do something. *Example: suit. It's mostly This is just men's clothes. Another suit store. This is a Formula 1 race car. And this, I'm pretty sure, is supposed to be KFC. Okay, so* | **supposed to** (Istilah Khas / Frasa Adjektif) — Sepantutnya atau dijangka melakukan sesuatu. *Contoh: sut pakaian lelaki. Satu lagi kedai sut. Ini adalah kereta lumba Formula 1. Dan ini saya pasti sepatutnya restoran KFC. Baiklah,* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: Okay, so I'm in the bus station about to go on my bus. If you guys made it this far, make sure to tell me which country you're from, and these were the top* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Baiklah, sekarang saya di stesen bas bersedia untuk menaiki bas saya. Jika anda menonton sampai ke tahap ini, pastikan beritahu dari negara mana anda berasal. Ini senarai teratas negara* |
 
 ---
 

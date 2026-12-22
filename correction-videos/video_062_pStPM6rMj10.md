@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 660 Baris
 **Jumlah Kosa Kata Unik:** 899 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 25 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=pStPM6rMj10)
 
 ---
@@ -1435,6 +1436,40 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 25 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **break up** (Phrasal Verb) — to end a relationship or to disperse. *Example: My boy did that with his girl like and then broke up with her.* | **break up** (Phrasal Verb) — Berpisah atau bersurai. *Contoh: Kawan saya pernah buat lukisan macam tu dengan pasangan dia lepas tu putus cinta.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: The main Hungai streets over there, but we're just going through this side alley here.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Jalan utama Hongdae kat sebelah sana, tapi kami lalu lorong tepi sebelah sini saja.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: There's like a construction barrier here, so you can't go on the other side.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Ada penghadang tapak pembinaan kat sini, jadi korang tak boleh masuk ke seberang.* |
+| **go ahead** (Phrasal Verb) — to proceed or to do what you planned. *Example: Yeah, let's go ahead and do that.* | **go ahead** (Phrasal Verb) — Teruskan atau buatlah. *Contoh: Ya, jom kita cuba sekarang.* |
+| **take to** (Phrasal Verb) — to start to like someone or something. *Example: What's the first step you're going to take to achieve it?* | **take to** (Phrasal Verb) — Mula menyukai seseorang atau sesuatu. *Contoh: Apakah langkah pertama yang akan awak ambil untuk mencapainya?* |
+| **give away** (Phrasal Verb) — to give something to someone for free or to reveal something secret. *Example: Easy Speak AI is giving away 10 free one-month trials to viewers of this video.* | **give away** (Phrasal Verb) — Menghadiahkan sesuatu secara percuma atau mendedahkan rahsia. *Contoh: Easy Speak AI memberikan 10 percubaan percuma selama sebulan kepada penonton video ini.* |
+| **sign up** (Phrasal Verb) — to register for something. *Example: Make sure you sign up for Easy Speak AI using my link in the description.* | **sign up** (Phrasal Verb) — Mendaftar. *Contoh: Pastikan korang mendaftar di Easy Speak AI menggunakan pautan saya di ruang penerangan.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: Really, if you guys are serious about learning English and you want to practice your speaking, check out my Patreon in the description where you get three new videos a week.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Sebenarnya kalau korang betul-betul serius nak belajar bahasa Inggeris dan nak latih pertuturan korang, lawati Patreon saya di ruang penerangan di mana korang akan dapat tiga video baru setiap minggu.* |
+| **stand up for** (Phrasal Verb) — to defend or support someone or something. *Example: She stood up for herself.* | **stand up for** (Phrasal Verb) — Mempertahankan atau menyokong seseorang atau sesuatu prinsip. *Contoh: Dia mempertahankan maruah dirinya.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: No, but usually I go with bulgogi boneless with fries, but it's not like that much.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Taklah, tapi biasanya saya pilih ayam tanpa tulang perisa bulgogi dengan kentang goreng, cuma kuantitinya taklah banyak sangat.* |
+| **plan for** (Collocation / Pasangan Kata Lazim) — to arrange for something in the future. *Example: What's the first thing we need to do today or do we have any plans for today?* | **plan for** (Collocation / Pasangan Kata Lazim) — Merancang untuk. *Contoh: Apa perkara pertama yang kita kena buat hari ini atau kita ada apa-apa rancangan untuk hari ini?* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: But I feel like I don't want something pure sweet like this.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Tapi rasanya saya tak nak makanan yang manis semata-mata macam ni.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: And this area up here is like my favorite area to go or was my favorite area to go, but it looks like they've completely blocked it off.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dan kawasan atas ni dulu tempat paling saya gemar kunjungi, tapi nampaknya mereka dah tutup kawasan ni sepenuhnya dengan penghadang.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: What kind of areas are you thinking about improving or focusing on in the new year?* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Bidang apa yang awak ingin perbaiki atau beri tumpuan pada tahun baru nanti?* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: Make sure you sign up for Easy Speak AI using my link in the description.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Pastikan korang mendaftar di Easy Speak AI menggunakan pautan saya di ruang penerangan.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: It starts from like way back there, but the main part is up here, and you can just walk like the whole way all the way to like the end of Hung Day.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Ia bermula dari jauh di belakang sana, tapi bahagian utamanya di sebelah depan ni, dan korang boleh jalan kaki terus sampai ke hujung kawasan Hongdae.* |
+| **these days** (Collocation / Pasangan Kata Lazim) — nowadays; in the present period. *Example: Yeah, I think we should definitely get BBQ chicken one of these days.* | **these days** (Collocation / Pasangan Kata Lazim) — Pada masa kini. *Contoh: Ya, saya rasa kita memang kena pergi makan ayam BBQ suatu hari nanti.* |
+| **the other day** (Collocation / Pasangan Kata Lazim) — a few days ago. *Example: Oh, that's where that that bus stops that we saw the other day that we saw yesterday.* | **the other day** (Collocation / Pasangan Kata Lazim) — Suatu hari tempoh hari. *Contoh: Oh, kat situlah tempat bas yang kita nampak semalam berhenti.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: The most important part of learning a language and the reason why everyone learns a language is to be able to speak the language.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Bahagian paling utama dalam mempelajari sesuatu bahasa dan sebab kenapa semua orang belajar sesuatu bahasa adalah untuk mampu bertutur bahasa tersebut.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: Cheese, but those ones, including of course.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Keju, tapi yang macam tu, termasuklah sudah tentu.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know if you guys are also here.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya kalau korang pun ada kat sini juga.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: So, dude, this thing is low-key expensive.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Tapi kawan, roti ni boleh tahan mahal harganya.* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: And I'm lowkey only trying to eat like once a day to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Dan sejujurnya saya sebenarnya tengah cuba makan sekali sehari saja.* |
+| **I have no idea** (Ungkapan Praktikal / Practical Expression) — I do not know at all. *Example: I have no idea.* | **I have no idea** (Ungkapan Praktikal / Practical Expression) — Saya tidak tahu langsung. *Contoh: Entahlah, saya langsung tak tahu.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Like I'm not sure.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya pun tak ingat nama tepatnya.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

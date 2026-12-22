@@ -215,4 +215,26 @@ class VideoApiTest extends TestCase
             'category' => 'Phrasal Verb',
         ]);
     }
+
+    public function test_video_expression_seeder_populates_regular_video()
+    {
+        $regular = YoutubeVideo::create([
+            'language_id' => $this->language->id,
+            'title' => 'How to Talk About Your Home in English',
+            'youtube_video_id' => '030RzwpiK8U',
+            'category' => 'Beginner',
+            'is_premium' => false,
+            'is_free' => true,
+            'is_active' => true,
+            'order' => 1,
+        ]);
+
+        $this->seed(\Database\Seeders\VideoExpressionSeeder::class);
+
+        $this->assertGreaterThanOrEqual(10, VideoExpression::where('video_id', $regular->id)->count());
+        $this->assertDatabaseHas('video_expressions', [
+            'video_id' => $regular->id,
+            'term' => 'fall over',
+        ]);
+    }
 }

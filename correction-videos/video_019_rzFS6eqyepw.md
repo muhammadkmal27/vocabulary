@@ -6,6 +6,7 @@
 **Kategori:** Comprehensible Input
 **Jumlah Baris Subtitle:** 573 Baris
 **Jumlah Kosa Kata Unik:** 894 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 25 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=rzFS6eqyepw)
 
 ---
@@ -1442,6 +1443,40 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 25 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: So let's walk over or go over to the dining table and let me show you what we have here.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Jadi jom kita pergi ke meja makan dan biar saya tunjuk apa yang ada di sini.* |
+| **come over** (Phrasal Verb) — to come to someone's house or place. *Example: It's probably blown out, but you can come over to the dining table.* | **come over** (Phrasal Verb) — Datang ke rumah atau tempat seseorang. *Contoh: Cahayanya mungkin agak silau, tapi jom datang ke meja makan.* |
+| **go on** (Phrasal Verb) — to continue or to happen. *Example: So we went on an app and we ordered this food and then someone came on a scooter and delivered it to us.* | **go on** (Phrasal Verb) — Meneruskan atau berlaku. *Contoh: Kami buka aplikasi dan pesan makanan ini, kemudian ada penghantar naik skuter datang hantar kepada kami.* |
+| **fill up** (Phrasal Verb) — to make something full or to fill a vehicle with fuel. *Example: I'm going to fill up another glass from this water dispenser.* | **fill up** (Phrasal Verb) — Mengisi penuh atau mengisi minyak kenderaan. *Contoh: Mak nak tuang segelas lagi daripada dispenser air ini.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: Okay, so you can see she's pressing in this button and then water is coming out.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Anda boleh nampak dia tekan butang ini dan air keluar.* |
+| **take off** (Phrasal Verb) — to remove clothes or for an aircraft to leave the ground. *Example: I'm taking off the plastic lid and now I'm going to place the plastic lid to the side and I'm going to move my water.* | **take off** (Phrasal Verb) — Menanggalkan pakaian atau (kapal terbang) berlepas. *Contoh: Saya membuka penutup plastik dan sekarang meletakkannya di tepi lalu mengalihkan air saya.* |
+| **look into** (Phrasal Verb) — to investigate or examine something. *Example: From looking into the inside of it, I can see sausage, egg, some other type of meat, lettuce, cucumbers, lettuce, tomatoes, maybe onions.* | **look into** (Phrasal Verb) — Menyiasat atau meneliti sesuatu dengan lebih mendalam. *Contoh: Dari apa yang saya lihat di bahagian dalamnya, ada sosej, telur, daging, timun, salad, tomato, mungkin juga bawang.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: Oh, we have some local snacks that we don't get in Canada.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Oh, kita ada beberapa snek tempatan yang tiada di Kanada.* |
+| **get used to** (Phrasal Verb) — to become familiar with something new. *Example: I'm sure we can get used to it.* | **get used to** (Phrasal Verb) — Membiasakan diri dengan sesuatu. *Contoh: Mak pasti kita boleh sesuaikan diri dengan rasanya.* |
+| **think over** (Phrasal Verb) — to consider something carefully before deciding. *Example: So, I think over there in the kitchen they are preparing our dessert.* | **think over** (Phrasal Verb) — Mempertimbangkan sesuatu dengan teliti. *Contoh: Saya rasa di dapur sana mereka sedang menyediakan pencuci mulut kami.* |
+| **daily life** (Collocation / Pasangan Kata Lazim) — the ordinary things that happen in your life every day. *Example: Real travel situations, everyday conversations, and phrases you'll actually use in your daily life.* | **daily life** (Collocation / Pasangan Kata Lazim) — Kehidupan harian. *Contoh: Situasi perjalanan sebenar, perbualan harian, dan frasa yang benar-benar anda gunakan dalam kehidupan harian.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: And now you can learn English and Spanish depending on your goals.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Dan sekarang anda boleh belajar bahasa Inggeris dan Sepanyol mengikut matlamat anda.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: It looks like there's some egg, some sausage, and some greens.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Nampak macam ada telur, sosej, dan sayur-sayuran.* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: Write your answers in the comments.* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: Tuliskan jawapan anda di ruangan komen.* |
+| **have a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: Let's have a look at them.* | **have a look** (Collocation / Pasangan Kata Lazim) — Melihat sekejap. *Contoh: Jom kita tengok rupa bentuknya.* |
+| **good deal** (Collocation / Pasangan Kata Lazim) — an offer that gives good value for money. *Example: This is a pretty good deal.* | **good deal** (Collocation / Pasangan Kata Lazim) — Tawaran yang berbaloi. *Contoh: Tawaran yang sangat berbaloi.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: I like it, but there's very few things I don't like, so The way people make it sound like it's the worst Mhm.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Saya sukakannya, tapi memang jarang ada makanan yang saya tak suka Cara orang bercerita macamlah durian ini makanan paling teruk Mhm.* |
+| **make sense** (Collocation / Pasangan Kata Lazim) — to be clear, logical or understandable. *Example: make sense and it doesn't smell like I think it's yummy.* | **make sense** (Collocation / Pasangan Kata Lazim) — Masuk akal atau dapat difahami. *Contoh: dan tak masuk akal Bagi saya ia sedap.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back everyone to another slow English comprehensible input vlog for beginners and intermediates.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali semua ke satu lagi vlog input mudah faham bahasa Inggeris santai untuk tahap permulaan dan pertengahan.* |
+| **come on** (Ungkapan Praktikal / Practical Expression) — used to encourage someone or to ask them to hurry. *Example: So we went on an app and we ordered this food and then someone came on a scooter and delivered it to us.* | **come on** (Ungkapan Praktikal / Practical Expression) — Ayuh atau cepatlah (digunakan untuk menyemangati seseorang). *Contoh: Kami buka aplikasi dan pesan makanan ini, kemudian ada penghantar naik skuter datang hantar kepada kami.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: Some people may disagree, but in my opinion, I could eat anything spicy.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Mungkin ada orang tak setuju, tapi pada pandangan saya, saya boleh makan apa saja yang pedas.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: So, first of all, the bags are different colors.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Pertama sekali, bungkusannya berbeza warna.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know if you guys had similar answers to me or different answers.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya jika jawapan anda sama macam saya atau berbeza.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Uh brands, I'm not sure, but I know what kind of What kind?* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Jenama Mak tak pasti, tapi Mak tahu perisa apa Perisa apa?* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: And here, of course, you know, we have the watermelon and mango.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Dan di sini sudah tentulah kita ada tembikai dan mangga.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

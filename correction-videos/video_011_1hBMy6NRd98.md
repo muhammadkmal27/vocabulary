@@ -6,6 +6,7 @@
 **Kategori:** Action Verbs
 **Jumlah Baris Subtitle:** 623 Baris
 **Jumlah Kosa Kata Unik:** 890 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 22 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=1hBMy6NRd98)
 
 ---
@@ -1355,6 +1356,37 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 22 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: Some example sentences are he hit the ball hard and it went over the fence.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Contoh ayatnya, dia memukul bola besbol tu sekuat hati sampai melambung melepasi pagar.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Some example sentences are he exercises a lot to get into shape.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Contoh ayatnya, dia kerap bersenam untuk pastikan badan dia kekal cergas.* |
+| **take care of** (Phrasal Verb) — to look after and be responsible for someone or something. *Example: He started to exercise regularly after his doctor told him he needs to take care of his health.* | **take care of** (Phrasal Verb) — Menjaga dan mengurus seseorang atau sesuatu. *Contoh: Dia mula bersenam secara teratur lepas doktor nasihatkan dia supaya jaga kesihatan.* |
+| **work out** (Phrasal Verb) — to exercise or to develop a solution. *Example: What What muscle are you working out?* | **work out** (Phrasal Verb) — Bersenam atau menemui penyelesaian. *Contoh: Otot bahagian mana yang kau tengah latih tu?* |
+| **fit in** (Phrasal Verb) — to be accepted by other people or to be suitable. *Example: I don't think you're going fit in that one.* | **fit in** (Phrasal Verb) — Sesuai atau diterima dalam kumpulan. *Contoh: Aku rasa kau tak muat masuk buaian tu kot.* |
+| **fall asleep** (Phrasal Verb) — to start sleeping, or (of a body part) to become numb. *Example: Low-key, I could fall asleep here.* | **fall asleep** (Phrasal Verb) — Tertidur, atau (anggota badan) menjadi kebas. *Contoh: Sejujurnya saya boleh tertidur atas buaian ni.* |
+| **get out** (Phrasal Verb) — to leave a place or vehicle. *Example: Let's get out of this.* | **get out** (Phrasal Verb) — Keluar atau keluar dari kenderaan atau tempat. *Contoh: Jomlah kita bangun.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: Some example sentences are I pressed the button in the elevator to go up.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Contoh ayatnya, saya menekan butang lif untuk naik ke atas.* |
+| **help someone out** (Phrasal Verb) — to help someone, especially in a difficult situation. *Example: Let me help you out.* | **help someone out** (Phrasal Verb) — Membantu seseorang keluar daripada kesukaran. *Contoh: Biar aku tolong pusingkan.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: All that those two energy hydration drinks are going to come out.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Mahu terkeluar balik dua tin air hidrasi yang kau minum tadi.* |
+| **take a picture** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: And then from there, we can take a picture.* | **take a picture** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Dan lepas tu dari situ, kita boleh tangkap gambar.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: With 12 plus AI tutors, you can choose the style you want, friendly, professional, casual, or more serious depending on how you learn.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Dengan lebih 12 tutor AI, anda boleh pilih gaya yang anda mahu sama ada mesra, profesional, santai, atau lebih formal mengikut cara anda belajar.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: This feels like a real conversation.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Perbualan ni rasa macam betul-betul bersembang dengan orang sebenar.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: Yeah, it doesn't look like you're going fast, but makes you feel so dizzy.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dari luar nampak macam perlahan je pusingan tu, tapi buat kepala pening pusing gila.* |
+| **focus on** (Collocation / Pasangan Kata Lazim) — to give your attention to something. *Example: Each PDF includes clear definitions, real examples, and simple organization to help you stop studying random words and focus on the vocabulary that actually matters.* | **focus on** (Collocation / Pasangan Kata Lazim) — Memberi tumpuan kepada. *Contoh: Setiap PDF merangkumi maksud yang jelas, contoh ayat sebenar, dan susunan ringkas supaya anda berhenti belajar secara rawak dan fokus terus kepada kosa kata yang benar-benar penting dan kerap digunakan.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: She smelled the milk before pouring it into her coffee to make sure it was still good.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Dia menghidu bau susu terlebih dahulu sebelum menuangnya ke dalam kopi untuk pastikan susu tu masih elok.* |
+| **spend time** (Collocation / Pasangan Kata Lazim) — to use your time doing something. *Example: To study means to spend time learning about a subject by reading, practicing, or taking notes.* | **spend time** (Collocation / Pasangan Kata Lazim) — Meluangkan masa. *Contoh: Belajar bermaksud meluangkan masa menelaah sesuatu mata pelajaran dengan membaca, membuat latihan, atau mencatat nota.* |
+| **take notes** (Collocation / Pasangan Kata Lazim) — to write down important information. *Example: To study means to spend time learning about a subject by reading, practicing, or taking notes.* | **take notes** (Collocation / Pasangan Kata Lazim) — Mencatat nota. *Contoh: Belajar bermaksud meluangkan masa menelaah sesuatu mata pelajaran dengan membaca, membuat latihan, atau mencatat nota.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: It's just a question you pose, but you don't really expect an answer at all.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Ia sekadar soalan yang anda lontarkan, tapi langsung tak perlukan jawapan balas.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: I'm learning English, so I always watch comprehensible input videos on YouTube.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Saya tengah belajar Bahasa Inggeris, jadi saya sentiasa menonton video 'comprehensible input' di YouTube.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: Low-key, I could fall asleep here.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Sejujurnya saya boleh tertidur atas buaian ni.* |
+| **have no idea** (Ungkapan Praktikal / Practical Expression) — to not know or understand something at all. *Example: Dude, you have no idea how dizzy I am right now.* | **have no idea** (Ungkapan Praktikal / Practical Expression) — Langsung tidak tahu atau tidak faham. *Contoh: Wey, kau tak boleh bayang betapa peningnya kepala aku sekarang ni.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

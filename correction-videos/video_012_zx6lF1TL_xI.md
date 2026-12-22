@@ -6,6 +6,7 @@
 **Kategori:** Listening Practice
 **Jumlah Baris Subtitle:** 304 Baris
 **Jumlah Kosa Kata Unik:** 620 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 25 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=zx6lF1TL_xI)
 
 ---
@@ -1052,6 +1053,40 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 25 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: So before I head out this morning, I'm going to wash my face and put on sunscreen.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Sebelum saya keluar pagi ni, saya nak basuh muka dulu dan sapu krim pelindung matahari (sunscreen).* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: I pressed it to go down.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Saya tekan untuk turun ke tingkat bawah.* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: But now I'm heading to the basement to get on my Grab bike.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Sekarang saya tengah menuju ke aras bawah tanah (basement) untuk naik motosikal Grab saya.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: But now I'm heading to the basement to get on my Grab bike.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Sekarang saya tengah menuju ke aras bawah tanah (basement) untuk naik motosikal Grab saya.* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: Okay, so Leon has just arrived on the back of his Grab bike and now we're going to go over there to the dock to get on our ferry.* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Okey, Leon baru je sampai membonceng motosikal Grab dia dan sekarang kami nak pergi ke jeti dekat sana untuk naik feri.* |
+| **pick up** (Phrasal Verb) — to lift something, collect someone, or learn something informally. *Example: Okay, anyway, he tried to call me but I was in the elevator and there's no reception in the elevator, so obviously I didn't try to pick up.* | **pick up** (Phrasal Verb) — Mengangkat sesuatu, menjemput seseorang, atau mempelajari sesuatu secara tidak formal. *Contoh: Dalam lif kan tak ada liputan talian telefon, jadi memang aku tak dapat nak angkat. Aku tak dapat angkat panggilan dia.* |
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: So I go out and I open the gate and I see him standing there.* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: Bila aku keluar buka pintu pagar, aku nampak pemandu Grab tu tengah berdiri terpacak dekat situ.* |
+| **pull out** (Phrasal Verb) — to withdraw or take something out. *Example: Then I pull out my phone and it said, your driver When I saw that he arrived there.* | **pull out** (Phrasal Verb) — Menarik keluar atau menarik diri. *Contoh: Lepas tu bila aku tengok telefon aku sendiri, tertulis pemandu anda... Bila aku tengok status dia dah sampai.* |
+| **get off** (Phrasal Verb) — to leave a vehicle or to stop using a phone. *Example: Okay, we just got off the water bus.* | **get off** (Phrasal Verb) — Turun dari kenderaan atau menamatkan panggilan. *Contoh: Suasana atas bot. Okey, kami baru je turun dari bas air sungai ni.* |
+| **set up** (Phrasal Verb) — to establish or arrange something. *Example: This scene shows a casual meal set up on a dining table.* | **set up** (Phrasal Verb) — Menyediakan atau menubuhkan. *Contoh: Pemandangan ini memperlihatkan hidangan makanan santai yang disediakan di atas meja makan.* |
+| **take a look** (Collocation / Pasangan Kata Lazim) — to look at something. *Example: So I want I like Korean fried chicken because So take a look at the scene.* | **take a look** (Collocation / Pasangan Kata Lazim) — Melihat atau memeriksa sesuatu. *Contoh: Saya suka ayam goreng Korea sebab... jadi jom tengok suasana dekat sini.* |
+| **in a rush** (Collocation / Pasangan Kata Lazim) — hurrying to do something. *Example: I'm not going to have a shower because we are kind of in a rush.* | **in a rush** (Collocation / Pasangan Kata Lazim) — Terburu-buru atau tergesa-gesa. *Contoh: Saya tak mandi pagi ni sebab kami agak mengejar masa.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: It also sounds like he is ready to go.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Nampaknya dia pun dah siap sedia nak keluar.* |
+| **spend time** (Collocation / Pasangan Kata Lazim) — to use your time doing something. *Example: People are enjoying their drinks and spending time together.* | **spend time** (Collocation / Pasangan Kata Lazim) — Meluangkan masa. *Contoh: Orang ramai tengah menikmati minuman sambil luangkan masa bersama.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: And behind the port, it looks like there is an apartment building.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dekat belakang pelabuhan tu nampak ada bangunan pangsapuri.* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: So, make sure you watch till the end.* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: Jadi pastikan korang tonton sampai habis.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: I stopped at a restaurant on the way back, and I got broken rice, which is like one of my favorite meals to get here.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Masa jalan balik tadi saya ada singgah makan nasi 'com tam' (broken rice), iaitu antara makanan kegemaran saya dekat Vietnam ni.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: So, I'm back home now, and low-key, I forgot to show you guys what I had for lunch.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Saya dah siap mandi dah, dan sejujurnya tadi saya terlupa nak tunjuk dekat korang apa yang saya makan untuk tengah hari tadi.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back to another comprehensible input vlog in my old style.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali ke satu lagi vlog 'comprehensible input' mengikut gaya vlog lama saya.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: So, I'm back home now, and low-key, I forgot to show you guys what I had for lunch.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Saya dah siap mandi dah, dan sejujurnya tadi saya terlupa nak tunjuk dekat korang apa yang saya makan untuk tengah hari tadi.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Now, I'm not sure what Leon wants to eat for dinner.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Sekarang saya tak pasti Leon nak makan apa untuk makan malam nanti.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: You guys know, let me know in the comments.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Kalau korang tahu nama dia, kongsikan dekat ruangan komen ya.* |
+| **stick around** (Ungkapan Praktikal / Practical Expression) — to stay in a place for a while. *Example: So stick around till the end.* | **stick around** (Ungkapan Praktikal / Practical Expression) — Tunggu atau duduk sebentar di sini. *Contoh: Jadi teruskan menonton sampai ke penamat ya.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: So, take a look at the scene and let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Perhatikan suasana di atas meja ini dan jom kita mulakan.* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: So, if you like these videos, make sure to check out every Tuesday on my channel and every Friday.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Jadi kalau korang suka video-video ini, pastikan tonton saluran saya pada setiap hari Selasa dan setiap hari Jumaat.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

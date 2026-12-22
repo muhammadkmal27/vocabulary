@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 129 Baris
 **Jumlah Kosa Kata Unik:** 409 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 12 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=z7PH_S4x-_k)
 
 ---
@@ -652,6 +653,27 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 86 | `went` | `go` | Past Tense (V2) | pergi |
 | 87 | `were` | `be` | Past Tense (Plural) | menjadi / berada |
 | 88 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 12 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: video. We are in the border city between Peru and Ecuador. We're going to immigration after we eat lunch. We're going to immigration to get into Peru.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: videonya. Kami berada di bandar sempadan antara Peru dan Ecuador. Kami akan ke pejabat imigresen selepas makan tengah hari. Kami nak ke imigresen untuk masuk ke Peru.* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: now we're headed to Moruro which is a beach town. Okay. So this is a canyon.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: sekarang kami menuju ke Máncora iaitu pekan pantai. Okey, ini kawasan gaung (canyon).* |
+| **come up** (Phrasal Verb) — to arise or be mentioned. *Example: there. And this is all traffic coming up. So, this is a bus and they're all driving up the mountain. Right now, it's it's almost* | **come up** (Phrasal Verb) — Timbul atau dibangkitkan. *Contoh: sana. Dan ini semua aliran lalu lintas yang mendaki. Ini bas dan mereka semua sedang memandu mendaki bukit. Sekarang ni dah hampir* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: We had problems at immigration. So just as we were about to leave, we thought we had everything and then they're like, "No, you have to go back and get another* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Kami ada masalah di pejabat imigresen. Masa kami dah nak bertolak, kami ingatkan semua urusan dah selesai, tiba-tiba pegawai cakap, "Tak boleh, kena patah balik ambil satu lagi* |
+| **go over** (Phrasal Verb) — to review or examine something again, or to move across or above something. *Example: Air conditioning AC. So, or a fan. You need at least a fan when it's hot out like this. That gets some wind blowing on you. But before we go over the* | **go over** (Phrasal Verb) — Menyemak atau meneliti semula; melintasi atau melepasi sesuatu. *Contoh: Penghawa dingin (AC). Atau kipas. Sekurang-kurangnya kena ada kipas bila cuaca panas membahang macam ni supaya ada angin bertiup ke arah kita. Tapi sebelum kita pergi ke bahagian* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: summary of all the words, if you like this video, check out this playlist next. It'll be in the description. And before we go over the words, what did* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: ringkasan perkataan, jika anda suka video ini, lihat senarai main ini selepas ini, pautannya ada di bahagian deskripsi. Dan sebelum itu, apa yang* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: Immigration. Yeah, our immigration. And we were going to go through immigration.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Pelepasan imigresen. Ya, urusan imigresen kami untuk melepasi sempadan.* |
+| **have lunch** (Collocation / Pasangan Kata Lazim) — to eat the midday meal. *Example: some documents signed, and then return to get our passport stamped. But, uh, we just had we just had lunch. What do we have? Lunch? So, usually comes with like* | **have lunch** (Collocation / Pasangan Kata Lazim) — Makan tengah hari. *Contoh: beberapa dokumen ditandatangani, lepas tu patah balik untuk cap pasport. Tapi kami baru je selesai makan tengah hari. Apa yang kita makan tadi? Makan tengah hari? Biasanya set makan tengah hari datang sekali* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: this road is very straight. It is a very straight road. Very straight highway that goes all the way into the horizon. As you can see, very* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: jalan raya ini sangat lurus. Memang jalan yang sangat lurus. Lebuh raya lurus yang menghala terus sampai ke kaki langit. Seperti yang anda boleh lihat, sangat* |
+| **in the comments** (Collocation / Pasangan Kata Lazim) — in the comment section of a post or video. *Example: you learn today? Write it in the comments. And remember, I read every comment and this was my favorite comment from last video. What were we getting?* | **in the comments** (Collocation / Pasangan Kata Lazim) — Di ruangan komen. *Contoh: anda pelajari hari ini? Tuliskan di ruangan komen. Ingat, saya baca setiap komen dan ini ialah komen kegemaran saya dari video lepas. Apa yang kita nak ambil tadi?* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Let's learn English naturally while traveling from Ecuador to Peru using comprehensible input. In this video, you will learn 20 new English words and* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Jom belajar bahasa Inggeris secara semula jadi sambil mengembara dari Ecuador ke Peru menggunakan input yang mudah difahami (comprehensible input). Dalam video ini, anda akan pelajari 20 perkataan dan* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: this road is very straight. It is a very straight road. Very straight highway that goes all the way into the horizon. As you can see, very* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: jalan raya ini sangat lurus. Memang jalan yang sangat lurus. Lebuh raya lurus yang menghala terus sampai ke kaki langit. Seperti yang anda boleh lihat, sangat* |
 
 ---
 

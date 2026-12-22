@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 830 Baris
 **Jumlah Kosa Kata Unik:** 914 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 26 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=FO-4eJwv1iE)
 
 ---
@@ -1426,6 +1427,41 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 26 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **sort out** (Phrasal Verb) — to solve a problem or to organise something. *Example: Sorting out our space to make billionaire right outside before we head.* | **sort out** (Phrasal Verb) — Menyelesaikan masalah atau mengatur sesuatu. *Contoh: Menguruskan tempat tinggal kita sebelum kita bertolak.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: That's the one I usually go with.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Itu yang saya selalu beli.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, let's go check out Let's look at the chip selection and compare to our Korea video.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jom kita tengok pilihan kerepek kentang dan bandingkan dengan video Korea kita dulu.* |
+| **step up** (Phrasal Verb) — to increase or to take stronger action. *Example: Beast uh peanut butter cup, but this is a step up.* | **step up** (Phrasal Verb) — Meningkatkan usaha atau tindakan. *Contoh: Beast cawan mentega kacang, tapi yang ini pun dah cukup hebat.* |
+| **clean up** (Phrasal Verb) — to tidy or clean a place. *Example: We are going to be learning English as I clean up my pronunciation, your accent, your rhythm, and your confidence.* | **clean up** (Phrasal Verb) — Mengemas atau membersihkan. *Contoh: Kita akan belajar bahasa Inggeris sambil memantapkan sebutan, slanga, rentak pertuturan, dan keyakinan anda.* |
+| **head to** (Phrasal Verb) — to go towards a place. *Example: Anyway, we're at this market and uh we're going to try to grab a bite to eat before we head to Icon CM.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Apa-apa pun, kami berada di pasar ni dan kami nak cari makanan alas perut sebelum bertolak ke ICONSIAM.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: Let's go through the middle of this one and see it.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Jom kita lalu celah laluan tengah ni dan tengok.* |
+| **get used to** (Phrasal Verb) — to become familiar with something new. *Example: Once you get used to it, you don't need hands or anything.* | **get used to** (Phrasal Verb) — Membiasakan diri dengan sesuatu. *Contoh: Bila dah biasa, tak payah pegang pemegang tangan langsung pun boleh.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Okay, so we got into Central World and they still have their Christmas tree up and Hong Kong Disneyland.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Okey, jadi kami dah masuk ke CentralWorld dan dorang masih pasang pokok Krismas bertema Hong Kong Disneyland.* |
+| **take over** (Phrasal Verb) — to take control of something or someone's job. *Example: I like how we took over the road.* | **take over** (Phrasal Verb) — Mengambil alih tugas atau kawalan. *Contoh: Saya suka tengok macam mana kita tawan seluruh jalan raya.* |
+| **lose weight** (Collocation / Pasangan Kata Lazim) — to become lighter and thinner. *Example: I don't know if it'll be the same, but I'm trying to lose weight, so I won't get it.* | **lose weight** (Collocation / Pasangan Kata Lazim) — Menurunkan berat badan. *Contoh: Saya tak pasti sama ada rasanya masih sama, tapi saya tengah nak turunkan berat badan, jadi saya tak beli.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: And it kind of looks like a medicine like bottle, doesn't it?* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Dan rupa botol dia macam botol ubat kan?* |
+| **talk about** (Collocation / Pasangan Kata Lazim) — to speak about something. *Example: You know what I'm talking about?* | **talk about** (Collocation / Pasangan Kata Lazim) — Bercakap tentang. *Contoh: Korang tahu tak apa yang saya maksudkan?* |
+| **grab a bite** (Collocation / Pasangan Kata Lazim) — to eat a quick snack or meal. *Example: Anyway, we're at this market and uh we're going to try to grab a bite to eat before we head to Icon CM.* | **grab a bite** (Collocation / Pasangan Kata Lazim) — Makan cepat-cepat. *Contoh: Apa-apa pun, kami berada di pasar ni dan kami nak cari makanan alas perut sebelum bertolak ke ICONSIAM.* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: Actually, we could take we could take the green line all the way down and then transfer to the other one and just take one grab.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Sebenarnya kita boleh naik laluan hijau terus ke bawah lepas tu bertukar ke satu lagi tren dan naik satu Grab.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I feel like they could have put some trees to make it a little bit nicer, but the hedges they made are pretty nice.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Saya rasa elok kalau dorang tanam pokok untuk nampak lebih redup, tapi pokok renek berpagar ni pun dah cukup kemas.* |
+| **take a photo** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: We just took a photo.* | **take a photo** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Kami sempat bergambar bersama.* |
+| **take a seat** (Collocation / Pasangan Kata Lazim) — to sit down. *Example: No, but let's find somewhere we can like take a seat at least.* | **take a seat** (Collocation / Pasangan Kata Lazim) — Duduk. *Contoh: Tak, tapi jom cari tempat yang sekurang-kurangnya kita boleh duduk.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today we're going to be learning English using comprehensible input.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ini kita akan belajar bahasa Inggeris menggunakan kaedah input mudah difahami.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: The most important part of learning a language and the reason why everyone learns a language is to be able to speak the language.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Bahagian paling penting belajar bahasa dan sebab semua orang belajar bahasa adalah untuk boleh bercakap bahasa tersebut.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: I would eat it right away.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Saya mesti terus makan on the spot.* |
+| **for now** (Ungkapan Praktikal / Practical Expression) — for the present time; temporarily. *Example: I think I'll have a rodi after, but I'm just going to look for that pai for now.* | **for now** (Ungkapan Praktikal / Practical Expression) — Buat masa sekarang atau sementara waktu. *Contoh: Rasanya saya nak makan roti manis lepas ni, tapi buat masa ni saya nak cari pad thai dulu.* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: Diabetes combo in my opinion.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Bagi saya ini kombo manis potong kaki.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure which was which, but here are the skewers.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti yang mana satu jenis apa, tapi inilah cucuk-cucuk sate tu.* |
+| **to be honest** (Ungkapan Praktikal / Practical Expression) — used to express what you really think. *Example: Like I'm going to be honest.* | **to be honest** (Ungkapan Praktikal / Practical Expression) — Sejujurnya. *Contoh: Sejujurnya saya cakap.* |
+| **mid** (Ungkapan Praktikal / Practical Expression) — mediocre or not impressive (slang). *Example: Are you mid Kirk vacation?* | **mid** (Ungkapan Praktikal / Practical Expression) — Biasa sahaja atau tidak hebat (slang). *Contoh: Awak tengah pening kepala ke?* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

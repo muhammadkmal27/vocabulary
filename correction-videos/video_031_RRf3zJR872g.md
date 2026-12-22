@@ -6,6 +6,7 @@
 **Kategori:** Vlog
 **Jumlah Baris Subtitle:** 675 Baris
 **Jumlah Kosa Kata Unik:** 897 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 27 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=RRf3zJR872g)
 
 ---
@@ -1437,6 +1438,42 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 27 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **head to** (Phrasal Verb) — to go towards a place. *Example: So, we're heading to Namsan Tower to watch the sunset.* | **head to** (Phrasal Verb) — Menuju ke sesuatu tempat. *Contoh: Jadi, kita sedang menuju ke Menara Namsan untuk tengok matahari terbenam.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: Yeah, so I think we go down and then we go down again and then we go down one more time.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Ya, jadi saya rasa kita turun, lepas tu turun lagi, dan kemudian turun sekali lagi.* |
+| **get off** (Phrasal Verb) — to leave a vehicle or to stop using a phone. *Example: We just got off and we need to transfer.* | **get off** (Phrasal Verb) — Turun dari kenderaan atau menamatkan panggilan. *Contoh: Kami baru je turun dan kami perlu bertukar laluan.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: Okay, now the train is stopping, so we're getting on.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Okey, sekarang tren sedang berhenti, jadi kami naik.* |
+| **put in** (Phrasal Verb) — to spend effort or time doing something, or to install. *Example: That would actually be nice to go there, but I'll I'll put in a a video of the forklift meme like right here.* | **put in** (Phrasal Verb) — Mencurahkan usaha atau masa, atau memasang sesuatu. *Contoh: Seronok juga kalau singgah sana, tapi saya akan selitkan klip video meme forklift tu kat sini.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: Let me go with the original Iced Capp cuz that's what we always get in Canada.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Biar saya pilih Iced Capp original sebab itu yang kami selalu minum kat Kanada.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: Let me go with the original Iced Capp cuz that's what we always get in Canada.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Biar saya pilih Iced Capp original sebab itu yang kami selalu minum kat Kanada.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: But yeah, we're going to be going through rush hour in Seoul.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Tapi ya, kami akan meredah waktu puncak di Seoul.* |
+| **back up** (Phrasal Verb) — to support someone, to make a copy of data, or to move backwards (a vehicle). *Example: We can walk down this way and then come back up.* | **back up** (Phrasal Verb) — Menyokong, membuat salinan sandaran, atau berundur (kenderaan). *Contoh: Kita boleh jalan ke bawah ikut lorong ni dan patah balik nanti.* |
+| **look forward to** (Phrasal Verb) — to wait for something with pleasure and excitement. *Example: I had it like two years ago when I was here, but I'm kind of looking forward to it.* | **look forward to** (Phrasal Verb) — Menantikan sesuatu dengan penuh minat. *Contoh: Saya pernah makan dua tahun lepas masa kat sini, jadi saya teruja nak rasa balik.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: These are always trippy, cuz the lines look like distorted.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Jalan atas eskalator mati ni rasa pelik, sebab garis-garis dia nampak berpusing.* |
+| **on the way** (Collocation / Pasangan Kata Lazim) — travelling or moving towards a destination. *Example: Maybe you rip your pants on the way to work and you can just grab a quick one right here.* | **on the way** (Collocation / Pasangan Kata Lazim) — Dalam perjalanan menuju ke suatu tempat. *Contoh: Mungkin seluar kau terkoyak masa dalam perjalanan pergi kerja, boleh terus beli sehelai kat sini.* |
+| **the other day** (Collocation / Pasangan Kata Lazim) — a few days ago. *Example: Yeah, that's what I was saying the other day.* | **the other day** (Collocation / Pasangan Kata Lazim) — Suatu hari tempoh hari. *Contoh: Ya, itulah yang saya sebut hari tu.* |
+| **keep practicing** (Collocation / Pasangan Kata Lazim) — to continue practising. *Example: I also have workbooks for past videos, so you can keep practicing and improving every lesson.* | **keep practicing** (Collocation / Pasangan Kata Lazim) — Terus berlatih. *Contoh: Saya juga ada buku latihan untuk video-video sebelum ni supaya korang boleh terus berlatih.* |
+| **rush hour** (Collocation / Pasangan Kata Lazim) — the time when traffic is busiest. *Example: But yeah, we're going to be going through rush hour in Seoul.* | **rush hour** (Collocation / Pasangan Kata Lazim) — Waktu puncak trafik. *Contoh: Tapi ya, kami akan meredah waktu puncak di Seoul.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: Like so, now we have to walk 5 hours back home, but it's okay.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Jadi sekarang kami kena berjalan kaki 5 jam balik ke rumah, tapi tak mengapalah.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: Oh, there's ginseng over there because I'm feeling like super light-headed.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Oh, ada ginseng kat sana, kepala saya rasa agak pening dan melayang ni.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: And that sounded like a threat, so we just got two.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Bunyi macam ugutan pula, jadi kami beli jelah dua.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Today, we're going to be learning easy, comprehensible input English.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Hari ini, kita akan belajar bahasa Inggeris input mudah difahami yang senang.* |
+| **good at** (Istilah Khas / Frasa Adjektif) — skilled at something. *Example: These are so good at in Canada.* | **good at** (Istilah Khas / Frasa Adjektif) — Pandai atau mahir dalam sesuatu. *Contoh: Air ni memang sedap gila kat Kanada.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: So, it's kind of we won't have the very best view, but you'll still be able to see the whole city from up there.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Jadi kami tak dapat pemandangan terbaik, tapi masih boleh nampak seluruh bandar dari atas sana.* |
+| **supposed to** (Istilah Khas / Frasa Adjektif) — expected or required to do something. *Example: Now, this is what Nandaemun is supposed to look like.* | **supposed to** (Istilah Khas / Frasa Adjektif) — Sepantutnya atau dijangka melakukan sesuatu. *Contoh: Haa macam nilah rupa Pasar Namdaemun yang sepatutnya.* |
+| **of course** (Ungkapan Praktikal / Practical Expression) — used to agree strongly or to say that something is natural or expected. *Example: And of course, there's an arcade where you can use the claw machine.* | **of course** (Ungkapan Praktikal / Practical Expression) — Sudah tentu atau sememangnya. *Contoh: Dan mestilah ada arked permainan mesin cakar anak patung.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure if you guys know, but this right here, this is called an Iced Capp and this is probably the most popular drink you can get at Tim Hortons.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Saya tak pasti kalau korang tahu, tapi minuman ni dipanggil Iced Capp dan ini minuman paling popular yang korang boleh pesan kat Tim Hortons.* |
+| **flex** (Ungkapan Praktikal / Practical Expression) — to show off possessions or achievements (slang). *Example: Maybe I should go in there and flex the 17 Pro Max.* | **flex** (Ungkapan Praktikal / Practical Expression) — Menunjuk-nunjuk barang atau pencapaian (slang). *Contoh: Mungkin saya patut masuk dan tayang telefon 17 Pro Max saya.* |
+| **as you can see** (Ungkapan Praktikal / Practical Expression) — used to draw attention to something that is visible or obvious. *Example: But the sun is setting over there, as you can see.* | **as you can see** (Ungkapan Praktikal / Practical Expression) — Seperti yang anda lihat (digunakan untuk menunjukkan sesuatu). *Contoh: Tapi matahari dah mula terbenam kat sebelah sana, macam korang boleh nampak.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Yo, if you know what this means, let me know.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Korang, kalau ada sesiapa tahu apa maksudnya, beritahu saya.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

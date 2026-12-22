@@ -6,6 +6,7 @@
 **Kategori:** Vlog
 **Jumlah Baris Subtitle:** 474 Baris
 **Jumlah Kosa Kata Unik:** 762 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 23 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=tvJEkq8IORg)
 
 ---
@@ -1228,6 +1229,38 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 23 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: So, I'm going to open up my mom's backpack here and I'm going to get the pamphlet here, but I'm going to be careful not to lose our tickets because this is how we get back on the shuttle bus.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Jadi saya akan buka beg galas emak saya di sini dan ambil risalah, tetapi saya kena berhati-hati supaya tidak terhilangkan tiket kerana tiket ini diperlukan untuk naik bas ulang-alik semula nanti.* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: Maybe I should put on more sunscreen.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Mungkin saya patut sapu lebih krim pelindung matahari.* |
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Okay, so we had to take our shoes off to get into this temple.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Baiklah, kami kena buka kasut sebelum masuk ke dalam kuil ini.* |
+| **get away** (Phrasal Verb) — to escape or to go somewhere for a holiday. *Example: I was just wanting to get away from the sun.* | **get away** (Phrasal Verb) — Melarikan diri atau pergi bercuti. *Contoh: Mak cuma nak berteduh daripada panas matahari je tadi.* |
+| **go up** (Phrasal Verb) — to increase or rise. *Example: I think the view will be a lot nicer once we go up the pagoda.* | **go up** (Phrasal Verb) — Meningkat atau naik. *Contoh: Saya rasa pemandangannya akan jauh lebih cantik bila kita naik ke atas pagoda nanti.* |
+| **get in** (Phrasal Verb) — to enter a car, building or room. *Example: See if we can get in.* | **get in** (Phrasal Verb) — Masuk ke dalam kereta atau bangunan. *Contoh: Tengok sama ada kita boleh masuk atau tidak.* |
+| **find out** (Phrasal Verb) — to discover or learn a fact. *Example: We're about to find out.* | **find out** (Phrasal Verb) — Mengetahui atau mendapat maklumat tentang sesuatu. *Contoh: Sebentar lagi kita akan tahu.* |
+| **get out** (Phrasal Verb) — to leave a place or vehicle. *Example: Okay, now we're about to get into the elevator here after everyone gets out.* | **get out** (Phrasal Verb) — Keluar atau keluar dari kenderaan atau tempat. *Contoh: Baiklah, sekarang kami akan masuk ke dalam lif selepas semua orang keluar.* |
+| **run into** (Phrasal Verb) — to meet someone by chance or to hit something while moving. *Example: We haven't really run into many people up here.* | **run into** (Phrasal Verb) — Terjumpa seseorang secara kebetulan atau merempuh sesuatu. *Contoh: Kami tak jumpa ramai orang pun di atas tingkat ini.* |
+| **go against** (Phrasal Verb) — to oppose or conflict with something. *Example: Maybe it's because we're going against the flow.* | **go against** (Phrasal Verb) — Bercanggah atau menentang sesuatu. *Contoh: Mungkin sebab laluan kita bertentangan dengan arah aliran pelawat lain.* |
+| **spend time** (Collocation / Pasangan Kata Lazim) — to use your time doing something. *Example: Today, my mom and I will be spending time together and be spending the day here in nature and also visiting historic sites across Vietnam.* | **spend time** (Collocation / Pasangan Kata Lazim) — Meluangkan masa. *Contoh: Hari ini, emak dan saya akan meluangkan masa bersama dan menghabiskan hari ini di alam semula jadi sambil melawat tapak bersejarah di Vietnam.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: Do I look like a real tour guide?* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Nampak macam pemandu pelancong sebenar tak?* |
+| **all the way** (Collocation / Pasangan Kata Lazim) — the whole distance or the entire time. *Example: I guess probably that way cuz that's the hallway and it'll bring us all the way down to the pagoda cuz the pagoda is on this side anyway.* | **all the way** (Collocation / Pasangan Kata Lazim) — Sepanjang jalan atau sepenuhnya. *Contoh: Rasanya elok ikut sebelah sana sebab itu lorong utama yang akan bawa kita terus ke pagoda kerana pagoda terletak di sebelah sini juga.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I feel like we came from behind these mountains cuz we passed that bridge down there.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Mak rasa kita datang dari arah belakang gunung-ganang ni sebab tadi kita lalu jambatan kat bawah tu.* |
+| **grab a bite** (Collocation / Pasangan Kata Lazim) — to eat a quick snack or meal. *Example: Now we're heading back to our bikes and then we are going to go into town and grab a bite to eat because we are hungry.* | **grab a bite** (Collocation / Pasangan Kata Lazim) — Makan cepat-cepat. *Contoh: Sekarang kami kembali ke motosikal kami dan kemudian akan masuk ke pekan untuk makan alas perut sebab kami sangat lapar.* |
+| **have a picnic** (Collocation / Pasangan Kata Lazim) — to eat a meal outdoors, usually in a park or by the beach. *Example: You can see there are some people over there having a picnic.* | **have a picnic** (Collocation / Pasangan Kata Lazim) — Berkelah di luar rumah. *Contoh: Anda boleh nampak ada beberapa orang di sebelah sana sedang berkelah.* |
+| **in the middle of** (Collocation / Pasangan Kata Lazim) — in the central part of something or while doing something. *Example: In the middle of the scene, there are two tall stone towers with detailed carvings and decorations.* | **in the middle of** (Collocation / Pasangan Kata Lazim) — Di tengah-tengah atau sedang melakukan sesuatu. *Contoh: Di tengah-tengah pemandangan, berdiri megah dua menara batu tinggi dengan ukiran dan hiasan yang sangat terperinci.* |
+| **in between** (Collocation / Pasangan Kata Lazim) — in the space or time between two things. *Example: And I also see overgrown grass in between each square.* | **in between** (Collocation / Pasangan Kata Lazim) — Di antaranya atau di pertengahan. *Contoh: Dan saya juga nampak rumput tumbuh meliar di antara setiap petak jubin dataran.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: Well, I guess we should have expected it low-key.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Sebenarnya memang dah agak pun kena panjat tangga.* |
+| **make it to** (Ungkapan Praktikal / Practical Expression) — to manage to arrive at a place or event. *Example: But we made it to the main thing, the pagoda.* | **make it to** (Ungkapan Praktikal / Practical Expression) — Berjaya sampai ke sesuatu tempat atau acara. *Contoh: Tapi akhirnya kita sampai ke tarikan utama iaitu pagoda.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: Actually, I'm not sure.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Sebenarnya saya pun tak berapa pasti.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: What do you think of it, Mom?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Apa pendapat mak tentang tempat ni?* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know in the comments if you guys like those shadowing lessons.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya di ruangan komen jika anda semua suka latihan meniru sebutan seperti ini.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

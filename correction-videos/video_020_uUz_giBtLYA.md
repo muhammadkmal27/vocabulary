@@ -6,6 +6,7 @@
 **Kategori:** Comprehensible Input
 **Jumlah Baris Subtitle:** 329 Baris
 **Jumlah Kosa Kata Unik:** 672 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 23 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=uUz_giBtLYA)
 
 ---
@@ -1041,6 +1042,38 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 23 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **go out** (Phrasal Verb) — to leave home to do something enjoyable, or for a light to stop burning. *Example: Anyway, we are about to go out right now and go kayaking here in Ha Long Bay.* | **go out** (Phrasal Verb) — Keluar rumah atau (api/lampu) padam. *Contoh: Apa-apa pun, kami akan keluar sebentar lagi untuk berkayak di Teluk Ha Long ini.* |
+| **get on** (Phrasal Verb) — to board a vehicle or to have a good relationship with someone. *Example: Now we're going to get on the kayaks here.* | **get on** (Phrasal Verb) — Menaiki kenderaan atau mempunyai hubungan baik. *Contoh: Sekarang kami akan menaiki kayak di sini.* |
+| **lie down** (Phrasal Verb) — to lie on a bed or surface to rest. *Example: You just lay down.* | **lie down** (Phrasal Verb) — Berbaring untuk berehat. *Contoh: Baring saja terus.* |
+| **dish up** (Phrasal Verb) — to serve food onto a plate. *Example: So, we got to like dish up our own food, but it was literally just straight protein.* | **dish up** (Phrasal Verb) — Menghidangkan atau mencedok makanan ke dalam pinggan. *Contoh: Jadi kami boleh cedok sendiri makanan, dan kebanyakannya sumber protein semata-mata.* |
+| **wake up** (Phrasal Verb) — to stop sleeping or to become aware of something. *Example: Cuz we woke I woke up at 5:00 a.m.* | **wake up** (Phrasal Verb) — Bangun daripada tidur atau sedar. *Contoh: Sebab kami bangun—saya terbangun pukul 5 pagi.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: and I was like, "Oh, dude, I'm not going back to bed." Well, I didn't sleep well because I think I had a coffee too late.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: Lepas tu saya fikir, "Alamak, memang tak boleh tidur balik dah ni." Saya pula tak lena tidur sebab rasanya minum kopi lewat sangat petang semalam.* |
+| **look over** (Phrasal Verb) — to examine something quickly. *Example: Look over there.* | **look over** (Phrasal Verb) — Menyemak atau meneliti sesuatu sepintas lalu. *Contoh: Cuba tengok sebelah sana.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: So, we've just got back from uh kayaking.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Jadi kami baru sahaja pulang daripada berkayak.* |
+| **go with** (Phrasal Verb) — to match or be suitable together. *Example: All three of us went with option one, the beef, and then for dessert, tiramisu with chocolate sauce.* | **go with** (Phrasal Verb) — Sepadan atau sesuai dengan. *Contoh: Kami bertiga semua pilih pilihan pertama iaitu daging lembu, dan untuk pencuci mulut, tiramisu dengan sos coklat.* |
+| **work on** (Phrasal Verb) — to spend time trying to improve or fix something. *Example: Inside, we work on pronunciation, accent, rhythm, and natural speaking.* | **work on** (Phrasal Verb) — Mengusahakan atau memperbaiki sesuatu. *Contoh: Di dalamnya, kami melatih aspek sebutan, aksen, ritma, dan pertuturan semula jadi.* |
+| **everyday English** (Collocation / Pasangan Kata Lazim) — the English used in daily life. *Example: Get my 3,000 most common English words PDF and start learning the words that will allow you to understand up to 95% of everyday English.* | **everyday English** (Collocation / Pasangan Kata Lazim) — Bahasa Inggeris harian. *Contoh: Dapatkan PDF 3,000 perkataan bahasa Inggeris paling lazim saya dan mula pelajari perkataan penting untuk faham sehingga 95% pertuturan harian.* |
+| **talk to** (Collocation / Pasangan Kata Lazim) — to speak to someone. *Example: So, if I want, I can go talk to her and buy some snacks.* | **talk to** (Collocation / Pasangan Kata Lazim) — Bercakap dengan seseorang. *Contoh: Jadi kalau saya nak, saya boleh tegur dia dan beli sedikit snek.* |
+| **take a bath** (Collocation / Pasangan Kata Lazim) — to wash yourself in a bathtub. *Example: I haven't taken a bath in years, but I might use this.* | **take a bath** (Collocation / Pasangan Kata Lazim) — Mandi dalam tab. *Contoh: Saya dah bertahun-tahun tak berendam dalam tab mandi, tapi mungkin saya akan guna yang ini.* |
+| **by the way** (Collocation / Pasangan Kata Lazim) — used to introduce a new topic or afterthought. *Example: Growing man, by the way.* | **by the way** (Collocation / Pasangan Kata Lazim) — Sebelum terlupa atau ngomong-ngomong. *Contoh: Maklumlah, badan tengah membesar.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: How does it It's going to go fabulous because I feel like I'm the one that I have to pet Leon.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Macam mana? Semuanya akan hebat sebab Mak rasa Mak kena kejar Leon.* |
+| **the first time** (Collocation / Pasangan Kata Lazim) — on the first occasion. *Example: The first time ever that we're well, I am here in in Halong Bay.* | **the first time** (Collocation / Pasangan Kata Lazim) — Kali pertama. *Contoh: Pertama kali dalam hidup Mak berada di Teluk Ha Long ini.* |
+| **have dinner** (Collocation / Pasangan Kata Lazim) — to eat the evening meal. *Example: Okay, so now we are having dinner or we are about to have dinner.* | **have dinner** (Collocation / Pasangan Kata Lazim) — Makan malam. *Contoh: Baiklah, sekarang kami sedang makan malam atau baru nak mula makan malam.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back everyone to another comprehensible input vlog in my old style.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali semua ke satu lagi vlog input mudah faham dalam gaya lama saya.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: Like you wouldn't be able to see those mountains in the distance.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Gunung-gunung di kejauhan sana pun tak kelihatan langsung.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: It's not actually that salty at all.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Sebenarnya tak adalah masin sangat pun.* |
+| **for now** (Ungkapan Praktikal / Practical Expression) — for the present time; temporarily. *Example: I'll give you a full tour later on, but for now we have to go kayaking.* | **for now** (Ungkapan Praktikal / Practical Expression) — Buat masa sekarang atau sementara waktu. *Contoh: Saya akan bawa anda melawat sepenuhnya nanti, tapi buat masa ini kami perlu pergi berkayak.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: Low-key, my toes are going to break, but you know what?* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Sejujurnya jari kaki saya rasa nak patah tahan kaki, tapi tahu tak?* |
+| **make sure to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: So, make sure to watch the next video if want to see that.* | **make sure to** (Ungkapan Praktikal / Practical Expression) — Pastikan untuk. *Contoh: Jadi pastikan anda tonton video seterusnya kalau nak lihat semua aktiviti tu.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

@@ -6,6 +6,7 @@
 **Kategori:** Speaking
 **Jumlah Baris Subtitle:** 430 Baris
 **Jumlah Kosa Kata Unik:** 689 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 22 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=NW-n7gNBBEk)
 
 ---
@@ -1138,6 +1139,37 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 22 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **look for** (Phrasal Verb) — to try to find something or someone. *Example: A trench coat, a cardigan, a turtleneck, overalls, and the last thing we're looking for is a bomber jacket.* | **look for** (Phrasal Verb) — Mencari sesuatu atau seseorang. *Contoh: Baju trench coat, kardigan, baju turtleneck, seluar overall, dan barang terakhir yang kita cari ialah jaket bomber.* |
+| **come up** (Phrasal Verb) — to arise or be mentioned. *Example: The neck is folded up right now, but usually with a turtleneck, the neck is folded down and it comes up high and it folds down.* | **come up** (Phrasal Verb) — Timbul atau dibangkitkan. *Contoh: Leher dia tengah berlipat ke atas sekarang, tapi biasanya baju turtleneck ni lehernya tinggi dan dilipat ke bawah.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: You can dig through this, maybe find like some really cool stuff, but I feel like it's just a lot of stuff to go through.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Korang boleh selongkar timbunan ni untuk cari barang menarik, tapi rasanya terlalu banyak sangat barang nak diselak.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: Yeah, let's go down here then.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Kalau macam tu, jom kita pergi belah bawah sana.* |
+| **get back** (Phrasal Verb) — to return or to get something again. *Example: Now, let's get back into the video.* | **get back** (Phrasal Verb) — Kembali atau mendapatkan semula. *Contoh: Sekarang, jom kita kembali ke video kita.* |
+| **look around** (Phrasal Verb) — to explore or inspect a place. *Example: So, let's go there after we're done looking around.* | **look around** (Phrasal Verb) — Melihat-lihat sekeliling atau meneroka tempat. *Contoh: Jom kita ke sana lepas selesai tengok-tengok sekeliling.* |
+| **keep on** (Phrasal Verb) — to continue doing something. *Example: So, let's keep on looking for that.* | **keep on** (Phrasal Verb) — Terus melakukan sesuatu. *Contoh: Jadi, jom kita teruskan mencari.* |
+| **end up** (Phrasal Verb) — to finally be in a particular place or situation. *Example: We didn't end up actually buying anything from Dongo Market.* | **end up** (Phrasal Verb) — Akhirnya berada dalam keadaan atau tempat tertentu. *Contoh: Sebenarnya kami tak beli apa-apa pun dari Pasar Dongmyo tadi.* |
+| **walk around** (Phrasal Verb) — to walk in various places or to explore on foot. *Example: We just uh we just walked around and we found those five items.* | **walk around** (Phrasal Verb) — Berjalan-jalan atau bergerak sekitar. *Contoh: Kami cuma pusing-pusing jalan dan jumpa lima barang tadi.* |
+| **check out** (Phrasal Verb) — to look at or examine something, or to leave a hotel. *Example: So, if you guys want to become more confident in English and become truly fluent, check out my Patreon in the description where I give you guys three new videos every week to practice your pronunciation, your accent, and most importantly, your confidence.* | **check out** (Phrasal Verb) — Melihat atau memeriksa sesuatu; daftar keluar hotel. *Contoh: Jadi kalau korang nak lebih berkeyakinan dalam bahasa Inggeris dan betul-betul fasih, layari Patreon saya di ruang penerangan di mana saya sediakan tiga video baru setiap minggu untuk korang latih sebutan, slanga, dan paling utama, keyakinan diri korang.* |
+| **play games** (Idiom / Simpulan Bahasa) — to be evasive or not serious in conversation. *Example: Why would you want to actually play games or just as like a souvenir?* | **play games** (Idiom / Simpulan Bahasa) — Berdolak-dalih atau bermain-main dalam percakapan. *Contoh: Kenapa awak nak beli, untuk main game ke atau sekadar cenderamata?* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: You'll only know what those items look like when I find them.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Korang cuma akan tahu rupa barang-barang tu bila saya jumpa nanti.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I feel like that's like an Italian thing.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Saya rasa itu macam gaya orang Itali.* |
+| **take a picture** (Collocation / Pasangan Kata Lazim) — to take a photograph. *Example: He took a picture of the guy at that stall cuz he had his photo up there.* | **take a picture** (Collocation / Pasangan Kata Lazim) — Mengambil gambar. *Contoh: Dia ambil gambar pakcik kat gerai tu sebab gambar pakcik tu ada dipamerkan kat situ.* |
+| **depend on** (Collocation / Pasangan Kata Lazim) — to rely on someone or something. *Example: Not always, depending on what kind of quality you get, but usually the clothes shrink.* | **depend on** (Collocation / Pasangan Kata Lazim) — Bergantung pada. *Contoh: Tak semestinya selalu, bergantung pada kualiti fabrik, tapi biasanya pakaian baru akan mengecut.* |
+| **shopping cart** (Collocation / Pasangan Kata Lazim) — a metal or plastic cart used in a supermarket. *Example: Yeah, I guess it is his shopping cart.* | **shopping cart** (Collocation / Pasangan Kata Lazim) — Troli beli-belah. *Contoh: Ya, betul juga, itu troli beli-belah dia.* |
+| **wait for** (Collocation / Pasangan Kata Lazim) — to stay until someone or something arrives. *Example: [snorts] But now we'll wait for our food and uh we'll show you guys what we're eating.* | **wait for** (Collocation / Pasangan Kata Lazim) — Menunggu sesuatu atau seseorang. *Contoh: [ketawa kecil] Tapi sekarang kita tunggu makanan sampai dan kita akan tunjuk kat korang apa yang kita makan.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: I might be able to find the bomber jacket here.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Mungkin saya boleh jumpa jaket bomber kat sini.* |
+| **right away** (Istilah Khas / Frasa Adjektif) — immediately. *Example: I usually watch a short lesson, then apply it right away, and you can already see the difference in this video.* | **right away** (Istilah Khas / Frasa Adjektif) — Serta-merta. *Contoh: Biasanya saya tonton pelajaran pendek, lepas tu terus praktikkan, dan korang dah boleh nampak perbezaannya dalam video ni.* |
+| **I'm not sure** (Ungkapan Praktikal / Practical Expression) — I do not know for certain. *Example: I'm not sure though.* | **I'm not sure** (Ungkapan Praktikal / Practical Expression) — Saya tidak pasti. *Contoh: Tapi saya tak pasti sangatlah.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: Let me know.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Beritahu saya ya.* |
+| **last but not least** (Ungkapan Praktikal / Practical Expression) — lastly but not less important. *Example: Last but not least, the star of the show.* | **last but not least** (Ungkapan Praktikal / Practical Expression) — Akhir sekali tetapi tidak kurang pentingnya. *Contoh: Akhir sekali, menu utama kita.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

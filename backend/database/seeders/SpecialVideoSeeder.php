@@ -880,9 +880,6 @@ class SpecialVideoSeeder extends Seeder
             DB::table('video_subtitles')->insert($insertData);
         }
 
-        // Seed Useful Vocabulary & Practical Expressions for video #1 (trial)
-        $this->call(VideoExpressionSeeder::class);
-
         // Call Special Video #2 (Tanzania 2026 - Mufti Menk) Seeder
         $this->call(SpecialVideo2Seeder::class);
 
@@ -946,5 +943,8 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo53Seeder::class); // Ceramah Pilihan: Ease Comes After Hardship - Perth
         $this->call(SpecialVideo54Seeder::class); // Ceramah Pilihan: Just One Piece of Advice - Lanarkshire
         $this->call(SpecialVideo55Seeder::class); // Ceramah Pilihan: Are the Men of Glasgow the Most Handsome? - Cumbernauld
+
+        // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
+        $this->call(VideoExpressionSeeder::class);
     }
 }

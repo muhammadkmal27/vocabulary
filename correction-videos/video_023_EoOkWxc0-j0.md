@@ -6,6 +6,7 @@
 **Kategori:** Vlog
 **Jumlah Baris Subtitle:** 520 Baris
 **Jumlah Kosa Kata Unik:** 783 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 27 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=EoOkWxc0-j0)
 
 ---
@@ -1279,6 +1280,42 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 
 ---
 
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 27 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **get into** (Phrasal Verb) — to enter something or to become involved in something. *Example: Knuckles, fingers, mini spoons, wrinkly, contrast, lead the way, get into in the way, we have hair, fingernails, plain curtain hair.* | **get into** (Phrasal Verb) — Masuk atau mula terlibat atau berminat. *Contoh: Buku lima, jari, sudu kecil, berkedut, kontras, tunjuk jalan, menghalang laluan, rambut, kuku jari, langsir kosong, rambut.* |
+| **wake up** (Phrasal Verb) — to stop sleeping or to become aware of something. *Example: So I just woke up and you can kind of see my fingers are wrinkly.* | **wake up** (Phrasal Verb) — Bangun daripada tidur atau sedar. *Contoh: Saya baru sahaja bangun tidur dan anda boleh nampak jari-jemari saya berkedut.* |
+| **get out** (Phrasal Verb) — to leave a place or vehicle. *Example: Now they're not as wrinkly as they were earlier since it's been about 10 to 15 minutes since I got out of the shower.* | **get out** (Phrasal Verb) — Keluar atau keluar dari kenderaan atau tempat. *Contoh: Sekarang kedutnya dah makin berkurang berbanding tadi sebab dah kira-kira 10 hingga 15 minit sejak saya keluar dari bilik air.* |
+| **go down** (Phrasal Verb) — to decrease or sink. *Example: My hair goes down to like the top of my chest.* | **go down** (Phrasal Verb) — Menurun atau tenggelam. *Contoh: Panjang rambut saya mencecah paras atas dada.* |
+| **put on** (Phrasal Verb) — to wear clothes, to switch on a device or music, or to gain weight. *Example: You can see I've just put on a black t-shirt.* | **put on** (Phrasal Verb) — Memakai pakaian, menghidupkan muzik atau peralatan, atau menambah berat badan. *Contoh: Anda boleh lihat saya baru mengenakan sehelai kemeja-T hitam.* |
+| **come back** (Phrasal Verb) — to return. *Example: So if I had to go again, I would come back to this place.* | **come back** (Phrasal Verb) — Kembali. *Contoh: Jadi kalau diberi pilihan lagi, saya pasti akan datang makan di kedai ini semula.* |
+| **go back** (Phrasal Verb) — to return to a place. *Example: is very close to where we're staying, so we can just easily go back and get another one.* | **go back** (Phrasal Verb) — Kembali ke tempat asal. *Contoh: sangat dekat dengan tempat penginapan kita, jadi kita boleh singgah beli bila-bila masa.* |
+| **come out** (Phrasal Verb) — to emerge or to be published. *Example: Unfortunately, there is no water coming out of these frog statues.* | **come out** (Phrasal Verb) — Keluar atau terbit. *Contoh: Malangnya tiada air yang memancut keluar daripada patung katak ini.* |
+| **point out** (Phrasal Verb) — to show or tell someone something important. *Example: Yes, but I want to point out that I don't know what game the locals are playing here, but look, they keep on kicking that really good.* | **point out** (Phrasal Verb) — Menunjukkan atau menegaskan sesuatu perkara. *Contoh: Ya, tapi mak nak tunjuk permainan yang penduduk tempatan tengah main tu, tengok mereka asyik timbang bulu tangkis tu hebat sungguh kecekapan mereka.* |
+| **go through** (Phrasal Verb) — to experience something difficult or to examine something carefully. *Example: We literally had to go through a bar down there just to get here.* | **go through** (Phrasal Verb) — Melalui atau mengalami sesuatu (biasanya yang sukar). *Contoh: Kami kena lalu celah sebuah bar di tingkat bawah untuk naik ke sini.* |
+| **sound like** (Collocation / Pasangan Kata Lazim) — to seem to be something when heard or described. *Example: So you guys can hear what a natural English conversation sounds like.* | **sound like** (Collocation / Pasangan Kata Lazim) — Bunyinya seperti atau kedengaran seperti sesuatu. *Contoh: Supaya anda dapat mendengar bagaimana bunyi perbualan bahasa Inggeris yang semula jadi.* |
+| **get dressed** (Collocation / Pasangan Kata Lazim) — to put on clothes. *Example: And uh since then, I have got dressed.* | **get dressed** (Collocation / Pasangan Kata Lazim) — Berpakaian. *Contoh: Dan sejak itu, saya dah siap memakai pakaian.* |
+| **make a mess** (Collocation / Pasangan Kata Lazim) — to make something untidy or dirty. *Example: I'm only going to cut one because uh I don't want to make a mess.* | **make a mess** (Collocation / Pasangan Kata Lazim) — Mengacaukan atau mengotorkan sesuatu. *Contoh: Saya akan potong satu kuku saja dulu sebab tak nak bersepah.* |
+| **the other day** (Collocation / Pasangan Kata Lazim) — a few days ago. *Example: I had bun cha the other day as well and I like the other day's more because it wasn't as sweet.* | **the other day** (Collocation / Pasangan Kata Lazim) — Suatu hari tempoh hari. *Contoh: Mak ada makan bun cha kelmarin juga dan mak lebih suka yang kelmarin sebab kuahnya tak semanis hari ini.* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: I feel like it would have been better if maybe I sat there or maybe Leon sat there.* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Rasa macam lebih elok kalau saya duduk di sana atau Leon duduk di sebelah sana.* |
+| **look like** (Collocation / Pasangan Kata Lazim) — to have the appearance of someone or something. *Example: Looks like these guys are playing some sort of sport.* | **look like** (Collocation / Pasangan Kata Lazim) — Kelihatan seperti atau menyerupai seseorang atau sesuatu. *Contoh: Nampaknya ada sekumpulan orang sedang bermain sesuatu sukan di situ.* |
+| **back home** (Collocation / Pasangan Kata Lazim) — in your home or home country. *Example: So, my mom bought some souvenirs for my brother and dad back home.* | **back home** (Collocation / Pasangan Kata Lazim) — Di kampung halaman atau di rumah asal. *Contoh: Emak saya dah beli beberapa cenderamata untuk abang dan ayah di rumah.* |
+| **good deal** (Collocation / Pasangan Kata Lazim) — an offer that gives good value for money. *Example: So, compared to Canada, it was a good deal.* | **good deal** (Collocation / Pasangan Kata Lazim) — Tawaran yang berbaloi. *Contoh: Jadi berbanding Kanada, memang tawaran yang sangat murah.* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: Welcome back guys to another comprehensible input vlog.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: Selamat kembali semua ke satu lagi vlog input mudah faham.* |
+| **able to** (Istilah Khas / Frasa Adjektif) — having the ability or opportunity to do something. *Example: Yeah, honestly, that looks like it takes skill, being able to like kick stuff constantly on your feet, but I don't know if I'd be able to do that.* | **able to** (Istilah Khas / Frasa Adjektif) — Mampu atau berpeluang melakukan sesuatu. *Contoh: Sejujurnya memang nampak perlukan kemahiran tinggi untuk timbang benda tu tanpa henti guna kaki, tapi saya tak tahu kalau saya mampu buat macam tu.* |
+| **at all** (Istilah Khas / Frasa Adjektif) — used in negative statements to mean in any way or to any degree. *Example: I'm not flexible at all." Yeah, now we're going to go get your glasses, so let's head over there.* | **at all** (Istilah Khas / Frasa Adjektif) — Sama sekali atau langsung (dalam ayat negatif). *Contoh: Badan saya memang tak fleksibel langsung." Sekarang jom kita pergi ambil cermin mata mak ke kedai tu.* |
+| **let me know** (Ungkapan Praktikal / Practical Expression) — tell me when you have information. *Example: If you guys like this style and you want me to film more videos like this, then let me know in the comments.* | **let me know** (Ungkapan Praktikal / Practical Expression) — Beritahu saya. *Contoh: Jika anda semua suka gaya ini dan mahu saya buat lebih banyak video seperti ini, beritahu saya di ruangan komen.* |
+| **let's get started** (Ungkapan Praktikal / Practical Expression) — used to begin an activity. *Example: Let's get started.* | **let's get started** (Ungkapan Praktikal / Practical Expression) — Mari kita mulakan. *Contoh: Jom kita mulakan.* |
+| **what do you think of** (Ungkapan Praktikal / Practical Expression) — used to ask for someone's opinion about something. *Example: And what did you think of lunch?* | **what do you think of** (Ungkapan Praktikal / Practical Expression) — Apakah pendapat anda tentang sesuatu. *Contoh: Dan apa pendapat mak tentang hidangan makan tengah hari tadi?* |
+| **in my opinion** (Ungkapan Praktikal / Practical Expression) — used to express your view. *Example: Yeah, this one was better in my opinion because the fish sauce was sweeter.* | **in my opinion** (Ungkapan Praktikal / Practical Expression) — Pada pendapat saya. *Contoh: Ya, pada pendapat saya kedai ini lebih sedap sebab sos ikannya lebih manis sedikit.* |
+| **first of all** (Ungkapan Praktikal / Practical Expression) — before everything else; to begin with. *Example: First of all, we have a really tiny table.* | **first of all** (Ungkapan Praktikal / Practical Expression) — Pertama sekali. *Contoh: Pertamanya, meja kami sangat kecil.* |
+| **low-key** (Ungkapan Praktikal / Practical Expression) — slightly, secretly or quietly (slang). *Example: Oh, yo, low-key, low-key, these fans are nice.* | **low-key** (Ungkapan Praktikal / Practical Expression) — Secara senyap, sedikit atau tidak menonjol (slang). *Contoh: Wah, tengok ni, kipas tangan ni pun cantik juga.* |
+
+---
 
 ## 📝 Bahagian 2: Senarai Semakan Subtitle & Word by Word
 

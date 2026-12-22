@@ -6,6 +6,7 @@
 **Kategori:** Listening
 **Jumlah Baris Subtitle:** 70 Baris
 **Jumlah Kosa Kata Unik:** 335 Perkataan
+**Jumlah Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions):** 11 Ungkapan
 **Pautan YouTube:** [Tonton di YouTube](https://www.youtube.com/watch?v=bo47JoSxl1s)
 
 ---
@@ -510,6 +511,26 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 72 | `watching` | `watch` | Continuous / Gerund (-ing) | tonton / tengok / jam tangan |
 | 73 | `words` | `word` | Kata Nama Jamak (Plural -s/-es) | perkataan |
 | 74 | `years` | `year` | Kata Nama Jamak (Plural -s/-es) | tahun |
+
+---
+
+---
+
+### 💡 Bahagian 1D: Useful Vocabulary & Practical Expressions (Kosa Kata Menarik & Frasa Praktikal - 11 Ungkapan)
+
+| Useful Vocabulary & Practical Expressions | Kosa Kata Menarik & Frasa Praktikal |
+|:---|:---|
+| **turn on** (Phrasal Verb) — to switch on a light, machine or device. *Example: turn on notifications so you never miss a vlog. If you haven't seen my previous videos, check out this playlist to catch up on the words you've missed. And if* | **turn on** (Phrasal Verb) — Menghidupkan suis, lampu atau peralatan. *Contoh: aktifkan loceng pemberitahuan agar tidak terlepas sebarang vlog baru. Jika anda belum tonton video saya yang terdahulu, sila tonton senarai main (playlist) ini untuk pelajari perkataan yang anda terlepas. Dan jika* |
+| **catch up** (Phrasal Verb) — to reach the same level or speed as someone or something. *Example: turn on notifications so you never miss a vlog. If you haven't seen my previous videos, check out this playlist to catch up on the words you've missed. And if* | **catch up** (Phrasal Verb) — Menyusul atau mencapai tahap yang sama. *Contoh: aktifkan loceng pemberitahuan agar tidak terlepas sebarang vlog baru. Jika anda belum tonton video saya yang terdahulu, sila tonton senarai main (playlist) ini untuk pelajari perkataan yang anda terlepas. Dan jika* |
+| **keep on** (Phrasal Verb) — to continue doing something. *Example: you guys want, you could follow my personal Instagram, Vulca Eagle. And don't forget, you will be fluent one day. You just have to keep on trying and* | **keep on** (Phrasal Verb) — Terus melakukan sesuatu. *Contoh: anda mahu, anda boleh ikuti Instagram peribadi saya di Vulca Eagle. Dan ingat, anda pasti akan fasih suatu hari nanti! Anda hanya perlu terus mencuba dan* |
+| **give up** (Phrasal Verb) — to stop trying or to admit defeat. *Example: not give up.* | **give up** (Phrasal Verb) — Berhenti mencuba atau mengaku kalah. *Contoh: jangan sesekali berputus asa.* |
+| **talk about** (Collocation / Pasangan Kata Lazim) — to speak about something. *Example: said, your brain is already learning through the visuals, context, and repetition. And also, you could probably guess what I was talking about based on* | **talk about** (Collocation / Pasangan Kata Lazim) — Bercakap tentang. *Contoh: sebutkan tadi, otak anda sebenarnya sudah mula belajar melalui visual, konteks, dan pengulangan. Tambahan pula, anda pasti dapat meneka apa yang saya maksudkan berdasarkan* |
+| **feel like** (Collocation / Pasangan Kata Lazim) — to have a wish or desire to do something, or to seem like something. *Example: All designed to be as interesting as possible to teach you English with comprehensible input in a fun way so that it doesn't feel like work. it* | **feel like** (Collocation / Pasangan Kata Lazim) — Rasa ingin melakukan sesuatu atau terasa seperti sesuatu. *Contoh: Semuanya direka supaya semenarik mungkin bagi mengajar anda Bahasa Inggeris menggunakan 'comprehensible input' secara santai supaya ia tidak terasa seperti beban kerja. Ia* |
+| **make sure** (Collocation / Pasangan Kata Lazim) — to check that something is certain or correct. *Example: words into that software to make sure you don't forget them. And if you don't want to use an SRS software, you can just simply review the words on your own* | **make sure** (Collocation / Pasangan Kata Lazim) — Memastikan sesuatu berlaku atau betul. *Contoh: perkataan-perkataan ini ke dalamnya supaya anda tidak mudah lupa. Dan jika anda tak mahu gunakan perisian SRS, anda boleh sahaja mengulang kaji perkataan tersebut mengikut masa sendiri* |
+| **comprehensible input** (Istilah Khas / Frasa Adjektif) — language input that is understood and helps learning. *Example: summary, watch comprehensible input videos like mine. Use the Chat GBT prompt I gave you in the description to help reinforce what you just learned.* | **comprehensible input** (Istilah Khas / Frasa Adjektif) — Input bahasa yang mudah difahami. *Contoh: ringkasnya: tonton video 'comprehensible input' seperti video saya. Gunakan prompt ChatGPT yang saya sediakan dalam ruang penerangan untuk mengukuhkan pembelajaran anda.* |
+| **stick around** (Ungkapan Praktikal / Practical Expression) — to stay in a place for a while. *Example: doesn't feel like you're studying because I want you to stick around until you reach your goals of being fluent in English. Whether you're beginner,* | **stick around** (Ungkapan Praktikal / Practical Expression) — Tunggu atau duduk sebentar di sini. *Contoh: tak terasa seperti anda sedang belajar terbeban, kerana saya mahu anda terus konsisten sehingga anda mencapai impian untuk fasih berbahasa Inggeris. Sama ada anda di tahap pemula (beginner),* |
+| **on top of that** (Ungkapan Praktikal / Practical Expression) — in addition to that; besides that. *Example: whatever you're comfortable with. This will really help you solidify your learnings from the comprehensible input video. And on top of that, you can just* | **on top of that** (Ungkapan Praktikal / Practical Expression) — Tambahan pula atau selain itu. *Contoh: keselesaan anda. Langkah ini akan benar-benar memantapkan kefahaman anda daripada video 'comprehensible input' berkenaan. Di samping itu, anda juga boleh* |
+| **don't forget to** (Ungkapan Praktikal / Practical Expression) — used to remind someone to do something. *Example: classroom instruction and it's completely free. All I ask is that you please subscribe and share these videos with your friends. And don't forget to* | **don't forget to** (Ungkapan Praktikal / Practical Expression) — Jangan lupa untuk. *Contoh: di dalam kelas, dan ia percuma sepenuhnya. Apa yang saya minta cuma sila langgan (subscribe) dan kongsikan video-video ini kepada rakan-rakan anda. Jangan lupa juga untuk* |
 
 ---
 
