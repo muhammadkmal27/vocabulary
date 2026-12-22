@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -395,11 +395,11 @@
 | 93 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
 | 72 | ✅ SIAP | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
 | 95 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
-| 96 | ⬜ BELUM | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
+| 74 | ✅ SIAP | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
 | 97 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
 | 98 | ⬜ BELUM | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 |
 | 99 | ⬜ BELUM | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
-| 100 | ⬜ BELUM | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
+| 75 | ✅ SIAP | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
 | 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
 | 102 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
 | 66 | ✅ SIAP | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 28/128 selesai** — 28 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 30/128 selesai** — 30 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

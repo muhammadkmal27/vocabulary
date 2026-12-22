@@ -4143,6 +4143,8 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "seniors": { base: "senior", category: "Kata Nama Jamak (Plural -s)", meaning: "golongan senior" },
   "observers": { base: "observer", category: "Kata Nama Jamak (Plural -s)", meaning: "pemerhati" },
   "perpetrators": { base: "perpetrator", category: "Kata Nama Jamak (Plural -s)", meaning: "pelaku" },
+  "migrating": { base: "migrate", category: "Continuous / Gerund (-ing)", meaning: "berhijrah" },
+  "blunders": { base: "blunder", category: "Kata Nama Jamak (Plural -s)", meaning: "kekhilafan-kekhilafan" },
 };
 
 /**

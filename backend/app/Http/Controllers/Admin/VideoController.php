@@ -82,6 +82,8 @@ class VideoController extends Controller
 
         // Mirror mapping for videos whose subtitles are hosted on official mirror uploads
         $mirrorMap = [
+            '3FMy7WU-Pks' => 'X0-OZmsdUR4',
+            '0l2hHqxS-0M' => 'I2m4fLZra_g',
             'c7fiabuDXsU' => 'KJXgdlpCbSw',
             'Zi5gxoLPzoI' => 'upDW5LtmRZ4',
             'GEujzPuIPuQ' => 'avkBtGQZuYM',

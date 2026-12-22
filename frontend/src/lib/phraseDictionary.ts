@@ -3300,6 +3300,18 @@ export const phraseDictionary: Record<string, string> = {
   "lost your job": "kehilangan pekerjaan",
   "try not to let it bother you": "cuba untuk tidak membiarkannya mengganggu kamu",
   "in a short span of time": "dalam tempoh yang singkat",
+  "to a degree": "sehingga suatu tahap",
+  "panic attack": "serangan panik",
+  "draw up a list": "menyediakan senarai",
+  "lay our trust in": "meletakkan kepercayaan kita kepada",
+  "leave it in the hands of Allah": "serahkan kepada Allah",
+  "break loose": "bebaskan diri / lepaskan",
+  "cross a bridge when you get to it": "lintasi jambatan apabila tiba di situ",
+  "prepare for a rainy day": "bersedia untuk masa sukar",
+  "lost hope": "berputus asa",
+  "to the best of our ability": "sedaya upaya kita",
+  "ask Allah for": "memohon kepada Allah akan",
+  "best of this world": "terbaik di dunia",
 };
 
 /**

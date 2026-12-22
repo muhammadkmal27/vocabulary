@@ -962,6 +962,8 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo71Seeder::class); // Ceramah Pilihan: Social Media Issues
         $this->call(SpecialVideo72Seeder::class); // Ceramah Pilihan: Haters and Jealousy
         $this->call(SpecialVideo73Seeder::class); // Ceramah Pilihan: Frustrating Situations
+        $this->call(SpecialVideo74Seeder::class); // Ceramah Pilihan: Dealing With Fear & Anxiety
+        $this->call(SpecialVideo75Seeder::class); // Ceramah Pilihan: Health Matters
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
