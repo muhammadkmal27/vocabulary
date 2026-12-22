@@ -2,8 +2,9 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E, RhR8HtUbotw, dzbF1D84YSk, 5dEsX3DmXlQ, PqYlXERUT_o, 6b6o4QAvvwQ, L8sOk9rDckA, FIg-P_8kL7A, QRl7Qw5ecFQ, 0iHTqxttRQM, Zqg_ft2CSk4, _Dlqh6vUmko, UPgeOf7Ztjw, OJPCMpjEZ_E, Yk5u4FGWJpY, 0RaVy5k9DFk, MZDTuwMq4C8) = ✅ SIAP**
+> Video Siap Sedia di Web: **35 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, aDL839zsgew, Zqg_ft2CSk4, PcYeA9Oq72s, q-eevdVUVWQ, _Dlqh6vUmko, Cnc5FPFtUgc, wQChpA7E_5I, Kvk-9ZjG8Ug, Fsy2AQYlvS8, Gm4VfyGL5ic, G5R5a3e6SsM, NBPBSLr5j5E, wFzUSfYoF2k, jUbDqie4p3E, k65lzGUI1M0, vPJvf9-RklY, O1kR9d634kw, QRl7Qw5ecFQ, 0iHTqxttRQM, fLeFdWfmxWg, wMEbaeg69sE, FIg-P_8kL7A, zaPQFLFyCPU) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
+> Video Tidak Berkenan (video pendek rakaman studio, tour/vlog, AI Visualised, podcast, promosi) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
 
@@ -291,6 +292,76 @@
 | 276 | EKYp-MiXXUs | The Most Powerful Dua for Laylatul Qadr - Episode 8 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.8) |
 | 277 | 5AQjsPpNDsw | Seeking Cure and Healing in Ramadan - Episode 9 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.9) |
 | 278 | PG_4AyIrLzQ | Ending Ramadan with Gratitude - Episode 10 - The Final Stretch - Mufti Menk | ⏭️ Siri Episod — Siri 3: The Final Stretch (Ramadan 2025 Mini-Series) (Ep.10) |
+| 279 | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 280 | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 281 | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk | 🎥 Vlog Hajj (bukan ceramah di halayak ramai) |
+| 282 | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk | 📱 Video Pendek (220s – klip pendek) |
+| 283 | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised | 🤖 AI Visualised (naratif, bukan ceramah) |
+| 284 | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised | 🤖 AI Visualised (naratif, bukan ceramah) |
+| 285 | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 | ⏭️ Bacaan Penuh Solat Tarawih (ayat Al-Quran, bukan ceramah) |
+| 286 | Cg656R3kY4Y | Podcast \| Mufti Menk's Hajj Experience after 24 years! Nusuk System and more... | 🎙️ Podcast (bukan ceramah) |
+| 287 | -qWRfVqhR6s | POV: MUFTI MENK DOESN'T SPEAK ON THE GENOCIDE? | 📱 Klip pendek (POV) |
+| 288 | PRkkBaGXXKY | No. I didn't remove him, i didn't call the cops on him. I didn't mock at him, I didn't joke. | 📱 Klip pendek |
+| 289 | FI9I6KX8KQw | How, Why and When should I trust Allah? Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 290 | nfDc44I_X7M | How to get Platinum Status FQTV \| Mufti Menk | 📢 Promosi / Ad |
+| 291 | UhYivzlRp0M | Unity Among Muslims During Hajj \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 292 | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 293 | 5j4xm3DMAZE | What I Saw on Hajj 2025 \| Mufti Menk | 🎥 Tour / Vlog (bukan ceramah di halayak ramai) |
+| 294 | tLORA64DZA0 | Why ALL Muslims Should Have an Islamic Will | 📢 Promosi / Ad (Wahed) |
+| 295 | L8sOk9rDckA | Tour of Mina with Mufti Menk \| Hajj | 🎥 Tour / Vlog (bukan ceramah di halayak ramai) |
+| 296 | ZG_QKhUJziU | An overview of the Days of Hajj  -  narrated by Mufti Menk | 📱 Naratif ringkas (bukan ceramah) |
+| 297 | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 298 | 3miZzsoW6Q4 | Pay Your Workers in Full \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 299 | k1D3yHrJ8fo | We are Generation Riba. $315T in debt. Wahed is building a fair Riba-free future. Join www.wahed.com | 📢 Promosi / Ad (Wahed) |
+| 300 | JR12UVlVPjw | Phases of Children \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 301 | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 302 | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 303 | UPgeOf7Ztjw | Praising Your Children \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 304 | h0gEdRfGom4 | Health is a Gift \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 305 | MaGNUNzhJmw | A Child Is a Gift \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 306 | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 307 | pIKhbKpacBM | From the most commonly asked questions… | 📱 Klip pendek (promosi buku) |
+| 308 | 5OwWxywYKwA | We're in Pain \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 309 | j_NsXgPUIEQ | Mufti Menk's Eid Message - The Final Stretch | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 310 | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 311 | xTkPD5z5p0s | Laylatul Qadr Qunoot by Mufti Menk | 🤲 Bacaan / Qunoot (bukan ceramah) |
+| 312 | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 313 | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 314 | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 315 | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 316 | p98hJp5hMik | Time Management \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 317 | J9Ob7-nYrMg | Sin of Comparison \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 318 | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 319 | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 320 | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 321 | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 322 | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 323 | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 324 | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 325 | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 326 | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 327 | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 328 | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 329 | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 330 | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 331 | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 332 | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 333 | D3mvqPNASqg | Dealing with Difficult Parents \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 334 | OyupTtxVpXM | Your Emotions, Control It! \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 335 | uTR6NGVHVUw | Spending \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 336 | eo30ZkeeznE | You're Not Shaytaan... Right? \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 337 | 6b6o4QAvvwQ | Difficulty with Fasting? \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 338 | 5dEsX3DmXlQ | Power of the Qu'ran \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 339 | DnmwAj5t3gU | Prayer \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 340 | klt2ArTuM0Q | Connecting with Allah \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 341 | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 342 | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 343 | kx_en9Kxjgk | Seeking Help \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 344 | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 345 | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 346 | dzbF1D84YSk | Accidentally Ate in Ramadan? \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 347 | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
+| 348 | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk | 📱 Video Pendek (rakaman studio – Mufti Menk bercakap sendiri, bukan ceramah di halayak ramai) |
 
 ---
 
@@ -313,122 +384,52 @@
 | 11 | ✅ SIAP | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 |
 | 12 | ✅ SIAP | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
 | 13 | ✅ SIAP | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
-| 108 | ✅ SIAP | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
-| 15 | ✅ SIAP | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
-| 78 | ✅ SIAP | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
-| 17 | ✅ SIAP | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
-| 109 | ✅ SIAP | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
-| 67 | ✅ SIAP | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
-| 20 | ✅ SIAP | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
-| 21 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
-| 22 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
-| 23 | ⬜ BELUM | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised |
-| 24 | ✅ SIAP | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
-| 83 | ✅ SIAP | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
-| 26 | ⏭️ SKIP | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 | ⏭️ Bacaan Penuh Solat Tarawih (ayat Al-Quran, bukan ceramah) |
-| 80 | ✅ SIAP | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
-| 84 | ✅ SIAP | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
-| 29 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
-| 30 | ✅ SIAP | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
-| 31 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
-| 32 | ✅ SIAP | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
-| 33 | ✅ SIAP | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
-| 34 | ✅ SIAP | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
-| 79 | ✅ SIAP | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
-| 36 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
-| 37 | ✅ SIAP | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
-| 38 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
-| 39 | ⬜ BELUM | Cg656R3kY4Y | Podcast \| Mufti Menk's Hajj Experience after 24 years! Nusuk System and more... |
-| 40 | ⬜ BELUM | -qWRfVqhR6s | POV: MUFTI MENK DOESN'T SPEAK ON THE GENOCIDE? |
-| 41 | ⬜ BELUM | Y9PPG6DBnpM | How The Impossible Actually Happened! - A lesson in Hope, Conviction & Effort - Mufti Menk |
-| 42 | ⬜ BELUM | bpVXXvnDtNA | Don't Go to Hell! Go to Heaven! - Mufti Menk in Birmingham |
-| 85 | ✅ SIAP | k65lzGUI1M0 | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff |
-| 44 | ⬜ BELUM | 2WY3UpzsBNk | NEW \| The Ummah is Bleeding - Mufti Menk in Liverpool |
-| 45 | ⬜ BELUM | PRkkBaGXXKY | No. I didn't remove him, i didn't call the cops on him. I didn't mock at him, I didn't joke. |
-| 46 | ✅ SIAP | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
-| 81 | ✅ SIAP | O1kR9d634kw | NEW \| Are you ready for Marriage? Mufti Menk |
-| 48 | ⬜ BELUM | FI9I6KX8KQw | How, Why and When should I trust Allah? Mufti Menk |
-| 49 | ⬜ BELUM | _w0DHOfEXZI | NEW \| Will you forgive or just want to be forgiven? Mufti Menk - Light Upon Light Manchester |
-| 50 | ⬜ BELUM | nfDc44I_X7M | How to get Platinum Status FQTV \| Mufti Menk |
-| 51 | ⬜ BELUM | F2PcRShLa0E | Frequency of Pillars of Islam  Mufti Menk at Kuching Sarawak |
-| 52 | ⬜ BELUM | edt-9YzERk4 | The Quranic Circle of Life - Mufti Menk |
-| 53 | ⬜ BELUM | Gv1nvilUchk | NEW \| Halal Food & Prayer Room in a Casino - Mufti Menk |
-| 54 | ⬜ BELUM | UhYivzlRp0M | Unity Among Muslims During Hajj \| Mufti Menk |
-| 58 | ✅ SIAP | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk |
-| 56 | ⬜ BELUM | 5j4xm3DMAZE | What I Saw on Hajj 2025 \| Mufti Menk |
-| 57 | ⬜ BELUM | tLORA64DZA0 | Why ALL Muslims Should Have an Islamic Will |
-| 58 | ⬜ BELUM | LdVyP-YU1fk | Mufti Menk - Lessons from Hajj 2025 |
-| 104 | ✅ SIAP | L8sOk9rDckA | Tour of Mina with Mufti Menk \| Hajj |
-| 60 | ⬜ BELUM | ZG_QKhUJziU | An overview of the Days of Hajj  -  narrated by Mufti Menk |
-| 64 | ✅ SIAP | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections |
-| 62 | ⬜ BELUM | 3miZzsoW6Q4 | Pay Your Workers in Full \| Mufti Menk |
-| 63 | ⬜ BELUM | k1D3yHrJ8fo | We are Generation Riba. $315T in debt. Wahed is building a fair Riba-free future. Join www.wahed.com |
-| 64 | ⬜ BELUM | JR12UVlVPjw | Phases of Children \| Mufti Menk |
-| 65 | ⬜ BELUM | 8OXKM93okH4 | Miraculous Footprints and Footsteps of Ibrahim AS - Mufti Menk |
-| 59 | ✅ SIAP | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk |
-| 60 | ✅ SIAP | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk |
-| 110 | ✅ SIAP | UPgeOf7Ztjw | Praising Your Children \| Mufti Menk |
-| 63 | ✅ SIAP | h0gEdRfGom4 | Health is a Gift \| Mufti Menk |
-| 70 | ⬜ BELUM | MaGNUNzhJmw | A Child Is a Gift \| Mufti Menk |
-| 62 | ✅ SIAP | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk |
-| 72 | ⬜ BELUM | pIKhbKpacBM | From the most commonly asked questions… |
-| 73 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
-| 106 | ✅ SIAP | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
-| 70 | ✅ SIAP | 5OwWxywYKwA | We're in Pain \| Mufti Menk |
-| 76 | ⬜ BELUM | j_NsXgPUIEQ | Mufti Menk's Eid Message - The Final Stretch |
-| 77 | ⬜ BELUM | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 |
-| 78 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
-| 79 | ⬜ BELUM | xTkPD5z5p0s | Laylatul Qadr Qunoot by Mufti Menk |
-| 68 | ✅ SIAP | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 |
-| 81 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
-| 102 | ✅ SIAP | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 |
-| 112 | ✅ SIAP | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 |
-| 73 | ✅ SIAP | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 |
-| 76 | ✅ SIAP | p98hJp5hMik | Time Management \| Mufti Menk \| Ramadan 2025 |
-| 77 | ✅ SIAP | J9Ob7-nYrMg | Sin of Comparison \| Mufti Menk \| Ramadan 2025 |
-| 87 | ⬜ BELUM | yDp-PTTZOzc | Emaan Through Difficulty \| Mufti Menk \| Ramadan 2025 |
-| 71 | ✅ SIAP | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
-| 89 | ⬜ BELUM | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 |
-| 113 | ✅ SIAP | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
-| 69 | ✅ SIAP | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
-| 92 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
-| 107 | ✅ SIAP | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
-| 72 | ✅ SIAP | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
-| 95 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
-| 74 | ✅ SIAP | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
-| 97 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
-| 98 | ⬜ BELUM | tDDQzf9e0eM | Adolescents \| Mufti Menk \| Ramadan 2025 |
-| 99 | ✅ SIAP | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
-| 75 | ✅ SIAP | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
-| 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
-| 114 | ✅ SIAP | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
-| 66 | ✅ SIAP | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 104 | ⬜ BELUM | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 |
-| 99 | ✅ SIAP | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 |
-| 106 | ⬜ BELUM | D3mvqPNASqg | Dealing with Difficult Parents \| Mufti Menk \| Ramadan 2025 |
-| 107 | ⬜ BELUM | OyupTtxVpXM | Your Emotions, Control It! \| Mufti Menk \| Ramadan 2025 |
-| 108 | ⬜ BELUM | uTR6NGVHVUw | Spending \| Mufti Menk \| Ramadan 2025 |
-| 109 | ⬜ BELUM | eo30ZkeeznE | You're Not Shaytaan... Right? \| Mufti Menk \| Ramadan 2025 |
-| 110 | ⬜ BELUM | qfmy7jINjAs | Dubai - Ramadan 2025 - Find Allah! -  Mufti Menk |
-| 103 | ✅ SIAP | 6b6o4QAvvwQ | Difficulty with Fasting? \| Mufti Menk \| Ramadan 2025 |
-| 101 | ✅ SIAP | 5dEsX3DmXlQ | Power of the Qu'ran \| Mufti Menk \| Ramadan 2025 |
-| 113 | ⬜ BELUM | DnmwAj5t3gU | Prayer \| Mufti Menk \| Ramadan 2025 |
-| 82 | ✅ SIAP | wMEbaeg69sE | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
-| 115 | ⬜ BELUM | klt2ArTuM0Q | Connecting with Allah \| Mufti Menk \| Ramadan 2025 |
-| 116 | ⬜ BELUM | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 |
-| 117 | ⬜ BELUM | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 |
-| 118 | ⬜ BELUM | kx_en9Kxjgk | Seeking Help \| Mufti Menk \| Ramadan 2025 |
-| 65 | ✅ SIAP | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 |
-| 61 | ✅ SIAP | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 100 | ✅ SIAP | dzbF1D84YSk | Accidentally Ate in Ramadan? \| Mufti Menk \| Ramadan 2025 |
-| 111 | ✅ SIAP | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 |
-| 123 | ⬜ BELUM | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk |
-| 105 | ✅ SIAP | FIg-P_8kL7A | Mufti Menk - Connect with the Prophet pbuh - Seerah Program |
-| 125 | ✅ SIAP | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
-| 126 | ⬜ BELUM | 8830_lTLEjY | NEW! Blessings from the beginning - Mufti Menk in Wembley - Light Upon Light |
-| 127 | ⬜ BELUM | mZ3Jc82kQXo | NEW-When the Poor pay for the Rich to Worship Allah \| Back to Basics \| Mufti Menk \| Light Upon Light |
-| 128 | ⬜ BELUM | SiIgVEHbJyo | He wants you to ponder - Light Upon Light - Mufti Menk \| Birmingham |
+| 14 | ✅ SIAP | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
+| 15 | ✅ SIAP | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
+| 16 | ✅ SIAP | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
+| 17 | ✅ SIAP | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
+| 18 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
+| 19 | ✅ SIAP | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
+| 20 | ✅ SIAP | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
+| 21 | ✅ SIAP | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
+| 22 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
+| 23 | ✅ SIAP | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
+| 24 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
+| 25 | ✅ SIAP | Gm4VfyGL5ic | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds |
+| 26 | ✅ SIAP | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
+| 27 | ✅ SIAP | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
+| 28 | ✅ SIAP | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
+| 29 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
+| 30 | ✅ SIAP | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
+| 31 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
+| 32 | ⬜ BELUM | Y9PPG6DBnpM | How The Impossible Actually Happened! - A lesson in Hope, Conviction & Effort - Mufti Menk |
+| 33 | ⬜ BELUM | bpVXXvnDtNA | Don't Go to Hell! Go to Heaven! - Mufti Menk in Birmingham |
+| 34 | ✅ SIAP | k65lzGUI1M0 | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff |
+| 35 | ⬜ BELUM | 2WY3UpzsBNk | NEW \| The Ummah is Bleeding - Mufti Menk in Liverpool |
+| 36 | ✅ SIAP | vPJvf9-RklY | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture |
+| 37 | ✅ SIAP | O1kR9d634kw | NEW \| Are you ready for Marriage? Mufti Menk |
+| 38 | ⬜ BELUM | _w0DHOfEXZI | NEW \| Will you forgive or just want to be forgiven? Mufti Menk - Light Upon Light Manchester |
+| 39 | ⬜ BELUM | F2PcRShLa0E | Frequency of Pillars of Islam  Mufti Menk at Kuching Sarawak |
+| 40 | ⬜ BELUM | edt-9YzERk4 | The Quranic Circle of Life - Mufti Menk |
+| 41 | ⬜ BELUM | Gv1nvilUchk | NEW \| Halal Food & Prayer Room in a Casino - Mufti Menk |
+| 42 | ⬜ BELUM | LdVyP-YU1fk | Mufti Menk - Lessons from Hajj 2025 |
+| 43 | ⬜ BELUM | 8OXKM93okH4 | Miraculous Footprints and Footsteps of Ibrahim AS - Mufti Menk |
+| 44 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
+| 45 | ✅ SIAP | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
+| 46 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
+| 47 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
+| 48 | ⬜ BELUM | yDp-PTTZOzc | Emaan Through Difficulty \| Mufti Menk \| Ramadan 2025 |
+| 49 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
+| 50 | ✅ SIAP | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
+| 51 | ✅ SIAP | fLeFdWfmxWg | Curing the Heart \| Mufti Menk \| Ramadan 2025 |
+| 52 | ⬜ BELUM | qfmy7jINjAs | Dubai - Ramadan 2025 - Find Allah! -  Mufti Menk |
+| 53 | ✅ SIAP | wMEbaeg69sE | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
+| 54 | ✅ SIAP | FIg-P_8kL7A | Mufti Menk - Connect with the Prophet pbuh - Seerah Program |
+| 55 | ✅ SIAP | zaPQFLFyCPU | If your Heart is broken listen to this message! Mufti Menk |
+| 56 | ⬜ BELUM | 8830_lTLEjY | NEW! Blessings from the beginning - Mufti Menk in Wembley - Light Upon Light |
+| 57 | ⬜ BELUM | mZ3Jc82kQXo | NEW-When the Poor pay for the Rich to Worship Allah \| Back to Basics \| Mufti Menk \| Light Upon Light |
+| 58 | ⬜ BELUM | SiIgVEHbJyo | He wants you to ponder - Light Upon Light - Mufti Menk \| Birmingham |
 
 ---
 
-**Progress: 69/128 selesai** — 69 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 35/58 selesai** — 35 Video Perintis Khas (ceramah & khutbah pilihan di halayak ramai) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 70 video tidak berkaitan (video pendek rakaman studio, tour/vlog, AI Visualised, podcast, promosi) dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
