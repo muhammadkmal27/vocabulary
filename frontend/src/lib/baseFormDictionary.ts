@@ -4331,6 +4331,21 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "circumambulate": { base: "circumambulate", category: "Base Form (V1)", meaning: "tawaf" },
   "transforming": { base: "transform", category: "Continuous / Gerund (-ing)", meaning: "mengubah" },
   "synthesized": { base: "synthesize", category: "Past Participle (V3)", meaning: "disintesiskan" },
+  "reassure": { base: "reassure", category: "Base Form (V1)", meaning: "meyakinkan" },
+  "grant": { base: "grant", category: "Base Form (V1)", meaning: "mengurniakan" },
+  "bless": { base: "bless", category: "Base Form (V1)", meaning: "memberkati" },
+  "outcome": { base: "outcome", category: "Noun Form", meaning: "hasil" },
+  "loaned": { base: "loan", category: "Past Participle (V3)", meaning: "dipinjamkan" },
+  "scrambling": { base: "scramble", category: "Continuous / Gerund (-ing)", meaning: "bersusah payah" },
+  "given up": { base: "give up", category: "Phrasal Verb", meaning: "berputus asa" },
+  "taken away": { base: "take away", category: "Phrasal Verb", meaning: "diambil" },
+  "bear": { base: "bear", category: "Base Form (V1)", meaning: "menanggung" },
+  "reunited": { base: "reunite", category: "Past Participle (V3)", meaning: "bertemu semula" },
+  "progress": { base: "progress", category: "Base Form (V1)", meaning: "maju" },
+  "distance": { base: "distance", category: "Base Form (V1)", meaning: "menjauhkan" },
+  "shed": { base: "shed", category: "Past Tense (V2)", meaning: "menitiskan" },
+  "bombard": { base: "bombard", category: "Base Form (V1)", meaning: "membombardir" },
+  "conscientise": { base: "conscientise", category: "Base Form (V1)", meaning: "menyedarkan" },
 };
 
 /**

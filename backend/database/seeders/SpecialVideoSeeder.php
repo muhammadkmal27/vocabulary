@@ -998,6 +998,10 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo107Seeder::class); // Ceramah Pilihan: Establish Your Connection
         $this->call(SpecialVideo108Seeder::class); // Ceramah Pilihan: Solve Your Problems by Going Back to Basics - Mufti Menk
         $this->call(SpecialVideo109Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo110Seeder::class); // Ceramah Pilihan: Praising Your Children
+        $this->call(SpecialVideo111Seeder::class); // Ceramah Pilihan: Embracing Taqwa in Ramadan
+        $this->call(SpecialVideo112Seeder::class); // Ceramah Pilihan: Loss Of Wealth & Life
+        $this->call(SpecialVideo113Seeder::class); // Ceramah Pilihan: Revert Issues
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
