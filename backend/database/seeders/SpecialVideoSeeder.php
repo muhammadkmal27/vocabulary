@@ -954,6 +954,10 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo63Seeder::class); // Ceramah Pilihan: Health is a Gift
         $this->call(SpecialVideo64Seeder::class); // Ceramah Pilihan: Connecting Hearts With Allah
         $this->call(SpecialVideo65Seeder::class); // Ceramah Pilihan: Why Not Fast at Night?
+        $this->call(SpecialVideo67Seeder::class); // Ceramah Pilihan: The Sacred Significance of Friday
+        $this->call(SpecialVideo68Seeder::class); // Ceramah Pilihan: Rumours, Slander & Hearsay
+        $this->call(SpecialVideo69Seeder::class); // Ceramah Pilihan: Negative Mindset
+        $this->call(SpecialVideo66Seeder::class); // Ceramah Pilihan: Best Adhkar in Ramadan
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }

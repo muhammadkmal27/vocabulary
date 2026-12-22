@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -318,7 +318,7 @@
 | 16 | ⬜ BELUM | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
 | 17 | ⬜ BELUM | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
 | 18 | ⬜ BELUM | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
-| 19 | ⬜ BELUM | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
+| 67 | ✅ SIAP | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
 | 20 | ⬜ BELUM | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
 | 21 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
 | 22 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
@@ -379,7 +379,7 @@
 | 77 | ⬜ BELUM | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 |
 | 78 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
 | 79 | ⬜ BELUM | xTkPD5z5p0s | Laylatul Qadr Qunoot by Mufti Menk |
-| 80 | ⬜ BELUM | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 |
+| 68 | ✅ SIAP | fCWbfGNFAUE | Rumours, Slander & Hearsay \| Mufti Menk \| Ramadan 2025 |
 | 81 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
 | 82 | ⬜ BELUM | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 |
 | 83 | ⬜ BELUM | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 |
@@ -390,7 +390,7 @@
 | 88 | ⬜ BELUM | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
 | 89 | ⬜ BELUM | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 |
 | 90 | ⬜ BELUM | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
-| 91 | ⬜ BELUM | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
+| 69 | ✅ SIAP | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
 | 92 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
 | 93 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
 | 94 | ⬜ BELUM | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
@@ -402,7 +402,7 @@
 | 100 | ⬜ BELUM | 3FMy7WU-Pks | Health Matters \| Mufti Menk \| Ramadan 2025 |
 | 101 | ⬜ BELUM | MtYBSsnTY9s | Should I Give to Charity \| Mufti Menk \| Ramadan 2025 |
 | 102 | ⬜ BELUM | MZDTuwMq4C8 | Workplace \| Mufti Menk \| Ramadan 2025 |
-| 103 | ⬜ BELUM | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
+| 66 | ✅ SIAP | zEptl74X_D4 | Best Adhkar in Ramadan \| Mufti Menk \| Ramadan 2025 |
 | 104 | ⬜ BELUM | 146EXx2aouY | Reciting the Qur'an \| Mufti Menk \| Ramadan 2025 |
 | 105 | ⬜ BELUM | RhR8HtUbotw | No Second Chances \| Mufti Menk \| Ramadan 2025 |
 | 106 | ⬜ BELUM | D3mvqPNASqg | Dealing with Difficult Parents \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 20/128 selesai** — 20 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 24/128 selesai** — 24 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

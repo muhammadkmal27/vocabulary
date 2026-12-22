@@ -4119,6 +4119,17 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "grudges": { base: "grudge", category: "Kata Nama Jamak (Plural -s)", meaning: "dendam-dendam" },
   "repent": { base: "repentance", category: "Kata Kerja (Verb)", meaning: "bertaubat" },
   "rulings": { base: "ruling", category: "Kata Nama Jamak (Plural -s)", meaning: "hukum-hukum" },
+  "narrations": { base: "narration", category: "Kata Nama Jamak (Plural -s)", meaning: "riwayat-riwayat" },
+  "virtues": { base: "virtue", category: "Kata Nama Jamak (Plural -s)", meaning: "kelebihan-kelebihan" },
+  "resurrection": { base: "resurrect", category: "Kata Nama (Noun)", meaning: "kebangkitan" },
+  "blessed": { base: "bless", category: "Past Participle (V3)", meaning: "memberkati" },
+  "disease": { base: "disease", category: "Kata Nama (Noun)", meaning: "penyakit" },
+  "spread": { base: "spread", category: "Past Tense (V2)", meaning: "merebak" },
+  "suspicion": { base: "suspect", category: "Kata Nama (Noun)", meaning: "prasangka" },
+  "burdens": { base: "burden", category: "Kata Nama Jamak (Plural -s)", meaning: "beban-beban" },
+  "accusation": { base: "accuse", category: "Kata Nama (Noun)", meaning: "tuduhan" },
+  "remedied": { base: "remedy", category: "Past Participle (V3)", meaning: "diperbaiki" },
+  "sins": { base: "sin", category: "Kata Nama Jamak (Plural -s)", meaning: "dosa-dosa" },
 };
 
 /**
