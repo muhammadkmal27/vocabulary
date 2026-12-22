@@ -1,0 +1,141 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Language;
+use App\Models\YoutubeVideo;
+use App\Models\VideoSubtitle;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
+
+class SpecialVideo77Seeder extends Seeder
+{
+    public function run(): void
+    {
+        $english = Language::where('code', 'en')->first();
+        if (!$english) {
+            $english = Language::create([
+                'code'      => 'en',
+                'name'      => 'English',
+                'flag'      => '🇬🇧',
+                'is_active' => true,
+            ]);
+        }
+
+        // Special Bilingual Religious Video #77: Sin of Comparison | Mufti Menk | Ramadan 2025
+        $video = YoutubeVideo::updateOrCreate(
+            ['youtube_video_id' => 'J9Ob7-nYrMg'],
+            [
+                'language_id'   => $english->id,
+                'title'         => 'Sin of Comparison | Mufti Menk | Ramadan 2025',
+                'thumbnail_url' => 'https://img.youtube.com/vi/J9Ob7-nYrMg/0.jpg',
+                'category'      => 'Special',
+                'is_premium'    => false,
+                'is_free'       => true,
+                'is_active'     => true,
+                'order'         => 77,
+            ]
+        );
+
+        VideoSubtitle::where('video_id', $video->id)->delete();
+
+        $subtitles = [
+            ['start_time' => 10.0, 'end_time' => 19.999, 'target_text' => 'comparison is almost a sin especially when we\'re comparing what we have with others in a way that is belittling of', 'source_text' => 'Perbandingan hampir-hampir menjadi satu dosa terutamanya apabila kita membandingkan apa yang kita ada dengan orang lain dengan cara yang merendahkan', 'order' => 1],
+            ['start_time' => 20.0, 'end_time' => 28.999, 'target_text' => 'what we have in a world of social media it\'s become so difficult everyone showcases things they don\'t even have at', 'source_text' => 'apa yang kita ada. Dalam dunia media sosial ia menjadi begitu sukar, semua orang mempamerkan perkara yang mereka sendiri tidak ada pada', 'order' => 2],
+            ['start_time' => 29.0, 'end_time' => 37.999, 'target_text' => 'times and then people who see it are looking at this perfect image of some Perfection', 'source_text' => 'masa tertentu dan kemudian orang yang melihatnya melihat imej sempurna tentang satu kesempurnaan', 'order' => 3],
+            ['start_time' => 38.0, 'end_time' => 46.999, 'target_text' => 'that didn\'t exist because it was either photoshopped or it was just a video shoot for a purpose and yet we begin to', 'source_text' => 'yang tidak wujud kerana ia sama ada disunting dengan Photoshop atau ia hanya satu penggambaran video untuk sesuatu tujuan, namun kita mula', 'order' => 4],
+            ['start_time' => 47.0, 'end_time' => 55.999, 'target_text' => 'think what I have is nothing I don\'t have a spouse like this I don\'t have children like this I don\'t have a home like this I don\'t have holidays like', 'source_text' => 'berfikir apa yang saya ada tidak bernilai, saya tidak ada pasangan seperti ini, saya tidak ada anak seperti ini, saya tidak ada rumah seperti ini, saya tidak ada percutian seperti', 'order' => 5],
+            ['start_time' => 56.0, 'end_time' => 63.999, 'target_text' => 'this I don\'t have money like this I a lot of it is material the prophet Muhammad peace be upon Him helps us', 'source_text' => 'ini, saya tidak ada wang seperti ini. Banyak daripadanya adalah kebendaan. Nabi Muhammad sallallahu alaihi wasallam membantu kita', 'order' => 6],
+            ['start_time' => 64.0, 'end_time' => 72.999, 'target_text' => 'dealing with this difficulty of comparison by telling us that look at those who have less than you in terms of', 'source_text' => 'menangani kesukaran perbandingan ini dengan memberitahu kita bahawa lihatlah mereka yang memiliki lebih sedikit daripada anda dari segi', 'order' => 7],
+            ['start_time' => 73.0, 'end_time' => 80.999, 'target_text' => 'worldly material items it will help you to appreciate what you have live in contentment the minute you\'re going to', 'source_text' => 'perkara kebendaan duniawi, ia akan membantu anda menghargai apa yang anda ada. Hiduplah dengan rasa cukup. Sebaik sahaja anda', 'order' => 8],
+            ['start_time' => 81.0, 'end_time' => 88.999, 'target_text' => 'compare with those who have more or Those whom you and I presume have more because of the deception of the gram the', 'source_text' => 'membandingkan dengan mereka yang memiliki lebih banyak atau mereka yang kita anggap memiliki lebih banyak kerana penipuan gram,', 'order' => 9],
+            ['start_time' => 89.0, 'end_time' => 96.999, 'target_text' => 'the deception of social media then we\'re going to struggle so when you look at those who have less than you what', 'source_text' => 'penipuan media sosial, maka kita akan bergelut. Jadi apabila anda melihat mereka yang memiliki lebih sedikit daripada anda, apa', 'order' => 10],
+            ['start_time' => 97.0, 'end_time' => 104.999, 'target_text' => 'happens you appreciate I have a house alhamdulillah these people are living in a', 'source_text' => 'yang berlaku? Anda menghargai, saya ada rumah alhamdulillah, orang-orang ini tinggal di', 'order' => 11],
+            ['start_time' => 105.0, 'end_time' => 111.999, 'target_text' => 'hut alhamdulillah we have a road a TD Road a narrow one they have a gravel', 'source_text' => 'pondok alhamdulillah, kita ada jalan berturap jalan yang sempit, mereka ada jalan', 'order' => 12],
+            ['start_time' => 112.0, 'end_time' => 119.999, 'target_text' => 'road Subhan Allah alhamdulillah we have water from the tap twice a week they', 'source_text' => 'kerikil Subhan Allah alhamdulillah, kita ada air dari paip dua kali seminggu, mereka', 'order' => 13],
+            ['start_time' => 120.0, 'end_time' => 127.999, 'target_text' => 'have to take a bucket and walk five miles before they can fill dirty water from the river into that bucket and bring it back', 'source_text' => 'terpaksa mengambil baldi dan berjalan lima batu sebelum mereka dapat mengisi air kotor dari sungai ke dalam baldi itu dan membawanya balik', 'order' => 14],
+            ['start_time' => 128.0, 'end_time' => 134.999, 'target_text' => 'home but when you look at those who have more than you even if you have your vehicle you look at another one you\'re', 'source_text' => 'ke rumah. Tetapi apabila anda melihat mereka yang memiliki lebih banyak daripada anda, walaupun anda ada kenderaan anda melihat yang lain, anda', 'order' => 15],
+            ['start_time' => 135.0, 'end_time' => 141.999, 'target_text' => 'not happy you have your phone you look at a better one you\'re not happy you have your spouse you look at another one', 'source_text' => 'tidak gembira, anda ada telefon anda melihat yang lebih baik, anda tidak gembira, anda ada pasangan anda melihat yang lain', 'order' => 16],
+            ['start_time' => 142.0, 'end_time' => 148.999, 'target_text' => 'you\'re not happy it goes far beyond all of that until you lose every point of', 'source_text' => 'anda tidak gembira, ia pergi jauh melebihi semua itu sehingga anda kehilangan setiap titik', 'order' => 17],
+            ['start_time' => 149.0, 'end_time' => 158.999, 'target_text' => 'your happiness so if you don\'t know how to use social media it will cause a lot of stress and even depression because', 'source_text' => 'kebahagiaan anda. Jadi jika anda tidak tahu menggunakan media sosial ia akan menyebabkan banyak tekanan dan bahkan kemurungan kerana', 'order' => 18],
+            ['start_time' => 159.0, 'end_time' => 167.999, 'target_text' => 'you will feel like you have nothing you will feel like you\'ve missed out in fact people are finding it difficult to get married because it is said that the', 'source_text' => 'anda akan berasa seolah-olah anda tiada apa-apa, anda akan berasa seolah-olah anda telah terlepas sesuatu. Malah orang ramai mendapati sukar untuk berkahwin kerana dikatakan bahawa', 'order' => 19],
+            ['start_time' => 168.0, 'end_time' => 175.999, 'target_text' => 'demands have become so high that those people who can meet those demands are non-existant so you\'re looking for', 'source_text' => 'tuntutan telah menjadi begitu tinggi sehingga mereka yang mampu memenuhi tuntutan itu tidak wujud, jadi anda mencari', 'order' => 20],
+            ['start_time' => 176.0, 'end_time' => 182.999, 'target_text' => 'someone who is not on Earth or very few of them them might be on earth you\'re looking for someone who can use social', 'source_text' => 'seseorang yang bukan di dunia ini atau sangat sedikit daripada mereka mungkin ada di bumi. Anda mencari seseorang yang boleh menggunakan media', 'order' => 21],
+            ['start_time' => 183.0, 'end_time' => 192.999, 'target_text' => 'media to con the people into believing they have things remember this so therefore many couples who show', 'source_text' => 'sosial untuk menipu orang supaya percaya mereka memiliki sesuatu. Ingat ini, maka ramai pasangan yang mempamerkan', 'order' => 22],
+            ['start_time' => 193.0, 'end_time' => 199.999, 'target_text' => 'themselves online some are blessed mashallah they teach a lot of goodness kudos to them and we must congratulate', 'source_text' => 'diri mereka dalam talian, sebahagiannya diberkati masya Allah, mereka mengajar banyak kebaikan, tahniah kepada mereka dan kita mesti mengucapkan tahniah', 'order' => 23],
+            ['start_time' => 200.0, 'end_time' => 208.999, 'target_text' => 'them but there are so many who are struggling in their relationships yet online they don\'t show you that many who', 'source_text' => 'kepada mereka. Tetapi begitu ramai yang bergelut dalam hubungan mereka namun dalam talian mereka tidak menunjukkan kepada anda, ramai yang', 'order' => 24],
+            ['start_time' => 209.0, 'end_time' => 216.999, 'target_text' => 'have divorced many who have had ugly breakups sometimes we get to hear about it and sometimes we don\'t it\'s none of', 'source_text' => 'telah bercerai, ramai yang mengalami perpisahan yang buruk. Kadang-kadang kita dengar tentangnya dan kadang-kadang tidak. Ia bukan', 'order' => 25],
+            ['start_time' => 217.0, 'end_time' => 224.999, 'target_text' => 'my business to be honest with you but the way it was shown many other people\'s', 'source_text' => 'urusan saya, jujur kepada anda, tetapi cara ia ditunjukkan menyebabkan banyak kehidupan orang lain', 'order' => 26],
+            ['start_time' => 225.0, 'end_time' => 232.999, 'target_text' => 'lives were broken because they were comparing their lives with the life you never lived but you didn\'t tell us about', 'source_text' => 'hancur kerana mereka membandingkan kehidupan mereka dengan kehidupan yang anda sendiri tidak pernah lalui tetapi anda tidak memberitahu kami tentang', 'order' => 27],
+            ['start_time' => 233.0, 'end_time' => 241.999, 'target_text' => 'all your issues we didn\'t know we saw a hypocritical side that covered up the real life issues and showed people', 'source_text' => 'semua masalah anda. Kami tidak tahu, kami melihat satu sisi munafik yang menutup masalah kehidupan sebenar dan menunjukkan kepada orang ramai', 'order' => 28],
+            ['start_time' => 242.0, 'end_time' => 251.999, 'target_text' => 'Perfection that was non-existence in your own life so it broke so many homes and now yours is broken it can happen it', 'source_text' => 'kesempurnaan yang tidak wujud dalam kehidupan anda sendiri. Jadi ia memecahkan banyak rumah dan kini rumah anda pula yang pecah, ia boleh berlaku, ia', 'order' => 29],
+            ['start_time' => 252.0, 'end_time' => 260.999, 'target_text' => 'has happened it does happen be careful my brothers and sisters not Everything That Glitters Is gold as they say CU to', 'source_text' => 'telah berlaku, ia memang berlaku, berhati-hatilah saudara-saudara sekalian, bukan semua yang berkilau itu emas seperti kata mereka, kerana', 'order' => 30],
+            ['start_time' => 261.0, 'end_time' => 267.999, 'target_text' => 'be honest with you when you look at things and you want to compare only compare with those who', 'source_text' => 'jujur kepada anda, apabila anda melihat sesuatu dan anda mahu membandingkan, bandingkanlah hanya dengan mereka yang', 'order' => 31],
+            ['start_time' => 268.0, 'end_time' => 274.999, 'target_text' => 'have less than you inshallah you will never go wrong follow that coping mechanism dealing with the difficulty of', 'source_text' => 'memiliki lebih sedikit daripada anda, insya Allah anda tidak akan pernah tersilap. Ikutlah mekanisme daya tindak itu. Menangani kesukaran', 'order' => 32],
+            ['start_time' => 275.0, 'end_time' => 282.999, 'target_text' => 'comparison is such that if you follow the prophet Muhammad peace be upon Him guidelines it won\'t be difficult at all', 'source_text' => 'perbandingan adalah sedemikian rupa sehingga jika anda mengikuti panduan Nabi Muhammad sallallahu alaihi wasallam, ia tidak akan sukar sama sekali.', 'order' => 33],
+            ['start_time' => 283.0, 'end_time' => 290.999, 'target_text' => 'and then when you come to piety and God Consciousness tawa and closeness to Allah then you compare with those who', 'source_text' => 'Dan kemudian apabila anda sampai kepada ketakwaan dan kesedaran tentang Allah, takwa dan kedekatan dengan Allah, maka anda membandingkan dengan mereka yang', 'order' => 34],
+            ['start_time' => 291.0, 'end_time' => 297.999, 'target_text' => 'are above you so that you are encouraged to do more I prayed all night this', 'source_text' => 'berada di atas anda supaya anda terdorong untuk berbuat lebih banyak. Saya solat sepanjang malam, orang ini', 'order' => 35],
+            ['start_time' => 298.0, 'end_time' => 304.999, 'target_text' => 'person prayed all night every night I fasted 3 days a week should I say 3 days', 'source_text' => 'solat sepanjang malam setiap malam. Saya berpuasa tiga hari seminggu, patutkah saya katakan tiga hari', 'order' => 36],
+            ['start_time' => 305.0, 'end_time' => 313.999, 'target_text' => 'a month this person fasted Mondays and and Thursdays as well mallah I read the Quran in one', 'source_text' => 'sebulan, orang ini berpuasa Isnin dan Khamis juga, masya Allah. Saya membaca Al-Quran dalam satu', 'order' => 37],
+            ['start_time' => 314.0, 'end_time' => 321.999, 'target_text' => 'month this person read it in thce a month and so on I\'ve been in the Masjid and I come quite early well this', 'source_text' => 'bulan, orang ini membacanya dalam tiga bulan dan seterusnya. Saya berada di masjid dan saya datang agak awal, sedangkan orang', 'order' => 38],
+            ['start_time' => 322.0, 'end_time' => 330.999, 'target_text' => 'person\'s been first every single Friday Subhan Allah I dress appropriately well this person\'s been in Place worse than', 'source_text' => 'ini menjadi yang pertama setiap hari Jumaat, Subhan Allah. Saya berpakaian dengan sopan, orang ini berada di tempat yang lebih buruk', 'order' => 39],
+            ['start_time' => 331.0, 'end_time' => 339.999, 'target_text' => 'where you were and they\'ve come out better than where you are it should be encouraging like I say Allah knows your', 'source_text' => 'daripada tempat anda dan mereka keluar lebih baik daripada keadaan anda. Ia sepatutnya menggalakkan, seperti saya katakan, Allah tahu', 'order' => 40],
+            ['start_time' => 340.0, 'end_time' => 346.999, 'target_text' => 'struggles we congratulate you as you walk through the paces and as you build and grow in your closeness to Allah', 'source_text' => 'perjuangan anda, kami mengucapkan tahniah kepada anda semasa anda melangkah dan semasa anda membina dan berkembang dalam kedekatan dengan Allah,', 'order' => 41],
+            ['start_time' => 347.0, 'end_time' => 354.999, 'target_text' => 'congrats because you will be an inspiration to so many others you will and when you\'re in Inspiration in piety', 'source_text' => 'tahniah kerana anda akan menjadi inspirasi kepada begitu ramai orang lain, anda akan menjadi. Dan apabila anda menjadi inspirasi dalam ketakwaan', 'order' => 42],
+            ['start_time' => 355.0, 'end_time' => 362.999, 'target_text' => 'and God Consciousness to others then congratulations you get a full reward for those who followed suit for example', 'source_text' => 'dan kesedaran tentang Allah kepada orang lain, maka tahniah, anda mendapat ganjaran penuh bagi mereka yang mengikuti jejak anda. Sebagai contoh', 'order' => 43],
+            ['start_time' => 363.0, 'end_time' => 370.999, 'target_text' => 'it was not easy for you to wear the hijab people saw your journey you showed it to them with the idea of helping them', 'source_text' => 'bukan mudah bagi anda untuk memakai hijab, orang melihat perjalanan anda, anda menunjukkan kepada mereka dengan niat untuk membantu mereka', 'order' => 44],
+            ['start_time' => 371.0, 'end_time' => 378.999, 'target_text' => 'and as they grew seeing you grow you get a reward for that growth of theirs and nowadays on social media there could be', 'source_text' => 'dan semasa mereka berkembang melihat anda berkembang, anda mendapat ganjaran atas perkembangan mereka itu. Dan hari ini dalam media sosial mungkin ada', 'order' => 45],
+            ['start_time' => 379.0, 'end_time' => 386.999, 'target_text' => 'millions that you don\'t even know about so you get a good reward but when you show your backward movement some people', 'source_text' => 'berjuta-juta yang anda sendiri tidak tahu tentangnya, jadi anda mendapat ganjaran yang baik. Tetapi apabila anda menunjukkan langkah anda ke belakang, sebahagian orang', 'order' => 46],
+            ['start_time' => 387.0, 'end_time' => 395.999, 'target_text' => 'have done it online they\'ve very few but they\'ve done it they\'ve taken off their hijab and thrown it away and said that\'s it very few have done it', 'source_text' => 'telah melakukannya dalam talian, mereka sangat sedikit tetapi mereka telah melakukannya, mereka menanggalkan hijab mereka dan membuangnya dan berkata itu sahaja. Sangat sedikit yang melakukannya', 'order' => 47],
+            ['start_time' => 396.0, 'end_time' => 403.999, 'target_text' => 'but why do that online when you\'re a Believer deep down it\'s going to be tough for you to deal with that because', 'source_text' => 'tetapi mengapa perlu berbuat demikian dalam talian apabila anda seorang mukmin? Secara mendalam ia akan menjadi sukar bagi anda untuk menanggungnya kerana', 'order' => 48],
+            ['start_time' => 404.0, 'end_time' => 412.999, 'target_text' => 'if others were inspired by this action they would be few in number but it\'s still one is damage and if they followed', 'source_text' => 'jika orang lain mendapat inspirasi daripada tindakan ini, mereka akan sedikit jumlahnya, tetapi ia masih satu kerosakan dan jika mereka mengikuti', 'order' => 49],
+            ['start_time' => 413.0, 'end_time' => 420.999, 'target_text' => 'suit after they were on the right path then you led them astray and if that was the case then', 'source_text' => 'jejak anda sedangkan mereka berada di jalan yang benar, maka anda telah menyesatkan mereka, dan jika demikian halnya maka', 'order' => 50],
+            ['start_time' => 421.0, 'end_time' => 429.999, 'target_text' => 'perhaps if you\'re a Believer like I am you would believe that you would earn a sin for that but if you\'re not a', 'source_text' => 'mungkin jika anda seorang mukmin seperti saya, anda akan percaya bahawa anda mendapat dosa untuknya. Tetapi jika anda bukan seorang', 'order' => 51],
+            ['start_time' => 430.0, 'end_time' => 438.999, 'target_text' => 'Believer at all then that\'s between you and Allah subhanahu wa\'ta\'ala I know because people have argued that I don\'t believe so what\'s the point well then we', 'source_text' => 'mukmin sama sekali, maka itu antara anda dan Allah subhanahu wa ta\'ala. Saya tahu kerana ada orang berhujah bahawa saya tidak percaya, jadi apa gunanya? Baik, maka kita', 'order' => 52],
+            ['start_time' => 439.0, 'end_time' => 446.999, 'target_text' => 'can\'t we we\'re not addressing you Subhan Allah so what I\'m saying if you want to set an example set a good example if', 'source_text' => 'tidak boleh... kita tidak sedang berbicara dengan anda, Subhan Allah. Jadi apa yang saya katakan, jika anda ingin memberi contoh, berilah contoh yang baik. Jika', 'order' => 53],
+            ['start_time' => 447.0, 'end_time' => 453.999, 'target_text' => 'there is a bad thing to be done at least don\'t don\'t be proud of it don\'t show off something bad the Hadith speaks', 'source_text' => 'ada perkara buruk yang hendak dilakukan, sekurang-kurangnya jangan berbangga dengannya, jangan mempamerkan sesuatu yang buruk. Hadis menyebut', 'order' => 54],
+            ['start_time' => 454.0, 'end_time' => 460.999, 'target_text' => 'about people remaining in goodness for as long as they do not commit that which', 'source_text' => 'tentang orang yang kekal dalam kebaikan selama mereka tidak melakukan perkara yang', 'order' => 55],
+            ['start_time' => 461.0, 'end_time' => 468.999, 'target_text' => 'is displeasing to Allah openly and they\'re not proud of it still you remain in goodness the minute you\'re proud of it and you expose it and you\'re showing', 'source_text' => 'tidak menyenangkan Allah secara terbuka dan mereka tidak berbangga dengannya, masih anda kekal dalam kebaikan. Sebaik sahaja anda berbangga dengannya dan anda mendedahkannya dan anda menunjukkan', 'order' => 56],
+            ['start_time' => 469.0, 'end_time' => 476.999, 'target_text' => 'it and everyone is excited about the sins they\'re committing and whatever as Believers and Allah says now you\'ve entered red territory', 'source_text' => 'nya dan semua orang teruja dengan dosa yang mereka lakukan dan sebagainya, sebagai mukmin dan Allah berfirman, sekarang anda telah memasuki wilayah merah', 'order' => 57],
+            ['start_time' => 477.0, 'end_time' => 483.999, 'target_text' => 'because uh the goodness is void may Allah Almighty strengthen all of us going back to the issue of', 'source_text' => 'kerana kebaikan itu terbatal. Semoga Allah Yang Maha Besar menguatkan kita semua. Kembali kepada isu', 'order' => 58],
+            ['start_time' => 484.0, 'end_time' => 492.999, 'target_text' => 'comparison so when you compare remember those two things do not compare with people because you even if it were true', 'source_text' => 'perbandingan, jadi apabila anda membandingkan ingatlah dua perkara itu, jangan membandingkan dengan orang lain kerana walaupun jika ia benar', 'order' => 59],
+            ['start_time' => 493.0, 'end_time' => 500.999, 'target_text' => 'about them you would lose the contentment you have you would always be wanting more and you may never get to', 'source_text' => 'tentang mereka, anda akan kehilangan rasa cukup yang anda miliki, anda akan sentiasa mahu lebih dan anda mungkin tidak akan sampai ke', 'order' => 60],
+            ['start_time' => 501.0, 'end_time' => 509.999, 'target_text' => 'that level to be able to adjust your life to exactly what you own and what you have is a gift of Allah', 'source_text' => 'tahap itu. Untuk dapat menyesuaikan hidup anda dengan tepat apa yang anda miliki dan apa yang anda ada adalah nikmat Allah,', 'order' => 61],
+            ['start_time' => 510.0, 'end_time' => 518.999, 'target_text' => 'be happy with it I have my little home we eat the same thing every day and on the weekend it changes once people don\'t', 'source_text' => 'bergembiralah dengannya. Saya ada rumah kecil saya, kita makan makanan yang sama setiap hari dan pada hujung minggu ia berubah sekali. Orang ramai tidak', 'order' => 62],
+            ['start_time' => 519.0, 'end_time' => 525.999, 'target_text' => 'have food people can\'t eat people don\'t have a meal Subhan Allah we have one meal a day well some people have no', 'source_text' => 'ada makanan, orang tidak dapat makan, orang tidak ada hidangan, Subhan Allah, kita makan sekali sehari, sedangkan sebahagian orang tiada', 'order' => 63],
+            ['start_time' => 526.0, 'end_time' => 533.999, 'target_text' => 'meals some people eat once every two days they just drink a bit of liquid and fluids we have water we don\'t have', 'source_text' => 'makanan langsung, sebahagian orang makan sekali setiap dua hari, mereka hanya minum sedikit cecair dan minuman. Kita ada air, kita tidak ada', 'order' => 64],
+            ['start_time' => 534.0, 'end_time' => 540.999, 'target_text' => 'juices and drinks they don\'t even have water Subhan Allah again look at our our brothers and sisters in', 'source_text' => 'jus dan minuman lain, mereka langsung tiada air, Subhan Allah. Sekali lagi lihatlah saudara-saudara kita di', 'order' => 65],
+            ['start_time' => 541.0, 'end_time' => 549.999, 'target_text' => 'Palestine and so many other places on Earth how they are struggling Allah alone knows I\'ve always said we as an', 'source_text' => 'Palestin dan begitu banyak tempat lain di bumi bagaimana mereka bergelut, hanya Allah yang tahu. Saya selalu berkata kita sebagai', 'order' => 66],
+            ['start_time' => 550.0, 'end_time' => 556.999, 'target_text' => 'umah have failed them may Allah forgive us for that failure nonetheless if you', 'source_text' => 'umat telah mengecewakan mereka, semoga Allah mengampuni kita atas kegagalan itu. Namun jika anda', 'order' => 67],
+            ['start_time' => 557.0, 'end_time' => 562.999, 'target_text' => 'want to compare compare your lives with theirs and see how thankful you become', 'source_text' => 'ingin membandingkan, bandingkanlah hidup anda dengan hidup mereka dan lihat betapa bersyukurnya anda jadinya', 'order' => 68],
+            ['start_time' => 563.0, 'end_time' => 571.999, 'target_text' => 'and see how small your problems become if any at all may Allah Almighty strengthen us remember comparison is', 'source_text' => 'dan lihat betapa kecilnya masalah anda jadinya, jika ada sekalipun. Semoga Allah Yang Maha Besar menguatkan kita. Ingatlah perbandingan hampir', 'order' => 69],
+            ['start_time' => 572.0, 'end_time' => 579.999, 'target_text' => 'almost sinful if you are going to compare in a way that is destructive so don\'t ever look at', 'source_text' => 'berdosa jika anda membandingkan dengan cara yang merosakkan, jadi jangan sekali-kali melihat', 'order' => 70],
+            ['start_time' => 580.0, 'end_time' => 588.999, 'target_text' => 'someone else and destroy your life what you have is a blessing from Allah feel it understand it appreciate it be', 'source_text' => 'orang lain dan memusnahkan hidup anda. Apa yang anda ada adalah nikmat daripada Allah, rasailah, fahamilah, hargailah, ber', 'order' => 71],
+            ['start_time' => 589.0, 'end_time' => 597.999, 'target_text' => 'grateful and see yourself grow', 'source_text' => 'syukurlah dan lihatlah diri anda berkembang', 'order' => 72],
+            ['start_time' => 598.0, 'end_time' => 603.999, 'target_text' => 'inshallah', 'source_text' => 'insya Allah', 'order' => 73],
+            ['start_time' => 604.0, 'end_time' => 606.999, 'target_text' => '[Music]', 'source_text' => '[Muzik]', 'order' => 74],
+            ['start_time' => 607.0, 'end_time' => 608.0, 'target_text' => 'd', 'source_text' => 'd', 'order' => 75],
+        ];
+
+        $now = now();
+        $chunks = array_chunk($subtitles, 100);
+        foreach ($chunks as $chunk) {
+            $insertData = [];
+            foreach ($chunk as $item) {
+                $insertData[] = [
+                    'id'          => (string) Str::uuid(),
+                    'video_id'    => $video->id,
+                    'start_time'  => $item['start_time'],
+                    'end_time'    => $item['end_time'],
+                    'target_text' => $item['target_text'],
+                    'source_text' => $item['source_text'],
+                    'order'       => $item['order'],
+                    'created_at'  => $now,
+                    'updated_at'  => $now,
+                ];
+            }
+            DB::table('video_subtitles')->insert($insertData);
+        }
+    }
+}

@@ -964,6 +964,12 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo73Seeder::class); // Ceramah Pilihan: Frustrating Situations
         $this->call(SpecialVideo74Seeder::class); // Ceramah Pilihan: Dealing With Fear & Anxiety
         $this->call(SpecialVideo75Seeder::class); // Ceramah Pilihan: Health Matters
+        $this->call(SpecialVideo76Seeder::class); // Ceramah Pilihan: Time Management
+        $this->call(SpecialVideo77Seeder::class); // Ceramah Pilihan: Sin of Comparison
+        $this->call(SpecialVideo78Seeder::class); // Ceramah Pilihan: What Will Save You on the Day of Judgment? Mufti Menk
+        $this->call(SpecialVideo79Seeder::class); // Ceramah Pilihan: Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk
+        $this->call(SpecialVideo80Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo81Seeder::class); // Ceramah Pilihan: NEW
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
