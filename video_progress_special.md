@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -354,23 +354,23 @@
 | 52 | ⬜ BELUM | edt-9YzERk4 | The Quranic Circle of Life - Mufti Menk |
 | 53 | ⬜ BELUM | Gv1nvilUchk | NEW \| Halal Food & Prayer Room in a Casino - Mufti Menk |
 | 54 | ⬜ BELUM | UhYivzlRp0M | Unity Among Muslims During Hajj \| Mufti Menk |
-| 55 | ⬜ BELUM | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk |
+| 58 | ✅ SIAP | AeWnfxzHbEk | What Can You Sacrifice For Allah \| Mufti Menk |
 | 56 | ⬜ BELUM | 5j4xm3DMAZE | What I Saw on Hajj 2025 \| Mufti Menk |
 | 57 | ⬜ BELUM | tLORA64DZA0 | Why ALL Muslims Should Have an Islamic Will |
 | 58 | ⬜ BELUM | LdVyP-YU1fk | Mufti Menk - Lessons from Hajj 2025 |
 | 59 | ⬜ BELUM | L8sOk9rDckA | Tour of Mina with Mufti Menk \| Hajj |
 | 60 | ⬜ BELUM | ZG_QKhUJziU | An overview of the Days of Hajj  -  narrated by Mufti Menk |
-| 61 | ⬜ BELUM | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections |
+| 64 | ✅ SIAP | u0ea-KdSEGc | Connecting Hearts With Allah \| Mufti Menk \| Dhul Hijjah Reflections |
 | 62 | ⬜ BELUM | 3miZzsoW6Q4 | Pay Your Workers in Full \| Mufti Menk |
 | 63 | ⬜ BELUM | k1D3yHrJ8fo | We are Generation Riba. $315T in debt. Wahed is building a fair Riba-free future. Join www.wahed.com |
 | 64 | ⬜ BELUM | JR12UVlVPjw | Phases of Children \| Mufti Menk |
 | 65 | ⬜ BELUM | 8OXKM93okH4 | Miraculous Footprints and Footsteps of Ibrahim AS - Mufti Menk |
-| 66 | ⬜ BELUM | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk |
-| 67 | ⬜ BELUM | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk |
+| 59 | ✅ SIAP | EpWECX_ZGAY | Healing Starts with Effort \| Mufti Menk |
+| 60 | ✅ SIAP | Jb3TurcsmsA | Employer-Employee Relationship \| Mufti Menk |
 | 68 | ⬜ BELUM | UPgeOf7Ztjw | Praising Your Children \| Mufti Menk |
-| 69 | ⬜ BELUM | h0gEdRfGom4 | Health is a Gift \| Mufti Menk |
+| 63 | ✅ SIAP | h0gEdRfGom4 | Health is a Gift \| Mufti Menk |
 | 70 | ⬜ BELUM | MaGNUNzhJmw | A Child Is a Gift \| Mufti Menk |
-| 71 | ⬜ BELUM | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk |
+| 62 | ✅ SIAP | 3_TAFkmlenM | The Struggles of Reverts \| Mufti Menk |
 | 72 | ⬜ BELUM | pIKhbKpacBM | From the most commonly asked questions… |
 | 73 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
 | 74 | ⬜ BELUM | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
@@ -418,8 +418,8 @@
 | 116 | ⬜ BELUM | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 |
 | 117 | ⬜ BELUM | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 |
 | 118 | ⬜ BELUM | kx_en9Kxjgk | Seeking Help \| Mufti Menk \| Ramadan 2025 |
-| 119 | ⬜ BELUM | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 |
-| 120 | ⬜ BELUM | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 |
+| 65 | ✅ SIAP | BQxogrYUxkU | Why Not Fast at Night? \| Mufti Menk \| Ramadan 2025 |
+| 61 | ✅ SIAP | 5r44MKbHyAU | Watch Your Temper in Ramadan \| Mufti Menk \| Ramadan 2025 |
 | 121 | ⬜ BELUM | dzbF1D84YSk | Accidentally Ate in Ramadan? \| Mufti Menk \| Ramadan 2025 |
 | 122 | ⬜ BELUM | OJPCMpjEZ_E | Embracing Taqwa in Ramadan \| Mufti Menk \| Ramadan 2025 |
 | 123 | ⬜ BELUM | ufffdfz-Wqc | Make The Most of This Month! \| Ramadan Reminder 01 \| Mufti Menk |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 12/128 selesai** — 12 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 20/128 selesai** — 20 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

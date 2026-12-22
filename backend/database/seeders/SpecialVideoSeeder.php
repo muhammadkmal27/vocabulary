@@ -946,6 +946,14 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo56Seeder::class); // Ceramah Pilihan: Is Roberto Carlos Muslim? - Dewsbury
         $this->call(SpecialVideo57Seeder::class); // Ceramah Pilihan: You Pay For What You Say
 
+        $this->call(SpecialVideo58Seeder::class); // Ceramah Pilihan: What Can You Sacrifice For Allah
+        $this->call(SpecialVideo59Seeder::class); // Ceramah Pilihan: Healing Starts with Effort
+        $this->call(SpecialVideo60Seeder::class); // Ceramah Pilihan: Employer-Employee Relationship
+        $this->call(SpecialVideo61Seeder::class); // Ceramah Pilihan: Watch Your Temper in Ramadan
+        $this->call(SpecialVideo62Seeder::class); // Ceramah Pilihan: The Struggles of Reverts
+        $this->call(SpecialVideo63Seeder::class); // Ceramah Pilihan: Health is a Gift
+        $this->call(SpecialVideo64Seeder::class); // Ceramah Pilihan: Connecting Hearts With Allah
+        $this->call(SpecialVideo65Seeder::class); // Ceramah Pilihan: Why Not Fast at Night?
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
