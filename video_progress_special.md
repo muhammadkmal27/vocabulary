@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E, RhR8HtUbotw, dzbF1D84YSk, 5dEsX3DmXlQ, PqYlXERUT_o, 6b6o4QAvvwQ, L8sOk9rDckA, FIg-P_8kL7A, QRl7Qw5ecFQ) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug, k65lzGUI1M0, iPVsf30l1_E, chfdisOVDP8, xbZ_OYloyrc, zaPQFLFyCPU, fLeFdWfmxWg, q-eevdVUVWQ, aDL839zsgew, Gm4VfyGL5ic, NBPBSLr5j5E, vPJvf9-RklY, Fsy2AQYlvS8, G5R5a3e6SsM, jUbDqie4p3E, RhR8HtUbotw, dzbF1D84YSk, 5dEsX3DmXlQ, PqYlXERUT_o, 6b6o4QAvvwQ, L8sOk9rDckA, FIg-P_8kL7A, QRl7Qw5ecFQ, 0iHTqxttRQM, Zqg_ft2CSk4, _Dlqh6vUmko) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -313,11 +313,11 @@
 | 11 | ✅ SIAP | UGCfxQCA93w | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 |
 | 12 | ✅ SIAP | 0h77QfCMaBM | You Pay For What You Say - Mufti Menk \| 2014 |
 | 13 | ✅ SIAP | aDL839zsgew | You Are Being Deceived \| Mufti Menk |
-| 14 | ⬜ BELUM | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
+| 108 | ✅ SIAP | Zqg_ft2CSk4 | Solve Your Problems by Going Back to Basics - Mufti Menk |
 | 15 | ✅ SIAP | xbZ_OYloyrc | Why Did Allah Do This? Mufti Menk - Will Spain Really Win? |
 | 78 | ✅ SIAP | PcYeA9Oq72s | What Will Save You on the Day of Judgment? Mufti Menk |
 | 17 | ✅ SIAP | q-eevdVUVWQ | ASHURA: The Lesson Most Muslims Miss - Mufti Menk |
-| 18 | ⬜ BELUM | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
+| 109 | ✅ SIAP | _Dlqh6vUmko | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 |
 | 67 | ✅ SIAP | _8kbpEkI8mI | The Sacred Significance of Friday \| Mufti Menk |
 | 20 | ✅ SIAP | iPVsf30l1_E | What I saw on Hajj - Dhul Hijjah \| Mufti Menk |
 | 21 | ⬜ BELUM | kBqcuemalG8 | What Can You Sacrifice? - Dhull-Hijjah \| Mufti Menk |
@@ -392,7 +392,7 @@
 | 90 | ⬜ BELUM | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
 | 69 | ✅ SIAP | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
 | 92 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
-| 93 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
+| 107 | ✅ SIAP | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
 | 72 | ✅ SIAP | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
 | 95 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
 | 74 | ✅ SIAP | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 61/128 selesai** — 61 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 64/128 selesai** — 64 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

@@ -995,6 +995,9 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo104Seeder::class); // Ceramah Pilihan: Tour of Mina with Mufti Menk
         $this->call(SpecialVideo105Seeder::class); // Ceramah Pilihan: Mufti Menk - Connect with the Prophet pbuh - Seerah Program
         $this->call(SpecialVideo106Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo107Seeder::class); // Ceramah Pilihan: Establish Your Connection
+        $this->call(SpecialVideo108Seeder::class); // Ceramah Pilihan: Solve Your Problems by Going Back to Basics - Mufti Menk
+        $this->call(SpecialVideo109Seeder::class); // Ceramah Pilihan: NEW
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
