@@ -90,7 +90,21 @@ jobs:
           echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u muhammadkmal27 --password-stdin
           
           # Tarik image terbaru dan naikkan container
-          docker compose pull
+          # Retry: ghcr.io kadangkala pulangkan ralat rangkaian sementara (EOF) semasa muat turun layer
+          pull_ok=0
+          for attempt in 1 2 3 4 5; do
+            if docker compose pull; then
+              pull_ok=1
+              break
+            fi
+            wait_sec=$((attempt * 10))
+            echo "Percubaan docker compose pull #$attempt gagal. Cuba lagi dalam ${wait_sec} saat..."
+            sleep "$wait_sec"
+          done
+          if [ "$pull_ok" -ne 1 ]; then
+            echo "Gagal menarik image selepas 5 percubaan. Deploy dibatalkan (container lama masih berjalan)."
+            exit 1
+          fi
           docker compose up -d --remove-orphans
           
           # Restart Nginx untuk elakkan ralat 502 DNS cache
