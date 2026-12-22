@@ -5,6 +5,7 @@ import { AuthProvider } from "@/lib/auth";
 import { AlertConfirmProvider } from "@/components/ui/AlertConfirmProvider";
 import { FacebookPixel } from "@/components/FacebookPixel";
 import { VisitorTracker } from "@/components/VisitorTracker";
+import { FirstVisitPopup } from "@/components/FirstVisitPopup";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -73,6 +74,7 @@ export default function RootLayout({
             <AlertConfirmProvider>
               <FacebookPixel />
               <VisitorTracker />
+              <FirstVisitPopup />
               {children}
             </AlertConfirmProvider>
           </AuthProvider>
