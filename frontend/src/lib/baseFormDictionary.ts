@@ -4088,6 +4088,15 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "shrouding": { base: "shroud", category: "Continuous / Gerund (-ing)", meaning: "mengkafankan jenazah" },
   "solves": { base: "solve", category: "Kata Kerja Present (-s/-es)", meaning: "menyelesaikan" },
   "surprises": { base: "surprise", category: "Kata Nama Jamak (Plural -s/-es)", meaning: "kejutan-kejutan" },
+  "sidelined": { base: "sideline", category: "Past Participle (V3)", meaning: "diketepikan" },
+  "belittled": { base: "belittle", category: "Past Tense (V2)", meaning: "direndahkan / dihina" },
+  "encapsulated": { base: "encapsulate", category: "Past Tense (V2)", meaning: "digambarkan / dirangkumkan" },
+  "impacted": { base: "impact", category: "Past Participle (V3)", meaning: "dipengaruhi / terkena kesan" },
+  "folders": { base: "folder", category: "Kata Nama Jamak (Plural -s)", meaning: "fail-fail" },
+  "accusations": { base: "accusation", category: "Kata Nama Jamak (Plural -s)", meaning: "tuduhan-tuduhan" },
+  "damages": { base: "damage", category: "Kata Nama Jamak (Plural -s)", meaning: "kerosakan" },
+  "principles": { base: "principle", category: "Kata Nama Jamak (Plural -s)", meaning: "prinsip-prinsip" },
+  "recompensed": { base: "recompense", category: "Past Participle (V3)", meaning: "dibalas / diberi ganjaran" },
 };
 
 /**

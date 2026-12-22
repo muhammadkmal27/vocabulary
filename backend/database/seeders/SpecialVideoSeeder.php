@@ -944,6 +944,7 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo54Seeder::class); // Ceramah Pilihan: Just One Piece of Advice - Lanarkshire
         $this->call(SpecialVideo55Seeder::class); // Ceramah Pilihan: Are the Men of Glasgow the Most Handsome? - Cumbernauld
         $this->call(SpecialVideo56Seeder::class); // Ceramah Pilihan: Is Roberto Carlos Muslim? - Dewsbury
+        $this->call(SpecialVideo57Seeder::class); // Ceramah Pilihan: You Pay For What You Say
 
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);

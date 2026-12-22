@@ -3133,6 +3133,20 @@ export const phraseDictionary: Record<string, string> = {
   "bring to your knees": "menjadikan seseorang tidak berdaya / berlutut",
   "out of his way": "bersungguh-sungguh / melakukan lebih daripada biasa",
   "put up": "mengangkat / mendirikan",
+  "benefit of the doubt": "bersangka baik / memberi manfaat syak",
+  "get away with": "terlepas daripada hukuman",
+  "hold accountable": "meminta pertanggungjawaban",
+  "day of accounts": "Hari Hisab / Hari Perhitungan",
+  "litmus test": "ujian penentu",
+  "dirty linen in public": "membuka aib di khalayak ramai",
+  "comment section": "ruangan komen",
+  "likes and follows": "tanda suka dan ikutan",
+  "this day and age": "hari dan zaman ini",
+  "look out for one another": "menjaga satu sama lain",
+  "hide behind": "bersembunyi di sebalik",
+  "make sense": "masuk akal / difahami",
+  "go into it": "masuk ke dalam (perkara)",
+  "at the price of": "dengan mengorbankan",
 };
 
 /**

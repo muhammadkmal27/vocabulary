@@ -107,6 +107,7 @@ class VideoController extends Controller
             'fEif1GIWhFg' => '8NvN8o_z5Jk',
             'wXZxTkGD_YQ' => 'qLHaEEm-SV4',
             'UGCfxQCA93w' => 'w8NB2jQAnas',
+            '0h77QfCMaBM' => 'sj_--Pvy_tE',
         ];
         $fetchId = $mirrorMap[$youtubeVideoId] ?? $youtubeVideoId;
 
