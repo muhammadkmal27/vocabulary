@@ -5,6 +5,7 @@ import {
   CheckCircle2,
   MousePointerClick,
   RotateCcw,
+  Sparkles,
   Video,
   Volume2,
 } from "lucide-react";
@@ -116,6 +117,45 @@ const videoSlides: UsageGuideSlide[] = [
         </Highlight>
       </div>
     ),
+    nextLabel: "Kosa Kata & Frasa",
+  },
+  {
+    badge: "Kosa Kata & Frasa",
+    title: "Kosa Kata Menarik & Frasa Praktikal",
+    icon: Sparkles,
+    body: (
+      <div className="space-y-2.5">
+        <Paragraph>
+          Setiap video turut dilengkapi senarai{" "}
+          <strong className="text-white">Kosa Kata Menarik &amp; Frasa Praktikal</strong> yang
+          dipetik daripada perbualan dalam video — berserta maksud Bahasa Melayu dan contoh
+          ayat.
+        </Paragraph>
+        <WhereToFind>
+          Di panel sebelah kanan (atau bahagian bawah pada telefon), di sebelah tab{" "}
+          <strong className="text-white">Transkrip</strong>, ada tab{" "}
+          <strong className="text-white">Kosa Kata</strong> dengan ikon buku dan nombor kecil
+          (contoh: <strong className="text-white">Kosa Kata 12</strong>). Nombor itu ialah
+          bilangan kosa kata bagi video tersebut. Ketik tab itu untuk membukanya.
+        </WhereToFind>
+        <Point>
+          Setiap kad memaparkan <strong className="text-white">perkataan atau frasa</strong>{" "}
+          (kategori seperti Phrasal Verb, Idiom, Collocation atau Ungkapan Praktikal),{" "}
+          <strong className="text-white">maksud dalam Bahasa Melayu</strong>, dan{" "}
+          <strong className="text-white">contoh ayat</strong> berserta terjemahannya.
+        </Point>
+        <Point>
+          Baca maksud dan contoh ayat, kemudian ulang kaji kad-kad ini selepas habis menonton
+          untuk memperkukuh kosa kata anda.
+        </Point>
+        <Highlight>
+          Tab <strong className="text-white">Kosa Kata</strong> hanya muncul pada video yang
+          mempunyai senarai kosa kata. Tekan tab{" "}
+          <strong className="text-white">Transkrip</strong> untuk kembali ke sari kata
+          interaktif bila-bila masa.
+        </Highlight>
+      </div>
+    ),
     nextLabel: "Kemajuan & Akses",
   },
   {
@@ -205,6 +245,44 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
         <Highlight>
           Popup akan tertutup dan video bersambung semula apabila anda menekan butang tutup atau
           mengalihkan kursor keluar.
+        </Highlight>
+      </div>
+    ),
+    nextLabel: "Kosa Kata & Frasa",
+  },
+  {
+    badge: "Kosa Kata & Frasa",
+    title: "Kosa Kata Menarik & Frasa Praktikal",
+    icon: Sparkles,
+    body: (
+      <div className="space-y-2.5">
+        <Paragraph>
+          Setiap ceramah dalam Video Khas turut dilengkapi senarai{" "}
+          <strong className="text-white">Kosa Kata Menarik &amp; Frasa Praktikal</strong> yang
+          dipetik daripada ceramah — berserta maksud Bahasa Melayu dan contoh ayat.
+        </Paragraph>
+        <WhereToFind>
+          Di panel sebelah kanan (atau bahagian bawah pada telefon), di sebelah tab{" "}
+          <strong className="text-white">Transkrip</strong>, ada tab{" "}
+          <strong className="text-white">Kosa Kata</strong> dengan ikon buku dan nombor kecil
+          (contoh: <strong className="text-white">Kosa Kata 12</strong>). Nombor itu ialah
+          bilangan kosa kata bagi ceramah tersebut. Ketik tab itu untuk membukanya.
+        </WhereToFind>
+        <Point>
+          Setiap kad memaparkan <strong className="text-white">perkataan atau frasa</strong>{" "}
+          (kategori seperti Phrasal Verb, Idiom, Collocation atau Ungkapan Praktikal),{" "}
+          <strong className="text-white">maksud dalam Bahasa Melayu</strong>, dan{" "}
+          <strong className="text-white">contoh ayat</strong> berserta terjemahannya.
+        </Point>
+        <Point>
+          Baca maksud dan contoh ayat, kemudian ulang kaji kad-kad ini selepas habis menonton
+          ceramah untuk memperkukuh kosa kata anda.
+        </Point>
+        <Highlight>
+          Tab <strong className="text-white">Kosa Kata</strong> hanya muncul pada ceramah yang
+          mempunyai senarai kosa kata. Tekan tab{" "}
+          <strong className="text-white">Transkrip</strong> untuk kembali ke sari kata
+          interaktif bila-bila masa.
         </Highlight>
       </div>
     ),
