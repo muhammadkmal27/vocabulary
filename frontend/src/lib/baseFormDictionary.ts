@@ -4130,6 +4130,19 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "accusation": { base: "accuse", category: "Kata Nama (Noun)", meaning: "tuduhan" },
   "remedied": { base: "remedy", category: "Past Participle (V3)", meaning: "diperbaiki" },
   "sins": { base: "sin", category: "Kata Nama Jamak (Plural -s)", meaning: "dosa-dosa" },
+  "clothe": { base: "clothed", category: "Kata Kerja (Verb)", meaning: "memberi pakaian" },
+  "compromising": { base: "compromise", category: "Continuous / Gerund (-ing)", meaning: "menggadaikan" },
+  "ordained": { base: "ordain", category: "Past Participle (V3)", meaning: "ditetapkan" },
+  "disconnected": { base: "disconnect", category: "Past Participle (V3)", meaning: "terputus" },
+  "meanders": { base: "meander", category: "Kata Kerja Present (-s/-es)", meaning: "melencong" },
+  "haters": { base: "hater", category: "Kata Nama Jamak (Plural -s)", meaning: "pembenci-pembenci" },
+  "prostrates": { base: "prostrate", category: "Kata Nama Jamak (Plural -s)", meaning: "orang-orang yang bersujud" },
+  "intertwined": { base: "intertwine", category: "Past Participle (V3)", meaning: "saling berkaitan" },
+  "frustrations": { base: "frustration", category: "Kata Nama Jamak (Plural -s)", meaning: "kekecewaan" },
+  "colleagues": { base: "colleague", category: "Kata Nama Jamak (Plural -s)", meaning: "rakan sekerja" },
+  "seniors": { base: "senior", category: "Kata Nama Jamak (Plural -s)", meaning: "golongan senior" },
+  "observers": { base: "observer", category: "Kata Nama Jamak (Plural -s)", meaning: "pemerhati" },
+  "perpetrators": { base: "perpetrator", category: "Kata Nama Jamak (Plural -s)", meaning: "pelaku" },
 };
 
 /**

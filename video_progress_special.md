@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -374,7 +374,7 @@
 | 72 | ⬜ BELUM | pIKhbKpacBM | From the most commonly asked questions… |
 | 73 | ⬜ BELUM | oK3dyYiK53U | NEW \| This is your VIP invitation - Mufti Menk in Mauritius 🇲🇺 |
 | 74 | ⬜ BELUM | QRl7Qw5ecFQ | NEW \| MAGIC! Protection & Cure - Mufti Menk |
-| 75 | ⬜ BELUM | 5OwWxywYKwA | NEW \| We're in Pain - Mufti Menk |
+| 70 | ✅ SIAP | 5OwWxywYKwA | We're in Pain \| Mufti Menk |
 | 76 | ⬜ BELUM | j_NsXgPUIEQ | Mufti Menk's Eid Message - The Final Stretch |
 | 77 | ⬜ BELUM | Qm7jX2LbYds | Prayers Not Answered \| Mufti Menk \| Ramadan 2025 |
 | 78 | ⬜ BELUM | v29_Gt8mGcY | Final Resolutions. Last Odd Night. Farewell to Ramadan. Mufti Menk |
@@ -383,17 +383,17 @@
 | 81 | ⬜ BELUM | X05C-kgPHo8 | Tonight's the Night! 27th Night at Light Upon Light - Mufti Menk |
 | 82 | ⬜ BELUM | PqYlXERUT_o | Cancel Culture \| Mufti Menk \| Ramadan 2025 |
 | 83 | ⬜ BELUM | Yk5u4FGWJpY | Loss Of Wealth & Life \| Mufti Menk \| Ramadan 2025 |
-| 84 | ⬜ BELUM | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 |
+| 73 | ✅ SIAP | c7fiabuDXsU | Frustrating Situations \| Mufti Menk \| Ramadan 2025 |
 | 85 | ⬜ BELUM | p98hJp5hMik | Time Management \| Mufti Menk \| Ramadan 2025 |
 | 86 | ⬜ BELUM | J9Ob7-nYrMg | Sin of Comparison \| Mufti Menk \| Ramadan 2025 |
 | 87 | ⬜ BELUM | yDp-PTTZOzc | Emaan Through Difficulty \| Mufti Menk \| Ramadan 2025 |
-| 88 | ⬜ BELUM | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
+| 71 | ✅ SIAP | GEujzPuIPuQ | Social Media Issues \| Mufti Menk \| Ramadan 2025 |
 | 89 | ⬜ BELUM | Pj6EZUSRngA | Haraam Relationships \| Mufti Menk \| Ramadan 2025 |
 | 90 | ⬜ BELUM | 0RaVy5k9DFk | Revert Issues \| Mufti Menk \| Ramadan 2025 |
 | 69 | ✅ SIAP | rNidIGmVryg | Negative Mindset \| Mufti Menk \| Ramadan 2025 |
 | 92 | ⬜ BELUM | b0ZQvIYnRT0 | Our Youths' Future \| Mufti Menk \| Ramadan 2025 |
 | 93 | ⬜ BELUM | 0iHTqxttRQM | Establish Your Connection \| Mufti Menk \| Ramadan 2025 |
-| 94 | ⬜ BELUM | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
+| 72 | ✅ SIAP | Zi5gxoLPzoI | Haters and Jealousy \| Mufti Menk \| Ramadan 2025 |
 | 95 | ⬜ BELUM | kNim2DS227s | Fix THIS Before It Ends \| Mufti Menk \| Ramadan 2025 |
 | 96 | ⬜ BELUM | 0l2hHqxS-0M | Dealing With Fear & Anxiety \| Mufti Menk \| Ramadan 2025 |
 | 97 | ⬜ BELUM | eiV8olVocsA | Allah Wants This From Us \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 24/128 selesai** — 24 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 28/128 selesai** — 28 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

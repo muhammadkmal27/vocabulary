@@ -958,6 +958,10 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo68Seeder::class); // Ceramah Pilihan: Rumours, Slander & Hearsay
         $this->call(SpecialVideo69Seeder::class); // Ceramah Pilihan: Negative Mindset
         $this->call(SpecialVideo66Seeder::class); // Ceramah Pilihan: Best Adhkar in Ramadan
+        $this->call(SpecialVideo70Seeder::class); // Ceramah Pilihan: We're in Pain
+        $this->call(SpecialVideo71Seeder::class); // Ceramah Pilihan: Social Media Issues
+        $this->call(SpecialVideo72Seeder::class); // Ceramah Pilihan: Haters and Jealousy
+        $this->call(SpecialVideo73Seeder::class); // Ceramah Pilihan: Frustrating Situations
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
