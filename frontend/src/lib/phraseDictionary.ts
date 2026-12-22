@@ -3452,6 +3452,18 @@ export const phraseDictionary: Record<string, string> = {
   "in whatever way we can": "dengan apa cara yang mampu",
   "in a proper fashion": "dengan cara yang betul",
   "search your heart": "teliti hati anda",
+  "in the best of postures": "dalam bentuk yang sebaik-baiknya",
+  "I am better than him": "saya lebih baik daripadanya",
+  "in the eyes of Allah": "di sisi Allah",
+  "eternal bliss": "kebahagiaan yang kekal",
+  "win-win situation": "keadaan menang-menang",
+  "beyond their capacity": "melebihi kemampuan mereka",
+  "stand together": "berdiri bersama",
+  "mustard seed weight": "seberat biji sawi",
+  "give back to": "memberi kembali kepada",
+  "looks can be deceiving": "rupa boleh menipu",
+  "go easy on one another": "berlembut antara satu sama lain",
+  "common cause": "punca bersama",
 };
 
 /**

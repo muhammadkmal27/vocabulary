@@ -4189,6 +4189,13 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "weaken": { base: "weaken", category: "Base Form (V1)", meaning: "melemahkan" },
   "strengthen": { base: "strengthen", category: "Base Form (V1)", meaning: "menguatkan" },
   "supplicate": { base: "supplicate", category: "Base Form (V1)", meaning: "berdoa" },
+  "prostrated": { base: "prostrate", category: "Past Tense (V2)", meaning: "bersujud" },
+  "oppressed": { base: "oppress", category: "Past Participle (V3)", meaning: "ditindas" },
+  "retired": { base: "retire", category: "Past Participle (V3)", meaning: "bersara" },
+  "shrinking": { base: "shrink", category: "Continuous / Gerund (-ing)", meaning: "mengecil" },
+  "deplete": { base: "deplete", category: "Base Form (V1)", meaning: "habis" },
+  "humble": { base: "humble", category: "Base Form (V1)", meaning: "merendahkan diri" },
+  "liberate": { base: "liberate", category: "Base Form (V1)", meaning: "membebaskan" },
 };
 
 /**

@@ -973,6 +973,7 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo82Seeder::class); // Ceramah Pilihan: You're Not Racist...Right?
         $this->call(SpecialVideo83Seeder::class); // Ceramah Pilihan: The Call to Goodness
         $this->call(SpecialVideo84Seeder::class); // Ceramah Pilihan: Agree to Disagree
+        $this->call(SpecialVideo85Seeder::class); // Ceramah Pilihan: NEW
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
