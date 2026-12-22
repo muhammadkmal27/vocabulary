@@ -4,6 +4,8 @@ namespace App\Jobs;
 
 use App\Mail\BroadcastEmail;
 use App\Models\EmailBroadcast;
+use App\Models\User;
+use App\Services\EmailAddressVerifier;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Bus\Dispatchable;
@@ -26,13 +28,32 @@ class SendBroadcastEmail implements ShouldQueue
         public ?string $recipientName,
         public string $emailSubject,
         public string $emailBody,
+        public ?string $recipientUserId = null,
     ) {}
 
     public function handle(): void
     {
         $broadcast = EmailBroadcast::find($this->broadcastId);
 
-        Mail::to($this->recipientEmail)->send(
+        $verifier = app(EmailAddressVerifier::class);
+        $email = $verifier->normalize($this->recipientEmail);
+
+        // Pastikan pengguna masih wujud dalam pangkalan data sebelum hantar.
+        // Jangan cuba hantar kepada alamat yang tiada pengguna sah - bounce
+        // menyebabkan Gmail menganggap kita bot dan melabel emel sebagai spam.
+        if ($email === null || ! $verifier->isDeliverable($email) || ! $this->userStillExists($email)) {
+            Log::warning("Emel siaran dilangkau kerana pengguna tidak wujud / emel tidak sah: {$this->recipientEmail}");
+
+            $this->recordFailure(
+                $broadcast,
+                $this->recipientEmail,
+                'Pengguna tidak wujud / emel tidak sah'
+            );
+
+            return;
+        }
+
+        Mail::to($email)->send(
             new BroadcastEmail($this->emailSubject, $this->emailBody, $this->recipientName)
         );
 
@@ -46,7 +67,22 @@ class SendBroadcastEmail implements ShouldQueue
     {
         Log::error("Gagal menghantar emel broadcast ke {$this->recipientEmail}: " . ($e?->getMessage() ?? 'unknown error'));
 
-        $broadcast = EmailBroadcast::find($this->broadcastId);
+        $this->recordFailure(EmailBroadcast::find($this->broadcastId), $this->recipientEmail, $e?->getMessage());
+    }
+
+    protected function userStillExists(string $email): bool
+    {
+        $query = User::query()->whereRaw('LOWER(email) = ?', [$email]);
+
+        if ($this->recipientUserId) {
+            $query->whereKey($this->recipientUserId);
+        }
+
+        return $query->exists();
+    }
+
+    protected function recordFailure(?EmailBroadcast $broadcast, string $email, ?string $reason = null): void
+    {
         if (! $broadcast) {
             return;
         }
@@ -54,7 +90,12 @@ class SendBroadcastEmail implements ShouldQueue
         $broadcast->increment('failed_count');
         $broadcast->refresh();
 
-        $broadcast->notes = $this->appendFailedEmail($broadcast->notes, $this->recipientEmail);
+        $entry = $email;
+        if ($reason) {
+            $entry .= ' (' . \Illuminate\Support\Str::limit($reason, 80) . ')';
+        }
+
+        $broadcast->notes = $this->appendFailedEmail($broadcast->notes, $entry);
         $broadcast->save();
 
         $this->refreshStatus($broadcast);
@@ -74,20 +115,22 @@ class SendBroadcastEmail implements ShouldQueue
                 : ($broadcast->sent_count > 0 ? 'partial' : 'failed');
         } elseif ($done > 0) {
             $broadcast->status = 'processing';
+        } else {
+            $broadcast->status = 'queued';
         }
 
         $broadcast->save();
     }
 
-    protected function appendFailedEmail(?string $notes, string $email): string
+    protected function appendFailedEmail(?string $notes, string $entry): string
     {
         $existing = array_values(array_filter(
             array_map('trim', explode(',', (string) $notes)),
             fn ($value) => $value !== '' && $value !== '...'
         ));
 
-        if (! in_array($email, $existing, true)) {
-            $existing[] = $email;
+        if (! in_array($entry, $existing, true)) {
+            $existing[] = $entry;
         }
 
         $list = implode(', ', array_slice($existing, 0, 10));

@@ -31,21 +31,23 @@ export default function BroadcastHistory({
           </Badge>
         );
       case "queued":
-        return (
-          <Badge variant="secondary" className="gap-1 text-[11px]">
-            <Hourglass className="w-3 h-3" /> Baris Gilir
-          </Badge>
-        );
       case "processing":
         return (
           <Badge className="bg-blue-600 hover:bg-blue-600 text-white gap-1 text-[11px]">
-            <Loader2 className="w-3 h-3 animate-spin" /> Menghantar
+            <Loader2 className="w-3 h-3 animate-spin" /> Diproses
           </Badge>
         );
-      default:
+      case "failed":
         return (
           <Badge variant="destructive" className="gap-1 text-[11px]">
             <AlertCircle className="w-3 h-3" /> Gagal
+          </Badge>
+        );
+      default:
+        // Status belum muktamad / tidak dikenali: jangan label sebagai Gagal.
+        return (
+          <Badge variant="secondary" className="gap-1 text-[11px]">
+            <Hourglass className="w-3 h-3" /> Diproses
           </Badge>
         );
     }
@@ -109,6 +111,14 @@ export default function BroadcastHistory({
                 <tr key={item.id} className="hover:bg-muted/30 transition-colors">
                   <td className="py-2.5 px-3 font-medium max-w-[200px] truncate" title={item.subject}>
                     {item.subject}
+                    {item.notes && (
+                      <div
+                        className="text-[10px] font-normal text-muted-foreground truncate"
+                        title={item.notes}
+                      >
+                        {item.notes}
+                      </div>
+                    )}
                   </td>
                   <td className="py-2.5 px-3 text-muted-foreground">
                     {formatRecipientType(item.recipient_type)}

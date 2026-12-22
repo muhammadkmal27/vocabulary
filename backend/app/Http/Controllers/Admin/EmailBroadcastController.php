@@ -9,6 +9,7 @@ use App\Models\EmailBroadcast;
 use App\Models\User;
 use App\Models\Subscription;
 use App\Models\CouponRedemption;
+use App\Services\EmailAddressVerifier;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
@@ -111,13 +112,22 @@ class EmailBroadcastController extends Controller
         $subject = trim($request->input('subject'));
         $body = trim($request->input('body'));
 
+        $verifier = app(EmailAddressVerifier::class);
         $recipients = collect();
 
         if ($recipientType === 'test') {
-            $testEmail = $request->input('test_email', 'saashouse.mail@gmail.com') ?: 'saashouse.mail@gmail.com';
+            $testEmail = trim((string) ($request->input('test_email', 'saashouse.mail@gmail.com') ?: 'saashouse.mail@gmail.com'));
+
+            if (! $verifier->isDeliverable($testEmail)) {
+                return response()->json([
+                    'message' => 'Alamat emel ujian tidak sah atau domain tidak boleh menerima emel.',
+                ], 422);
+            }
+
             $recipients->push((object) [
+                'id'    => null,
                 'name'  => 'Admin Test',
-                'email' => $testEmail,
+                'email' => $verifier->normalize($testEmail),
             ]);
         } elseif ($recipientType === 'selected') {
             $userIds = $request->input('user_ids', []);
@@ -144,9 +154,39 @@ class EmailBroadcastController extends Controller
                 ->get();
         }
 
+        // Hanya hantar kepada alamat yang sah, unik dan domainnya boleh menerima emel.
+        // Alamat tidak sah / tiada pengguna menyebabkan bounce dan Gmail menganggap kita bot.
+        $skippedRecipients = 0;
+        $seenEmails = [];
+
+        $recipients = $recipients->filter(function ($recipient) use ($verifier, &$seenEmails, &$skippedRecipients) {
+            $email = $verifier->normalize($recipient->email ?? null);
+
+            if ($email === null || ! $verifier->isDeliverable($email)) {
+                $skippedRecipients++;
+                Log::warning("Penerima siaran dilangkau kerana emel tidak sah / domain tidak boleh terima emel: {$recipient->email}");
+
+                return false;
+            }
+
+            if (isset($seenEmails[$email])) {
+                return false;
+            }
+
+            $seenEmails[$email] = true;
+            $recipient->email = $email;
+
+            return true;
+        })->values();
+
         if ($recipients->isEmpty()) {
+            $message = 'Tiada penerima dijumpai untuk kriteria yang dipilih.';
+            if ($skippedRecipients > 0) {
+                $message = "Tiada penerima sah dijumpai ({$skippedRecipients} alamat tidak sah / domain tidak boleh menerima emel dilangkau).";
+            }
+
             return response()->json([
-                'message' => 'Tiada penerima dijumpai untuk kriteria yang dipilih.',
+                'message' => $message,
             ], 422);
         }
 
@@ -219,38 +259,55 @@ class EmailBroadcastController extends Controller
             'notes'            => null,
         ]);
 
-        try {
-            $offset = 0;
-            foreach ($recipients->values() as $recipient) {
-                // Setiap emel dihantar satu per satu: jeda asas + jitter rawak
-                // supaya corak penghantaran tidak seragam seperti robot.
-                $offset += $delaySeconds + ($jitterSeconds > 0 ? random_int(0, $jitterSeconds) : 0);
+        $offset = 0;
+        $queuedCount = 0;
+        $dispatchErrors = [];
 
+        foreach ($recipients->values() as $recipient) {
+            // Setiap emel dihantar satu per satu: jeda asas + jitter rawak
+            // supaya corak penghantaran tidak seragam seperti robot.
+            $offset += $delaySeconds + ($jitterSeconds > 0 ? random_int(0, $jitterSeconds) : 0);
+
+            try {
                 SendBroadcastEmail::dispatch(
                     $broadcast->id,
                     $recipient->email,
                     $recipient->name ?? null,
                     $subject,
                     $body,
+                    $recipient->id ?? null,
                 )->delay($offset);
+                $queuedCount++;
+            } catch (\Throwable $e) {
+                // Ralat di sini tidak semestinya bermakna emel tidak masuk baris gilir
+                // (contohnya sambungan Redis terputus selepas job ditulis). Jangan tanda
+                // siaran sebagai 'failed' kerana worker mungkin masih memprosesnya.
+                $dispatchErrors[] = $e->getMessage();
+                Log::error("Ralat semasa menjadualkan emel siaran ke {$recipient->email}: " . $e->getMessage());
             }
-        } catch (\Throwable $e) {
-            Log::error('Gagal memasukkan emel siaran ke baris gilir: ' . $e->getMessage());
-            $broadcast->update([
-                'status' => 'failed',
-                'notes'  => 'Gagal memasukkan emel ke baris gilir: ' . $e->getMessage(),
-            ]);
+        }
 
-            return response()->json([
-                'message' => 'Gagal memulakan penghantaran emel siaran. Sila semak log pelayan.',
-            ], 500);
+        if (!empty($dispatchErrors)) {
+            $broadcast->update([
+                'notes' => 'Ralat semasa menjadualkan sebahagian emel: ' . implode('; ', array_slice(array_unique($dispatchErrors), 0, 3)),
+            ]);
         }
 
         $count = $recipients->count();
         $estimatedMinutes = max(1, (int) ceil($count * ($delaySeconds + $jitterSeconds / 2) / 60));
 
+        $message = "Emel dimasukkan ke dalam baris gilir untuk {$count} penerima. Setiap emel dihantar satu per satu dengan jeda {$delaySeconds}–" . ($delaySeconds + $jitterSeconds) . " saat (anggaran ~{$estimatedMinutes} minit). Pantau kemajuan di Sejarah Penghantaran.";
+
+        if ($skippedRecipients > 0) {
+            $message .= " {$skippedRecipients} alamat tidak sah / domain tidak boleh menerima emel telah dilangkau.";
+        }
+
+        if (!empty($dispatchErrors)) {
+            $message .= ' Terdapat ralat semasa menjadualkan ' . count($dispatchErrors) . ' emel; semak Sejarah Penghantaran.';
+        }
+
         return response()->json([
-            'message'          => "Emel dimasukkan ke dalam baris gilir untuk {$count} penerima. Setiap emel dihantar satu per satu dengan jeda {$delaySeconds}–" . ($delaySeconds + $jitterSeconds) . " saat (anggaran ~{$estimatedMinutes} minit). Pantau kemajuan di Sejarah Penghantaran.",
+            'message'          => $message,
             'total_recipients' => $count,
             'estimated_minutes' => $estimatedMinutes,
             'delay_seconds'    => $delaySeconds,

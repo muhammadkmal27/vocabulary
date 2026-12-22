@@ -87,7 +87,7 @@ export default function AdminEmailsPage() {
   }, [fetchUsers, fetchHistory]);
 
   const hasActiveBroadcast = history.some(
-    (item) => item.status === "queued" || item.status === "processing"
+    (item) => !["completed", "partial", "failed"].includes(item.status)
   );
 
   // Semasa siaran masih berjalan dalam baris gilir, muat semula sejarah setiap 5 saat.

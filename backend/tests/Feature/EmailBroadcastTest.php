@@ -102,6 +102,9 @@ class EmailBroadcastTest extends TestCase
     {
         Mail::fake();
 
+        $first = User::factory()->create(['email' => 'pertama@example.com']);
+        $second = User::factory()->create(['email' => 'kedua@example.com']);
+
         $broadcast = $this->createBroadcast([
             'total_recipients' => 2,
             'status' => 'queued',
@@ -112,7 +115,8 @@ class EmailBroadcastTest extends TestCase
             'pertama@example.com',
             'Pertama',
             'Hebahan',
-            'Kandungan emel.'
+            'Kandungan emel.',
+            $first->id
         ))->handle();
 
         $broadcast->refresh();
@@ -125,13 +129,116 @@ class EmailBroadcastTest extends TestCase
             'kedua@example.com',
             'Kedua',
             'Hebahan',
-            'Kandungan emel.'
+            'Kandungan emel.',
+            $second->id
         ))->handle();
 
         $broadcast->refresh();
         $this->assertSame(2, $broadcast->sent_count);
         $this->assertSame('completed', $broadcast->status);
         Mail::assertSent(BroadcastEmail::class, 2);
+    }
+
+    public function test_job_skips_sending_when_recipient_user_no_longer_exists(): void
+    {
+        Mail::fake();
+
+        $broadcast = $this->createBroadcast([
+            'total_recipients' => 1,
+            'status' => 'queued',
+        ]);
+
+        (new SendBroadcastEmail(
+            $broadcast->id,
+            'tiada@example.com',
+            'Tiada',
+            'Hebahan',
+            'Kandungan emel.'
+        ))->handle();
+
+        Mail::assertNothingSent();
+
+        $broadcast->refresh();
+        $this->assertSame(0, $broadcast->sent_count);
+        $this->assertSame(1, $broadcast->failed_count);
+        $this->assertSame('failed', $broadcast->status);
+        $this->assertStringContainsString('tiada@example.com', (string) $broadcast->notes);
+        $this->assertStringContainsString('Pengguna tidak wujud', (string) $broadcast->notes);
+    }
+
+    public function test_job_skips_sending_when_recipient_user_id_does_not_match(): void
+    {
+        Mail::fake();
+
+        $user = User::factory()->create(['email' => 'betul@example.com']);
+        $otherUser = User::factory()->create(['email' => 'lain@example.com']);
+
+        $broadcast = $this->createBroadcast([
+            'total_recipients' => 1,
+            'status' => 'queued',
+        ]);
+
+        (new SendBroadcastEmail(
+            $broadcast->id,
+            $user->email,
+            $user->name,
+            'Hebahan',
+            'Kandungan emel.',
+            $otherUser->id
+        ))->handle();
+
+        Mail::assertNothingSent();
+        $broadcast->refresh();
+        $this->assertSame(1, $broadcast->failed_count);
+    }
+
+    public function test_broadcast_skips_invalid_emails_and_duplicates(): void
+    {
+        Queue::fake();
+
+        $admin = $this->createAdmin();
+        $valid = User::factory()->create(['email' => 'sah@example.com']);
+        $duplicate = User::factory()->create(['email' => 'SAH@example.com']);
+        $invalid = User::factory()->create(['email' => 'bukan-emel-sah']);
+
+        $response = $this->actingAs($admin)->postJson('/api/admin/emails/send', [
+            'subject' => 'Ciri Baharu',
+            'body' => 'Kandungan emel siaran ujian.',
+            'recipient_type' => 'all',
+            'delay_seconds' => 10,
+        ]);
+
+        $response->assertOk()
+            ->assertJsonPath('total_recipients', 2);
+
+        $pushed = Queue::pushed(SendBroadcastEmail::class);
+        $this->assertCount(2, $pushed);
+
+        $emails = $pushed->map(fn (SendBroadcastEmail $job) => $job->recipientEmail)->sort()->values()->all();
+        $expected = collect([$admin->email, 'sah@example.com'])->sort()->values()->all();
+        $this->assertSame($expected, $emails);
+
+        $sahJob = $pushed->first(fn (SendBroadcastEmail $job) => $job->recipientEmail === 'sah@example.com');
+        $this->assertNotNull($sahJob);
+        $this->assertContains($sahJob->recipientUserId, [$valid->id, $duplicate->id]);
+        $this->assertNotSame($invalid->email, $sahJob->recipientEmail);
+    }
+
+    public function test_test_email_with_invalid_address_is_rejected(): void
+    {
+        Mail::fake();
+
+        $admin = $this->createAdmin();
+
+        $response = $this->actingAs($admin)->postJson('/api/admin/emails/send', [
+            'subject' => 'Emel Ujian',
+            'body' => 'Kandungan emel ujian.',
+            'recipient_type' => 'test',
+            'test_email' => 'bukan-emel-sah',
+        ]);
+
+        $response->assertStatus(422);
+        Mail::assertNothingSent();
     }
 
     public function test_job_failure_updates_failed_count_and_status(): void

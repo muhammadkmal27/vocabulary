@@ -16,4 +16,8 @@ return [
 
     // Jitter rawak (saat) ditambah pada setiap jeda supaya corak tidak tetap.
     'jitter_seconds' => (int) env('MAIL_BROADCAST_JITTER_SECONDS', 5),
+
+    // Semak domain emel (MX/A record) sebelum hantar supaya tidak menghantar ke
+    // alamat yang tidak wujud — kurangkan bounce yang menyebabkan Gmail tanda spam.
+    'verify_domain' => (bool) env('MAIL_BROADCAST_VERIFY_DOMAIN', true),
 ];
