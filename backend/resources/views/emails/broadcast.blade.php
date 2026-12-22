@@ -124,17 +124,27 @@
                 @endphp
                 @foreach ($paragraphs as $para)
                     @php
-                        $escaped = e(trim($para));
-                        $linked = preg_replace(
-                            '/(https?:\/\/[^\s<]+)/i',
-                            '<a href="$1" target="_blank" style="color: #059669; text-decoration: underline; font-weight: 600;">$1</a>',
-                            $escaped
-                        );
-                        $formatted = nl2br($linked);
+                        $trimmed = trim($para);
+                        $isImage = preg_match('/^https?:\/\/\S+\.(png|jpe?g|gif|webp)(\?\S*)?$/i', $trimmed) === 1;
                     @endphp
-                    <p style="margin: 0 0 16px 0; padding: 0; font-size: 14px; line-height: 1.6; color: #202124; font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;">
-                        {!! $formatted !!}
-                    </p>
+                    @if ($isImage)
+                        <div style="margin: 0 0 18px 0; padding: 0; text-align: center;">
+                            <img src="{{ $trimmed }}" alt="Gambar ciri Bijak English" style="display: inline-block; max-width: 100%; height: auto; border-radius: 12px; border: 1px solid #eaedf0;" />
+                        </div>
+                    @else
+                        @php
+                            $escaped = e($trimmed);
+                            $linked = preg_replace(
+                                '/(https?:\/\/[^\s<]+)/i',
+                                '<a href="$1" target="_blank" style="color: #059669; text-decoration: underline; font-weight: 600;">$1</a>',
+                                $escaped
+                            );
+                            $formatted = nl2br($linked);
+                        @endphp
+                        <p style="margin: 0 0 16px 0; padding: 0; font-size: 14px; line-height: 1.6; color: #202124; font-family: Roboto, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;">
+                            {!! $formatted !!}
+                        </p>
+                    @endif
                 @endforeach
             </div>
 

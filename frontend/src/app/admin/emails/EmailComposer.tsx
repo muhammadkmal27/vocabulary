@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { Send, Eye, Edit3, Sparkles, Loader2, MailCheck, Timer } from "lucide-react";
+import { Send, Eye, Edit3, Sparkles, Loader2, MailCheck, Timer, BookOpen } from "lucide-react";
 
 interface EmailComposerProps {
   subject: string;
@@ -44,6 +44,54 @@ Sekian, terima kasih.
 Pasukan Bijak English
 https://bijakenglish.imat.my`;
 
+const TEMPLATE_KOSA_KATA = `Assalamualaikum & Salam Sejahtera,
+
+Masih ingat tak dengan section Video dan Special di Bijak English? Di situ anda boleh belajar Bahasa Inggeris melalui vlog harian, podcast perlahan, dan ceramah pilihan seperti Mufti Menk — lengkap dengan dwi-sari kata Bahasa Inggeris & Bahasa Melayu serta transkrip interaktif.
+
+Dah lama tak buka Bijak English? Mungkin ini masa terbaik untuk kembali, kerana kini kami tambah satu ciri baharu yang akan buat setiap video lebih bernilai:
+
+Kosa Kata Menarik & Frasa Praktikal (Useful Vocabulary & Practical Expressions)
+
+Setiap video kini ada tab "Kosa Kata" di sebelah Transkrip. Di dalamnya anda akan jumpa:
+• Phrasal Verbs — contohnya "start off", "veer off", "rise above"
+• Idiom / Simpulan Bahasa — seperti "make ends meet", "get to the crux of it"
+• Collocations / Pasangan Kata Lazim — "slam the brakes", "put lives at risk"
+• Istilah Khas & Ungkapan Praktikal — "to be honest with you", "the last thing you want to do"
+
+Setiap ungkapan disertakan:
+✓ Maksud dalam Bahasa Melayu
+✓ Contoh ayat sebenar daripada video tersebut
+✓ Terjemahan contoh ayat dalam Bahasa Melayu
+
+Cuba lihat contoh paparan di bawah:
+
+https://bijakenglish.imat.my/images/email/kosa-kata-panel.png
+
+Ciri ini sudah tersedia pada 117 video aktif — 107 video di Video dan 10 video khas di Special. Jadi sama ada anda suka vlog santai, podcast, atau ceramah, ada sesuatu untuk anda setiap hari.
+
+Cara guna:
+1. Buka https://bijakenglish.imat.my/special atau https://bijakenglish.imat.my/video
+2. Pilih mana-mana video
+3. Tekan tab "Kosa Kata" di panel kanan (sebelah "Transkrip")
+4. Baca maksud, kemudian cuba bina ayat anda sendiri menggunakan frasa tersebut
+
+Belajar Bahasa Inggeris bukan sekadar menghafal perkataan — ia tentang memahami ungkapan sebenar yang digunakan penutur asli. Dengan Kosa Kata Menarik & Frasa Praktikal, anda bukan sahaja faham apa yang diperkatakan, tetapi boleh mula menggunakannya sendiri.
+
+Jom kembali hari ini dan rasai perbezaannya. Konsisten 10 minit sehari lebih berharga daripada 2 jam sekali sebulan!
+
+Ada Idea Penambahbaikan?
+Sekiranya anda mempunyai sebarang cadangan atau maklum balas, sila balas emel ini atau hubungi kami di:
+saashouse.mail@gmail.com
+
+Selamat belajar dan selamat mencuba!
+
+Sekian, terima kasih.
+
+Pasukan Bijak English
+https://bijakenglish.imat.my`;
+
+const DOCUMENT_IMAGE_PATTERN = /^https?:\/\/\S+\.(png|jpe?g|gif|webp)(\?\S*)?$/i;
+
 export default function EmailComposer({
   subject,
   setSubject,
@@ -68,18 +116,32 @@ export default function EmailComposer({
             Dihantar dari: <strong className="font-semibold text-foreground">saashouse.mail@gmail.com</strong> (Pasukan Bijak English)
           </span>
         </div>
-        <Button
-          type="button"
-          variant="outline"
-          size="sm"
-          className="h-7 text-xs gap-1 border-emerald-500/30 text-emerald-600 hover:text-emerald-700 hover:bg-emerald-500/10"
-          onClick={() => {
-            setSubject("Ciri Baharu di Bijak English: Kuasai English Secara Semulajadi Melalui Siri \"Special\" ✨");
-            setBody(TEMPLATE_SPECIAL);
-          }}
-        >
-          <Sparkles className="w-3 h-3" /> Muat Template "Special"
-        </Button>
+        <div className="flex flex-wrap items-center gap-2">
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            className="h-7 text-xs gap-1 border-emerald-500/30 text-emerald-600 hover:text-emerald-700 hover:bg-emerald-500/10"
+            onClick={() => {
+              setSubject("Ciri Baharu di Bijak English: Kosa Kata Menarik & Frasa Praktikal ✨");
+              setBody(TEMPLATE_KOSA_KATA);
+            }}
+          >
+            <BookOpen className="w-3 h-3" /> {'Muat Template "Kosa Kata"'}
+          </Button>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            className="h-7 text-xs gap-1 border-emerald-500/30 text-emerald-600 hover:text-emerald-700 hover:bg-emerald-500/10"
+            onClick={() => {
+              setSubject("Ciri Baharu di Bijak English: Kuasai English Secara Semulajadi Melalui Siri \"Special\" ✨");
+              setBody(TEMPLATE_SPECIAL);
+            }}
+          >
+            <Sparkles className="w-3 h-3" /> {'Muat Template "Special"'}
+          </Button>
+        </div>
       </div>
 
       {/* Subject Input */}
@@ -138,11 +200,25 @@ export default function EmailComposer({
                 body
                   .trim()
                   .split(/\n\s*\n/)
-                  .map((para, i) => (
-                    <p key={i} className="whitespace-pre-line m-0">
-                      {para}
-                    </p>
-                  ))
+                  .map((para, i) => {
+                    const trimmed = para.trim();
+                    if (DOCUMENT_IMAGE_PATTERN.test(trimmed)) {
+                      return (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img
+                          key={i}
+                          src={trimmed}
+                          alt="Gambar ciri emel"
+                          className="mx-auto max-h-[420px] w-auto max-w-full rounded-xl border"
+                        />
+                      );
+                    }
+                    return (
+                      <p key={i} className="whitespace-pre-line m-0">
+                        {para}
+                      </p>
+                    );
+                  })
               ) : (
                 <span className="text-muted-foreground italic">(Tiada kandungan)</span>
               )}

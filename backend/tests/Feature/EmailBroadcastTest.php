@@ -157,4 +157,21 @@ class EmailBroadcastTest extends TestCase
         $this->assertSame('failed', $broadcast->status);
         $this->assertStringContainsString('gagal@example.com', (string) $broadcast->notes);
     }
+
+    public function test_broadcast_email_renders_image_url_paragraph_as_image(): void
+    {
+        $body = "Teks pengenalan.\n\nhttps://bijakenglish.imat.my/images/email/kosa-kata-panel.png\n\nTeks penutup.";
+
+        $html = (new BroadcastEmail('Ciri Baharu', $body, 'Penerima'))->render();
+
+        $this->assertStringContainsString(
+            '<img src="https://bijakenglish.imat.my/images/email/kosa-kata-panel.png"',
+            $html
+        );
+        $this->assertStringNotContainsString(
+            '<a href="https://bijakenglish.imat.my/images/email/kosa-kata-panel.png"',
+            $html
+        );
+        $this->assertStringContainsString('Teks pengenalan.', $html);
+    }
 }
