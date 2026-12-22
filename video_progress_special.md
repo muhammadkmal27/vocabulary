@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw) = ✅ SIAP**
+> Video Siap Sedia di Web: **12 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, AeWnfxzHbEk, EpWECX_ZGAY, Jb3TurcsmsA, 5r44MKbHyAU, 3_TAFkmlenM, h0gEdRfGom4, u0ea-KdSEGc, BQxogrYUxkU, _8kbpEkI8mI, fCWbfGNFAUE, rNidIGmVryg, zEptl74X_D4, 5OwWxywYKwA, GEujzPuIPuQ, Zi5gxoLPzoI, c7fiabuDXsU, 0l2hHqxS-0M, 3FMy7WU-Pks, p98hJp5hMik, J9Ob7-nYrMg, PcYeA9Oq72s, wFzUSfYoF2k, wQChpA7E_5I, O1kR9d634kw, wMEbaeg69sE, Cnc5FPFtUgc, Kvk-9ZjG8Ug) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
 ---
@@ -324,10 +324,10 @@
 | 22 | ⬜ BELUM | xTMOY9TNXOc | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk |
 | 23 | ⬜ BELUM | pCHHIjavimk | The Story of Prophet Ibrahim (AS) \| Mufti Menk \| AI Visualised |
 | 24 | ⬜ BELUM | chfdisOVDP8 | How Hajj Began \| Mufti Menk \| AI Visualised |
-| 25 | ⬜ BELUM | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
-| 26 | ⬜ BELUM | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 |
+| 83 | ✅ SIAP | Cnc5FPFtUgc | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk |
+| 26 | ⏭️ SKIP | FHuxDWhaG1c | Emotional Taraweeh Recitation by Mufti Menk 😢 \| Birmingham 2026 | ⏭️ Bacaan Penuh Solat Tarawih (ayat Al-Quran, bukan ceramah) |
 | 80 | ✅ SIAP | wQChpA7E_5I | NEW \| Laylatul Qadr in London \| Mufti Menk |
-| 28 | ⬜ BELUM | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
+| 84 | ✅ SIAP | Kvk-9ZjG8Ug | Agree to Disagree \| Mufti Menk \| Birmingham 2026 |
 | 29 | ⬜ BELUM | xpdTXkUa6sA | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 |
 | 30 | ⬜ BELUM | Fsy2AQYlvS8 | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 |
 | 31 | ⬜ BELUM | r_4UK9cj4eA | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light |
@@ -413,7 +413,7 @@
 | 111 | ⬜ BELUM | 6b6o4QAvvwQ | Difficulty with Fasting? \| Mufti Menk \| Ramadan 2025 |
 | 112 | ⬜ BELUM | 5dEsX3DmXlQ | Power of the Qu'ran \| Mufti Menk \| Ramadan 2025 |
 | 113 | ⬜ BELUM | DnmwAj5t3gU | Prayer \| Mufti Menk \| Ramadan 2025 |
-| 114 | ⬜ BELUM | wMEbaeg69sE | You’re Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
+| 82 | ✅ SIAP | wMEbaeg69sE | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 |
 | 115 | ⬜ BELUM | klt2ArTuM0Q | Connecting with Allah \| Mufti Menk \| Ramadan 2025 |
 | 116 | ⬜ BELUM | 5MYdetEx0s8 | The Month of the Qur'an \| Mufti Menk \| Ramadan 2025 |
 | 117 | ⬜ BELUM | RMVELGJHqP4 | Feeling Unwell? It's Best to Avoid Fasting \| Mufti Menk \| Ramadan 2025 |
@@ -431,4 +431,4 @@
 
 ---
 
-**Progress: 36/128 selesai** — 36 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 39/128 selesai** — 39 Video Perintis Khas (ceramah & khutbah pilihan) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️

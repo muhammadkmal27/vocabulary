@@ -970,6 +970,9 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo79Seeder::class); // Ceramah Pilihan: Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk
         $this->call(SpecialVideo80Seeder::class); // Ceramah Pilihan: NEW
         $this->call(SpecialVideo81Seeder::class); // Ceramah Pilihan: NEW
+        $this->call(SpecialVideo82Seeder::class); // Ceramah Pilihan: You're Not Racist...Right?
+        $this->call(SpecialVideo83Seeder::class); // Ceramah Pilihan: The Call to Goodness
+        $this->call(SpecialVideo84Seeder::class); // Ceramah Pilihan: Agree to Disagree
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
