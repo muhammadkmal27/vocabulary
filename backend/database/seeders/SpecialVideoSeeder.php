@@ -987,6 +987,14 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo96Seeder::class); // Ceramah Pilihan: How Hardship Comes With Ease!
         $this->call(SpecialVideo97Seeder::class); // Ceramah Pilihan: NEW
         $this->call(SpecialVideo98Seeder::class); // Ceramah Pilihan: When Gratitude Becomes Your Superpower
+        $this->call(SpecialVideo99Seeder::class); // Ceramah Pilihan: No Second Chances
+        $this->call(SpecialVideo100Seeder::class); // Ceramah Pilihan: Accidentally Ate in Ramadan?
+        $this->call(SpecialVideo101Seeder::class); // Ceramah Pilihan: Power of the Qu'ran
+        $this->call(SpecialVideo102Seeder::class); // Ceramah Pilihan: Cancel Culture
+        $this->call(SpecialVideo103Seeder::class); // Ceramah Pilihan: Difficulty with Fasting?
+        $this->call(SpecialVideo104Seeder::class); // Ceramah Pilihan: Tour of Mina with Mufti Menk
+        $this->call(SpecialVideo105Seeder::class); // Ceramah Pilihan: Mufti Menk - Connect with the Prophet pbuh - Seerah Program
+        $this->call(SpecialVideo106Seeder::class); // Ceramah Pilihan: NEW
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }
