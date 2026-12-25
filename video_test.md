@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 12:25
+> **Tarikh semakan:** 2026-12-25 14:53
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,23 +15,22 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 128 |
-| Video dengan isu | 14 |
-| Jumlah isu dikekalkan | **96** |
-| 🔴 Tinggi | 95 |
+| Video tanpa isu | 129 |
+| Video dengan isu | 13 |
+| Jumlah isu dikekalkan | **75** |
+| 🔴 Tinggi | 74 |
 | 🟠 Sederhana | 1 |
 | 🔵 Rendah | 0 |
 | 🤖 Baris disemak oleh AI (dinilai semula) | 529 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 26 |
-| 🔴 Tinggi — makna lari jauh (AI) | 69 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 370 |
+| 🔴 Tinggi — makna lari jauh (AI) | 48 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 364 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 1 |
 
 ### 🔴 Isu Tinggi — perlu tindakan
 
 | Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
 |---|---|---|---|---|---|
-| `Iu1xIUCKV9M` | Listening Practice | What's Your Real ENGLISH Level? Take This A1–C2 Test | 177–197 | 0 | 21 |
 | `8qrO6Izwtes` | Listening | Real English Listening Practice Comprehensible Input | 76–95 | 0 | 20 |
 | `bDoE4JI0DBg` | Listening | Learn English the EASY way (comprehensible input) | 68–80 | 0 | 13 |
 | `Hsr6p18pyW8` | Listening | EASY English Listening Practice for Beginners | 70–79 | 0 | 10 |
@@ -55,7 +54,7 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 69 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 48 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 26 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
@@ -122,7 +121,7 @@
 | 39 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | 9 |
 | 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
 | 41 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
-| 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | 21 |
+| 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | — |
 | 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | 1 |
 | 44 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
 | 45 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
@@ -230,36 +229,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 225 · **Seeder:** `YoutubeVideoSeeder.php › blok #7`
-- **Isu:** 21 — 🔴 21 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 177 | 12:55 | That creates a strange situation. | Keadaan ini melahirkan satu bentuk ilusi kepuasan yang halus, di mana kita merasakan diri kita berilmu dan berpengetahuan sedangkan hakikatnya fikiran kita hanyalah sekadar dirangsang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 178 | 12:58 | People feel more informed because they see more content, but they may actually be seeing a narrower version of reality. | dan kita keliru antara aliran berita yang pantas dengan kefahaman yang mendalam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 179 | 13:04 | Not because someone is always lying to them, but because the system learns what keeps them watching. | Akibatnya bukanlah kita kekurangan maklumat, sebaliknya keupayaan kita untuk berfikir secara sabar dan kritis semakin terhakis secara perlahan-lahan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 180 | 13:11 | Over time, that can make public conversation more emotional, more reactive, and less patient. | Soalan pertama. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 181 | 13:17 | Complicated problems start to look simple, opponents start to look evil, and uncertainty starts to look like weakness. | Apakah dua tindak balas ekstrem yang sering berlaku apabila teknologi baharu muncul? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 182 | 13:25 | The real danger is not that technology thinks for us. | Soalan kedua. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 183 | 13:29 | The real danger is that it trains us to stop thinking slowly. | Menurut petikan tadi, apakah isu hakiki berkenaan suapan kandungan moden? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 184 | 13:33 | And slow thinking is where judgment, humility, and real understanding usually begin. | Soalan ketiga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 185 | 13:40 | First question. | Apakah akibat utama daripada situasi tersebut mengikut hujah yang dikemukakan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 186 | 13:41 | What does the speaker suggest about people's reactions to new technology? | Berikut adalah jawapan bagi ketiga-tiga soalan C2 tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 187 | 13:48 | Question two. | Sekarang adalah masa yang paling penting untuk korang menilai markah korang secara menyeluruh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 188 | 13:49 | What is the main concern about algorithms and personalized feeds? | Bagaimanakah keputusan korang tadi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 189 | 13:55 | Question three. | Apakah tahap penguasaan Bahasa Inggeris korang yang sebenar? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 190 | 13:56 | What does the speaker mean by technology trains us to stop thinking slowly? | Adakah korang berada di tahap A1, A2, B1, B2, C1, atau C2? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 191 | 14:03 | Here are the answers to those three questions. | Sila tinggalkan keputusan korang di ruangan komen di bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 192 | 14:06 | If you got two or more correct, then your English comprehension is very good. | Sekarang saya akan terangkan maksud di sebalik setiap tahap yang korang peroleh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 193 | 14:11 | That means you could understand fast, complex, and abstract English with layered ideas, implied meaning, and native style | Untuk lulus sesuatu tahap, korang mestilah mendapat sekurang-kurangnya dua daripada tiga soalan betul pada tahap tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 194 | 14:18 | phrasing. | Sebagai contoh, jika korang lulus tahap A1, A2, dan B1, tapi gagal pada tahap B2, C1, dan C2, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 195 | 14:19 | Again, guys, all the levels are only an estimate. | maka tahap kemahiran mendengar korang yang rasmi adalah pada tahap B1. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 196 | 14:22 | It's not exact, but it gives you a good idea where your English level is currently at. | Korang tidak berada di tahap B2 kerana korang tidak melepasi tahap B2. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 197 | 14:28 | Now, guys, time for your results. | Sekarang, apakah maksud setiap tahap tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 2. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
+### 1. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 572 · **Seeder:** `YoutubeVideoSeeder.php › blok #52`
 - **Isu:** 20 — 🔴 20 · 🟠 0 · 🔵 0 · 🤖 20 baris disemak AI
@@ -288,7 +258,7 @@
 | 94 | 03:09 | Now, we have to transfer. | Saya baru je keluar dari subway. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 95 | 03:10 | So, we have to go to line five, a purple line. | Sekarang, kita kena tukar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 3. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
+### 2. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
 - **Isu:** 13 — 🔴 13 · 🟠 0 · 🔵 0 · 🤖 17 baris disemak AI
@@ -309,7 +279,7 @@
 | 79 | 06:17 | >> Yeah, cuz uh we have no connection here. And there's no cellular connection, so | kita tak boleh guna internet atau data mudah alih kita. Semua barang kita dah sedia untuk bertolak. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 4. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
+### 3. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
 
 - **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
 - **Isu:** 10 — 🔴 10 · 🟠 0 · 🔵 0 · 🤖 19 baris disemak AI
@@ -327,7 +297,7 @@
 | 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 5. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
+### 4. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
 - **Isu:** 9 — 🔴 9 · 🟠 0 · 🔵 0 · 🤖 14 baris disemak AI
@@ -344,7 +314,7 @@
 | 277 | 11:48 | He feel sad. | He feel sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 280 | 11:54 | He feels sad. | He feels sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 6. `030RzwpiK8U` — How to Talk About Your Home in English
+### 5. `030RzwpiK8U` — How to Talk About Your Home in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
 - **Isu:** 7 — 🔴 7 · 🟠 0 · 🔵 0 · 🤖 11 baris disemak AI
@@ -359,7 +329,7 @@
 | 373 | 22:27 | I'm taking a shower. | I'm taking a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 386 | 23:01 | I sit on the table. | I sit on the table. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 7. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
+### 6. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
 
 - **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
 - **Isu:** 5 — 🔴 5 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
@@ -372,7 +342,7 @@
 | 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 8. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
+### 7. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
 
 - **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
 - **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 16 baris disemak AI
@@ -384,7 +354,7 @@
 | 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 169 | 08:43 | >> I think it's really nice but I really want to see inside. | Tapi ada terlalu ramai orang, jadi kita kena tunggu giliran sikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 9. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
+### 8. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
 
 - **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
 - **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 10 baris disemak AI
@@ -394,7 +364,7 @@
 | 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 10. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
+### 9. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
 
 - **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
 - **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
@@ -403,7 +373,7 @@
 |---|---|---|---|---|---|
 | 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
 
-### 11. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
+### 10. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
@@ -412,7 +382,7 @@
 |---|---|---|---|---|---|
 | 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 12. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 11. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -421,7 +391,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 13. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 12. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -430,7 +400,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 14. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 13. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
