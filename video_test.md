@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 09:55
+> **Tarikh semakan:** 2026-12-25 10:34
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,24 +15,23 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 121 |
-| Video dengan isu | 21 |
-| Jumlah isu dikekalkan | **576** |
-| 🔴 Tinggi | 575 |
+| Video tanpa isu | 122 |
+| Video dengan isu | 20 |
+| Jumlah isu dikekalkan | **445** |
+| 🔴 Tinggi | 444 |
 | 🟠 Sederhana | 1 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 900 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 770 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 73 |
-| 🔴 Tinggi — makna lari jauh (AI) | 502 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 655 |
-| 🔀 Video dgn kemungkinan anjakan berterusan | 7 |
+| 🔴 Tinggi — makna lari jauh (AI) | 371 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 597 |
+| 🔀 Video dgn kemungkinan anjakan berterusan | 6 |
 
 ### 🔴 Isu Tinggi — perlu tindakan
 
 | Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
 |---|---|---|---|---|---|
 | `gMc0jRygktg` | Special | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 155–293 | 0 | 139 |
-| `vVFL3k361A0` | Comprehensible Input | Learn English Naturally with Me! \| Comprehensible Input | 470–600 | 0 | 131 |
 | `jpq3TiejmU8` | Listening | Learn Real Life English in Daily Life with Comprehensible Input | 160–220 | 0 | 61 |
 | `p8MgSH-0G8c` | Speaking | Stop Saying This When You Introduce Yourself (A1-B2) | 34, 40, 47, 58, 63, 66–70, 73–76, 82–85, 88–90, 93–97, 100–104, 148–149, 152, 155–160, 162–165, 173, 177, 184 | 47 | 0 |
 | `SRCmJfteNPw` | Listening | Learn English Naturally While Cooking \| Comprehensible Input | 277–320 | 0 | 44 |
@@ -58,7 +57,6 @@
 |---|---|---|---|---|
 | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 155–259 | 52 | BM sepadan dgn baris SELEPASNYA |
 | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 270–293 | 11 | BM sepadan dgn baris SELEPASNYA |
-| `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 507–528 | 6 | BM sepadan dgn baris SELEPASNYA |
 | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 252–282 | 10 | BM sepadan dgn baris SELEPASNYA |
 | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 76–91 | 4 | BM sepadan dgn baris SEBELUMNYA |
 | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 160–173 | 4 | BM sepadan dgn baris SELEPASNYA |
@@ -70,7 +68,7 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 502 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 371 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 73 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
@@ -145,7 +143,7 @@
 | 47 | ✅ | Listening Practice | `zx6lF1TL_xI` | Real English Listening Practice in Vietnam \| HCMC City Vlog | 304 | — |
 | 48 | ✅ | Comprehensible Input | `Zwo8vnqkQeE` | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 340 | 1 |
 | 49 | ✅ | Comprehensible Input | `_ncGyUSRtWo` | Learn English Naturally With This Easy Vlog \| Comprehensible Input | 319 | — |
-| 50 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | 131 |
+| 50 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | — |
 | 51 | ✅ | Pronunciation Practice | `dcgI8GM-XFc` | Practice your English pronunciation with me! | 402 | — |
 | 52 | ✅ | Comprehensible Input | `ryHUL_7aAew` | Improve Your English Listening With Real Life Comprehensible Input | 232 | — |
 | 53 | ✅ | Comprehensible Input | `X3DKySerzZQ` | A Day Shopping in English \| Comprehensible Input Vlog | 457 | — |
@@ -393,147 +391,7 @@
 | 292 | 30:05 | I cry, I'm not crying because I don't like Allah or I want to question Allah, why me? | Tidak, saya menangis kerana saya seorang manusia biasa; saya merindui insan tersayang yang telah pergi atau sedih atas kehilangan yang menimpa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 293 | 30:10 | No I'm crying because I'm a human, I'm going to miss the person who passed away or perhaps something happened It's a loss, | Saya berduka, dan menangis itu fitrah insan. Selagi tangisan itu membawa jiwa anda semakin dekat kepada Allah, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 2. `vVFL3k361A0` — Learn English Naturally with Me! \| Comprehensible Input
-
-- **Kategori:** Comprehensible Input · **Jumlah baris:** 752 · **Seeder:** `YoutubeVideoSeeder.php › blok #15`
-- **Isu:** 131 — 🔴 131 · 🟠 0 · 🔵 0 · 🤖 133 baris disemak AI
-- 🔀 **Kemungkinan anjakan berterusan:** baris **507–528** (6 baris ditanda; BM sepadan dgn baris SELEPASNYA)
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 470 | 21:59 | Just huge. | Sangat luas. Di mana gerejanya? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 471 | 22:00 | Where's the church? | >> Nampak palang salib di atas sana? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 472 | 22:01 | >> See the cross up there? | >> Oh ya, di sebelah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 473 | 22:02 | >> Oh, yeah, over there. | >> Seluruh bangunan itu adalah gereja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 474 | 22:03 | >> That whole building is a church. | Yang ada banyak struktur runcing itu ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 475 | 22:04 | Like with all the pointy stuff? | >> Ya, saya nampak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 476 | 22:05 | >> Yeah, I see it. | >> Keseluruhan bangunan kaca itu adalah sebuah gereja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 477 | 22:06 | >> That whole glass building is a church. | >> gereja kaca. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 478 | 22:07 | >> glass church. | Hebat sungguh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 479 | 22:08 | Wow. | Tepat di hadapan kita ini adalah Taman Olimpik Seoul. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 480 | 22:09 | But, yeah, this right in front of us is Seoul Olympic Park. | Baiklah kawan-kawan, seperti yang anda lihat, ada penghadang dinding yang menghalang kita daripada masuk terus ke Taman Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 481 | 22:12 | Okay, guys, so as you can see, there is this wall blocking us from going through to the Olympic Park. | Struktur ini berada tepat di hadapan kita, tetapi saya rasa mereka akan memasang laluan air di tepi, jadi kawasan tepat | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 482 | 22:19 | So, this is right in front of us, this thing, but I guess they're going to be putting water on the side, so the area right | di belakang dinding ini sedang dalam pembinaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 483 | 22:25 | behind this wall is under construction right now. | Beginilah rupanya apabila ia siap kelak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 484 | 22:27 | But, yeah, this is what it'll look like when it's done. | Buat masa ini kita berada di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 485 | 22:29 | But, yeah, right now we're right here. | Saya rasa hanya kawasan ini yang terlibat dengan pembinaan, jadi kita tidak boleh lalu di situ tetapi kita akan pusing mengikut jalan lain. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 486 | 22:31 | I think just this area is under construction, so we can't go there, but we'll go around it now. | >> Apa maksud papan tanda ini? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 487 | 22:36 | >> What does this sign say? | Sekarang Leon mengeluarkan telefonnya dan menggunakan Google Translate untuk mengambil gambar papan tanda ini dan menterjemahkannya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 488 | 22:37 | So, now Leon's taking out his phone and using Google Translate to take a picture of this sign and translate it. | Stesen ke arah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 489 | 22:43 | The station's that way. | Oh, stesen kereta api. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 490 | 22:44 | Oh, the station. | >> Ya, ia tertulis, 'Kami memohon maaf atas kesulitan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 491 | 22:45 | >> Yeah, it says, \\"We apologize for the inconvenience. | Stesen Hansung Baekje ke arah sana.' >> Baiklah, jadi stesen berada di sebelah bawah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 492 | 22:48 | The Honk-so station's that way.\\" >> Okay, so the station's down over here. | Sekarang kita sudah berada di dalam Taman Olimpik, kita berjaya masuk. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 493 | 22:51 | We're in the Olympic Park right now, so we got in. | Taman ini memang bersaiz gergasi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 494 | 22:54 | The park is It really is massive. | Pintu masuknya sangat cantik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 495 | 22:56 | The entrance was really nice. | Malangnya kita tidak dapat lalu di pintu masuk utama tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 496 | 22:57 | Unfortunately, we could not go in. | Ini sebuah arca yang menarik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 497 | 22:58 | This is a nice sculpture. | Kawasan ini berada di laluan menurun (decline). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 498 | 23:00 | This right here is on a decline. | Laluan ini menurun ke bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 499 | 23:04 | It's on a decline. | Laluan landai ini condong ke bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 500 | 23:05 | It's slanted downwards. | Laluan landai ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 501 | 23:08 | This ramp. | Oh, nampak seperti buah epal di sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 502 | 23:09 | Oh, it looks like those are apples and those are apples. | >> Buah pisang kaki (persimmons)? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 503 | 23:12 | >> Persimmons? | >> Ya betul. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 504 | 23:13 | >> Yep. | >> Tapi buah-buah itu kelihatan seperti sudah busuk dan mereput. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 505 | 23:13 | >> But they're kind of like a rotten, decomposing. | Buah pisang kaki itu sedang mereput. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 506 | 23:16 | Those persimmons are decomposing. | >> Ya, saya rasa ini sebuah karya seni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 507 | 23:18 | >> Yeah, I think this is an art piece. | >> Oh, jadi mereka ada pelbagai jenis karya seni di serata tempat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 508 | 23:19 | >> Oh, so they have like different type of art pieces everywhere. | Menarik sekali. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 509 | 23:22 | Hmm, interesting. | Taman ini sangat luas dan saya sebenarnya belum pernah datang ke sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 510 | 23:24 | This park is huge and I've actually never been here. | Anda boleh lihat ada kafe di dalam taman ini dan sejujurnya saya rasa ada lebih daripada sebuah kafe di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 511 | 23:28 | But you can see there's a cafe inside this park and there's probably more than one if I'm being honest. | Arca ini merupakan replika buah pisang kaki. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 512 | 23:33 | But yeah, this one is uh imitation of a persimmon. | Itulah nama bagi arca ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 513 | 23:37 | That's what this is called. | Anda boleh lihat terdapat sebiji buah pisang kaki di atas huruf S ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 514 | 23:39 | And you can see there's a persimmon on top of this S. | Fakta menarik, saya sebenarnya belum pernah makan buah pisang kaki seumur hidup saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 515 | 23:43 | And fun fact, I've actually never had a persimmon before. | Saya belum pernah merasainya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 516 | 23:48 | I've never had one. | Jadi saya tidak tahu rasanya bagaimana, sama ada ia rangup, lembut, manis, atau masam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 517 | 23:49 | So I don't even know what it tastes like and I don't know if it's crunchy or if it's soft or if it's sweet, if it's sour. | Saya tidak pasti. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 518 | 23:57 | I don't know. | Saya menganggap rasanya manis berdasarkan apa yang saya lihat dalam rancangan memasak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 519 | 23:57 | I assume it's sweet though based on what I've seen in cooking shows. | Kawasan di sebelah sini ialah taman arca (sculpture park). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 520 | 24:01 | So this right here is the sculpture park. | Taman arca. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 521 | 24:04 | The sculpture park. | Kita akan berjalan melintasi arca-arca ini dan terdapat banyak arca di sepanjang taman ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 522 | 24:05 | So you can see we'll walk past these ones but there are sculptures all along this park here. | Yang ini saya kurang faham apa maksudnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 523 | 24:10 | This one I'm not really sure what that means. | Mungkin ia seperti mangga kunci yang turun dan mengunci. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 524 | 24:12 | Oh, maybe it's like like a lock like it comes down and locks on. | >> Macam zip? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 525 | 24:16 | >> A zipper? | >> Ya mungkin. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 526 | 24:17 | >> Yep. | >> Saya tak nampak macam zip pun, tapi terpulanglah pada pandangan awak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 527 | 24:17 | >> I don't see that but if you say so. | Ada satu lagi arca di sebelah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 528 | 24:19 | There's another sculpture there. | Dua orang tanpa mata dan kepala. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 529 | 24:21 | Two people with their eyes and head | hilang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 530 | 24:26 | gone. | Arca-arca ini tidak melambangkan sesuatu secara harfiah, ia bergantung pada tafsiran anda sendiri dan itulah tujuan seni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 531 | 24:27 | They're not sculptures of anything literal but maybe it's just your interpretation of how you see it and that's the point | Kecuali yang ini, arca ini sangat jelas kelihatan seperti struktur tulang kaki tetapi dalam bentuk yang berbeza. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 532 | 24:32 | of it. | >> Macam penari gelek. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 533 | 24:33 | Except for this one, this one's pretty obviously the bones of your feet but they're kind of shaped differently. | >> Ya, cara kedudukan kakinya nampak tidak semula jadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 534 | 24:39 | >> They're like belly dancers. | Walaupun jika seseorang berdiri menjengket dengan hujung jari kaki. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 535 | 24:40 | >> Yeah, it looks like someone It doesn't look natural the way they're standing. | Bagi diri saya secara peribadi, saya bukanlah peminat tegar seni abstrak atau seni interpretatif... | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 536 | 24:44 | Even if they're standing on their tippy-toes. | apakah istilah yang betul untuk menggambarkan seni yang tidak mewakili objek nyata? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 537 | 24:46 | Me personally, like I'm not a huge fan of interpretive art or like uh how would What's the proper way to describe art that | >> Seni moden. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 538 | 24:54 | isn't like a specific like thing? | >> Ya, seni moden. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 539 | 24:56 | >> Modern. | Saya kurang meminati seni moden kerana maknanya bergantung kepada tafsiran masing-masing. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 540 | 24:57 | >> Yeah, I guess like modern art. | Saya lebih menyukai seni klasik, seperti seni era Renaissance dengan lukisan manusia yang indah di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 541 | 24:58 | I'm not really a huge fan of modern art since like it's up to your interpretation of what you see. | anda tahu dengan jelas apa yang digambarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 542 | 25:03 | I prefer uh like older art, like Renaissance art where it's like beautiful paintings of people and like different things where | Bagi saya karya seperti itu sangat indah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 543 | 25:11 | you clearly know what it is. | Arca ini ada keindahannya yang tersendiri, cuma ia bukan kegemaran saya (not my cup of tea). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 544 | 25:13 | That I think is really beautiful. | Ia bukan citarasa saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 545 | 25:15 | This is beautiful in its own way, but it's just not my cup of tea. | Bukan minat saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 546 | 25:20 | It's not my cup of tea. | Ia bukan sesuatu yang benar-benar menarik minat atau perhatian saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 547 | 25:21 | It's not my thing. | Kita akan pergi melihat papan peta ini, tetapi saya perasan ada sarang burung di atas pokok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 548 | 25:22 | It's not something that really interests me or gets my attention. | Satu kelebihan bila daun-daun berguguran ialah anda boleh melihat sarang burung dengan jelas pada dahan pokok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 549 | 25:26 | Okay, we're going to go check out this map, but I noticed there's a bird nest in the tree. | Ini adalah peta penuh Taman Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 550 | 25:31 | That's one thing about uh when all the leaves fall, you can see all the birds nests in the trees. | Di sinilah tempat kita bermula tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 551 | 25:36 | Anyways, if you come here, this is the map of the Olympic Park. | Ingat tak, laluan tadi ditutup dengan dinding sementara untuk kerja pembinaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 552 | 25:40 | This is where we started. | Saya sebenarnya teringin sangat lalu di situ. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 553 | 25:42 | Remember, it was closed off with that wall, the temporary wall for construction. | Malangnya kita tidak dapat melaluinya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 554 | 25:47 | I really wanted to walk through here. | Namun begitu, taman ini sangat besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 555 | 25:48 | Unfortunately, we could not. | Saya percaya hanya kawasan pintu masuk itu sahaja yang ditutup dengan bendera dan penghadang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 556 | 25:50 | However, the park is very big. | Sekarang kita berada di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 557 | 25:52 | I believe it was just this area that was blocked off with the flags and everything. | Kita masuk melalui sini dan kini berada di sini, dan kita akan terus berjalan ke arah ini kemudian | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 558 | 25:57 | But now we are right here, I believe. | berjalan melalui laluan tengah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 559 | 26:00 | So, we enter through here, and now we're right here, and we're going to keep on walking down here until we get here, and then | Bila kita sampai di kawasan bangunan-bangunan ini, kita akan bercerita tentang matlamat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 560 | 26:06 | walk down the middle. | Jom kita teruskan berjalan buat masa ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 561 | 26:07 | Yeah, once we get around here, maybe where these buildings are, we'll talk about goals. | Seperti yang anda tahu, Sukan Olimpik telah diadakan di Taman Olimpik Seoul ini pada tahun 1988, Sukan Olimpik Musim Panas 1988. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 562 | 26:12 | Let's keep on walking for now though. | Dan ini adalah salah satu arena sukan tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 563 | 26:14 | So, as you guys know, the Olympics were held here in Seoul in the Seoul Olympic Park in 1988, the Summer Olympics here, 1988. | Inilah salah satu arena yang digunakan semasa temasya Olimpik dahulu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 564 | 26:23 | And this is one of the arenas. | Saya tidak pasti acara sukan apa yang berlangsung di sini, tetapi ia berbentuk arena bulat, dan kita akan melihat banyak lagi arena lain sebentar lagi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 565 | 26:25 | This is one of the arenas that were used during the Olympics. | Sangat menarik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 566 | 26:28 | I'm not sure what sport this was in here or what sports, but it looks like a circular arena, but we're about to see a bunch | Saya sangka Sukan Olimpik di sini dianjurkan baru-baru ini sekitar tahun 2000-an, tetapi ia diadakan pada tahun 1988, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 567 | 26:34 | more arenas, but uh yeah, super nice. | namun semua bangunannya masih kelihatan sangat elok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 568 | 26:36 | And I thought the Olympics were more recent, like in the 2000s here at least, but uh the Olympics were here in 1988, but all | Ia tidak nampak terlalu usang, dan tamannya terjaga dengan sangat rapi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 569 | 26:43 | the buildings and stuff look quite nice still. | Mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 570 | 26:46 | They don't look too old, and the park looks well maintained. | Di sini anda boleh melihat dua lagi arena sukan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 571 | 26:48 | Let's continue. | Arena yang itu bersaiz tersangat besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 572 | 26:49 | Here, you can see two more arenas. | KSPO Dome. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 573 | 26:52 | That arena is really, really big. | Dan arena yang ini pula lebih kecil sedikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 574 | 26:54 | The KSPO Dome. | Berjalan di sini sambil membayangkan betapa ramainya orang yang memenuhi kawasan ini pada tahun 1988 | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 575 | 26:56 | And this arena is a little bit smaller. | sungguh mengujakan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 576 | 26:58 | But the This is actually really cool walking through here and just imagining how many people would have been here in 1988 | Saya rasa ia pasti tempat yang amat meriah untuk menyaksikan Sukan Olimpik, terutamanya temasya Olimpik Musim Panas. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 577 | 27:05 | just packed. | Arena di sebelah sini dahulunya digunakan untuk acara lawan pedang (fencing) dan bola baling (handball) Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 578 | 27:06 | I think it would be a really nice place to come and see the Olympics, especially during the summer, the summer Olympics. | Dan bangunan ini dahulunya sebuah gimnasium. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 579 | 27:12 | So, this arena right here was used for Olympic fencing and Olympic handball. | Dan arena besar di sebelah sana itu, KSPO Dome. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 580 | 27:16 | And this was a gymnasium. | Ini adalah arena terbesar di seluruh Taman Olimpik ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 581 | 27:18 | And that arena, the big boy, the KSP. | Ini adalah arena yang paling besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 582 | 27:21 | This is the biggest arena in the Olympic Park. | Dan arena ini dahulunya digunakan untuk acara gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 583 | 27:24 | This is the biggest arena. | Seluruh arena ini dikhaskan untuk gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 584 | 27:25 | And this is now used or this was used for Olympic gymnastics. | Dan kini ia digunakan terutamanya untuk konsert berskala besar, acara mega, konsert K-pop, dan persembahan antarabangsa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 585 | 27:29 | So, this whole arena was just Olympic gymnastics. | Itulah fungsi utama arena ini sekarang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 586 | 27:32 | And now it's mainly used for large concerts, large-scale events, K-pop concerts, and international pop-up shows. | Tetapi dahulunya ia adalah gelanggang gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 587 | 27:41 | That's what this arena right here is mainly used for. | Sangat menarik sejarahnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 588 | 27:43 | But before, it was just Olympic gymnastics. | Mari kita teruskan berjalan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 589 | 27:46 | That is quite interesting. | Sekarang kawan-kawan, saya akan paparkan gambar 10 sukan Olimpik musim panas terbesar satu demi satu di skrin. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 590 | 27:48 | Let's Let's keep going. | Khusus untuk sukan musim panas sahaja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 591 | 27:50 | So, now guys, I'm going to put an image on screen of the 10 biggest Olympic sports one by one. | Dan saya mahu anda semua meneka nama sukan tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 592 | 27:56 | Obviously, just the summer ones. | Ini untuk melatih bahasa Inggeris anda bagi melihat sama ada anda tahu nama sukan-sukan ini dalam bahasa Inggeris. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 593 | 27:57 | And I want you guys to guess the name of the sport. | Yang pertama. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 594 | 28:01 | So, it's to practice your English to see if you know what these sports are called, okay? | Ini adalah olahraga (track and field). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 595 | 28:06 | First one. | Olahraga merangkumi acara lari pecut, lari jarak jauh, lari berpagar, lompat jauh, lompat tinggi, lompat bergalah, dan merejam lembing. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 596 | 28:08 | This is track and field. | Merejam lembing sangat menyeronokkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 597 | 28:10 | Track and field consists of sprints, you know, distance races, hurdles, long jump, high jump, pole vaulting, javelin. | Saya pernah menyertai acara merejam lembing semasa di sekolah menengah dan banyak acara lain juga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 598 | 28:19 | Javelin was a fun one. | Itulah yang terkandung dalam sukan olahraga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 599 | 28:20 | I used to do javelin javelin in high school and many other ones as well. | Dan fakta menarik, sukan olahraga sebenarnya sangat popular. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 600 | 28:24 | So, that's what track and field is. | Saya tidak pasti di luar Amerika Utara, tetapi setiap sekolah menengah di Kanada dan Amerika Syarikat mempunyai pasukan olahraga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 3. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
+### 2. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #67`
 - **Isu:** 61 — 🔴 61 · 🟠 0 · 🔵 0 · 🤖 63 baris disemak AI
@@ -603,7 +461,7 @@
 | 219 | 16:28 | stuff. It cost about like $130 for all this. I'll change the stuff on the bike, | tukar minyak hitam, tukar penapis udara, lepas tu barulah aku tunggang motor scrambler ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 220 | 16:34 | change the oil, change the air filter, and then I'll ride the dirt bike. And | Dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 4. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
+### 3. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
 
 - **Kategori:** Speaking · **Jumlah baris:** 311 · **Seeder:** `YoutubeVideoSeeder.php › blok #42`
 - **Isu:** 47 — 🔴 47 · 🟠 0 · 🔵 0 · 🤖 50 baris disemak AI
@@ -658,7 +516,7 @@
 | 177 | 08:13 | My name is Leon. | My name is Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 184 | 08:32 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 5. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
+### 4. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #69`
 - **Isu:** 44 — 🔴 44 · 🟠 0 · 🔵 0 · 🤖 49 baris disemak AI
@@ -711,7 +569,7 @@
 | 319 | 22:07 | >> 2/3. | Mak nak aku tutup bekas ni dengan apa-apa ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 6. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
+### 5. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
 
 - **Kategori:** Daily Life · **Jumlah baris:** 470 · **Seeder:** `YoutubeVideoSeeder.php › blok #44`
 - **Isu:** 32 — 🔴 32 · 🟠 0 · 🔵 0 · 🤖 33 baris disemak AI
@@ -752,7 +610,7 @@
 | 281 | 10:43 | >> Yeah, that would suck. | Tapi sejujurnya, asalkan air sejuk, rasanya tidaklah teruk sangat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 282 | 10:44 | But honestly, as long as water's cold, it's not that bad. | Jadi, sekarang saya akan hulurkan botol ini kepada Leon. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 7. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
+### 6. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #70`
 - **Isu:** 26 — 🔴 26 · 🟠 0 · 🔵 0 · 🤖 29 baris disemak AI
@@ -787,7 +645,7 @@
 | 149 | 11:22 | >> So, this video isn't sponsored by Air, but Air did send me this backpack for | wah, memang satu hadiah yang sangat menarik. Jom kita keluarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 150 | 11:26 | free. And the reason I chose Air and reached out to them was because this was | Video ini bukan tajaan syarikat Aer, tapi Aer memang hadiahkan beg galas ni secara | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 8. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
+### 7. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 225 · **Seeder:** `YoutubeVideoSeeder.php › blok #7`
 - **Isu:** 21 — 🔴 21 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
@@ -816,7 +674,7 @@
 | 196 | 14:22 | It's not exact, but it gives you a good idea where your English level is currently at. | Korang tidak berada di tahap B2 kerana korang tidak melepasi tahap B2. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 197 | 14:28 | Now, guys, time for your results. | Sekarang, apakah maksud setiap tahap tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 9. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
+### 8. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 572 · **Seeder:** `YoutubeVideoSeeder.php › blok #52`
 - **Isu:** 20 — 🔴 20 · 🟠 0 · 🔵 0 · 🤖 20 baris disemak AI
@@ -845,7 +703,7 @@
 | 94 | 03:09 | Now, we have to transfer. | Saya baru je keluar dari subway. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 95 | 03:10 | So, we have to go to line five, a purple line. | Sekarang, kita kena tukar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 10. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
+### 9. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
 - **Isu:** 13 — 🔴 13 · 🟠 0 · 🔵 0 · 🤖 17 baris disemak AI
@@ -866,7 +724,7 @@
 | 79 | 06:17 | >> Yeah, cuz uh we have no connection here. And there's no cellular connection, so | kita tak boleh guna internet atau data mudah alih kita. Semua barang kita dah sedia untuk bertolak. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 11. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
+### 10. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
 
 - **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
 - **Isu:** 10 — 🔴 10 · 🟠 0 · 🔵 0 · 🤖 19 baris disemak AI
@@ -884,7 +742,7 @@
 | 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 12. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
+### 11. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
 - **Isu:** 9 — 🔴 9 · 🟠 0 · 🔵 0 · 🤖 14 baris disemak AI
@@ -901,7 +759,7 @@
 | 277 | 11:48 | He feel sad. | He feel sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 280 | 11:54 | He feels sad. | He feels sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 13. `030RzwpiK8U` — How to Talk About Your Home in English
+### 12. `030RzwpiK8U` — How to Talk About Your Home in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
 - **Isu:** 7 — 🔴 7 · 🟠 0 · 🔵 0 · 🤖 11 baris disemak AI
@@ -916,7 +774,7 @@
 | 373 | 22:27 | I'm taking a shower. | I'm taking a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 386 | 23:01 | I sit on the table. | I sit on the table. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 14. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
+### 13. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
 
 - **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
 - **Isu:** 5 — 🔴 5 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
@@ -929,7 +787,7 @@
 | 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 15. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
+### 14. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
 
 - **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
 - **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 16 baris disemak AI
@@ -941,7 +799,7 @@
 | 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 169 | 08:43 | >> I think it's really nice but I really want to see inside. | Tapi ada terlalu ramai orang, jadi kita kena tunggu giliran sikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 16. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
+### 15. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
 
 - **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
 - **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 10 baris disemak AI
@@ -951,7 +809,7 @@
 | 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 17. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
+### 16. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
 
 - **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
 - **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
@@ -960,7 +818,7 @@
 |---|---|---|---|---|---|
 | 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
 
-### 18. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
+### 17. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
@@ -969,7 +827,7 @@
 |---|---|---|---|---|---|
 | 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 19. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 18. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -978,7 +836,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 20. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 19. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -987,7 +845,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 21. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 20. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
