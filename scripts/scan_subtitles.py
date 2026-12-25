@@ -12,9 +12,11 @@ setiap video yang berjaya discan.
 Lapisan semakan AI:
     Jika `scripts/ai_review_subtitles.json` wujud (keputusan semakan makna oleh AI),
     keputusan AI mengatasi heuristik teks untuk baris yang disemak:
-      - "untranslated" (ayat belum diterjemah)  -> 🔴 Tinggi
-      - "drift"        (makna lari jauh)        -> 🔴 Tinggi
-      - "ok"           (terjemahan natural)     -> heuristik dibatalkan
+      - "untranslated" (ayat belum diterjemah)        -> 🔴 Tinggi
+      - "drift"        (makna lari jauh)              -> 🔴 Tinggi
+      - "split"        (sempadan baris tergeser)      -> 🔴 Tinggi
+      - "partial"      (terjemahan tidak lengkap)     -> 🔴 Tinggi
+      - "ok"           (terjemahan natural & sepadan) -> heuristik dibatalkan
     Tanpa fail itu, skrip tetap berfungsi menggunakan heuristik sahaja.
 
 Penggunaan:
@@ -198,7 +200,7 @@ def load_ai_review():
                 ln = int(k)
             except (TypeError, ValueError):
                 continue
-            if isinstance(v, str) and v in ("ok", "drift", "untranslated"):
+            if isinstance(v, str) and v in ("ok", "drift", "untranslated", "split", "partial"):
                 parsed[ln] = v
         if parsed:
             verdicts[vid] = parsed
@@ -230,6 +232,8 @@ EN_STOP = {
 }
 
 WORD_RE = re.compile(r"[A-Za-zÀ-ÿ0-9']+")
+# Segmen petikan Inggeris / kurungan (cth. "(...)", '...', "...") — diabaikan bila menilai bahasa BM
+STRIP_ENGLISH_RE = re.compile(r"\([^)]*\)|\[[^\]]*\]|'[^']{1,90}'|\"[^\"]{1,140}\"")
 
 
 def norm_text(s: str) -> str:
@@ -248,6 +252,79 @@ def jaccard(a, b):
     if not sa or not sb:
         return 0.0
     return len(sa & sb) / len(sa | sb)
+
+
+# ---- kamus silang-bahasa ringan (PMI) untuk kesan hanyutan makna ----
+
+LEX_MIN_COUNT = 3     # kekerapan minimum pasangan perkataan BM-EN
+LEX_TOP_K = 5         # bilangan calon terjemahan teratas setiap perkataan BM
+LEX_MIN_SCORED = 4    # bilangan minimum perkataan BM yang ada padanan dalam kamus
+LEX_LOW_COVERAGE = 0.2
+LEX_DRIFT_RUN_MIN = 3  # bilangan baris berturut-turut untuk dianggap "hanyutan"
+
+
+def _lex_tokens(text):
+    """Perkataan kandungan (buang stopword BM/EN dan perkataan <= 2 huruf)."""
+    stop = EN_STOP | MALAY_STOP
+    return [w for w in words(text) if len(w) > 2 and w not in stop]
+
+
+def build_cross_lexicon(videos):
+    """Bina kamus silang-bahasa ringan (PMI) daripada pasangan baris EN/BM korpus.
+
+    Setiap perkataan kandungan BM dipetakan kepada beberapa calon terjemahan EN
+    yang paling kerap muncul bersama dalam baris yang sama (dinilai dengan PMI).
+    Kamus ini dipakai untuk mengukur "liputan leksikal" BM_i terhadap EN_i.
+    """
+    import math
+
+    co_e, co_b, pair = Counter(), Counter(), Counter()
+    total = 0
+    for v in videos:
+        for s in v["subtitles"]:
+            e = set(_lex_tokens(s.get("target_text") or ""))
+            b = set(_lex_tokens(s.get("source_text") or ""))
+            if not e or not b:
+                continue
+            total += 1
+            for x in e:
+                co_e[x] += 1
+            for y in b:
+                co_b[y] += 1
+            for x in e:
+                for y in b:
+                    pair[(y, x)] += 1
+    if not total:
+        return {}
+    lex = {}
+    for (y, x), c in pair.items():
+        if c < LEX_MIN_COUNT:
+            continue
+        pmi = math.log((c / total) / ((co_b[y] / total) * (co_e[x] / total)))
+        lex.setdefault(y, []).append((pmi * math.log1p(c), x))
+    for y in list(lex):
+        lex[y].sort(reverse=True)
+        lex[y] = [x for _, x in lex[y][:LEX_TOP_K]]
+    return lex
+
+
+def lexical_coverage(bm, en, lexicon):
+    """Nisbah perkataan kandungan BM yang calon terjemahan EN-nya ada dalam EN baris ini."""
+    toks = _lex_tokens(bm)
+    if not toks:
+        return None
+    en_words = set(words(en))
+    scored = matched = 0
+    for w in toks:
+        cand = lexicon.get(w)
+        if not cand:
+            continue
+        scored += 1
+        if any(c in en_words for c in cand):
+            matched += 1
+    if scored < LEX_MIN_SCORED:
+        return None
+    return matched / scored
 
 
 # ---- nombor: digit eksplisit (untuk semakan nombor) + nombor perkataan (untuk isyarat anjakan)
@@ -450,9 +527,16 @@ SEV_LABEL = {"high": "🔴 Tinggi", "medium": "🟠 Sederhana", "low": "🔵 Ren
 CHECK_INFO = [
     ("ai_meaning_drift", "Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN", "Tinggi"),
     ("ai_untranslated", "Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris)", "Tinggi"),
+    ("ai_boundary_split", "Disemak AI: sempadan baris BM tidak sepadan dgn EN (terjemahan terpotong / bercampur baris jiran)", "Tinggi"),
+    ("ai_partial_translation", "Disemak AI: terjemahan BM tidak lengkap (sebahagian ayat EN ditinggalkan)", "Tinggi"),
     ("shift_suspect", "BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris)", "Sederhana"),
+    ("boundary_split", "BM jauh lebih pendek drpd jangkaan & baris jiran BM jauh lebih panjang (sempadan baris mungkin tergeser)", "Sederhana"),
     ("ratio_long", "BM jauh lebih panjang daripada EN (nisbah perkataan melampau)", "Sederhana"),
     ("ratio_short", "BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap)", "Sederhana"),
+    ("partial_translation", "Teks BM bercampur Inggeris (mungkin separa diterjemah)", "Sederhana"),
+    ("duplicate_bm", "Teks BM sama dengan baris sebelumnya sedangkan EN berbeza", "Sederhana"),
+    ("short_untranslated", "Baris pendek: teks BM sama dengan EN (mungkin belum diterjemah)", "Sederhana"),
+    ("semantic_drift_run", "Liputan leksikal silang-bahasa rendah untuk ≥3 baris berturut-turut (kemungkinan BM hanyut drpd EN)", "Sederhana"),
     ("question_missing", "EN ialah soalan (?) tetapi BM tiada tanda tanya", "Sederhana"),
     ("number_mismatch", "Nombor eksplisit EN tiada dalam BM", "Sederhana"),
     ("overlap", "Masa mula baris bertindih dengan baris sebelumnya", "Sederhana"),
@@ -468,7 +552,7 @@ CHECK_INFO = [
 ]
 
 
-def analyze_video(video, ai_verdicts=None):
+def analyze_video(video, ai_verdicts=None, lexicon=None):
     subs = video["subtitles"]
     n = len(subs)
     issues = []
@@ -598,6 +682,72 @@ def analyze_video(video, ai_verdicts=None):
                     f"BM jauh lebih pendek daripada EN (BM {bw_n} patah, EN {ew_n} patah; "
                     f"nisbah {r:.1f}×, median video {med_ratio:.1f}×).")
 
+        # --- terjemahan bercampur Inggeris (selepas buang petikan/kurungan Inggeris) ---
+        plain_w = words(STRIP_ENGLISH_RE.sub(" ", bm))
+        if len(plain_w) >= 3:
+            en_hits = sum(1 for w in plain_w if w in EN_STOP)
+            ml_hits = sum(1 for w in plain_w if w in MALAY_STOP)
+            if ml_hits >= 1 and en_hits >= 2 and en_hits / max(1, len(plain_w)) >= 0.25:
+                add(i, "partial_translation", "medium",
+                    f"Teks BM bercampur Inggeris ({en_hits} perkataan Inggeris drpd {len(plain_w)} patah) — "
+                    f"mungkin separa diterjemah / ayat EN tertinggal.")
+
+        # --- baris pendek belum diterjemah (2–4 patah, BM = EN) ---
+        if 2 <= ew_n <= 4 and ne == nb and any(w in EN_STOP for w in en_w[i]):
+            add(i, "short_untranslated", "medium",
+                "Baris pendek: teks BM sama dengan EN (mungkin belum diterjemah).")
+
+        # --- BM sama dengan baris sebelumnya sedangkan EN berbeza ---
+        if i > 0 and bw_n >= 3 and nb and nb == norm_text(bm_txt[i - 1]) and ne != norm_text(en_txt[i - 1]):
+            add(i, "duplicate_bm", "medium",
+                f"Teks BM sama dengan baris #{subs[i - 1]['order']} sedangkan EN berbeza (mungkin terjemahan tersalin).")
+
+    # --- sempadan baris: BM sangat pendek & jiran BM sangat panjang (split / merge) ---
+    rel_ratio = [None] * n
+    for i in range(n):
+        if len(en_w[i]) >= 4 and len(bm_w[i]) >= 1:
+            r = len(bm_w[i]) / len(en_w[i])
+            rel_ratio[i] = r / med_ratio if med_ratio else r
+
+    split_pairs = []
+    for i in range(n):
+        if rel_ratio[i] is None or rel_ratio[i] > 0.55:
+            continue
+        for j in (i - 1, i + 1):
+            if 0 <= j < n and rel_ratio[j] is not None and rel_ratio[j] >= 1.35:
+                pair = (min(i, j), max(i, j))
+                if pair not in split_pairs:
+                    split_pairs.append(pair)
+    for i, j in split_pairs:
+        add(i, "boundary_split", "medium",
+            f"BM baris ini jauh lebih pendek drpd jangkaan (nisbah {rel_ratio[i]:.2f}× median) manakala "
+            f"baris jiran #{subs[j]['order']} jauh lebih panjang (nisbah {rel_ratio[j]:.2f}× median) — "
+            f"sempadan terjemahan mungkin tergeser/terpotong.")
+        add(j, "boundary_split", "medium",
+            f"BM baris ini jauh lebih panjang drpd jangkaan (nisbah {rel_ratio[j]:.2f}× median) manakala "
+            f"baris jiran #{subs[i]['order']} jauh lebih pendek (nisbah {rel_ratio[i]:.2f}× median) — "
+            f"sempadan terjemahan mungkin tergeser/bercampur dengan baris jiran.")
+
+    # --- hanyutan makna berterusan: liputan leksikal silang-bahasa rendah ---
+    if lexicon:
+        cov = [lexical_coverage(bm_txt[i], en_txt[i], lexicon) for i in range(n)]
+        low = [(c is not None and c <= LEX_LOW_COVERAGE) for c in cov]
+        i = 0
+        while i < n:
+            if low[i]:
+                j = i
+                while j + 1 < n and low[j + 1]:
+                    j += 1
+                if j - i + 1 >= LEX_DRIFT_RUN_MIN:
+                    for k in range(i, j + 1):
+                        add(k, "semantic_drift_run", "medium",
+                            f"Liputan leksikal silang-bahasa rendah ({cov[k]:.2f}) untuk {j - i + 1} baris "
+                            f"berturut-turut (#{subs[i]['order']}–#{subs[j]['order']}) — kemungkinan makna BM "
+                            f"hanyut / tidak sepadan dgn EN.")
+                i = j + 1
+            else:
+                i += 1
+
     # --- pengesanan anjakan: skor padanan BM_i dengan EN_i / EN_jiran ---
     en_cues, bm_cues = [], []
     for i in range(n):
@@ -694,7 +844,7 @@ def analyze_video(video, ai_verdicts=None):
         issues = [x for x in issues if x["line"] not in reviewed or x["code"] in structural_codes]
         cleared = before - len(issues)
         for ln, v in sorted(ai_verdicts.items()):
-            if v not in ("drift", "untranslated"):
+            if v not in ("drift", "untranslated", "split", "partial"):
                 continue
             if not (1 <= ln <= n):
                 continue
@@ -702,9 +852,16 @@ def analyze_video(video, ai_verdicts=None):
             if v == "drift":
                 add(i, "ai_meaning_drift", "high",
                     "Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini.")
-            else:
+            elif v == "untranslated":
                 add(i, "ai_untranslated", "high",
                     "Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris.")
+            elif v == "split":
+                add(i, "ai_boundary_split", "high",
+                    "Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / "
+                    "bercampur dengan baris jiran.")
+            else:  # partial
+                add(i, "ai_partial_translation", "high",
+                    "Disemak AI: terjemahan BM tidak lengkap — sebahagian ayat EN ditinggalkan.")
 
     return issues, med_ratio, runs, {"cleared": cleared, "reviewed": reviewed_count}
 
@@ -766,6 +923,8 @@ def build_report(videos, failures, results, args, ai_meta=None):
     reviewed_total = sum(results[v["youtube_video_id"]].get("reviewed", 0) for v in scanned_ok)
     ai_drift_total = code_count.get("ai_meaning_drift", 0)
     ai_untrans_total = code_count.get("ai_untranslated", 0)
+    ai_split_total = code_count.get("ai_boundary_split", 0)
+    ai_partial_total = code_count.get("ai_partial_translation", 0)
 
     special_runs = []
     for v in scanned_ok:
@@ -796,7 +955,8 @@ def build_report(videos, failures, results, args, ai_meta=None):
         add(f"> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada "
             f"{ai_meta.get('reviewed_at', '-')}. "
             f"Heuristik yang tersasar (terjemahan natural) telah dibatalkan; "
-            f"**ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.")
+            f"**ayat belum diterjemah**, **ayat yang maknanya lari jauh**, "
+            f"**sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.")
     add("")
     add("---")
     add("")
@@ -817,6 +977,8 @@ def build_report(videos, failures, results, args, ai_meta=None):
         add(f"| 🤖 Baris disemak oleh AI (dinilai semula) | {reviewed_total} |")
         add(f"| 🔴 Tinggi — ayat belum diterjemah (AI) | {ai_untrans_total} |")
         add(f"| 🔴 Tinggi — makna lari jauh (AI) | {ai_drift_total} |")
+        add(f"| 🔴 Tinggi — sempadan baris tergeser / terpotong (AI) | {ai_split_total} |")
+        add(f"| 🔴 Tinggi — terjemahan tidak lengkap (AI) | {ai_partial_total} |")
         add(f"| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | {cleared_total} |")
     add(f"| 🔀 Video dgn kemungkinan anjakan berterusan | {len(special_runs)} |")
     add("")
@@ -824,14 +986,16 @@ def build_report(videos, failures, results, args, ai_meta=None):
     if high_by_video:
         add("### 🔴 Isu Tinggi — perlu tindakan")
         add("")
-        add("| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |")
-        add("|---|---|---|---|---|---|")
+        add("| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh | 🔴 Sempadan tergeser | 🔴 Tidak lengkap |")
+        add("|---|---|---|---|---|---|---|---|")
         for v, hi in high_by_video:
             vid = v["youtube_video_id"]
             n_un = sum(1 for x in hi if x["code"] == "ai_untranslated")
             n_dr = sum(1 for x in hi if x["code"] == "ai_meaning_drift")
+            n_sp = sum(1 for x in hi if x["code"] == "ai_boundary_split")
+            n_pa = sum(1 for x in hi if x["code"] == "ai_partial_translation")
             ranges = compress_ranges([x["line"] for x in hi])
-            add(f"| `{vid}` | {md_escape(v['category'])} | {md_escape(v['title'])} | {ranges} | {n_un} | {n_dr} |")
+            add(f"| `{vid}` | {md_escape(v['category'])} | {md_escape(v['title'])} | {ranges} | {n_un} | {n_dr} | {n_sp} | {n_pa} |")
         add("")
 
     if failures:
@@ -866,8 +1030,9 @@ def build_report(videos, failures, results, args, ai_meta=None):
     for code in other_codes:
         add(f"| `{code}` | (lain-lain) | — | {code_count[code]} |")
     add("")
-    add("> 📌 Nota: Isu 🔴 Tinggi (`ai_untranslated` / `ai_meaning_drift`) ialah keputusan **semakan AI** "
-        "(teks BM masih Inggeris, atau maknanya lari jauh/tergeser daripada EN). Isu 🟠/🔵 ialah sisa heuristik "
+    add("> 📌 Nota: Isu 🔴 Tinggi (`ai_untranslated` / `ai_meaning_drift` / `ai_boundary_split` / "
+        "`ai_partial_translation`) ialah keputusan **semakan AI** (teks BM masih Inggeris, maknanya lari jauh, "
+        "sempadan baris tergeser/terpotong, atau terjemahan tidak lengkap). Isu 🟠/🔵 ialah sisa heuristik "
         "yang belum dibatalkan AI — terjemahan natural yang sah (sinonim/struktur ayat berbeza) tidak dianggap isu.")
     add("")
     add("---")
@@ -940,7 +1105,8 @@ def build_report(videos, failures, results, args, ai_meta=None):
     add("```")
     add("")
     add("> Lapisan semakan AI: keputusan semakan makna disimpan dalam `scripts/ai_review_subtitles.json` "
-        "(`ok` / `drift` / `untranslated` per baris). AI mengatasi heuristik teks untuk baris yang disemak.")
+        "(`ok` / `drift` / `untranslated` / `split` / `partial` per baris). AI mengatasi heuristik teks untuk "
+        "baris yang disemak. `split` = sempadan baris BM tergeser/terpotong; `partial` = terjemahan BM tidak lengkap.")
     add("")
     add("> Tool ini **tidak mengubah** seeder/sari kata. Selepas semakan manual, betulkan terus dalam fail seeder "
         "yang dirujuk (atau minta pembetulan dibuat), kemudian jalankan semula tool ini untuk mengesahkan.")
@@ -995,10 +1161,13 @@ def main():
     ai_review = load_ai_review()
     ai_verdicts = (ai_review or {}).get("verdicts", {})
 
+    # Kamus silang-bahasa ringan (PMI) untuk kesan hanyutan makna — dibina daripada video aktif
+    lexicon = build_cross_lexicon([v for v in videos if v["is_active"]])
+
     results = {}
     for v in selected:
         vid = v["youtube_video_id"]
-        issues, med_ratio, runs, ai_stats = analyze_video(v, ai_verdicts.get(vid))
+        issues, med_ratio, runs, ai_stats = analyze_video(v, ai_verdicts.get(vid), lexicon)
         results[vid] = {
             "issues": issues,
             "med_ratio": med_ratio,

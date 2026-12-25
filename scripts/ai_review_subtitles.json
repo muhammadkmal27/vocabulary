@@ -1,11 +1,13 @@
 {
  "reviewed_at": "2026-12-25",
- "reviewer": "AI (semantic review) — GitHub Copilot",
- "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 142 video aktif (35 /special + 107 /video), ditambah calon ayat belum diterjemah.",
+ "reviewer": "AI (semantic review) ? GitHub Copilot",
+ "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 142 video aktif (35 /special + 107 /video) ? termasuk heuristik sempadan baris (boundary_split), terjemahan bercampur (partial_translation), BM berulang (duplicate_bm), baris pendek belum diterjemah (short_untranslated) dan hanyutan makna (semantic_drift_run).",
  "legend": {
-  "drift": "Terjemahan BM maknanya lari jauh / tergeser daripada ayat EN (🔴 Tinggi)",
-  "untranslated": "Ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris (🔴 Tinggi)",
-  "ok": "Terjemahan natural dan maknanya sepadan — heuristik dibatalkan (bukan isu)"
+  "drift": "Terjemahan BM maknanya lari jauh / tergeser daripada ayat EN (?? Tinggi)",
+  "untranslated": "Ayat belum diterjemah ? teks BM masih dalam Bahasa Inggeris (?? Tinggi)",
+  "split": "Sempadan baris BM tidak sepadan dgn EN ? terjemahan terpotong / bercampur dgn baris jiran (?? Tinggi)",
+  "partial": "Terjemahan BM tidak lengkap ? sebahagian ayat EN ditinggalkan (?? Tinggi)",
+  "ok": "Terjemahan natural dan maknanya sepadan ? heuristik dibatalkan (bukan isu)"
  },
  "verdicts": {
   "QRl7Qw5ecFQ": {
@@ -62,7 +64,9 @@
    "453": "ok",
    "519": "ok",
    "472": "ok",
-   "62": "ok"
+   "62": "ok",
+   "521": "ok",
+   "522": "ok"
   },
   "wXZxTkGD_YQ": {
    "736": "ok",
@@ -79,12 +83,24 @@
    "665": "ok",
    "57": "ok",
    "571": "ok",
-   "636": "ok"
+   "636": "ok",
+   "82": "ok",
+   "83": "ok",
+   "150": "ok",
+   "151": "ok",
+   "249": "ok",
+   "250": "ok",
+   "452": "ok",
+   "453": "ok",
+   "701": "ok",
+   "702": "ok",
+   "703": "ok"
   },
   "UGCfxQCA93w": {
    "201": "ok",
    "490": "ok",
-   "19": "ok"
+   "19": "ok",
+   "209": "ok"
   },
   "0h77QfCMaBM": {
    "189": "ok"
@@ -95,7 +111,12 @@
    "270": "ok",
    "500": "ok",
    "247": "ok",
-   "922": "ok"
+   "922": "ok",
+   "1044": "ok",
+   "1045": "ok",
+   "909": "ok",
+   "910": "ok",
+   "911": "ok"
   },
   "wMEbaeg69sE": {
    "65": "ok",
@@ -149,7 +170,9 @@
   "mNzj1eABGB0": {
    "282": "ok",
    "427": "ok",
-   "362": "ok"
+   "362": "ok",
+   "10": "ok",
+   "11": "ok"
   },
   "qNsq7k8qJPQ": {
    "217": "ok",
@@ -192,10 +215,27 @@
    "77": "ok",
    "183": "ok",
    "151": "ok",
-   "318": "ok"
+   "318": "ok",
+   "223": "ok",
+   "224": "ok",
+   "130": "ok",
+   "131": "ok",
+   "132": "ok",
+   "509": "ok",
+   "510": "ok",
+   "511": "ok",
+   "565": "drift",
+   "566": "drift",
+   "567": "drift",
+   "568": "drift",
+   "569": "drift",
+   "570": "drift",
+   "146": "ok"
   },
   "E0bdcoSj9Q8": {
-   "142": "ok"
+   "142": "ok",
+   "209": "ok",
+   "210": "ok"
   },
   "Iu1xIUCKV9M": {
    "172": "ok",
@@ -228,13 +268,16 @@
    "435": "ok",
    "342": "ok",
    "440": "ok",
-   "444": "ok",
-   "445": "ok",
+   "444": "split",
+   "445": "split",
    "436": "ok"
   },
   "mworzi0jO_Y": {
    "428": "ok",
-   "461": "ok"
+   "461": "ok",
+   "216": "ok",
+   "217": "ok",
+   "218": "ok"
   },
   "Z2CZ8mkECpU": {
    "354": "ok",
@@ -264,7 +307,9 @@
    "594": "ok"
   },
   "ryHUL_7aAew": {
-   "87": "ok"
+   "87": "ok",
+   "189": "ok",
+   "190": "ok"
   },
   "X3DKySerzZQ": {
    "414": "ok",
@@ -274,7 +319,10 @@
   "rzFS6eqyepw": {
    "244": "ok",
    "101": "ok",
-   "327": "ok"
+   "327": "ok",
+   "245": "ok",
+   "381": "ok",
+   "382": "ok"
   },
   "md8u7i__omo": {
    "433": "ok",
@@ -290,7 +338,9 @@
    "365": "ok",
    "304": "ok",
    "247": "ok",
-   "350": "ok"
+   "350": "ok",
+   "390": "ok",
+   "391": "ok"
   },
   "9A5220m-u2c": {
    "340": "ok",
@@ -311,7 +361,10 @@
   "dgQZx_ctsYc": {
    "160": "ok",
    "11": "ok",
-   "164": "ok"
+   "164": "ok",
+   "170": "ok",
+   "171": "ok",
+   "172": "ok"
   },
   "RRf3zJR872g": {
    "522": "ok",
@@ -336,7 +389,8 @@
    "126": "ok"
   },
   "X5pi6OSwsEM": {
-   "248": "ok"
+   "248": "ok",
+   "249": "ok"
   },
   "8BZG12uRcMc": {
    "64": "ok",
@@ -344,7 +398,8 @@
    "31": "ok"
   },
   "xmsXFQxWcG8": {
-   "282": "ok"
+   "282": "ok",
+   "53": "ok"
   },
   "e0H-nCR3ypo": {
    "105": "ok",
@@ -369,10 +424,16 @@
   "p8MgSH-0G8c": {
    "39": "ok",
    "46": "ok",
-   "52": "ok"
+   "52": "ok",
+   "70": "ok",
+   "71": "ok",
+   "244": "ok",
+   "245": "ok",
+   "128": "ok"
   },
   "JcqSO5Ofnsc": {
-   "180": "ok"
+   "180": "ok",
+   "72": "ok"
   },
   "u3883nez48w": {
    "257": "ok",
@@ -439,7 +500,9 @@
   },
   "SK0bkQXyTj8": {
    "465": "ok",
-   "118": "ok"
+   "118": "ok",
+   "239": "ok",
+   "240": "ok"
   },
   "oD1smJjawsA": {
    "325": "ok",
@@ -483,7 +546,10 @@
    "780": "ok",
    "464": "ok",
    "560": "ok",
-   "380": "ok"
+   "380": "ok",
+   "723": "ok",
+   "724": "ok",
+   "305": "ok"
   },
   "HQTRtjyWyPY": {
    "191": "ok"
@@ -504,7 +570,12 @@
    "440": "ok",
    "177": "ok",
    "490": "ok",
-   "381": "ok"
+   "381": "ok",
+   "346": "ok",
+   "347": "ok",
+   "622": "ok",
+   "623": "ok",
+   "202": "ok"
   },
   "uHbYwDXIl04": {
    "353": "ok",
@@ -533,7 +604,10 @@
   },
   "CKfziSGU2-E": {
    "94": "ok",
-   "263": "ok"
+   "263": "ok",
+   "320": "ok",
+   "321": "ok",
+   "322": "ok"
   },
   "gLdgEYAxJ8A": {
    "196": "ok"
@@ -558,12 +632,17 @@
    "73": "ok",
    "74": "ok",
    "75": "ok",
-   "80": "ok"
+   "80": "ok",
+   "261": "ok",
+   "262": "ok"
   },
   "K7ek9sYHV8U": {
    "121": "ok",
    "30": "ok",
-   "319": "ok"
+   "319": "ok",
+   "356": "ok",
+   "357": "ok",
+   "358": "ok"
   },
   "jpq3TiejmU8": {
    "129": "ok",
@@ -633,7 +712,7 @@
    "132": "ok",
    "134": "ok",
    "137": "ok",
-   "204": "ok",
+   "204": "split",
    "142": "ok",
    "147": "ok",
    "84": "ok",
@@ -659,7 +738,10 @@
    "123": "ok",
    "124": "ok",
    "151": "ok",
-   "152": "ok"
+   "152": "ok",
+   "53": "split",
+   "54": "split",
+   "205": "split"
   },
   "q29Gn4gQfxE": {
    "90": "ok",
@@ -725,13 +807,17 @@
   },
   "YCT3FcRnmSA": {
    "81": "ok",
-   "164": "ok"
+   "164": "ok",
+   "183": "ok",
+   "184": "ok"
   },
   "m2uOnNe8K3g": {
    "20": "ok"
   },
   "rQreJ6uvy8k": {
-   "19": "ok"
+   "19": "ok",
+   "1": "ok",
+   "2": "ok"
   },
   "bcuJw0fgNxo": {
    "23": "ok",
@@ -743,10 +829,12 @@
    "63": "ok"
   },
   "Dkg-9bQm7k8": {
-   "88": "ok"
+   "88": "ok",
+   "96": "ok"
   },
   "mrQ8Aet8Ids": {
-   "249": "ok"
+   "249": "ok",
+   "272": "ok"
   },
   "RlMR2BfljM0": {
    "4": "ok"
@@ -765,7 +853,17 @@
    "590": "ok",
    "464": "ok",
    "432": "ok",
-   "562": "ok"
+   "562": "ok",
+   "465": "ok"
+  },
+  "9ledjiOXnvo": {
+   "314": "ok",
+   "315": "ok"
+  },
+  "uUz_giBtLYA": {
+   "92": "ok",
+   "93": "ok",
+   "94": "ok"
   }
  }
 }
