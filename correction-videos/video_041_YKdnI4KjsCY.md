@@ -714,8 +714,8 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 124 | 07:01 - 07:01 | My name is Volka. | Nama saya Volka. | my: [ ] • name: [ ] • is: [ ] • volka: [ ] |
 | 125 | 07:02 - 07:03 | It's nice to meet you. | Selamat berkenalan. | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 126 | 07:03 - 07:07 | Or if you want to sound more like a native English speaker, you could say, \"My name's Volka. | Atau kalau anda nak kedengaran lebih macam penutur jati, anda boleh sebut, \"My name's Volka. | or: [ ] • if: [ ] • you: [ ] • want: [ ] • to: [ ] • sound: [ ] • more (asal: much / many): [ ] • like: [ ] • a: [ ] • native: [ ] • english: [ ] • speaker: [ ] • could: [ ] • say: [ ] • my: [ ] • name's: [ ] • volka: [ ] |
-| 127 | 07:08 - 07:09 | It's nice to meet you. | It's nice to meet you. | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
-| 128 | 07:09 - 07:10 | It's nice to meet you. | It's nice to meet you. | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 127 | 07:08 - 07:09 | It's nice to meet you. | Selamat berkenalan. (It's nice to meet you.) | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 128 | 07:09 - 07:10 | It's nice to meet you. | Selamat berkenalan. (It's nice to meet you.) | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 129 | 07:10 - 07:14 | It's nice to meet you.\" Ask me the next question. | It's nice to meet you.\" Sekarang ajukan soalan seterusnya kepada saya. | it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] • ask: [ ] • me: [ ] • the: [ ] • next: [ ] • question: [ ] |
 | 130 | 07:15 - 07:16 | I'm from Canada. | Saya berasal dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
 | 131 | 07:16 - 07:22 | It's the second biggest country in the world and in my opinion, it's the most beautiful. | Ia negara kedua terbesar di dunia dan pada pandangan saya, antara yang paling indah pemandangannya. | it's: [ ] • the: [ ] • second: [ ] • biggest (asal: big): [ ] • country: [ ] • in: [ ] • world: [ ] • and: [ ] • my: [ ] • opinion: [ ] • most (asal: much / many): [ ] • beautiful: [ ] |
