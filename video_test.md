@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 10:34
+> **Tarikh semakan:** 2026-12-25 11:05
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,23 +15,22 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 122 |
-| Video dengan isu | 20 |
-| Jumlah isu dikekalkan | **445** |
-| 🔴 Tinggi | 444 |
+| Video tanpa isu | 123 |
+| Video dengan isu | 19 |
+| Jumlah isu dikekalkan | **306** |
+| 🔴 Tinggi | 305 |
 | 🟠 Sederhana | 1 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 770 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 632 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 73 |
-| 🔴 Tinggi — makna lari jauh (AI) | 371 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 597 |
-| 🔀 Video dgn kemungkinan anjakan berterusan | 6 |
+| 🔴 Tinggi — makna lari jauh (AI) | 232 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 476 |
+| 🔀 Video dgn kemungkinan anjakan berterusan | 5 |
 
 ### 🔴 Isu Tinggi — perlu tindakan
 
 | Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
 |---|---|---|---|---|---|
-| `gMc0jRygktg` | Special | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 155–293 | 0 | 139 |
 | `jpq3TiejmU8` | Listening | Learn Real Life English in Daily Life with Comprehensible Input | 160–220 | 0 | 61 |
 | `p8MgSH-0G8c` | Speaking | Stop Saying This When You Introduce Yourself (A1-B2) | 34, 40, 47, 58, 63, 66–70, 73–76, 82–85, 88–90, 93–97, 100–104, 148–149, 152, 155–160, 162–165, 173, 177, 184 | 47 | 0 |
 | `SRCmJfteNPw` | Listening | Learn English Naturally While Cooking \| Comprehensible Input | 277–320 | 0 | 44 |
@@ -55,8 +54,6 @@
 
 | Video | Tajuk | Baris (julat) | Bil. baris ditanda | Arah |
 |---|---|---|---|---|
-| `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 155–259 | 52 | BM sepadan dgn baris SELEPASNYA |
-| `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 270–293 | 11 | BM sepadan dgn baris SELEPASNYA |
 | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 252–282 | 10 | BM sepadan dgn baris SELEPASNYA |
 | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 76–91 | 4 | BM sepadan dgn baris SEBELUMNYA |
 | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 160–173 | 4 | BM sepadan dgn baris SELEPASNYA |
@@ -68,7 +65,7 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 371 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 232 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 73 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
@@ -101,7 +98,7 @@
 | 5 | ✅ | Special | `6rXG_fPTbl8` | NEW \| Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2026 | 1099 | — |
 | 6 | ✅ | Special | `PYbU9cRrtFc` | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk | 482 | — |
 | 7 | ✅ | Special | `bxQEtrhjuXo` | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 | 805 | — |
-| 8 | ✅ | Special | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 318 | 139 |
+| 8 | ✅ | Special | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 318 | — |
 | 9 | ✅ | Special | `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 826 | — |
 | 10 | ✅ | Special | `wXZxTkGD_YQ` | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 | 967 | — |
 | 11 | ✅ | Special | `UGCfxQCA93w` | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 | 512 | — |
@@ -243,155 +240,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `gMc0jRygktg` — Ease Comes After Hardship \| Mufti Menk - Perth \| 2026
-
-- **Kategori:** Special · **Jumlah baris:** 318 · **Seeder:** `SpecialVideo53Seeder.php` · **Baris `video_progress_special.md`:** #8
-- **Isu:** 139 — 🔴 139 · 🟠 0 · 🔵 0 · 🤖 142 baris disemak AI
-- 🔀 **Kemungkinan anjakan berterusan:** baris **155–259** (52 baris ditanda; BM sepadan dgn baris SELEPASNYA); baris **270–293** (11 baris ditanda; BM sepadan dgn baris SELEPASNYA)
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 155 | 16:42 | I'm thinking, oh, how are you going to talk to this person? | saya terfikir, bagaimana hendak berbincang dengannya? Dia ada benarnya dalam satu sudut, tetapi maksud saya temuilah orang itu dahulu, anda pasti terkejut betapa mulianya keperibadian mereka! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 156 | 16:45 | He's right in one way, but all I'm saying is meet the person, you'll be surprised how amazing they are You'll be surprised | Belajarlah memberi peluang kepada orang lain. Apabila pinangan tiba, anda boleh menolak, tetapi bersemukalah dahulu secara beradab. Kenalilah mereka, barangkali | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 157 | 16:51 | how to give people a chance, a proposal comes in, you may say no, but first meet them, that's your duty Meet them, they could | mereka insan yang Allah utuskan untuk mengubah hidup anda ke arah kebaikan, tetapi anda terus menolaknya mentah-mentah! Kemudian anda mengeluh tiada jodoh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 158 | 16:58 | be someone Allah sent in order to change your lives positively, and you just kick them out And then you complain, no proposal, | tiada pinangan. Allah berfirman: 'Lihatlah, Aku telah hantarkan insan terbaik buatmu, tetapi kamu menolaknya, selamat tinggal!' Ia boleh berlaku. Jadi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 159 | 17:06 | no proposal, Allah says, look, I sent you the best of the lot, you kick them out, good bye It can happen, it's possible, so | apa yang saya pesankan hari ini, apabila Allah mengirimkan rezeki kepada anda, sekalipun bukan sekadar pinangan, jika insan itu bermaruah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 160 | 17:12 | all I am teaching you today, when Allah sends some sustenance to you Even if it's not a good proposal, an honorable person | dan bertakwa kepada Allah—bukan soal adat budaya semata-mata kerana adat hal lain—jika takutkan Allah, temuilah orang itu sebelum menolak, sekurang-kurangnya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 161 | 17:20 | who fears Allah, not talking of culture, culture is one thing You fear Allah, at least meet the person and then say no, at | sambutlah mereka dengan penghormatan dan kemuliaan. Boleh jadi mereka lebih mulia daripada anda di sisi Allah. Suatu pengajaran indah untuk dipelajari, betul atau | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 162 | 17:29 | least meet them with honor, dignity They could be better than you in the eyes of Allah, beautiful lesson to learn, right or | salah? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 163 | 17:35 | wrong | Saya duduk di sini melihat wajah-wajah anda. Perth! Ini kali pertama saya ke Perth ini; saya pernah ke satu lagi bandar bernama Perth di muka bumi. Tahukah anda di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 164 | 17:37 | I'm sitting here watching the faces, Perth, my first time in this Perth, I've been to another Perth on earth You know where | letaknya? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 165 | 17:44 | it is? | Australia! Saya mengambil gambar tempat ini, tertulis Perth Central Mosque (Masjid Pusat Perth). Saya amat menyukai masjid ini demi Allah; ia sungguh indah, suasananya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 166 | 17:46 | Australia, I took a photo of this, it says Perth Central Mosque, I love the must -cheat Allah, it's beautiful, the ambience | menakjubkan, tempatnya mempesonakan, kualiti bunyinya merdu, para jemaahnya ramah dan segalanya serba indah. Dan saya lihat di sini tertulis 'Projek Cahaya' (The Light Project), | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 167 | 17:53 | is amazing, the place is amazing, the sound is beautiful, the people are lovely And everything, and I see here, it says the | saya berkata: 'Demi Allah, lihatlah limpahan cahaya di atas sana!' Saya yakin ada projek cahaya yang hebat di sini, masya-Allah, penuh limpahan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 168 | 18:00 | light project, I say, Allah, he look at the light at the top I'm sure there's a big light project here, Mashallah, so much | nur dan keberkatan! Dan saya kongsikan sesuatu: saya menghantar foto ini kepada sahabat saya di Perth Australia dan memberitahunya: 'Jangan sangka | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 169 | 18:06 | of light and goodness And I can tell you something, I'm sending the picture to my friend in Perth and telling him, don't think | hanya Perth kalian sahaja yang wujud di bumi. Aku telah temui satu lagi Perth (di Scotland)!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 170 | 18:13 | it's the only Perth that you guys know on earth I found another Perth | 'Perth yang lebih baik demi Allah!' Pernahkah anda ke Perth yang satu lagi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 171 | 18:18 | A better Perth, Allah, have you been to the other one? | Sekurang-kurangnya ziarahilah dahulu sebelum menolak! Bagaimana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 172 | 18:21 | At least meet him before you say no, how | dengan pandangan itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 173 | 18:25 | was that point? | Sekurang-kurangnya temuilah dahulu sebelum menolak, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 174 | 18:26 | At least meet him before you say no, right? | Pergilah ke sana dan lihatlah sendiri, masya-Allah, mungkin anda tak mahu pulang lagi! Allahu Akbar. Tidaklah, setiap Perth ada kelebihan dan kekurangannya, adakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 175 | 18:28 | Go there, go and see it, Mashallah, you might never come back Allah Akbar, no, no, every Perth has its plus and minus, do | anda bersetuju? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 176 | 18:36 | you agree? | Biar saya beritahu kelebihan Perth di sana, yang menjadi kekurangan di Perth ini. Hanya satu perkara mencabar yang saya temui di sini, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 177 | 18:37 | So let me tell you the positive of that Perth, and it is a negative of this Perth, there's only one negative here that I found | tahukah anda apakah ia? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 178 | 18:44 | You know what it is? | Waktu solat anda merentasi musim yang berbeza amat ketara perubahannya! Menjadikan satu cabaran besar untuk menyesuaikan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 179 | 18:46 | The timings of your prayers in the different seasons is very, very different Making it very challenging to be able to navigate | waktu solat di Perth ini. Tetapi Perth di Australia berada di hemisfera selatan di mana terbit dan terbenam matahari tidak mempunyai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 180 | 18:55 | prayer times in this Perth But that Perth, it's in the southern hemisphere in a way that the sunrise and the sunset is not | perbezaan jurang yang begitu drastik seperti di sini. Sepanjang tahun perbezaannya tidak terlalu ketara dan cuacanya jauh lebih nyaman. Sekarang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 181 | 19:02 | such a big disparity like this Throughout the year, the difference is not as big as here and the weather is far better Now | di manakah anda mahu tinggal? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 182 | 19:10 | where do you want to live? | Di sini atau di sana? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 183 | 19:11 | Here or there? | Masih di sini juga, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 184 | 19:12 | Still here, right? | Kerana inilah zon selesa anda, tepat sekali! Ini zon selesa anda. Masya-Allah, saya amat menyukai tempat ini, jujur saya katakan, saya sukakan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 185 | 19:13 | Because it's your comfort zone, that's right It's your comfort zone, Mashallah, I love this place, I won't lie to you, I love | suasananya, jemaahnya dan alunan suaranya. Dan masya-Allah, kita agak pemalu, tetapi jika saya tinggal bersama anda | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 186 | 19:18 | the ambience, I love the people and the sound And Mashallah, we are a little bit shy, but if I were to live in your midst | untuk seketika waktu, rasa segan itu pasti hilang, masya-Allah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 187 | 19:25 | for a while, the shyness would go away, Mashallah | Jadi pokok persoalan yang saya bawakan ialah: Khadijah mengambil inisiatif lalu menyampaikan hasrat meminang, dan teka apa yang berlaku? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 188 | 19:30 | So the point I was raising is she tried this and she they proposed and guess what? | Pinangan tersebut diterima! Siapakah lelaki itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 189 | 19:35 | The proposal was accepted, who was it? | Dialah Muhammad bin Abdullah yang bakal menjadi Nabi utusan Allah! Allah memilih Khadijah radhiyallahu 'anha sebagai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 190 | 19:37 | It was Muhammad ibn Abdullah to be the prophet of Allah, Allah chose Khadija Raviyallahu anna Allah chose her to be a massive | pendukung dan penenang terhebat buat suaminya. Allah memilih wanita kaya raya yang tidak perlu bimbang tentang harta. Anda tahu apabila saya bermusafir, orang bertanya: 'Syeikh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 191 | 19:47 | support to her husband, Allah chose her wealthy woman, didn't need to worry You know when I travel along people say, Sheikh, | apakah pekerjaan syeikh untuk menyara hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 192 | 19:58 | what do you do for a living? | Sudah beribu kali mereka bertanyakan soalan yang sama: 'Apakah pekerjaan anda untuk hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 193 | 19:59 | They must have asked me that question a thousand times What do you do for a living? | Dan biasanya saya sebut apa sahaja yang terlintas di fikiran, kerana apa perlunya mereka tahu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 194 | 20:03 | And usually I just say something, anything comes to my mind because what do they need to know? | Betul tak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 195 | 20:09 | Right? | Hari itu saya sedang membasuh kereta, lalu ditanya: 'Apa pekerjaan anda untuk hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 196 | 20:10 | The other day I was washing my car, so what do you do for a living? | Saya jawab: 'Saya cuci kereta.' Maksudnya, apa lagi yang anda mahu tahu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 197 | 20:12 | I said, I wash cars Meaning, what more do you want to know? | Ayuhlah, saya sedang basuh kereta, itu sebahagian aktiviti hidup saya. Bukannya saya cari makan dengan mencuci kereta, tetapi tiada kena-mengena | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 198 | 20:15 | Come on, I was washing a car, it's part of my living, I'm living Not that I'm earning through that, it's good nothing to do | dengan urusan anda mahupun saya. Namun orang ramai memang sentiasa ingin tahu: 'Apa kerja anda?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 199 | 20:21 | with you and I, but people are normally keen, what do you do for a living? | 'Orang ini pandu kereta Porsche!' Saudaraku, itu kereta sewa sahaja, jangan risau! Jangan ukur nilai hidup anda berasaskan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 200 | 20:24 | This guy is driving a Porsche, brother it's a rented car, don't worry Don't base your thoughts on your life, on somebody else's | harta kepunyaan orang lain yang belum tentu milik hakiki mereka. Saya selalu berpesan tentang media sosial: anda membandingkan hidup anda dengan individu yang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 201 | 20:32 | belongings, they may not be I always speak about social media and I say you are comparing your life to another person who | sebenarnya tidak wujud, kerana segalanya disunting dan diletakkan penapis (filter)! Mereka sebenarnya jauh lebih murung daripada anda, namun anda berkata 'aku mahu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 202 | 20:40 | doesn't exist because there is all photoshopped and filtered They are more depressed than you are and you're saying I want | hidup seperti ini'. Kemudian apabila anda mengalami depresi anda hairan mengapa, padahal anda yang berdoa ingin hidup seperti orang itu! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 203 | 20:47 | to be like this Then when you get depressed you're wondering why, but you said Allah I want to be like this person You don't | Anda tidak tahu bahawa insan itu sedang tertekan dan hidup berpura-pura di sebalik penapis kamera; rupa asal mereka pun tidak sama seperti yang dipaparkan! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 204 | 20:53 | even know that person is depressed and they are living a filtered life, they don't even look like what they claim to look | Demi Allah, tahukah anda fungsi pengecaman wajah pada telefon pintar? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 205 | 21:00 | like So, Allah, you know you have facial recognition on the phone? | Kadangkala telefon itu sendiri tidak dapat mengecam wajah mereka! Semoga Allah melindungi kita semua. Maksud saya, marilah kita bersyukur dan berbahagia dengan diri kita, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 206 | 21:05 | The phone doesn't even recognize them sometimes, they Allah protect all of us All I mean is let's be happy with who we are, | berbahagia dengan apa yang kita miliki dan nikmati; Allah telah melimpahkan rahmat kepada anda. Semuanya rezeki. Khadijah radhiyallahu 'anha telah membiayai perjuangan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 207 | 21:12 | let's be happy with what we have and what we hold, Allah has blessed you It's a blessing, so Khadija, Allah who was financing | Nabi sallallahu 'alaihi wasallam pada suatu fasa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 208 | 21:19 | the Prophet peace be upon him at one stage | Menurut riwayat, beliau telah pun bernikah dengan baginda selama 15 tahun sebelum fasa Kenabian. Itu tempoh yang sangat panjang! Jika seseorang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 209 | 21:23 | She was already married to him according to the narrations for 15 years before Prophethood That's a lifetime man, if someone | bertanya berapa lama usia perkahwinan anda dan dijawab 15 tahun, itu membuktikan ikatan yang kukuh dan kestabilan rumah tangga yang utuh, masya-Allah. Ada | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 210 | 21:31 | says how long are you married for, say 15 years That means there's something solid and there is Mashallah stability, we've | zuriat anak-pinak dan sebagainya, petanda keharmonian keluarga. Tiba-tiba lelaki ini datang dan mengisytiharkan: 'Wahai sekalian manusia, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 211 | 21:37 | got children and these are the children And so on Mashallah it's a sign of great stability, this man comes and says, oh people | aku memberi peringatan tentang azab sesudah mati jika kalian tidak kembali kepada Allah dan meninggalkan amalan buruk!' Pada masa itu apakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 212 | 21:43 | I want to warn you of a punishment after you die If you don't turn to Allah and leave your bad ways and habits, what were | yang sedang mereka lakukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 213 | 21:51 | they doing? | Mereka melakukan segala kejahatan dan kerosakan yang tercatat dalam kitab! Segala keburukan dilakukan, dinamakan zaman Jahiliah, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 214 | 21:52 | They were doing everything negative you could think about in the book Everything they were doing, it was called a Jahiliya, | zaman kejahilan dan kegelapan! Mereka bergelumang dengan kesesatan lalu Allah menyeru: 'Keluarlah daripadanya, tinggalkanlah!' Allah berfirman, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 215 | 22:00 | the period of ignorance and darkness They were doing all nonsense and Allah says, come out of this, come out of it Allah says, | mengutuskan Rasul dan berfirman: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 216 | 22:08 | sin to messenger and Allah says, | Allah berfirman: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 217 | 22:13 | Allah says, | 'Sesungguhnya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 218 | 22:18 | indeed | Allah telah mengurniakan nikmat agung kepada orang beriman dengan mengutus seorang Rasul dari kalangan mereka.' Apakah bentuk nikmat itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 219 | 22:20 | Allah favoured the believers by sending to them a messenger From among them, what was the favor? | Seorang pembimbing yang datang mengajar anda cara hidup dan memandu jalan keselamatan! Kadangkala saya melawat sesetengah komuniti dan saya dapati | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 220 | 22:28 | Someone to come and teach you man, how to live, how to survive Sometimes I visit some communities and I can tell that sometimes | ada komuniti yang amat memerlukan bantuan dan didikan; adab bertutur tiada, akhlak runtuh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 221 | 22:37 | you enter a community where they need help, they need to learn They need things, they have no way of talking, no a Khlaq, | nilai moral dan integriti lenyap, dan keperibadian mereka jauh daripada tahap keindahan, keihsanan dan budi pekerti murni | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 222 | 22:44 | no morals, no values And they don't hold themselves on a level that you and I would consider beautiful, amazing, helpful and | yang kita sanjungi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 223 | 22:56 | so on | Maka kita bersyukur kepada Allah atas nikmat ini. Namun lihatlah junjungan Rasulullah, tatkala Allah memerintahkan baginda berdakwah kepada kaumnya, mereka terus menuduh | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 224 | 22:58 | So we thank Allah, Allah favoured us, but look at the messenger, the minute Allah tells him, talk to your people, they said | baginda seorang pendusta! Selama 40 tahun baginda terkenal jujur dan amanah, tiba-tiba pada usia 40 tahun digelar pendusta, dituduh mengejar wang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 225 | 23:07 | he's a liar Up to now 40 years, he was truthful, he was honest At the age of 40, he's a liar and he's after money and he's | mengejar kuasa dan memburu wanita. Padahal baginda adalah insan yang paling tampan dan berakhlak mulia. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 226 | 23:15 | after wealth and he's after women and he's after whatever And he's after, he was the most handsome, he was the most handsome | Tetapi siapakah yang mampu melihat kebenaran itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 227 | 23:24 | But who could see that? | Tahukah anda seperti yang saya katakan di Glasgow tempoh hari, adakah anda mendengar ceramah tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 228 | 23:26 | You know if I told you like I said in Glasgow, did you hear the talk? | Mungkin ada antara anda yang pernah mendengar ceramah itu bertajuk: 'Adakah lelaki Glasgow paling kacak di dunia?' Itulah tajuknya! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 229 | 23:29 | Some of you might have heard the talk, the topic of the talk is are the men of Glasgow, the most handsome, that's the topic | Jadi saya ke Glasgow dan melihat para lelakinya yang kacak, masya-Allah, rupa paras yang elok. Penuh keceriaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 230 | 23:35 | of the talk So I went into Glasgow and see all these handsome men, Mashallah, guys good looking, Mashallah, I am the love | Maka saya katakan lelaki Glasgow agak tampan, tetapi lelaki di Perth ini pun tidak kurang hebatnya, alhamdulillah! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 231 | 23:42 | So I said you know what, the men of Glasgow are quite good looking, by the way Perth not too bad, Hamdulillah | Dan apakah sebenarnya erti ketampanan dan kecantikan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 232 | 23:50 | And what is handsomeness and beauty? | 'Kecantikan terletak pada pandangan mata yang memandang.' Rezeki seorang mungkin racun buat yang lain, ayuh katakanlah: 'Racun!' Dari manakah asal saudara? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 233 | 23:54 | Beauty lies in the eyes of, they beholder One man's meat is another man's, come on say it Poison, where are you from brother? | 'Gambia!' Saya dari Zimbabwe, tidaklah terlalu jauh, sebab itulah kita faham peribahasa racun itu! Mereka di sini mungkin belum tahu, atau | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 234 | 24:06 | Gambia, I come from Zimbabwe, not too far, that's why we know that it's poison These people don't know, or maybe they were | mereka terlalu pemalu dan tidak mahu meracuni kita! Namun apa pun, ia benar: apa yang elok pada pandangan anda, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 235 | 24:12 | too shy, they didn't want to poison us But nonetheless, it's true, what's good for you? | orang lain mungkin menggemari perkara yang berbeza. Jika anda singgah di kafe HD berdekatan sini baru-baru ini, adakah bila memesan menu, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 236 | 24:18 | Someone else might like something else, if you entered into HD lately, round the corner from here, when you order, do you | anda semua memesan hidangan yang serupa? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 237 | 24:24 | all order the same thing? | Tidak, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 238 | 24:25 | No? | Seseorang memesan hidangan ini, seorang lagi memesan itu. Saya boleh bacakan menu itu kerana sebentar tadi saya membacanya, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 239 | 24:26 | One order is this, one order is that, the other one orders, I can read out the menu for you because a few moments ago I read | maklumlah sebagai penghafal al-Quran, ingatan kita masih tajam untuk mengingati beberapa menu dan harga-harganya sekali, masya-Allah! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 240 | 24:31 | it By the way we are half of the Quran, we can still remember a few of that, few things on the menu and some of the prices | Walau bagaimanapun, setiap orang memesan hidangan berlainan kerana begitulah Allah mencipta kepelbagaian selera kita. Maka subhanallah, kembali kepada kisah tadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 241 | 24:36 | as well, Mashallah But nonetheless, everyone orders different because that's how Allah made you So Subhanallah, here up in | tatkala Nabi utusan Allah tampil memberi peringatan dan mengajak mereka menyembah Allah Yang Maha Esa, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 242 | 24:44 | the world, here is Allah, the minute the Nabi of Allah came across and said, I'm warning you and I want to remind you to worship, | mereka serta-merta menuduh baginda pendusta! Ia mengingatkan saya kepada keadaan zaman sekarang, apabila anda menegur seseorang: 'Wahai saudaraku, elakkan daripada melakukan sekian-sekian,' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 243 | 24:54 | but they said he's a liar, Allah's change It reminds me of today, when you tell someone brother, try not to do XYZ, | sebagai contoh: 'Elakkan berpakaian begini atau jangan lakukan perkara itu', apakah jawapan mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 244 | 25:04 | give you a few examples Try not to dress this way or try not to do this or that, what do they say? | 'Jangan hakimi aku, Allah tahu isi hatiku!' Wahai saudaraku, janganlah cepat berkata begitu. Saya bukan menghukum anda, saya menasihati anda! Ada jurang perbezaan besar | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 245 | 25:13 | Don't judge me, Allah knows my heart O brother, don't say don't judge me, I'm not judging you, I'm advising you, big difference | antara menghakimi dengan menasihati. Menghakimi bermaksud saya datang ke masjid dan mengumumkan: 'Tuan-tuan, saudara Muhammad ini...' Saya teringat sebuah komuniti, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 246 | 25:21 | Between judging means I'll come to the mosque and make an announcement, guys, brother Muhammad, I remember there's a community | saya tidak mahu sebut lokasinya kerana ceramah ini akan didengar kelak. Ada sebuah komuniti di Afrika di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 247 | 25:26 | I don't want to talk about where because people will hear this lecture later There's a community somewhere in Africa where | imamnya seorang yang lantang dan terus menyerang sesiapa sahaja. Beliau bangun berkhutbah pada hari Jumaat lalu berkata: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 248 | 25:33 | the Imam was a firebrand, like he used to just get up and say whatever And he gets up in Jumma on a Friday and he says, you | 'Kamu tahu saudara yang duduk di situ, dia minum arak setiap hujung minggu! Bangun saudara, ceritakan kepada kami bagaimana rasanya minum arak bila ke kelab malam | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 249 | 25:42 | know the brother there, he drinks every weekend, brother, stand up and tell us How is it to drink alcohol when you go to the | dan pub? Apa perasaan kamu?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 250 | 25:50 | club and pub, how do you feel? | Lelaki itu tergamam dan kelu seraya berkata: 'Ya Allah, apa yang sedang menimpa aku ini?!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 251 | 25:51 | And the guy is just saying, oh no, man, shucks, what just happened? | Itulah yang dinamakan menghukum dan mengaibkan seseorang secara terang-terangan! Tetapi demi Allah perkara itu benar-benar berlaku dalam masyarakat dan kami terpaksa campur tangan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 252 | 25:55 | That's now judging someone, that's called belittling someone But I swear it has happened in the community and we've got involved | pada masa dahulu. Imam itu ditegur: 'Ketahuilah, para jemaah tidak lagi mahu hadir ke masjid ini kerana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 253 | 26:02 | some time, long, long back And then the Imam was told, listen, you know people are no longer coming to this mosque because | anda mengaibkan sesiapa sahaja!' Minggu lepas dia berkata: 'Aku nampak kamu Abdullah berjalan dengan seorang perempuan, kamu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 254 | 26:07 | you see you're picking on everyone and anyone Last week I saw you Abdullah walking around with some other girl there, you | berdua belum berkahwin! Ceritakan bagaimana perasaan kamu berjalan dengannya, adakah kamu dapat merasakan kepanasan api neraka Jahanam?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 255 | 26:13 | guys are not married Tell us how you felt while you were walking, could you feel the heat of Jahannam, etc. | Bertenanglah, bersabarlah! Itu bukan cara dakwah; itu tindakan menghukum, mengaibkan dan menjauhkan orang daripada agama! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 256 | 26:18 | Come on, relax Chill, that's not a way of that, that is now judging, that is now belittling, that is now chasing people away, | Jangan lakukan sedemikian rupa! Sebaliknya dekati, beri semangat, panggil secara peribadi di tepi dan katakan: 'Wahai saudaraku, kamu insan yang baik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 257 | 26:25 | you don't do that But to encourage you and to advise you and to call you aside and say my brother, you are a good guy You | Ketahuilah, mungkin aku sendiri ada kekurangan dan lebih banyak khilaf berbanding dirimu, tetapi sudilah kiranya aku menitipkan sepatah dua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 258 | 26:31 | know what, just think of one, I might be wrong, I might be worse than you in a few things But perhaps I can give you one good | kata nasihat buat kebaikan bersama.' Itu tidak salah sama sekali! Namun yang rugi adalah mereka yang terus membentak: 'Jangan hakimi aku!' Jangan begitu, muhasabahlah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 259 | 26:37 | word of advice and then you give it to them There's nothing wrong, but the losers are those who say don't judge me No, think | diri sendiri dan jangan bertindak melulu. Kerana kaum kafir Quraisy dahulu bertindak sedemikian rupa apabila Rasulullah sallallahu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 260 | 26:45 | of yourself, look at yourself, don't say that Because the Qufar of Quraysh, they did the same thing when the Prophet Salah | 'alaihi wasallam membacakan ayat al-Quran kepada mereka. Mereka menuduh baginda ahli sihir, penilik nasib, gila dan bermacam tohmahan lagi kononnya: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 261 | 26:51 | Salam went to them a verse of the Qur 'an They said, sahah, Qahd, shahah, they ate so many things they started saying, this | 'Lelaki ini pendusta, ahli sihir, dia mengejar kepentingan duniawi!' Padahal ia adalah wahyu kebenaran. Mereka yang menyahutnya, hingga ke hari ini kita mendengar | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 262 | 26:58 | guy is a liar, he's a magician, he's after this and no It was a proper message, those who accepted it up to today, we hear | nama-nama mulia mereka seraya melafazkan: Radhiyallahu 'anhum! Begitu tinggi darjat mereka diangkat. Sahabat-sahabat rapat baginda sallallahu 'alaihi wasallam, siapakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 263 | 27:05 | their names and we say, Rati Allahu anna That's how high they became, the friends of the Prophet Salallahu alaikum, who were | mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 264 | 27:12 | they? | Bolehkah saya beritahu siapakah mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 265 | 27:13 | Can I tell you who they were? | Abu Bakar radhiyallahu 'anhu, Ali, Uthman; mereka inilah sahabat karib Nabi sallallahu 'alaihi wasallam sebelum fasa Kenabian lagi. Sebaik | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 266 | 27:14 | Abu Bakr, Rati Allahu anna Ali, Othman, these were the close friends of the Prophet peace be upon him before Prophethood As | sahaja baginda menyampaikan dakwah kenabian, orang yang jauh dan yang sibuk dengan urusan perniagaan duniawi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 267 | 27:21 | soon as he opened his mouth with Nubuwa, the people who were a little bit distant and those who were into their businesses | menolak mentah-mentah kononnya baginda silap. Namun insan-insan yang paling akrab dengan baginda, semuanya serta-merta memeluk Islam! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 268 | 27:28 | and so on They blind him, they said no, he's wrong, but those who were his closest friends, all of them accepted Islam All | Semuanya menyahut seruan seorang demi seorang. Dan ramai antara mereka tergolong dalam Al-Asyarah Al-Mubasysyaruna bil-Jannah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 269 | 27:36 | of them, they came in one by one And many of them, apart of the Aashara, they known as al -Aashara al -Mubashsharina bil -Jannah | (sepuluh sahabat yang dijamin syurga). Itulah kedudukan mereka; Allah mengurniakan khabar gembira syurga buat mereka! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 270 | 27:43 | That's who they were Allah gave them good news of paradise | Masya-Allah, tabarakallah! Selepas itu, apakah yang berlaku? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 271 | 27:49 | MashaAllah, TabarakAllah So, after that what happened? | Ujian yang perit melanda; mereka memerangi baginda dan memulaukan Bani Hasyim di Syi'ib Abi Talib. Mereka mengenakan sekatan ekonomi dan memboikot | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 272 | 27:52 | It was a negative, they fought him, they did a in Shia, Abu -Abi -Talim They actually had sanctions against the Muslims, boy | umat Islam untuk tempoh yang panjang, serta menyeksa mereka bertubi-tubi. Oleh itu, apabila seseorang saudara baru memeluk Islam, santunilah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 273 | 28:06 | cutted them for a while And they punished them, penalized them one after the other When a person reverts to Islam, go easy | mereka dengan lemah-lembut, bantu dan sokonglah mereka. Kerana kafir Quraisy dahulu menyakiti mereka; dalam keluarga mualaf juga mungkin ada kaum keluarga | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 274 | 28:16 | on them, help them and support them Because it, the Qafar of Koresh used to harm them In their families, there might be people | yang meminggirkan, mengusir dan menyusahkan hidup mereka. Dan di sini anda sebagai Muslim sejak lahir, janganlah pula bersikap dingin dan acuh tak acuh | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 275 | 28:23 | who have rejected them, thrown them out, made it hard for them And here you are as a born Muslim, you are also not really | untuk mengambil tahu kesukaran yang mereka hadapi dalam kehidupan. Oleh itu, mendekati, menyantuni dan berbuat ihsan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 276 | 28:30 | keen on finding out what challenges they might have in their lives And so on So, to follow up and to go easy and to be good | terhadap saudara baru khususnya adalah ajaran mulia Islam. Seorang bapa datang mengadu kepada saya: 'Anak perempuan saya menerima | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 277 | 28:39 | towards those who are reverts in particular is a teaching of Islam One uncle comes to me and says, you know my daughter has | lamaran daripada seorang pemuda yang solat bersama saya lima waktu di masjid, tetapi dia seorang mualaf.' Saya bertanya: 'Mengapa pak cik kata TETAPI | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 278 | 28:46 | a proposal from a guy who prays with me five times a day in the must -cheat But he's a revered I said, why do you say but | dia seorang mualaf?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 279 | 28:52 | he's a revered? | 'Apa perlunya perkataan 'tetapi' itu?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 280 | 28:53 | What's the butthole about? | Saya kata: 'Pak cik sendiri beritahu dia solat lima waktu berjemaah, terimalah lamarannya!' Dia berdalih: 'Dia mualaf, saya sukar terima | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 281 | 28:55 | He said, you were just telling me he prays five times a day, he's an even so, take it, accept it He's a revered, I can't take | golongan mualaf.' Saya tegaskan: 'Pak cik, Abu Bakar asalnya mualaf, Umar asalnya mualaf, Uthman asalnya mualaf, Ali juga memeluk Islam! Kesemua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 282 | 29:01 | reverts I told him uncle, Abu Bakr was a revered, Omar was a revered, Atman was a revered, Ali Rulal was a revered All of | sepuluh sahabat utama dan para sahabat r.a. pada asalnya adalah mualaf yang memeluk Islam! Tahukah pak cik?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 283 | 29:09 | these asher, all of the sahab are reverts Do you know that? | 'Mereka semua melafazkan kalimah syahadah dan memeluk Islam. Mereka bukan dilahirkan Muslim sebelum itu!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 284 | 29:11 | They all uttered the Shahada, came into Islam They were not Muslims before | Pak cik itu terdiam kaku kerana kata-kata saya itu benar-benar menusuk sanubarinya sejurus kemudian. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 285 | 29:15 | He didn't know how to process it because he'd only struck him what I said a few moments later | Alhamdulillah beliau merestui perkahwinan tersebut, dan pemuda itu kini menjadi menantu kesayangannya! Beberapa tahun kemudian beliau berkata: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 286 | 29:24 | And luckily for him he let that marriage happen and that became his favourite son -in -law A few years later he says, you | 'Ketahuilah, inilah keputusan terbaik pernah saya buat; menantu ini sungguh luar biasa baiknya!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 287 | 29:30 | know what best thing ever, this guy is amazing | Syukur kepada Allah, beliau memberi peluang kerana Allah SWT, dan pemuda itu terbukti seorang saudara seagama yang amat berbudi pekerti. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 288 | 29:34 | Thank you all, gave him a chance for the sake of Allah And he's amazing, he's a beautiful brother | Sekarang mari saya kembali kepada mukadimah saya tadi kerana masa kian mencemburui kita. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 289 | 29:42 | So now let me go back to how I started because I want to end | Tatkala gelombang ujian melanda, wujud suatu tahun di mana berlakunya kedukaan paling berat, atau detik paling menyayat hati | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 290 | 29:46 | When the challenges came, there was a year where the biggest number of disasters happened Or should I say the saddest point | dalam lembaran sirah Nabi sallallahu 'alaihi wasallam; bukan kesedihan yang mempersoalkan takdir Allah, tetapi kesedihan fitrah insani. Apabila musibah melanda dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 291 | 29:57 | in the life of the Prophet of As -Sallam, not a sadness of questioning Allah but a human sadness When something happens and | air mata mengalir, saya bukan menangis kerana mempertikaikan ketentuan Allah: 'Mengapa aku?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 292 | 30:05 | I cry, I'm not crying because I don't like Allah or I want to question Allah, why me? | Tidak, saya menangis kerana saya seorang manusia biasa; saya merindui insan tersayang yang telah pergi atau sedih atas kehilangan yang menimpa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 293 | 30:10 | No I'm crying because I'm a human, I'm going to miss the person who passed away or perhaps something happened It's a loss, | Saya berduka, dan menangis itu fitrah insan. Selagi tangisan itu membawa jiwa anda semakin dekat kepada Allah, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 2. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
+### 1. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #67`
 - **Isu:** 61 — 🔴 61 · 🟠 0 · 🔵 0 · 🤖 63 baris disemak AI
@@ -461,7 +310,7 @@
 | 219 | 16:28 | stuff. It cost about like $130 for all this. I'll change the stuff on the bike, | tukar minyak hitam, tukar penapis udara, lepas tu barulah aku tunggang motor scrambler ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 220 | 16:34 | change the oil, change the air filter, and then I'll ride the dirt bike. And | Dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 3. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
+### 2. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
 
 - **Kategori:** Speaking · **Jumlah baris:** 311 · **Seeder:** `YoutubeVideoSeeder.php › blok #42`
 - **Isu:** 47 — 🔴 47 · 🟠 0 · 🔵 0 · 🤖 50 baris disemak AI
@@ -516,7 +365,7 @@
 | 177 | 08:13 | My name is Leon. | My name is Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 184 | 08:32 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 4. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
+### 3. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #69`
 - **Isu:** 44 — 🔴 44 · 🟠 0 · 🔵 0 · 🤖 49 baris disemak AI
@@ -569,7 +418,7 @@
 | 319 | 22:07 | >> 2/3. | Mak nak aku tutup bekas ni dengan apa-apa ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 5. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
+### 4. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
 
 - **Kategori:** Daily Life · **Jumlah baris:** 470 · **Seeder:** `YoutubeVideoSeeder.php › blok #44`
 - **Isu:** 32 — 🔴 32 · 🟠 0 · 🔵 0 · 🤖 33 baris disemak AI
@@ -610,7 +459,7 @@
 | 281 | 10:43 | >> Yeah, that would suck. | Tapi sejujurnya, asalkan air sejuk, rasanya tidaklah teruk sangat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 282 | 10:44 | But honestly, as long as water's cold, it's not that bad. | Jadi, sekarang saya akan hulurkan botol ini kepada Leon. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 6. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
+### 5. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #70`
 - **Isu:** 26 — 🔴 26 · 🟠 0 · 🔵 0 · 🤖 29 baris disemak AI
@@ -645,7 +494,7 @@
 | 149 | 11:22 | >> So, this video isn't sponsored by Air, but Air did send me this backpack for | wah, memang satu hadiah yang sangat menarik. Jom kita keluarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 150 | 11:26 | free. And the reason I chose Air and reached out to them was because this was | Video ini bukan tajaan syarikat Aer, tapi Aer memang hadiahkan beg galas ni secara | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 7. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
+### 6. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 225 · **Seeder:** `YoutubeVideoSeeder.php › blok #7`
 - **Isu:** 21 — 🔴 21 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
@@ -674,7 +523,7 @@
 | 196 | 14:22 | It's not exact, but it gives you a good idea where your English level is currently at. | Korang tidak berada di tahap B2 kerana korang tidak melepasi tahap B2. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 197 | 14:28 | Now, guys, time for your results. | Sekarang, apakah maksud setiap tahap tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 8. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
+### 7. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 572 · **Seeder:** `YoutubeVideoSeeder.php › blok #52`
 - **Isu:** 20 — 🔴 20 · 🟠 0 · 🔵 0 · 🤖 20 baris disemak AI
@@ -703,7 +552,7 @@
 | 94 | 03:09 | Now, we have to transfer. | Saya baru je keluar dari subway. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 95 | 03:10 | So, we have to go to line five, a purple line. | Sekarang, kita kena tukar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 9. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
+### 8. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
 - **Isu:** 13 — 🔴 13 · 🟠 0 · 🔵 0 · 🤖 17 baris disemak AI
@@ -724,7 +573,7 @@
 | 79 | 06:17 | >> Yeah, cuz uh we have no connection here. And there's no cellular connection, so | kita tak boleh guna internet atau data mudah alih kita. Semua barang kita dah sedia untuk bertolak. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 10. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
+### 9. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
 
 - **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
 - **Isu:** 10 — 🔴 10 · 🟠 0 · 🔵 0 · 🤖 19 baris disemak AI
@@ -742,7 +591,7 @@
 | 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 11. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
+### 10. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
 - **Isu:** 9 — 🔴 9 · 🟠 0 · 🔵 0 · 🤖 14 baris disemak AI
@@ -759,7 +608,7 @@
 | 277 | 11:48 | He feel sad. | He feel sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 280 | 11:54 | He feels sad. | He feels sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 12. `030RzwpiK8U` — How to Talk About Your Home in English
+### 11. `030RzwpiK8U` — How to Talk About Your Home in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
 - **Isu:** 7 — 🔴 7 · 🟠 0 · 🔵 0 · 🤖 11 baris disemak AI
@@ -774,7 +623,7 @@
 | 373 | 22:27 | I'm taking a shower. | I'm taking a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 386 | 23:01 | I sit on the table. | I sit on the table. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 13. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
+### 12. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
 
 - **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
 - **Isu:** 5 — 🔴 5 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
@@ -787,7 +636,7 @@
 | 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 14. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
+### 13. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
 
 - **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
 - **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 16 baris disemak AI
@@ -799,7 +648,7 @@
 | 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 169 | 08:43 | >> I think it's really nice but I really want to see inside. | Tapi ada terlalu ramai orang, jadi kita kena tunggu giliran sikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 15. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
+### 14. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
 
 - **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
 - **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 10 baris disemak AI
@@ -809,7 +658,7 @@
 | 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 16. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
+### 15. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
 
 - **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
 - **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
@@ -818,7 +667,7 @@
 |---|---|---|---|---|---|
 | 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
 
-### 17. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
+### 16. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
@@ -827,7 +676,7 @@
 |---|---|---|---|---|---|
 | 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 18. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 17. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -836,7 +685,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 19. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 18. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -845,7 +694,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 20. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 19. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
