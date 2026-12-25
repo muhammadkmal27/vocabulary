@@ -929,7 +929,7 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 123 | 05:53 - 05:54 | I don't I don't want to go. | 'Saya rasa segan nak pergi.' | i: [ ] • don't: [ ] • want: [ ] • to: [ ] • go: [ ] |
 | 124 | 05:54 - 05:55 | I don't want to go. | 'Saya tak nak pergilah.' | i: [ ] • don't: [ ] • want: [ ] • to: [ ] • go: [ ] |
 | 125 | 05:56 - 05:57 | Nervous. | Gugup / gementar (nervous). | nervous: [ ] |
-| 126 | 05:57 - 05:58 | Nervous. | Nervous. | nervous: [ ] |
+| 126 | 05:57 - 05:58 | Nervous. | Gugup / gementar (nervous). | nervous: [ ] |
 | 127 | 05:58 - 06:00 | Excited and nervous. | Excited and nervous. (Teruja dan gugup). | excited (asal: excite): [ ] • and: [ ] • nervous: [ ] |
 | 128 | 06:00 - 06:02 | Yeah, I did that. | 'Ha, aku yang buat benda tu!' | yeah: [ ] • i: [ ] • did (asal: do): [ ] • that: [ ] |
 | 129 | 06:02 - 06:04 | That was me and I did it. | 'Akulah yang selesaikan benda tu!' | that: [ ] • was: [ ] • me: [ ] • and: [ ] • i: [ ] • did (asal: do): [ ] • it: [ ] |
@@ -944,7 +944,7 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 138 | 06:15 - 06:18 | These next ones we're just going to rapid fire through them. | Emosi seterusnya kita buat laju-laju secara sepintas lalu. | these: [ ] • next: [ ] • ones (asal: one): [ ] • we're: [ ] • just: [ ] • going (asal: go): [ ] • to: [ ] • rapid: [ ] • fire: [ ] • through: [ ] • them: [ ] |
 | 139 | 06:18 - 06:19 | So, lock in. | Fokus ya. | so: [ ] • lock: [ ] • in: [ ] |
 | 140 | 06:20 - 06:22 | Relaxed and worried. | Relaxed and worried. (Tenang santai dan risau). | relaxed (asal: relax): [ ] • and: [ ] • worried (asal: worry): [ ] |
-| 141 | 06:22 - 06:24 | Relaxed worried. | Relaxed, worried. | relaxed (asal: relax): [ ] • worried (asal: worry): [ ] |
+| 141 | 06:22 - 06:24 | Relaxed worried. | Relaxed, worried. (Tenang santai dan risau). | relaxed (asal: relax): [ ] • worried (asal: worry): [ ] |
 | 142 | 06:25 - 06:27 | Surprised and confused. | Surprised and confused. (Terkejut dan keliru). | surprised (asal: surprise): [ ] • and: [ ] • confused (asal: confuse): [ ] |
 | 143 | 06:28 - 06:31 | Angry and frustrated. | Angry and frustrated. (Marah dan kecewa geram). | angry: [ ] • and: [ ] • frustrated (asal: frustrate): [ ] |
 | 144 | 06:31 - 06:34 | Grateful disappointed. | Grateful, disappointed. (Bersyukur dan hampa kecewa). | grateful: [ ] • disappointed (asal: disappoint): [ ] |
@@ -1020,10 +1020,10 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 214 | 09:12 - 09:13 | Okay? | Boleh? | okay: [ ] |
 | 215 | 09:13 - 09:14 | First question. | Soalan pertama. | first: [ ] • question: [ ] |
 | 216 | 09:14 - 09:15 | How are you? | Apa khabar awak? (How are you?) | how: [ ] • are (asal: be): [ ] • you: [ ] |
-| 217 | 09:16 - 09:16 | How are you? | How are you? | how: [ ] • are (asal: be): [ ] • you: [ ] |
+| 217 | 09:16 - 09:16 | How are you? | Apa khabar awak? (How are you?) | how: [ ] • are (asal: be): [ ] • you: [ ] |
 | 218 | 09:16 - 09:18 | Just a normal question. | Soalan harian biasa. | just: [ ] • a: [ ] • normal: [ ] • question: [ ] |
 | 219 | 09:18 - 09:20 | This is a very common question in English. | Ini soalan paling lazim dalam Bahasa Inggeris. | this: [ ] • is: [ ] • a: [ ] • very: [ ] • common: [ ] • question: [ ] • in: [ ] • english: [ ] |
-| 220 | 09:20 - 09:21 | How are you? | How are you? | how: [ ] • are (asal: be): [ ] • you: [ ] |
+| 220 | 09:20 - 09:21 | How are you? | Apa khabar awak? (How are you?) | how: [ ] • are (asal: be): [ ] • you: [ ] |
 | 221 | 09:22 - 09:23 | >> I'm doing great. | >> Khabar baik sangat (I'm doing great). | i'm: [ ] • doing (asal: do): [ ] • great: [ ] |
 | 222 | 09:24 - 09:24 | >> Perfect. | >> Terbaik. | perfect: [ ] |
 | 223 | 09:24 - 09:26 | How are you feeling? | Bagaimana perasaan awak sekarang? (How are you feeling?) | how: [ ] • are (asal: be): [ ] • you: [ ] • feeling (asal: feel): [ ] |
@@ -1061,29 +1061,29 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 255 | 10:51 - 10:54 | The link is in the description or at vulkanenglish.com. | Pautan ada di ruangan penerangan atau di laman volkaenglish.com. | the: [ ] • link: [ ] • is: [ ] • in: [ ] • description: [ ] • or: [ ] • at: [ ] • vulkanenglish: [ ] • com: [ ] |
 | 256 | 10:55 - 10:59 | Okay, now let's go over some common mistakes people make when talking about emotions. | Sekarang jom kita semak beberapa kesilapan biasa yang orang selalu buat bila bercakap pasal emosi. | okay: [ ] • now: [ ] • let's: [ ] • go: [ ] • over: [ ] • some: [ ] • common: [ ] • mistakes (asal: mistake): [ ] • people (asal: person): [ ] • make: [ ] • when: [ ] • talking (asal: talk): [ ] • about: [ ] • emotions (asal: emotion): [ ] |
 | 257 | 10:59 - 11:02 | The first one, I am feel happy. | Kesilapan pertama: 'I am feel happy'. | the: [ ] • first: [ ] • one: [ ] • i: [ ] • am: [ ] • feel: [ ] • happy: [ ] |
-| 258 | 11:02 - 11:04 | I am feel happy. | I am feel happy. | i: [ ] • am: [ ] • feel: [ ] • happy: [ ] |
+| 258 | 11:02 - 11:04 | I am feel happy. | I am feel happy. (Saya rasa gembira). | i: [ ] • am: [ ] • feel: [ ] • happy: [ ] |
 | 259 | 11:04 - 11:05 | This is incorrect. | Ini salah. | this: [ ] • is: [ ] • incorrect: [ ] |
 | 260 | 11:05 - 11:06 | Incorrect. | Salah dari segi tatabahasa. | incorrect: [ ] |
 | 261 | 11:06 - 11:11 | The correct way to say this is I feel happy or I am happy. | Cara yang betul untuk sebut adalah 'I feel happy' atau 'I am happy'. | the: [ ] • correct: [ ] • way: [ ] • to: [ ] • say: [ ] • this: [ ] • is: [ ] • i: [ ] • feel: [ ] • happy: [ ] • or: [ ] • am: [ ] |
 | 262 | 11:11 - 11:12 | Either one. | Pilih salah satu daripadanya. | either: [ ] • one: [ ] |
 | 263 | 11:12 - 11:14 | The second one, I have nervous. | Kesilapan kedua: 'I have nervous'. | the: [ ] • second: [ ] • one: [ ] • i: [ ] • have: [ ] • nervous: [ ] |
-| 264 | 11:15 - 11:16 | I have nervous. | I have nervous. | i: [ ] • have: [ ] • nervous: [ ] |
+| 264 | 11:15 - 11:16 | I have nervous. | I have nervous. (Saya rasa gugup). | i: [ ] • have: [ ] • nervous: [ ] |
 | 265 | 11:17 - 11:21 | The correct way to say it is I'm nervous or I am nervous. | Cara yang betul adalah sebut 'I'm nervous' atau 'I am nervous'. | the: [ ] • correct: [ ] • way: [ ] • to: [ ] • say: [ ] • it: [ ] • is: [ ] • i'm: [ ] • nervous: [ ] • or: [ ] • i: [ ] • am: [ ] |
 | 266 | 11:21 - 11:24 | Third mistake, I'm very stress. | Kesilapan ketiga: 'I'm very stress'. | third: [ ] • mistake: [ ] • i'm: [ ] • very: [ ] • stress: [ ] |
-| 267 | 11:24 - 11:26 | I'm very stress. | I'm very stress. | i'm: [ ] • very: [ ] • stress: [ ] |
+| 267 | 11:24 - 11:26 | I'm very stress. | I'm very stress. (Saya sangat tertekan). | i'm: [ ] • very: [ ] • stress: [ ] |
 | 268 | 11:26 - 11:26 | That's incorrect. | Itu salah. | that's: [ ] • incorrect: [ ] |
 | 269 | 11:27 - 11:30 | The correct way to say that is I'm very stressed. | Cara yang tepat adalah sebut: 'I'm very stressed'. | the: [ ] • correct: [ ] • way: [ ] • to: [ ] • say: [ ] • that: [ ] • is: [ ] • i'm: [ ] • very: [ ] • stressed (asal: stress): [ ] |
 | 270 | 11:30 - 11:32 | Stressed, not stress. | Guna perkataan 'stressed', bukannya 'stress'. | stressed (asal: stress): [ ] • not: [ ] • stress: [ ] |
-| 271 | 11:33 - 11:34 | Stressed. | Stressed. | stressed (asal: stress): [ ] |
+| 271 | 11:33 - 11:34 | Stressed. | Stressed. (Tertekan). | stressed (asal: stress): [ ] |
 | 272 | 11:34 - 11:37 | The fourth mistake is I am exciting. | Kesilapan keempat: 'I am exciting'. | the: [ ] • fourth: [ ] • mistake: [ ] • is: [ ] • i: [ ] • am: [ ] • exciting (asal: excite): [ ] |
-| 273 | 11:37 - 11:38 | I am exciting. | I am exciting. | i: [ ] • am: [ ] • exciting (asal: excite): [ ] |
+| 273 | 11:37 - 11:38 | I am exciting. | I am exciting. (Saya teruja). | i: [ ] • am: [ ] • exciting (asal: excite): [ ] |
 | 274 | 11:38 - 11:42 | The correct version is I am excited. | Ayat yang betul adalah: 'I am excited'. | the: [ ] • correct: [ ] • version: [ ] • is: [ ] • i: [ ] • am: [ ] • excited (asal: excite): [ ] |
 | 275 | 11:42 - 11:44 | Excited, not exciting. | Guna perkataan 'excited', bukannya 'exciting'. | excited (asal: excite): [ ] • not: [ ] • exciting (asal: excite): [ ] |
 | 276 | 11:44 - 11:48 | The final most common mistake is he feel sad. | Kesilapan lazim yang terakhir: 'he feel sad'. | the: [ ] • final: [ ] • most (asal: much / many): [ ] • common: [ ] • mistake: [ ] • is: [ ] • he: [ ] • feel: [ ] • sad: [ ] |
-| 277 | 11:48 - 11:49 | He feel sad. | He feel sad. | he: [ ] • feel: [ ] • sad: [ ] |
+| 277 | 11:48 - 11:49 | He feel sad. | He feel sad. (Dia rasa sedih). | he: [ ] • feel: [ ] • sad: [ ] |
 | 278 | 11:50 - 11:51 | That sounds like a caveman speaking. | Bunyi macam orang zaman batu bercakap. | that: [ ] • sounds (asal: sound): [ ] • like: [ ] • a: [ ] • caveman: [ ] • speaking (asal: speak): [ ] |
 | 279 | 11:51 - 11:54 | It's he [music] feels sad. | Yang betulnya kena tambah 's': 'he feels sad'. | it's: [ ] • he: [ ] • music: [ ] • feels (asal: feel): [ ] • sad: [ ] |
-| 280 | 11:54 - 11:56 | He feels sad. | He feels sad. | he: [ ] • feels (asal: feel): [ ] • sad: [ ] |
+| 280 | 11:54 - 11:56 | He feels sad. | He feels sad. (Dia rasa sedih). | he: [ ] • feels (asal: feel): [ ] • sad: [ ] |
 | 281 | 11:56 - 11:59 | Now we are going to have a shadowing conversation. | Sekarang kita akan buat latihan sebutan (shadowing) berbentuk dialog perbualan. | now: [ ] • we: [ ] • are (asal: be): [ ] • going (asal: go): [ ] • to: [ ] • have: [ ] • a: [ ] • shadowing (asal: shadow): [ ] • conversation: [ ] |
 | 282 | 11:59 - 12:04 | I will read the blue, you read the yellow caption below. | Saya baca teks warna biru, korang baca sari kata warna kuning kat bawah ya. | i: [ ] • will: [ ] • read: [ ] • the: [ ] • blue: [ ] • you: [ ] • yellow: [ ] • caption: [ ] • below: [ ] |
 | 283 | 12:04 - 12:07 | Are you ready? | Dah sedia belum? | are (asal: be): [ ] • you: [ ] • ready: [ ] |
