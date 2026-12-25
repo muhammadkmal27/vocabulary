@@ -1,0 +1,1132 @@
+{
+ "reviewed_at": "2026-12-25",
+ "reviewer": "AI (semantic review) — GitHub Copilot",
+ "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 142 video aktif (35 /special + 107 /video), ditambah calon ayat belum diterjemah.",
+ "legend": {
+  "drift": "Terjemahan BM maknanya lari jauh / tergeser daripada ayat EN (🔴 Tinggi)",
+  "untranslated": "Ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris (🔴 Tinggi)",
+  "ok": "Terjemahan natural dan maknanya sepadan — heuristik dibatalkan (bukan isu)"
+ },
+ "verdicts": {
+  "QRl7Qw5ecFQ": {
+   "29": "ok",
+   "142": "ok"
+  },
+  "Zqg_ft2CSk4": {
+   "19": "ok",
+   "30": "ok"
+  },
+  "_Dlqh6vUmko": {
+   "166": "ok"
+  },
+  "Ivb_Nnop4xs": {
+   "91": "ok",
+   "12": "ok"
+  },
+  "xxzQDuyjWj4": {
+   "326": "ok",
+   "72": "ok",
+   "520": "ok",
+   "460": "ok",
+   "398": "ok",
+   "527": "ok",
+   "342": "ok",
+   "215": "ok"
+  },
+  "uZT3McCJHzQ": {
+   "390": "ok",
+   "263": "ok",
+   "375": "ok",
+   "92": "ok",
+   "254": "ok"
+  },
+  "PYbU9cRrtFc": {
+   "392": "ok",
+   "108": "ok",
+   "85": "ok"
+  },
+  "bxQEtrhjuXo": {
+   "416": "ok",
+   "528": "ok",
+   "238": "ok"
+  },
+  "gMc0jRygktg": {
+   "140": "ok",
+   "147": "ok",
+   "155": "drift",
+   "161": "drift",
+   "162": "drift",
+   "163": "drift",
+   "164": "drift",
+   "165": "drift",
+   "167": "drift",
+   "168": "drift",
+   "170": "drift",
+   "171": "drift",
+   "172": "drift",
+   "173": "drift",
+   "174": "drift",
+   "175": "drift",
+   "176": "drift",
+   "177": "drift",
+   "178": "drift",
+   "179": "drift",
+   "181": "drift",
+   "184": "drift",
+   "185": "drift",
+   "187": "drift",
+   "189": "drift",
+   "190": "drift",
+   "191": "drift",
+   "193": "drift",
+   "194": "drift",
+   "195": "drift",
+   "197": "drift",
+   "198": "drift",
+   "199": "drift",
+   "200": "drift",
+   "201": "drift",
+   "202": "drift",
+   "203": "drift",
+   "204": "drift",
+   "205": "drift",
+   "206": "drift",
+   "207": "drift",
+   "208": "drift",
+   "209": "drift",
+   "211": "drift",
+   "212": "drift",
+   "213": "drift",
+   "215": "drift",
+   "216": "drift",
+   "218": "drift",
+   "219": "drift",
+   "222": "drift",
+   "223": "drift",
+   "224": "drift",
+   "226": "drift",
+   "227": "drift",
+   "229": "drift",
+   "230": "drift",
+   "231": "drift",
+   "232": "drift",
+   "233": "drift",
+   "234": "drift",
+   "235": "drift",
+   "236": "drift",
+   "238": "drift",
+   "239": "drift",
+   "241": "drift",
+   "244": "drift",
+   "245": "drift",
+   "246": "drift",
+   "249": "drift",
+   "250": "drift",
+   "251": "drift",
+   "252": "drift",
+   "255": "drift",
+   "258": "drift",
+   "259": "drift",
+   "262": "drift",
+   "263": "drift",
+   "265": "drift",
+   "270": "drift",
+   "271": "drift",
+   "274": "drift",
+   "277": "drift",
+   "278": "drift",
+   "280": "drift",
+   "283": "drift",
+   "284": "drift",
+   "287": "drift",
+   "288": "drift",
+   "290": "drift",
+   "291": "drift",
+   "292": "drift",
+   "293": "drift",
+   "297": "ok",
+   "156": "drift",
+   "157": "drift",
+   "158": "drift",
+   "159": "drift",
+   "160": "drift",
+   "166": "drift",
+   "169": "drift",
+   "180": "drift",
+   "182": "drift",
+   "183": "drift",
+   "186": "drift",
+   "188": "drift",
+   "192": "drift",
+   "196": "drift",
+   "210": "drift",
+   "214": "drift",
+   "217": "drift",
+   "220": "drift",
+   "221": "drift",
+   "225": "drift",
+   "228": "drift",
+   "237": "drift",
+   "240": "drift",
+   "242": "drift",
+   "243": "drift",
+   "247": "drift",
+   "248": "drift",
+   "253": "drift",
+   "254": "drift",
+   "256": "drift",
+   "257": "drift",
+   "260": "drift",
+   "261": "drift",
+   "264": "drift",
+   "266": "drift",
+   "267": "drift",
+   "268": "drift",
+   "269": "drift",
+   "272": "drift",
+   "273": "drift",
+   "275": "drift",
+   "276": "drift",
+   "279": "drift",
+   "281": "drift",
+   "282": "drift",
+   "285": "drift",
+   "286": "drift",
+   "289": "drift"
+  },
+  "fEif1GIWhFg": {
+   "2": "ok",
+   "485": "ok",
+   "453": "ok",
+   "519": "ok",
+   "472": "ok",
+   "62": "ok"
+  },
+  "wXZxTkGD_YQ": {
+   "736": "ok",
+   "225": "ok",
+   "738": "ok",
+   "707": "ok",
+   "795": "ok",
+   "827": "ok",
+   "967": "ok",
+   "813": "ok",
+   "687": "ok",
+   "496": "ok",
+   "17": "ok",
+   "665": "ok",
+   "57": "ok",
+   "571": "ok",
+   "636": "ok"
+  },
+  "UGCfxQCA93w": {
+   "201": "ok",
+   "490": "ok",
+   "19": "ok"
+  },
+  "0h77QfCMaBM": {
+   "189": "ok"
+  },
+  "6rXG_fPTbl8": {
+   "900": "ok",
+   "870": "ok",
+   "270": "ok",
+   "500": "ok",
+   "247": "ok",
+   "922": "ok"
+  },
+  "wMEbaeg69sE": {
+   "65": "ok",
+   "25": "ok"
+  },
+  "Cnc5FPFtUgc": {
+   "169": "ok",
+   "108": "ok"
+  },
+  "Kvk-9ZjG8Ug": {
+   "14": "ok"
+  },
+  "k65lzGUI1M0": {
+   "88": "ok"
+  },
+  "zaPQFLFyCPU": {
+   "80": "ok"
+  },
+  "Gm4VfyGL5ic": {
+   "131": "ok"
+  },
+  "vPJvf9-RklY": {
+   "250": "ok",
+   "299": "ok",
+   "44": "ok"
+  },
+  "Fsy2AQYlvS8": {
+   "41": "ok",
+   "122": "ok"
+  },
+  "G5R5a3e6SsM": {
+   "210": "ok",
+   "172": "ok"
+  },
+  "jUbDqie4p3E": {
+   "253": "ok"
+  },
+  "030RzwpiK8U": {
+   "161": "untranslated",
+   "386": "untranslated",
+   "292": "untranslated",
+   "293": "untranslated",
+   "294": "untranslated",
+   "266": "ok",
+   "330": "ok",
+   "204": "ok",
+   "336": "ok",
+   "365": "untranslated",
+   "373": "untranslated"
+  },
+  "mNzj1eABGB0": {
+   "282": "ok",
+   "427": "ok",
+   "362": "ok"
+  },
+  "qNsq7k8qJPQ": {
+   "217": "untranslated",
+   "287": "ok",
+   "208": "ok",
+   "185": "ok",
+   "122": "ok",
+   "220": "untranslated",
+   "63": "ok",
+   "141": "untranslated",
+   "258": "untranslated",
+   "264": "untranslated",
+   "267": "untranslated",
+   "273": "untranslated",
+   "277": "untranslated",
+   "280": "untranslated"
+  },
+  "FegqTguAP4k": {
+   "422": "ok",
+   "295": "ok",
+   "104": "ok",
+   "168": "drift",
+   "10": "ok",
+   "139": "ok",
+   "460": "ok",
+   "50": "ok",
+   "29": "ok",
+   "434": "ok",
+   "441": "ok",
+   "61": "ok",
+   "255": "ok",
+   "166": "drift",
+   "167": "drift",
+   "169": "drift"
+  },
+  "mZ4W5zrMEzQ": {
+   "503": "ok",
+   "520": "ok",
+   "76": "ok",
+   "77": "ok",
+   "183": "ok",
+   "151": "ok",
+   "318": "ok"
+  },
+  "E0bdcoSj9Q8": {
+   "142": "ok"
+  },
+  "Iu1xIUCKV9M": {
+   "172": "ok",
+   "177": "drift",
+   "180": "drift",
+   "182": "drift",
+   "184": "drift",
+   "186": "drift",
+   "188": "drift",
+   "178": "drift",
+   "179": "drift",
+   "181": "drift",
+   "183": "drift",
+   "185": "drift",
+   "187": "drift",
+   "189": "drift",
+   "190": "drift",
+   "191": "drift",
+   "192": "drift",
+   "193": "drift",
+   "194": "drift",
+   "195": "drift",
+   "196": "drift",
+   "197": "drift"
+  },
+  "szlo5QxdNZE": {
+   "449": "ok",
+   "395": "ok",
+   "13": "ok",
+   "435": "drift",
+   "342": "ok",
+   "440": "ok",
+   "444": "ok",
+   "445": "ok"
+  },
+  "mworzi0jO_Y": {
+   "428": "ok",
+   "461": "ok"
+  },
+  "Z2CZ8mkECpU": {
+   "354": "ok",
+   "197": "ok",
+   "170": "ok",
+   "276": "ok",
+   "470": "ok",
+   "439": "ok"
+  },
+  "1hBMy6NRd98": {
+   "364": "ok",
+   "332": "ok",
+   "366": "ok",
+   "305": "ok",
+   "535": "ok"
+  },
+  "zx6lF1TL_xI": {
+   "146": "ok"
+  },
+  "Zwo8vnqkQeE": {
+   "141": "ok",
+   "102": "untranslated"
+  },
+  "vVFL3k361A0": {
+   "513": "drift",
+   "514": "drift",
+   "516": "drift",
+   "517": "drift",
+   "518": "drift",
+   "520": "drift",
+   "521": "drift",
+   "522": "drift",
+   "524": "drift",
+   "525": "drift",
+   "526": "drift",
+   "528": "drift",
+   "529": "drift",
+   "534": "drift",
+   "537": "drift",
+   "538": "drift",
+   "540": "drift",
+   "541": "drift",
+   "542": "drift",
+   "543": "drift",
+   "545": "drift",
+   "547": "drift",
+   "549": "drift",
+   "550": "drift",
+   "555": "drift",
+   "563": "drift",
+   "564": "drift",
+   "565": "drift",
+   "572": "drift",
+   "574": "drift",
+   "575": "drift",
+   "578": "drift",
+   "330": "ok",
+   "587": "drift",
+   "589": "drift",
+   "592": "drift",
+   "593": "drift",
+   "594": "drift",
+   "472": "drift",
+   "216": "ok",
+   "600": "drift",
+   "475": "drift",
+   "477": "drift",
+   "480": "drift",
+   "481": "drift",
+   "482": "drift",
+   "485": "drift",
+   "486": "drift",
+   "487": "drift",
+   "488": "drift",
+   "490": "drift",
+   "495": "drift",
+   "503": "drift",
+   "507": "drift",
+   "508": "drift",
+   "509": "drift",
+   "511": "drift",
+   "470": "drift",
+   "471": "drift",
+   "473": "drift",
+   "474": "drift",
+   "476": "drift",
+   "478": "drift",
+   "479": "drift",
+   "483": "drift",
+   "484": "drift",
+   "489": "drift",
+   "491": "drift",
+   "492": "drift",
+   "493": "drift",
+   "494": "drift",
+   "496": "drift",
+   "497": "drift",
+   "498": "drift",
+   "499": "drift",
+   "500": "drift",
+   "501": "drift",
+   "502": "drift",
+   "504": "drift",
+   "505": "drift",
+   "506": "drift",
+   "510": "drift",
+   "512": "drift",
+   "515": "drift",
+   "519": "drift",
+   "523": "drift",
+   "527": "drift",
+   "530": "drift",
+   "531": "drift",
+   "532": "drift",
+   "533": "drift",
+   "535": "drift",
+   "536": "drift",
+   "539": "drift",
+   "544": "drift",
+   "546": "drift",
+   "548": "drift",
+   "551": "drift",
+   "552": "drift",
+   "553": "drift",
+   "554": "drift",
+   "556": "drift",
+   "557": "drift",
+   "558": "drift",
+   "559": "drift",
+   "560": "drift",
+   "561": "drift",
+   "562": "drift",
+   "566": "drift",
+   "567": "drift",
+   "568": "drift",
+   "569": "drift",
+   "570": "drift",
+   "571": "drift",
+   "573": "drift",
+   "576": "drift",
+   "577": "drift",
+   "579": "drift",
+   "580": "drift",
+   "581": "drift",
+   "582": "drift",
+   "583": "drift",
+   "584": "drift",
+   "585": "drift",
+   "586": "drift",
+   "588": "drift",
+   "590": "drift",
+   "591": "drift",
+   "595": "drift",
+   "596": "drift",
+   "597": "drift",
+   "598": "drift",
+   "599": "drift"
+  },
+  "ryHUL_7aAew": {
+   "87": "ok"
+  },
+  "X3DKySerzZQ": {
+   "414": "ok",
+   "125": "ok",
+   "133": "ok"
+  },
+  "rzFS6eqyepw": {
+   "244": "ok",
+   "101": "ok",
+   "327": "ok"
+  },
+  "md8u7i__omo": {
+   "433": "ok",
+   "223": "ok",
+   "143": "ok"
+  },
+  "tvJEkq8IORg": {
+   "464": "ok",
+   "286": "ok"
+  },
+  "EoOkWxc0-j0": {
+   "329": "ok",
+   "365": "ok",
+   "304": "ok",
+   "247": "ok",
+   "350": "ok"
+  },
+  "9A5220m-u2c": {
+   "340": "ok",
+   "239": "ok"
+  },
+  "Ia7BLZgz9ho": {
+   "460": "ok",
+   "311": "ok"
+  },
+  "H6qiRTJZSu0": {
+   "388": "ok",
+   "73": "ok",
+   "139": "ok",
+   "703": "ok",
+   "350": "ok",
+   "639": "ok"
+  },
+  "dgQZx_ctsYc": {
+   "160": "ok",
+   "11": "ok",
+   "164": "ok"
+  },
+  "RRf3zJR872g": {
+   "522": "ok",
+   "652": "ok",
+   "222": "ok"
+  },
+  "8wCOUqByLm0": {
+   "369": "ok"
+  },
+  "wtPMWMB1F20": {
+   "137": "ok",
+   "98": "ok",
+   "107": "ok",
+   "220": "ok"
+  },
+  "IbNNQF-BsJg": {
+   "88": "ok"
+  },
+  "DZP5ZL-JxSQ": {
+   "122": "ok",
+   "220": "ok",
+   "126": "ok"
+  },
+  "X5pi6OSwsEM": {
+   "248": "ok"
+  },
+  "8BZG12uRcMc": {
+   "64": "ok",
+   "45": "ok",
+   "31": "ok"
+  },
+  "xmsXFQxWcG8": {
+   "282": "ok"
+  },
+  "e0H-nCR3ypo": {
+   "105": "ok",
+   "188": "ok",
+   "126": "ok"
+  },
+  "YKdnI4KjsCY": {
+   "128": "untranslated",
+   "15": "ok",
+   "16": "ok",
+   "149": "ok",
+   "22": "ok",
+   "118": "ok",
+   "92": "ok",
+   "125": "ok",
+   "94": "ok",
+   "127": "untranslated"
+  },
+  "MVw7tKj-keg": {
+   "270": "ok"
+  },
+  "p8MgSH-0G8c": {
+   "152": "untranslated",
+   "155": "untranslated",
+   "156": "untranslated",
+   "157": "untranslated",
+   "158": "untranslated",
+   "159": "untranslated",
+   "160": "untranslated",
+   "164": "untranslated",
+   "165": "untranslated",
+   "39": "ok",
+   "173": "untranslated",
+   "46": "ok",
+   "177": "untranslated",
+   "52": "ok",
+   "63": "untranslated",
+   "70": "untranslated",
+   "75": "untranslated",
+   "76": "untranslated",
+   "85": "untranslated",
+   "90": "untranslated",
+   "95": "untranslated",
+   "96": "untranslated",
+   "97": "untranslated",
+   "103": "untranslated",
+   "104": "untranslated",
+   "34": "untranslated",
+   "40": "untranslated",
+   "47": "untranslated",
+   "58": "untranslated",
+   "66": "untranslated",
+   "67": "untranslated",
+   "68": "untranslated",
+   "69": "untranslated",
+   "73": "untranslated",
+   "74": "untranslated",
+   "82": "untranslated",
+   "83": "untranslated",
+   "84": "untranslated",
+   "88": "untranslated",
+   "89": "untranslated",
+   "93": "untranslated",
+   "94": "untranslated",
+   "100": "untranslated",
+   "101": "untranslated",
+   "102": "untranslated",
+   "148": "untranslated",
+   "149": "untranslated",
+   "162": "untranslated",
+   "163": "untranslated",
+   "184": "untranslated"
+  },
+  "JcqSO5Ofnsc": {
+   "180": "ok"
+  },
+  "u3883nez48w": {
+   "257": "drift",
+   "258": "drift",
+   "259": "drift",
+   "261": "drift",
+   "262": "drift",
+   "264": "drift",
+   "267": "drift",
+   "270": "drift",
+   "271": "drift",
+   "272": "drift",
+   "274": "drift",
+   "276": "drift",
+   "279": "drift",
+   "282": "drift",
+   "374": "ok",
+   "251": "drift",
+   "252": "drift",
+   "253": "drift",
+   "254": "drift",
+   "255": "drift",
+   "256": "drift",
+   "260": "drift",
+   "263": "drift",
+   "265": "drift",
+   "266": "drift",
+   "268": "drift",
+   "269": "drift",
+   "273": "drift",
+   "275": "drift",
+   "277": "drift",
+   "278": "drift",
+   "280": "drift",
+   "281": "drift"
+  },
+  "olIjQhtDKLY": {
+   "103": "ok",
+   "209": "ok",
+   "212": "ok",
+   "215": "untranslated",
+   "222": "untranslated",
+   "126": "ok",
+   "223": "untranslated",
+   "213": "untranslated",
+   "214": "untranslated"
+  },
+  "VtWeP6InJGk": {
+   "119": "ok",
+   "285": "untranslated",
+   "270": "ok",
+   "63": "ok"
+  },
+  "cqSSuYojAfY": {
+   "128": "ok",
+   "82": "ok",
+   "274": "ok",
+   "404": "ok",
+   "156": "ok"
+  },
+  "u3K80xEDj68": {
+   "416": "ok"
+  },
+  "SK0bkQXyTj8": {
+   "465": "ok",
+   "118": "ok"
+  },
+  "oD1smJjawsA": {
+   "325": "ok",
+   "50": "ok",
+   "179": "ok",
+   "212": "ok",
+   "186": "ok"
+  },
+  "8qrO6Izwtes": {
+   "76": "drift",
+   "81": "drift",
+   "82": "drift",
+   "83": "drift",
+   "88": "drift",
+   "91": "drift",
+   "77": "drift",
+   "78": "drift",
+   "79": "drift",
+   "80": "drift",
+   "84": "drift",
+   "85": "drift",
+   "86": "drift",
+   "87": "drift",
+   "89": "drift",
+   "90": "drift",
+   "92": "drift",
+   "93": "drift",
+   "94": "drift",
+   "95": "drift"
+  },
+  "9Ca1P0xuytw": {
+   "355": "ok",
+   "43": "ok",
+   "199": "ok"
+  },
+  "FO-4eJwv1iE": {
+   "700": "ok",
+   "549": "ok",
+   "395": "ok",
+   "780": "ok",
+   "464": "ok",
+   "560": "ok",
+   "380": "ok"
+  },
+  "HQTRtjyWyPY": {
+   "191": "ok"
+  },
+  "NW-n7gNBBEk": {
+   "29": "ok",
+   "295": "ok"
+  },
+  "R0BaGXVG29o": {
+   "290": "ok",
+   "133": "ok"
+  },
+  "b9OVPcW1gfY": {
+   "8": "ok",
+   "123": "ok"
+  },
+  "pStPM6rMj10": {
+   "440": "ok",
+   "177": "ok",
+   "490": "ok",
+   "381": "ok"
+  },
+  "uHbYwDXIl04": {
+   "353": "ok",
+   "382": "ok",
+   "196": "ok",
+   "325": "ok",
+   "234": "ok",
+   "311": "ok",
+   "441": "ok",
+   "190": "ok"
+  },
+  "hsL5BTWD_wg": {
+   "352": "ok",
+   "103": "ok",
+   "327": "ok",
+   "267": "ok",
+   "206": "ok",
+   "53": "ok",
+   "277": "ok",
+   "540": "ok",
+   "190": "ok"
+  },
+  "N3UPBztxcUo": {
+   "299": "ok",
+   "147": "ok"
+  },
+  "CKfziSGU2-E": {
+   "94": "ok",
+   "263": "ok"
+  },
+  "gLdgEYAxJ8A": {
+   "196": "ok"
+  },
+  "Hsr6p18pyW8": {
+   "227": "ok",
+   "70": "drift",
+   "139": "ok",
+   "76": "drift",
+   "77": "drift",
+   "78": "drift",
+   "79": "drift",
+   "109": "ok",
+   "142": "ok",
+   "82": "ok",
+   "19": "ok",
+   "114": "ok",
+   "371": "ok",
+   "496": "ok",
+   "71": "drift",
+   "72": "drift",
+   "73": "drift",
+   "74": "drift",
+   "75": "drift"
+  },
+  "K7ek9sYHV8U": {
+   "121": "ok",
+   "30": "ok",
+   "319": "ok"
+  },
+  "jpq3TiejmU8": {
+   "129": "ok",
+   "282": "ok",
+   "160": "drift",
+   "165": "drift",
+   "166": "drift",
+   "171": "drift",
+   "173": "drift",
+   "174": "drift",
+   "185": "drift",
+   "194": "drift",
+   "195": "drift",
+   "196": "drift",
+   "197": "drift",
+   "198": "drift",
+   "200": "drift",
+   "201": "drift",
+   "208": "drift",
+   "210": "drift",
+   "211": "drift",
+   "212": "drift",
+   "213": "drift",
+   "214": "drift",
+   "218": "drift",
+   "220": "drift",
+   "161": "drift",
+   "162": "drift",
+   "163": "drift",
+   "164": "drift",
+   "167": "drift",
+   "168": "drift",
+   "169": "drift",
+   "170": "drift",
+   "172": "drift",
+   "175": "drift",
+   "176": "drift",
+   "177": "drift",
+   "178": "drift",
+   "179": "drift",
+   "180": "drift",
+   "181": "drift",
+   "182": "drift",
+   "183": "drift",
+   "184": "drift",
+   "186": "drift",
+   "187": "drift",
+   "188": "drift",
+   "189": "drift",
+   "190": "drift",
+   "191": "drift",
+   "192": "drift",
+   "193": "drift",
+   "199": "drift",
+   "202": "drift",
+   "203": "drift",
+   "204": "drift",
+   "205": "drift",
+   "206": "drift",
+   "207": "drift",
+   "209": "drift",
+   "215": "drift",
+   "216": "drift",
+   "217": "drift",
+   "219": "drift"
+  },
+  "GnjL3s7p3Yw": {
+   "10": "ok",
+   "172": "ok",
+   "173": "ok",
+   "39": "ok"
+  },
+  "SRCmJfteNPw": {
+   "138": "ok",
+   "277": "drift",
+   "152": "ok",
+   "281": "drift",
+   "282": "drift",
+   "284": "drift",
+   "285": "drift",
+   "288": "drift",
+   "289": "drift",
+   "294": "drift",
+   "296": "drift",
+   "299": "drift",
+   "301": "drift",
+   "303": "drift",
+   "306": "drift",
+   "55": "ok",
+   "312": "drift",
+   "318": "drift",
+   "319": "drift",
+   "320": "drift",
+   "208": "ok",
+   "97": "ok",
+   "278": "drift",
+   "279": "drift",
+   "280": "drift",
+   "283": "drift",
+   "286": "drift",
+   "287": "drift",
+   "290": "drift",
+   "291": "drift",
+   "292": "drift",
+   "293": "drift",
+   "295": "drift",
+   "297": "drift",
+   "298": "drift",
+   "300": "drift",
+   "302": "drift",
+   "304": "drift",
+   "305": "drift",
+   "307": "drift",
+   "308": "drift",
+   "309": "drift",
+   "310": "drift",
+   "311": "drift",
+   "313": "drift",
+   "314": "drift",
+   "315": "drift",
+   "316": "drift",
+   "317": "drift"
+  },
+  "vBKBcenlI-s": {
+   "128": "drift",
+   "160": "ok",
+   "131": "drift",
+   "132": "drift",
+   "134": "drift",
+   "137": "drift",
+   "204": "ok",
+   "142": "drift",
+   "147": "drift",
+   "84": "ok",
+   "150": "drift",
+   "125": "drift",
+   "126": "drift",
+   "127": "drift",
+   "129": "drift",
+   "130": "drift",
+   "133": "drift",
+   "135": "drift",
+   "136": "drift",
+   "138": "drift",
+   "139": "drift",
+   "140": "drift",
+   "141": "drift",
+   "143": "drift",
+   "144": "drift",
+   "145": "drift",
+   "146": "drift",
+   "148": "drift",
+   "149": "drift"
+  },
+  "q29Gn4gQfxE": {
+   "90": "ok",
+   "85": "ok"
+  },
+  "bDoE4JI0DBg": {
+   "258": "ok",
+   "69": "drift",
+   "71": "drift",
+   "40": "ok",
+   "72": "drift",
+   "77": "drift",
+   "301": "ok",
+   "80": "drift",
+   "22": "ok",
+   "68": "drift",
+   "70": "drift",
+   "73": "drift",
+   "74": "drift",
+   "75": "drift",
+   "76": "drift",
+   "78": "drift",
+   "79": "drift"
+  },
+  "e-u86nHJAb0": {
+   "160": "ok"
+  },
+  "0y4-1WIvDrI": {
+   "139": "ok",
+   "205": "ok"
+  },
+  "1Ajrg8rfUB0": {
+   "198": "ok"
+  },
+  "yViqQ7LpaRc": {
+   "175": "ok"
+  },
+  "sFifU1Kfru0": {
+   "139": "ok"
+  },
+  "zcwbmpmvYVk": {
+   "89": "ok",
+   "50": "untranslated"
+  },
+  "fEkavdQRdK8": {
+   "269": "ok"
+  },
+  "1YPte6apdvw": {
+   "275": "ok"
+  },
+  "rQ7euQSWKGM": {
+   "194": "ok"
+  },
+  "FUyZeN2FKik": {
+   "65": "ok"
+  },
+  "YCT3FcRnmSA": {
+   "81": "ok",
+   "164": "ok"
+  },
+  "m2uOnNe8K3g": {
+   "20": "ok"
+  },
+  "rQreJ6uvy8k": {
+   "19": "ok"
+  },
+  "bcuJw0fgNxo": {
+   "23": "ok",
+   "79": "ok",
+   "7": "ok"
+  },
+  "FpntqqyI-R0": {
+   "5": "ok",
+   "63": "ok"
+  },
+  "Dkg-9bQm7k8": {
+   "88": "ok"
+  },
+  "mrQ8Aet8Ids": {
+   "249": "ok"
+  },
+  "RlMR2BfljM0": {
+   "4": "ok"
+  },
+  "eX_M_zjze8I": {
+   "117": "ok"
+  },
+  "NLEsrMms6mw": {
+   "34": "ok"
+  },
+  "L6QE6Vp7Oa4": {
+   "103": "ok",
+   "232": "ok",
+   "617": "ok",
+   "426": "ok",
+   "590": "ok",
+   "464": "ok",
+   "432": "ok",
+   "562": "ok"
+  }
+ }
+}

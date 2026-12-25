@@ -9,6 +9,14 @@ kesalahan/ketidakselarasan terjemahan, tanpa mengubah sebarang data.
 Laporan dijana dalam `video_test.md` (di root repo) dengan tanda ✅ bagi
 setiap video yang berjaya discan.
 
+Lapisan semakan AI:
+    Jika `scripts/ai_review_subtitles.json` wujud (keputusan semakan makna oleh AI),
+    keputusan AI mengatasi heuristik teks untuk baris yang disemak:
+      - "untranslated" (ayat belum diterjemah)  -> 🔴 Tinggi
+      - "drift"        (makna lari jauh)        -> 🔴 Tinggi
+      - "ok"           (terjemahan natural)     -> heuristik dibatalkan
+    Tanpa fail itu, skrip tetap berfungsi menggunakan heuristik sahaja.
+
 Penggunaan:
     python scripts/scan_subtitles.py
     python scripts/scan_subtitles.py --scope special
@@ -22,6 +30,7 @@ Mod: LAPORAN SAHAJA. Tiada pembetulan automatik dibuat.
 
 import argparse
 import glob
+import json
 import os
 import re
 import statistics
@@ -33,6 +42,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEED_DIR = os.path.join(REPO_ROOT, "backend", "database", "seeders")
 PROGRESS_FILE = os.path.join(REPO_ROOT, "video_progress_special.md")
 DEFAULT_REPORT = os.path.join(REPO_ROOT, "video_test.md")
+AI_REVIEW_FILE = os.path.join(REPO_ROOT, "scripts", "ai_review_subtitles.json")
 
 # ---------------------------------------------------------------------------
 # 1. PARSER SEEDER (PHP single-quoted array)
@@ -163,6 +173,37 @@ def load_special_progress_rows():
     except Exception:  # noqa: BLE001
         pass
     return rows
+
+
+def load_ai_review():
+    """Muat keputusan semakan AI (scripts/ai_review_subtitles.json) jika ada.
+
+    Struktur fail:
+        {"reviewed_at": ..., "verdicts": {"<video_id>": {"<baris>": "ok|drift|untranslated"}}}
+    """
+    if not os.path.exists(AI_REVIEW_FILE):
+        return None
+    try:
+        data = json.load(open(AI_REVIEW_FILE, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    raw = data.get("verdicts") or {}
+    verdicts = {}
+    for vid, lines in raw.items():
+        if not isinstance(lines, dict):
+            continue
+        parsed = {}
+        for k, v in lines.items():
+            try:
+                ln = int(k)
+            except (TypeError, ValueError):
+                continue
+            if isinstance(v, str) and v in ("ok", "drift", "untranslated"):
+                parsed[ln] = v
+        if parsed:
+            verdicts[vid] = parsed
+    meta = {k: v for k, v in data.items() if k != "verdicts"}
+    return {"meta": meta, "verdicts": verdicts}
 
 
 # ---------------------------------------------------------------------------
@@ -407,6 +448,8 @@ SEV_LABEL = {"high": "🔴 Tinggi", "medium": "🟠 Sederhana", "low": "🔵 Ren
 
 # Senarai kod isu untuk jadual penerangan dalam laporan
 CHECK_INFO = [
+    ("ai_meaning_drift", "Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN", "Tinggi"),
+    ("ai_untranslated", "Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris)", "Tinggi"),
     ("shift_suspect", "BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris)", "Sederhana"),
     ("ratio_long", "BM jauh lebih panjang daripada EN (nisbah perkataan melampau)", "Sederhana"),
     ("ratio_short", "BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap)", "Sederhana"),
@@ -425,7 +468,7 @@ CHECK_INFO = [
 ]
 
 
-def analyze_video(video):
+def analyze_video(video, ai_verdicts=None):
     subs = video["subtitles"]
     n = len(subs)
     issues = []
@@ -640,7 +683,30 @@ def analyze_video(video):
         if len(group) >= 4:
             runs.append((d, subs[group[0]]["order"], subs[group[-1]]["order"], len(group)))
 
-    return issues, med_ratio, runs
+    # --- lapisan semakan AI (jika ada): gantikan heuristik teks dengan keputusan AI ---
+    cleared = 0
+    reviewed_count = 0
+    structural_codes = {"empty_en", "empty_bm", "timing_invalid", "overlap", "order_gap"}
+    if ai_verdicts:
+        reviewed = {ln for ln in ai_verdicts if 1 <= ln <= n}
+        reviewed_count = len(reviewed)
+        before = len(issues)
+        issues = [x for x in issues if x["line"] not in reviewed or x["code"] in structural_codes]
+        cleared = before - len(issues)
+        for ln, v in sorted(ai_verdicts.items()):
+            if v not in ("drift", "untranslated"):
+                continue
+            if not (1 <= ln <= n):
+                continue
+            i = ln - 1
+            if v == "drift":
+                add(i, "ai_meaning_drift", "high",
+                    "Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini.")
+            else:
+                add(i, "ai_untranslated", "high",
+                    "Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris.")
+
+    return issues, med_ratio, runs, {"cleared": cleared, "reviewed": reviewed_count}
 
 
 # ---------------------------------------------------------------------------
@@ -662,7 +728,24 @@ def md_escape(text: str) -> str:
     return (text or "").replace("\\", "\\\\").replace("|", "\\|").replace("\n", " ").strip()
 
 
-def build_report(videos, failures, results, args):
+def compress_ranges(nums) -> str:
+    """Ringkaskan senarai nombor baris menjadi julat: [1,2,3,5] -> '1–3, 5'."""
+    nums = sorted(set(int(x) for x in nums))
+    if not nums:
+        return ""
+    parts = []
+    start = prev = nums[0]
+    for x in nums[1:]:
+        if x == prev + 1:
+            prev = x
+        else:
+            parts.append(str(start) if start == prev else f"{start}–{prev}")
+            start = prev = x
+    parts.append(str(start) if start == prev else f"{start}–{prev}")
+    return ", ".join(parts)
+
+
+def build_report(videos, failures, results, args, ai_meta=None):
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
     scanned_ok = [v for v in videos if v["scan_ok"]]
     total_lines = sum(len(v["subtitles"]) for v in scanned_ok)
@@ -679,12 +762,24 @@ def build_report(videos, failures, results, args):
     clean = [v for v in scanned_ok if not results[v["youtube_video_id"]]["issues"]]
     special_n = sum(1 for v in scanned_ok if v["kind"] == "special")
     regular_n = sum(1 for v in scanned_ok if v["kind"] == "regular")
+    cleared_total = sum(results[v["youtube_video_id"]].get("cleared", 0) for v in scanned_ok)
+    reviewed_total = sum(results[v["youtube_video_id"]].get("reviewed", 0) for v in scanned_ok)
+    ai_drift_total = code_count.get("ai_meaning_drift", 0)
+    ai_untrans_total = code_count.get("ai_untranslated", 0)
 
     special_runs = []
     for v in scanned_ok:
         r = results[v["youtube_video_id"]]["runs"]
         if r:
             special_runs.append((v, r))
+
+    # Ringkasan isu 🔴 Tinggi per video (susunan: paling banyak isu tinggi dahulu)
+    high_by_video = []
+    for v in scanned_ok:
+        hi = [x for x in results[v["youtube_video_id"]]["issues"] if x["sev"] == "high"]
+        if hi:
+            high_by_video.append((v, hi))
+    high_by_video.sort(key=lambda t: (-len(t[1]), 0 if t[0]["kind"] == "special" else 1, t[0]["order"]))
 
     lines = []
     add = lines.append
@@ -697,6 +792,11 @@ def build_report(videos, failures, results, args):
         f"{special_n} video Special + {regular_n} video Video = **{len(scanned_ok)} video**, "
         f"**{total_lines:,} baris sari kata**")
     add("> **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.")
+    if ai_meta:
+        add(f"> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada "
+            f"{ai_meta.get('reviewed_at', '-')}. "
+            f"Heuristik yang tersasar (terjemahan natural) telah dibatalkan; "
+            f"**ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.")
     add("")
     add("---")
     add("")
@@ -709,12 +809,30 @@ def build_report(videos, failures, results, args):
     add(f"| Jumlah baris sari kata | {total_lines:,} |")
     add(f"| Video tanpa isu | {len(clean)} |")
     add(f"| Video dengan isu | {len(with_issues)} |")
-    add(f"| Jumlah isu dikesan | **{total_issues}** |")
+    add(f"| Jumlah isu dikekalkan | **{total_issues}** |")
     add(f"| 🔴 Tinggi | {sev_count.get('high', 0)} |")
     add(f"| 🟠 Sederhana | {sev_count.get('medium', 0)} |")
     add(f"| 🔵 Rendah | {sev_count.get('low', 0)} |")
+    if ai_meta:
+        add(f"| 🤖 Baris disemak oleh AI (dinilai semula) | {reviewed_total} |")
+        add(f"| 🔴 Tinggi — ayat belum diterjemah (AI) | {ai_untrans_total} |")
+        add(f"| 🔴 Tinggi — makna lari jauh (AI) | {ai_drift_total} |")
+        add(f"| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | {cleared_total} |")
     add(f"| 🔀 Video dgn kemungkinan anjakan berterusan | {len(special_runs)} |")
     add("")
+
+    if high_by_video:
+        add("### 🔴 Isu Tinggi — perlu tindakan")
+        add("")
+        add("| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |")
+        add("|---|---|---|---|---|---|")
+        for v, hi in high_by_video:
+            vid = v["youtube_video_id"]
+            n_un = sum(1 for x in hi if x["code"] == "ai_untranslated")
+            n_dr = sum(1 for x in hi if x["code"] == "ai_meaning_drift")
+            ranges = compress_ranges([x["line"] for x in hi])
+            add(f"| `{vid}` | {md_escape(v['category'])} | {md_escape(v['title'])} | {ranges} | {n_un} | {n_dr} |")
+        add("")
 
     if failures:
         add("### ❌ Fail gagal diproses")
@@ -748,8 +866,9 @@ def build_report(videos, failures, results, args):
     for code in other_codes:
         add(f"| `{code}` | (lain-lain) | — | {code_count[code]} |")
     add("")
-    add("> 📌 Nota: Semakan ini menggunakan heuristik (isyarat padanan perkataan, nisbah panjang, glosari istilah, tanda baca). "
-        "Setiap isu perlu disemak dengan mata sendiri — sesetengahnya mungkin terjemahan yang sah (sinonim/struktur ayat berbeza).")
+    add("> 📌 Nota: Isu 🔴 Tinggi (`ai_untranslated` / `ai_meaning_drift`) ialah keputusan **semakan AI** "
+        "(teks BM masih Inggeris, atau maknanya lari jauh/tergeser daripada EN). Isu 🟠/🔵 ialah sisa heuristik "
+        "yang belum dibatalkan AI — terjemahan natural yang sah (sinonim/struktur ayat berbeza) tidak dianggap isu.")
     add("")
     add("---")
     add("")
@@ -783,7 +902,7 @@ def build_report(videos, failures, results, args):
     for pos, v in enumerate(detailed, 1):
         vid = v["youtube_video_id"]
         res = results[vid]
-        issues = sorted(res["issues"], key=lambda x: (x["line"], SEV_ORDER[x["sev"]], x["code"]))
+        issues = sorted(res["issues"], key=lambda x: (SEV_ORDER[x["sev"]], x["line"], x["code"]))
         sc = Counter(x["sev"] for x in issues)
         add(f"### {pos}. `{vid}` — {md_escape(v['title'])}")
         add("")
@@ -791,7 +910,8 @@ def build_report(videos, failures, results, args):
         add(f"- **Kategori:** {md_escape(v['category'])} · **Jumlah baris:** {len(v['subtitles'])} · "
             f"**Seeder:** `{seed_ref}`" +
             (f" · **Baris `video_progress_special.md`:** #{v['progress_row']}" if v.get("progress_row") else ""))
-        add(f"- **Isu:** {len(issues)} — 🔴 {sc.get('high', 0)} · 🟠 {sc.get('medium', 0)} · 🔵 {sc.get('low', 0)}")
+        add(f"- **Isu:** {len(issues)} — 🔴 {sc.get('high', 0)} · 🟠 {sc.get('medium', 0)} · 🔵 {sc.get('low', 0)}"
+            + (f" · 🤖 {res.get('reviewed', 0)} baris disemak AI" if res.get("reviewed") else ""))
         if res["runs"]:
             run_txt = []
             for d, lo, hi, cnt in res["runs"]:
@@ -818,6 +938,9 @@ def build_report(videos, failures, results, args):
     add("python scripts/scan_subtitles.py --include-inactive  # termasuk video yang disembunyikan")
     add("python scripts/scan_subtitles.py --video PYbU9cRrtFc # scan satu video sahaja")
     add("```")
+    add("")
+    add("> Lapisan semakan AI: keputusan semakan makna disimpan dalam `scripts/ai_review_subtitles.json` "
+        "(`ok` / `drift` / `untranslated` per baris). AI mengatasi heuristik teks untuk baris yang disemak.")
     add("")
     add("> Tool ini **tidak mengubah** seeder/sari kata. Selepas semakan manual, betulkan terus dalam fail seeder "
         "yang dirujuk (atau minta pembetulan dibuat), kemudian jalankan semula tool ini untuk mengesahkan.")
@@ -869,13 +992,23 @@ def main():
         print("Tiada video untuk discan (semak skop / --include-inactive / --video).")
         return 1
 
+    ai_review = load_ai_review()
+    ai_verdicts = (ai_review or {}).get("verdicts", {})
+
     results = {}
     for v in selected:
-        issues, med_ratio, runs = analyze_video(v)
-        results[v["youtube_video_id"]] = {"issues": issues, "med_ratio": med_ratio, "runs": runs}
+        vid = v["youtube_video_id"]
+        issues, med_ratio, runs, ai_stats = analyze_video(v, ai_verdicts.get(vid))
+        results[vid] = {
+            "issues": issues,
+            "med_ratio": med_ratio,
+            "runs": runs,
+            "cleared": ai_stats.get("cleared", 0),
+            "reviewed": ai_stats.get("reviewed", 0),
+        }
         v["scan_ok"] = True
 
-    report = build_report(selected, failures, results, args)
+    report = build_report(selected, failures, results, args, ai_meta=(ai_review or {}).get("meta"))
     report_path = args.report if os.path.isabs(args.report) else os.path.join(REPO_ROOT, args.report)
     with open(report_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(report)
@@ -883,8 +1016,11 @@ def main():
     total_issues = sum(len(r["issues"]) for r in results.values())
     clean = sum(1 for r in results.values() if not r["issues"])
     runs_videos = sum(1 for r in results.values() if r["runs"])
+    high = sum(1 for r in results.values() for x in r["issues"] if x["sev"] == "high")
+    cleared = sum(r.get("cleared", 0) for r in results.values())
     print(f"Selesai: {len(selected)} video discan | {sum(len(v['subtitles']) for v in selected)} baris | "
-          f"{total_issues} isu | {clean} video bersih | {runs_videos} video dgn kemungkinan anjakan")
+          f"{total_issues} isu (🔴 {high}) | {clean} video bersih | {runs_videos} video dgn kemungkinan anjakan | "
+          f"AI dibatalkan {cleared} baris")
     print(f"Laporan: {report_path}")
     return 0
 

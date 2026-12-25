@@ -1,9 +1,10 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 08:45
+> **Tarikh semakan:** 2026-12-25 09:55
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
+> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
 
 ---
 
@@ -14,13 +15,42 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 32 |
-| Video dengan isu | 110 |
-| Jumlah isu dikesan | **656** |
-| 🔴 Tinggi | 0 |
-| 🟠 Sederhana | 640 |
-| 🔵 Rendah | 16 |
+| Video tanpa isu | 121 |
+| Video dengan isu | 21 |
+| Jumlah isu dikekalkan | **576** |
+| 🔴 Tinggi | 575 |
+| 🟠 Sederhana | 1 |
+| 🔵 Rendah | 0 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 900 |
+| 🔴 Tinggi — ayat belum diterjemah (AI) | 73 |
+| 🔴 Tinggi — makna lari jauh (AI) | 502 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 655 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 7 |
+
+### 🔴 Isu Tinggi — perlu tindakan
+
+| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
+|---|---|---|---|---|---|
+| `gMc0jRygktg` | Special | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 155–293 | 0 | 139 |
+| `vVFL3k361A0` | Comprehensible Input | Learn English Naturally with Me! \| Comprehensible Input | 470–600 | 0 | 131 |
+| `jpq3TiejmU8` | Listening | Learn Real Life English in Daily Life with Comprehensible Input | 160–220 | 0 | 61 |
+| `p8MgSH-0G8c` | Speaking | Stop Saying This When You Introduce Yourself (A1-B2) | 34, 40, 47, 58, 63, 66–70, 73–76, 82–85, 88–90, 93–97, 100–104, 148–149, 152, 155–160, 162–165, 173, 177, 184 | 47 | 0 |
+| `SRCmJfteNPw` | Listening | Learn English Naturally While Cooking \| Comprehensible Input | 277–320 | 0 | 44 |
+| `u3883nez48w` | Daily Life | LEARN ENGLISH Practice Thinking in English While Shopping | 251–282 | 0 | 32 |
+| `vBKBcenlI-s` | Listening | Beginner English Listening Practice (Comprehensible input) | 125–150 | 0 | 26 |
+| `Iu1xIUCKV9M` | Listening Practice | What's Your Real ENGLISH Level? Take This A1–C2 Test | 177–197 | 0 | 21 |
+| `8qrO6Izwtes` | Listening | Real English Listening Practice Comprehensible Input | 76–95 | 0 | 20 |
+| `bDoE4JI0DBg` | Listening | Learn English the EASY way (comprehensible input) | 68–80 | 0 | 13 |
+| `Hsr6p18pyW8` | Listening | EASY English Listening Practice for Beginners | 70–79 | 0 | 10 |
+| `qNsq7k8qJPQ` | Beginner | I'm Not Fine... Let's Talk About Feelings in English | 141, 217, 220, 258, 264, 267, 273, 277, 280 | 9 | 0 |
+| `030RzwpiK8U` | Beginner | How to Talk About Your Home in English | 161, 292–294, 365, 373, 386 | 7 | 0 |
+| `olIjQhtDKLY` | Listening | Think in English for Beginners \| Easy Listening Practice | 213–215, 222–223 | 5 | 0 |
+| `FegqTguAP4k` | Beginner | Easy English in Beijing \| Real-Life Listening Practice | 166–169 | 0 | 4 |
+| `YKdnI4KjsCY` | Speaking | 25 Most Useful English Questions & Answers for Beginners | 127–128 | 2 | 0 |
+| `szlo5QxdNZE` | Listening Practice | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 435 | 0 | 1 |
+| `Zwo8vnqkQeE` | Comprehensible Input | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 102 | 1 | 0 |
+| `VtWeP6InJGk` | Listening | Think in English Faster \| Intermediate/Advanced | 285 | 1 | 0 |
+| `zcwbmpmvYVk` | Listening | Learn Airport English on the Way to Mexico | 50 | 1 | 0 |
 
 ### 🔀 Video dengan kemungkinan anjakan berterusan (semak segera!)
 
@@ -40,23 +70,25 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 258 |
-| `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 101 |
-| `ratio_short` | BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap) | Sederhana | 132 |
-| `question_missing` | EN ialah soalan (?) tetapi BM tiada tanda tanya | Sederhana | 79 |
-| `number_mismatch` | Nombor eksplisit EN tiada dalam BM | Sederhana | 18 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 502 |
+| `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 73 |
+| `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
+| `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
+| `ratio_short` | BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap) | Sederhana | 0 |
+| `question_missing` | EN ialah soalan (?) tetapi BM tiada tanda tanya | Sederhana | 0 |
+| `number_mismatch` | Nombor eksplisit EN tiada dalam BM | Sederhana | 0 |
 | `overlap` | Masa mula baris bertindih dengan baris sebelumnya | Sederhana | 1 |
 | `order_gap` | Nilai 'order' tidak sepadan dengan urutan baris | Sederhana | 0 |
-| `same_en_bm` | Teks BM sama dengan teks EN (mungkin belum diterjemah) | Sederhana | 36 |
-| `mostly_same` | Sebahagian besar perkataan BM sama dengan EN | Sederhana | 6 |
-| `bm_looks_english` | Teks BM kelihatan masih dalam Bahasa Inggeris | Sederhana | 9 |
+| `same_en_bm` | Teks BM sama dengan teks EN (mungkin belum diterjemah) | Sederhana | 0 |
+| `mostly_same` | Sebahagian besar perkataan BM sama dengan EN | Sederhana | 0 |
+| `bm_looks_english` | Teks BM kelihatan masih dalam Bahasa Inggeris | Sederhana | 0 |
 | `en_looks_malay` | Teks EN mengandungi perkataan Bahasa Melayu | Sederhana | 0 |
-| `glossary_missing` | Istilah penting EN tiada padanan BM (mungkin sinonim — semak) | Rendah | 16 |
+| `glossary_missing` | Istilah penting EN tiada padanan BM (mungkin sinonim — semak) | Rendah | 0 |
 | `timing_invalid` | Masa tamat <= masa mula / masa mula negatif | Tinggi | 0 |
 | `empty_en` | Teks English kosong | Tinggi | 0 |
 | `empty_bm` | Teks Bahasa Melayu kosong | Tinggi | 0 |
 
-> 📌 Nota: Semakan ini menggunakan heuristik (isyarat padanan perkataan, nisbah panjang, glosari istilah, tanda baca). Setiap isu perlu disemak dengan mata sendiri — sesetengahnya mungkin terjemahan yang sah (sinonim/struktur ayat berbeza).
+> 📌 Nota: Isu 🔴 Tinggi (`ai_untranslated` / `ai_meaning_drift`) ialah keputusan **semakan AI** (teks BM masih Inggeris, atau maknanya lari jauh/tergeser daripada EN). Isu 🟠/🔵 ialah sisa heuristik yang belum dibatalkan AI — terjemahan natural yang sah (sinonim/struktur ayat berbeza) tidak dianggap isu.
 
 ---
 
@@ -64,148 +96,148 @@
 
 | # | Scan | Kategori | Video ID | Tajuk | Baris | Isu |
 |---|---|---|---|---|---|---|
-| 1 | ✅ | Special | `L6QE6Vp7Oa4` | Lessons from African Roads & Safari \| Mufti Menk - Cape Town | 817 | 9 |
-| 2 | ✅ | Special | `Ivb_Nnop4xs` | NEW \| Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026 | 472 | 2 |
-| 3 | ✅ | Special | `xxzQDuyjWj4` | NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk | 570 | 8 |
-| 4 | ✅ | Special | `uZT3McCJHzQ` | The Ummah Can’t Heal Without This One Thing \| Mufti Menk | 390 | 5 |
-| 5 | ✅ | Special | `6rXG_fPTbl8` | NEW \| Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2026 | 1099 | 6 |
-| 6 | ✅ | Special | `PYbU9cRrtFc` | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk | 482 | 3 |
-| 7 | ✅ | Special | `bxQEtrhjuXo` | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 | 805 | 3 |
-| 8 | ✅ | Special | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 318 | 125 |
-| 9 | ✅ | Special | `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 826 | 6 |
-| 10 | ✅ | Special | `wXZxTkGD_YQ` | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 | 967 | 16 |
-| 11 | ✅ | Special | `UGCfxQCA93w` | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 | 512 | 3 |
-| 12 | ✅ | Special | `0h77QfCMaBM` | You Pay For What You Say - Mufti Menk \| 2014 | 207 | 1 |
+| 1 | ✅ | Special | `L6QE6Vp7Oa4` | Lessons from African Roads & Safari \| Mufti Menk - Cape Town | 817 | — |
+| 2 | ✅ | Special | `Ivb_Nnop4xs` | NEW \| Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026 | 472 | — |
+| 3 | ✅ | Special | `xxzQDuyjWj4` | NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk | 570 | — |
+| 4 | ✅ | Special | `uZT3McCJHzQ` | The Ummah Can’t Heal Without This One Thing \| Mufti Menk | 390 | — |
+| 5 | ✅ | Special | `6rXG_fPTbl8` | NEW \| Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2026 | 1099 | — |
+| 6 | ✅ | Special | `PYbU9cRrtFc` | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk | 482 | — |
+| 7 | ✅ | Special | `bxQEtrhjuXo` | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 | 805 | — |
+| 8 | ✅ | Special | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 318 | 139 |
+| 9 | ✅ | Special | `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 826 | — |
+| 10 | ✅ | Special | `wXZxTkGD_YQ` | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 | 967 | — |
+| 11 | ✅ | Special | `UGCfxQCA93w` | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 | 512 | — |
+| 12 | ✅ | Special | `0h77QfCMaBM` | You Pay For What You Say - Mufti Menk \| 2014 | 207 | — |
 | 13 | ✅ | Special | `PcYeA9Oq72s` | What Will Save You on the Day of Judgment? Mufti Menk | 115 | — |
 | 14 | ✅ | Special | `wFzUSfYoF2k` | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk | 120 | — |
 | 15 | ✅ | Special | `wQChpA7E_5I` | NEW \| Laylatul Qadr in London \| Mufti Menk | 125 | — |
 | 16 | ✅ | Special | `O1kR9d634kw` | NEW \| Are you ready for Marriage? Mufti Menk | 128 | — |
-| 17 | ✅ | Special | `wMEbaeg69sE` | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 | 138 | 2 |
-| 18 | ✅ | Special | `Cnc5FPFtUgc` | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk | 172 | 2 |
-| 19 | ✅ | Special | `Kvk-9ZjG8Ug` | Agree to Disagree \| Mufti Menk \| Birmingham 2026 | 158 | 1 |
-| 20 | ✅ | Special | `k65lzGUI1M0` | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff | 238 | 1 |
-| 21 | ✅ | Special | `zaPQFLFyCPU` | If your Heart is broken listen to this message! Mufti Menk | 165 | 1 |
+| 17 | ✅ | Special | `wMEbaeg69sE` | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 | 138 | — |
+| 18 | ✅ | Special | `Cnc5FPFtUgc` | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk | 172 | 1 |
+| 19 | ✅ | Special | `Kvk-9ZjG8Ug` | Agree to Disagree \| Mufti Menk \| Birmingham 2026 | 158 | — |
+| 20 | ✅ | Special | `k65lzGUI1M0` | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff | 238 | — |
+| 21 | ✅ | Special | `zaPQFLFyCPU` | If your Heart is broken listen to this message! Mufti Menk | 165 | — |
 | 22 | ✅ | Special | `fLeFdWfmxWg` | Curing the Heart \| Mufti Menk \| Ramadan 2025 | 182 | — |
 | 23 | ✅ | Special | `q-eevdVUVWQ` | ASHURA: The Lesson Most Muslims Miss - Mufti Menk | 205 | — |
 | 24 | ✅ | Special | `aDL839zsgew` | You Are Being Deceived \| Mufti Menk | 231 | — |
-| 25 | ✅ | Special | `Gm4VfyGL5ic` | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds | 248 | 1 |
+| 25 | ✅ | Special | `Gm4VfyGL5ic` | NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds | 248 | — |
 | 26 | ✅ | Special | `NBPBSLr5j5E` | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 | 255 | — |
-| 27 | ✅ | Special | `vPJvf9-RklY` | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture | 302 | 3 |
-| 28 | ✅ | Special | `Fsy2AQYlvS8` | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 | 310 | 2 |
-| 29 | ✅ | Special | `G5R5a3e6SsM` | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast | 319 | 2 |
-| 30 | ✅ | Special | `jUbDqie4p3E` | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 | 322 | 1 |
+| 27 | ✅ | Special | `vPJvf9-RklY` | NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture | 302 | — |
+| 28 | ✅ | Special | `Fsy2AQYlvS8` | How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02 | 310 | — |
+| 29 | ✅ | Special | `G5R5a3e6SsM` | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast | 319 | — |
+| 30 | ✅ | Special | `jUbDqie4p3E` | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 | 322 | — |
 | 31 | ✅ | Special | `FIg-P_8kL7A` | Mufti Menk - Connect with the Prophet pbuh - Seerah Program | 158 | — |
-| 32 | ✅ | Special | `QRl7Qw5ecFQ` | NEW \| MAGIC! Protection & Cure - Mufti Menk | 174 | 2 |
+| 32 | ✅ | Special | `QRl7Qw5ecFQ` | NEW \| MAGIC! Protection & Cure - Mufti Menk | 174 | — |
 | 33 | ✅ | Special | `0iHTqxttRQM` | Establish Your Connection \| Mufti Menk \| Ramadan 2025 | 192 | — |
-| 34 | ✅ | Special | `Zqg_ft2CSk4` | Solve Your Problems by Going Back to Basics - Mufti Menk | 193 | 2 |
-| 35 | ✅ | Special | `_Dlqh6vUmko` | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 | 179 | 1 |
-| 36 | ✅ | Beginner | `030RzwpiK8U` | How to Talk About Your Home in English | 421 | 9 |
-| 37 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | 3 |
-| 38 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | 14 |
-| 39 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | 7 |
-| 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | 7 |
-| 41 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | 1 |
-| 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | 7 |
-| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | 8 |
-| 44 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | 2 |
-| 45 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | 6 |
-| 46 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | 5 |
-| 47 | ✅ | Listening Practice | `zx6lF1TL_xI` | Real English Listening Practice in Vietnam \| HCMC City Vlog | 304 | 1 |
-| 48 | ✅ | Comprehensible Input | `Zwo8vnqkQeE` | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 340 | 2 |
+| 34 | ✅ | Special | `Zqg_ft2CSk4` | Solve Your Problems by Going Back to Basics - Mufti Menk | 193 | — |
+| 35 | ✅ | Special | `_Dlqh6vUmko` | NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026 | 179 | — |
+| 36 | ✅ | Beginner | `030RzwpiK8U` | How to Talk About Your Home in English | 421 | 7 |
+| 37 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | — |
+| 38 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | 4 |
+| 39 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | 9 |
+| 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
+| 41 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
+| 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | 21 |
+| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | 1 |
+| 44 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
+| 45 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
+| 46 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | — |
+| 47 | ✅ | Listening Practice | `zx6lF1TL_xI` | Real English Listening Practice in Vietnam \| HCMC City Vlog | 304 | — |
+| 48 | ✅ | Comprehensible Input | `Zwo8vnqkQeE` | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 340 | 1 |
 | 49 | ✅ | Comprehensible Input | `_ncGyUSRtWo` | Learn English Naturally With This Easy Vlog \| Comprehensible Input | 319 | — |
-| 50 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | 61 |
+| 50 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | 131 |
 | 51 | ✅ | Pronunciation Practice | `dcgI8GM-XFc` | Practice your English pronunciation with me! | 402 | — |
-| 52 | ✅ | Comprehensible Input | `ryHUL_7aAew` | Improve Your English Listening With Real Life Comprehensible Input | 232 | 1 |
-| 53 | ✅ | Comprehensible Input | `X3DKySerzZQ` | A Day Shopping in English \| Comprehensible Input Vlog | 457 | 3 |
-| 54 | ✅ | Comprehensible Input | `rzFS6eqyepw` | LEARN ENGLISH the Easy Way (Comprehensible input) | 573 | 3 |
+| 52 | ✅ | Comprehensible Input | `ryHUL_7aAew` | Improve Your English Listening With Real Life Comprehensible Input | 232 | — |
+| 53 | ✅ | Comprehensible Input | `X3DKySerzZQ` | A Day Shopping in English \| Comprehensible Input Vlog | 457 | — |
+| 54 | ✅ | Comprehensible Input | `rzFS6eqyepw` | LEARN ENGLISH the Easy Way (Comprehensible input) | 573 | — |
 | 55 | ✅ | Comprehensible Input | `uUz_giBtLYA` | LEARN ENGLISH Comprehensible Input Vlog in Vietnam | 329 | — |
-| 56 | ✅ | Vlog | `md8u7i__omo` | Learn English NATURALLY With My Daily Routine | 492 | 3 |
-| 57 | ✅ | Vlog | `tvJEkq8IORg` | LEARN ENGLISH \| Think in English With This Easy Vlog | 474 | 2 |
-| 58 | ✅ | Vlog | `EoOkWxc0-j0` | Learn English Naturally With This Easy Vlog | 520 | 5 |
-| 59 | ✅ | Vlog | `9A5220m-u2c` | A Day in Indonesia \| Comprehensible Input Vlog #73 | 372 | 2 |
-| 60 | ✅ | Listening | `Ia7BLZgz9ho` | Start Thinking in English With This Vlog \| Vlog #72 | 503 | 2 |
-| 61 | ✅ | Listening | `H6qiRTJZSu0` | Learn English in Nature \| Think in English | 739 | 6 |
-| 62 | ✅ | Listening | `dgQZx_ctsYc` | Learn 21 English Slang Words Native Speakers ACTUALLY Use | 235 | 3 |
+| 56 | ✅ | Vlog | `md8u7i__omo` | Learn English NATURALLY With My Daily Routine | 492 | — |
+| 57 | ✅ | Vlog | `tvJEkq8IORg` | LEARN ENGLISH \| Think in English With This Easy Vlog | 474 | — |
+| 58 | ✅ | Vlog | `EoOkWxc0-j0` | Learn English Naturally With This Easy Vlog | 520 | — |
+| 59 | ✅ | Vlog | `9A5220m-u2c` | A Day in Indonesia \| Comprehensible Input Vlog #73 | 372 | — |
+| 60 | ✅ | Listening | `Ia7BLZgz9ho` | Start Thinking in English With This Vlog \| Vlog #72 | 503 | — |
+| 61 | ✅ | Listening | `H6qiRTJZSu0` | Learn English in Nature \| Think in English | 739 | — |
+| 62 | ✅ | Listening | `dgQZx_ctsYc` | Learn 21 English Slang Words Native Speakers ACTUALLY Use | 235 | — |
 | 63 | ✅ | Listening | `9ledjiOXnvo` | Learn English in Nature With My Mom | 412 | — |
 | 64 | ✅ | Speaking | `-a0wUa0sF3w` | English Speaking Practice - Speak with me! (Shadowing Method) | 201 | — |
-| 65 | ✅ | Vlog | `RRf3zJR872g` | City Streets English Practice \| Pronunciation & Vocabulary Vlog | 675 | 3 |
-| 66 | ✅ | Podcast | `8wCOUqByLm0` | Slow English Podcast \| Natural English Listening Practice | 418 | 1 |
-| 67 | ✅ | Vlog | `wtPMWMB1F20` | Learn English Naturally with this Comprehensible Input Vlog | 443 | 4 |
-| 68 | ✅ | Listening Practice | `IbNNQF-BsJg` | ENGLISH Podcast for Thinking in English \| Listen and Practice | 204 | 1 |
-| 69 | ✅ | Vlog | `DZP5ZL-JxSQ` | Speak English Naturally With Me \| Easy Comprehensible Input Vlog | 367 | 3 |
-| 70 | ✅ | Podcast | `X5pi6OSwsEM` | Slow English Podcast \| Speak English With Us While Trying Indonesian Food | 352 | 1 |
-| 71 | ✅ | Speaking Practice | `8BZG12uRcMc` | How to Start Thinking in English \| A1-B2 Beginner Practice | 274 | 3 |
+| 65 | ✅ | Vlog | `RRf3zJR872g` | City Streets English Practice \| Pronunciation & Vocabulary Vlog | 675 | — |
+| 66 | ✅ | Podcast | `8wCOUqByLm0` | Slow English Podcast \| Natural English Listening Practice | 418 | — |
+| 67 | ✅ | Vlog | `wtPMWMB1F20` | Learn English Naturally with this Comprehensible Input Vlog | 443 | — |
+| 68 | ✅ | Listening Practice | `IbNNQF-BsJg` | ENGLISH Podcast for Thinking in English \| Listen and Practice | 204 | — |
+| 69 | ✅ | Vlog | `DZP5ZL-JxSQ` | Speak English Naturally With Me \| Easy Comprehensible Input Vlog | 367 | — |
+| 70 | ✅ | Podcast | `X5pi6OSwsEM` | Slow English Podcast \| Speak English With Us While Trying Indonesian Food | 352 | — |
+| 71 | ✅ | Speaking Practice | `8BZG12uRcMc` | How to Start Thinking in English \| A1-B2 Beginner Practice | 274 | — |
 | 72 | ✅ | Speaking | `svquts376lo` | How to ACTUALLY Start Speaking English and Sound like a Native | 429 | — |
-| 73 | ✅ | Vlog | `xmsXFQxWcG8` | A Day in Indonesia \| Comprehensible Input Vlog | 464 | 1 |
-| 74 | ✅ | Stories | `e0H-nCR3ypo` | Real-Life English Stories From Native Speakers \| A1–B2 Listening Practice | 243 | 3 |
-| 75 | ✅ | Speaking | `YKdnI4KjsCY` | 25 Most Useful English Questions & Answers for Beginners | 161 | 10 |
-| 76 | ✅ | Speaking | `MVw7tKj-keg` | Shadow Real English With Me \| Easy Speaking Practice about my Daily Life | 325 | 1 |
-| 77 | ✅ | Speaking | `p8MgSH-0G8c` | Stop Saying This When You Introduce Yourself (A1-B2) | 311 | 25 |
-| 78 | ✅ | Listening | `JcqSO5Ofnsc` | Start Thinking in English (practice) \| Easy Listening | 368 | 1 |
-| 79 | ✅ | Daily Life | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 470 | 27 |
-| 80 | ✅ | Listening | `olIjQhtDKLY` | Think in English for Beginners \| Easy Listening Practice | 253 | 7 |
-| 81 | ✅ | Listening | `VtWeP6InJGk` | Think in English Faster \| Intermediate/Advanced | 395 | 4 |
-| 82 | ✅ | Speaking | `cqSSuYojAfY` | Speak With Me and Shadow to Improve Your English | 507 | 5 |
-| 83 | ✅ | Speaking | `u3K80xEDj68` | English Shadowing \| Copy Me and Improve Your Speaking | 463 | 1 |
+| 73 | ✅ | Vlog | `xmsXFQxWcG8` | A Day in Indonesia \| Comprehensible Input Vlog | 464 | — |
+| 74 | ✅ | Stories | `e0H-nCR3ypo` | Real-Life English Stories From Native Speakers \| A1–B2 Listening Practice | 243 | — |
+| 75 | ✅ | Speaking | `YKdnI4KjsCY` | 25 Most Useful English Questions & Answers for Beginners | 161 | 2 |
+| 76 | ✅ | Speaking | `MVw7tKj-keg` | Shadow Real English With Me \| Easy Speaking Practice about my Daily Life | 325 | — |
+| 77 | ✅ | Speaking | `p8MgSH-0G8c` | Stop Saying This When You Introduce Yourself (A1-B2) | 311 | 47 |
+| 78 | ✅ | Listening | `JcqSO5Ofnsc` | Start Thinking in English (practice) \| Easy Listening | 368 | — |
+| 79 | ✅ | Daily Life | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 470 | 32 |
+| 80 | ✅ | Listening | `olIjQhtDKLY` | Think in English for Beginners \| Easy Listening Practice | 253 | 5 |
+| 81 | ✅ | Listening | `VtWeP6InJGk` | Think in English Faster \| Intermediate/Advanced | 395 | 1 |
+| 82 | ✅ | Speaking | `cqSSuYojAfY` | Speak With Me and Shadow to Improve Your English | 507 | — |
+| 83 | ✅ | Speaking | `u3K80xEDj68` | English Shadowing \| Copy Me and Improve Your Speaking | 463 | — |
 | 84 | ✅ | Speaking | `LnWGGJH7Qf0` | Easy English Shadowing \| Copy Me, Speak More Clearly | 314 | — |
-| 85 | ✅ | Speaking | `SK0bkQXyTj8` | Easy English Shadowing Copy Me and Speak Better | 546 | 2 |
-| 86 | ✅ | Speaking | `oD1smJjawsA` | If You Understand This Conversation, Your English Is Great | 732 | 5 |
-| 87 | ✅ | Listening | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 572 | 6 |
-| 88 | ✅ | Listening | `9Ca1P0xuytw` | Slow English Podcast #3 \| My trip to Thailand | 443 | 3 |
-| 89 | ✅ | Speaking | `FO-4eJwv1iE` | Learn Real English Naturally the Easy Way | 830 | 8 |
-| 90 | ✅ | Listening | `HQTRtjyWyPY` | Slow English Podcast #2 \| Clear, slow, natural English (Shadowing) | 245 | 1 |
-| 91 | ✅ | Speaking | `NW-n7gNBBEk` | Speak Along Real Life English Comprehensible Input | 430 | 2 |
-| 92 | ✅ | Speaking | `R0BaGXVG29o` | Speak English With Me Real-Life Comprehensible Input | 435 | 2 |
-| 93 | ✅ | Listening | `b9OVPcW1gfY` | Slow English Podcast #1 \| Listen and learn clear, slow, natural English | 158 | 2 |
-| 94 | ✅ | Speaking | `pStPM6rMj10` | The Easiest Way to Learn Real English Naturally | 660 | 4 |
-| 95 | ✅ | Speaking | `uHbYwDXIl04` | Speak English With Me This Christmas | 515 | 8 |
-| 96 | ✅ | Speaking | `hsL5BTWD_wg` | Speak English With Me around the City | 564 | 9 |
-| 97 | ✅ | Speaking | `N3UPBztxcUo` | Speak English With Me While I Pack | 306 | 2 |
-| 98 | ✅ | Speaking | `CKfziSGU2-E` | Learn English Naturally Around The House With Comprehensible Input | 449 | 2 |
-| 99 | ✅ | Speaking | `gLdgEYAxJ8A` | Learn English Naturally at the Grocery Store (Real-Life English) | 273 | 1 |
-| 100 | ✅ | Listening | `Hsr6p18pyW8` | EASY English Listening Practice for Beginners | 551 | 15 |
-| 101 | ✅ | Listening | `K7ek9sYHV8U` | Learn English Naturally with Real-Life Comprehensible Input | 413 | 3 |
-| 102 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | 26 |
-| 103 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | 4 |
-| 104 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | 26 |
-| 105 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | 16 |
-| 106 | ✅ | Listening | `q29Gn4gQfxE` | Intermediate English Listening Practice (Comprehensible Input) | 169 | 2 |
-| 107 | ✅ | Listening | `bDoE4JI0DBg` | Learn English the EASY way (comprehensible input) | 310 | 10 |
-| 108 | ✅ | Listening | `e-u86nHJAb0` | Intermediate English \| Car Vocabulary You'll Actually Use | 234 | 1 |
+| 85 | ✅ | Speaking | `SK0bkQXyTj8` | Easy English Shadowing Copy Me and Speak Better | 546 | — |
+| 86 | ✅ | Speaking | `oD1smJjawsA` | If You Understand This Conversation, Your English Is Great | 732 | — |
+| 87 | ✅ | Listening | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 572 | 20 |
+| 88 | ✅ | Listening | `9Ca1P0xuytw` | Slow English Podcast #3 \| My trip to Thailand | 443 | — |
+| 89 | ✅ | Speaking | `FO-4eJwv1iE` | Learn Real English Naturally the Easy Way | 830 | — |
+| 90 | ✅ | Listening | `HQTRtjyWyPY` | Slow English Podcast #2 \| Clear, slow, natural English (Shadowing) | 245 | — |
+| 91 | ✅ | Speaking | `NW-n7gNBBEk` | Speak Along Real Life English Comprehensible Input | 430 | — |
+| 92 | ✅ | Speaking | `R0BaGXVG29o` | Speak English With Me Real-Life Comprehensible Input | 435 | — |
+| 93 | ✅ | Listening | `b9OVPcW1gfY` | Slow English Podcast #1 \| Listen and learn clear, slow, natural English | 158 | — |
+| 94 | ✅ | Speaking | `pStPM6rMj10` | The Easiest Way to Learn Real English Naturally | 660 | — |
+| 95 | ✅ | Speaking | `uHbYwDXIl04` | Speak English With Me This Christmas | 515 | — |
+| 96 | ✅ | Speaking | `hsL5BTWD_wg` | Speak English With Me around the City | 564 | — |
+| 97 | ✅ | Speaking | `N3UPBztxcUo` | Speak English With Me While I Pack | 306 | — |
+| 98 | ✅ | Speaking | `CKfziSGU2-E` | Learn English Naturally Around The House With Comprehensible Input | 449 | — |
+| 99 | ✅ | Speaking | `gLdgEYAxJ8A` | Learn English Naturally at the Grocery Store (Real-Life English) | 273 | — |
+| 100 | ✅ | Listening | `Hsr6p18pyW8` | EASY English Listening Practice for Beginners | 551 | 10 |
+| 101 | ✅ | Listening | `K7ek9sYHV8U` | Learn English Naturally with Real-Life Comprehensible Input | 413 | — |
+| 102 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | 61 |
+| 103 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | — |
+| 104 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | 44 |
+| 105 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | 26 |
+| 106 | ✅ | Listening | `q29Gn4gQfxE` | Intermediate English Listening Practice (Comprehensible Input) | 169 | — |
+| 107 | ✅ | Listening | `bDoE4JI0DBg` | Learn English the EASY way (comprehensible input) | 310 | 13 |
+| 108 | ✅ | Listening | `e-u86nHJAb0` | Intermediate English \| Car Vocabulary You'll Actually Use | 234 | — |
 | 109 | ✅ | Listening | `FzjKocVsAqU` | 50 Action Verbs You NEED to Know in English \| Beginner English | 124 | — |
 | 110 | ✅ | Listening | `ofPPsEXbEKM` | Beginner English \| Daily Words You'll Use at Home | 290 | — |
-| 111 | ✅ | Listening | `0y4-1WIvDrI` | Intermediate English \| Live a Week in Canada & Learn English | 263 | 2 |
-| 112 | ✅ | Listening | `1Ajrg8rfUB0` | Learn English Naturally with This Vlog \| Canada, Nature & Cooking | 248 | 1 |
+| 111 | ✅ | Listening | `0y4-1WIvDrI` | Intermediate English \| Live a Week in Canada & Learn English | 263 | — |
+| 112 | ✅ | Listening | `1Ajrg8rfUB0` | Learn English Naturally with This Vlog \| Canada, Nature & Cooking | 248 | — |
 | 113 | ✅ | Listening | `Zgm7z5k77gA` | Everyday Chores & Camping Prep \| Learn Real English in Action | 226 | — |
-| 114 | ✅ | Listening | `yViqQ7LpaRc` | Daily Life in Canada \| Learn English Naturally | 180 | 1 |
-| 115 | ✅ | Listening | `sFifU1Kfru0` | Learn Real English With Me in Mexico | 204 | 1 |
+| 114 | ✅ | Listening | `yViqQ7LpaRc` | Daily Life in Canada \| Learn English Naturally | 180 | — |
+| 115 | ✅ | Listening | `sFifU1Kfru0` | Learn Real English With Me in Mexico | 204 | — |
 | 116 | ✅ | Listening | `zcwbmpmvYVk` | Learn Airport English on the Way to Mexico | 174 | 1 |
 | 117 | ✅ | Listening | `pYmTRooZcl8` | A Tour of My House & Chore Day \| Comprehensible Input English | 207 | — |
-| 118 | ✅ | Listening | `fEkavdQRdK8` | LEARN 15 English Idioms (and Sound Fluent) | 279 | 1 |
+| 118 | ✅ | Listening | `fEkavdQRdK8` | LEARN 15 English Idioms (and Sound Fluent) | 279 | — |
 | 119 | ✅ | Listening | `n2JP3mc1j2s` | Come With Me on Vacation & Learn English Naturally | 159 | — |
-| 120 | ✅ | Listening | `1YPte6apdvw` | The BEST way to learn ENGLISH Naturally at the GYM | 335 | 1 |
+| 120 | ✅ | Listening | `1YPte6apdvw` | The BEST way to learn ENGLISH Naturally at the GYM | 335 | — |
 | 121 | ✅ | Listening | `KaU7T1wOHdc` | Learn Real-life English \|\| Daily life, Cooking, Nature | 172 | — |
 | 122 | ✅ | Listening | `u3Bh78fKu0Q` | Learn English naturally while Cooking (Comprehensible Input) | 272 | — |
-| 123 | ✅ | Listening | `rQ7euQSWKGM` | Speak Like a Native NOW \| 25 Phrasal Verbs in Action | 205 | 1 |
-| 124 | ✅ | Listening | `FUyZeN2FKik` | Learn English at the Beach \| Real Phrases & Vocabulary | 106 | 1 |
+| 123 | ✅ | Listening | `rQ7euQSWKGM` | Speak Like a Native NOW \| 25 Phrasal Verbs in Action | 205 | — |
+| 124 | ✅ | Listening | `FUyZeN2FKik` | Learn English at the Beach \| Real Phrases & Vocabulary | 106 | — |
 | 125 | ✅ | Listening | `z7PH_S4x-_k` | Learn the 3000 Most Common English Words (Vlog 16) | 129 | — |
 | 126 | ✅ | Listening | `rcESd52sp9g` | Learn English While Shopping (Super Easy!) | 133 | — |
-| 127 | ✅ | Listening | `YCT3FcRnmSA` | Learn English in Nature w/ comprehensible input | 204 | 2 |
-| 128 | ✅ | Listening | `m2uOnNe8K3g` | Learn English at Home (Cooking, Daily life) w/ Comprehensible Input | 198 | 1 |
-| 129 | ✅ | Listening | `rQreJ6uvy8k` | LEARN ENGLISH Exploring the Middle of the EARTH | 243 | 1 |
+| 127 | ✅ | Listening | `YCT3FcRnmSA` | Learn English in Nature w/ comprehensible input | 204 | — |
+| 128 | ✅ | Listening | `m2uOnNe8K3g` | Learn English at Home (Cooking, Daily life) w/ Comprehensible Input | 198 | — |
+| 129 | ✅ | Listening | `rQreJ6uvy8k` | LEARN ENGLISH Exploring the Middle of the EARTH | 243 | — |
 | 130 | ✅ | Listening | `TgptXAAmKX8` | You'll NEVER Forget These English Words After This Vlog | 248 | — |
 | 131 | ✅ | Listening | `GxJXBRwm7Is` | LEARN ENGLISH Naturally while Exploring Ecuador | 151 | — |
-| 132 | ✅ | Listening | `bcuJw0fgNxo` | LEARN ENGLISH naturally while exploring the city | 212 | 3 |
-| 133 | ✅ | Listening | `FpntqqyI-R0` | Learn English (EASY) with My Morning Routine | 102 | 2 |
+| 132 | ✅ | Listening | `bcuJw0fgNxo` | LEARN ENGLISH naturally while exploring the city | 212 | — |
+| 133 | ✅ | Listening | `FpntqqyI-R0` | Learn English (EASY) with My Morning Routine | 102 | — |
 | 134 | ✅ | Listening | `adyiqxAdGpY` | LEARN ENGLISH at the mall with this Vlog | 148 | — |
-| 135 | ✅ | Listening | `Dkg-9bQm7k8` | Learn English (EASY) naturally with this VLOG | 108 | 1 |
+| 135 | ✅ | Listening | `Dkg-9bQm7k8` | Learn English (EASY) naturally with this VLOG | 108 | — |
 | 136 | ✅ | Listening | `VespH2F_Jyc` | LEARN ENGLISH naturally with this VLOG #5 | 147 | — |
 | 137 | ✅ | Listening | `bo47JoSxl1s` | The ONLY way to become fluent in ENGLISH | 70 | — |
-| 138 | ✅ | Listening | `mrQ8Aet8Ids` | LEARN ENGLISH naturally with this VLOG (road trip and daily life) | 278 | 1 |
-| 139 | ✅ | Vocabulary | `RlMR2BfljM0` | 50 Action Verbs You ACTUALLY Use Every Day | 110 | 1 |
+| 138 | ✅ | Listening | `mrQ8Aet8Ids` | LEARN ENGLISH naturally with this VLOG (road trip and daily life) | 278 | — |
+| 139 | ✅ | Vocabulary | `RlMR2BfljM0` | 50 Action Verbs You ACTUALLY Use Every Day | 110 | — |
 | 140 | ✅ | Listening | `I03-zigVvHs` | LEARN ENGLISH naturally while travelling | 102 | — |
-| 141 | ✅ | Listening | `eX_M_zjze8I` | LEARN ENGLISH naturally with this Vlog | 123 | 1 |
-| 142 | ✅ | Vocabulary | `NLEsrMms6mw` | Learn English at Home: Everyday Vocabulary & Phrases | 79 | 1 |
+| 141 | ✅ | Listening | `eX_M_zjze8I` | LEARN ENGLISH naturally with this Vlog | 123 | — |
+| 142 | ✅ | Vocabulary | `NLEsrMms6mw` | Learn English at Home: Everyday Vocabulary & Phrases | 79 | — |
 
 > ✅ = berjaya discan. Video dengan **Isu = —** bermakna tiada isu dikesan oleh semakan automatik.
 
@@ -216,1545 +248,753 @@
 ### 1. `gMc0jRygktg` — Ease Comes After Hardship \| Mufti Menk - Perth \| 2026
 
 - **Kategori:** Special · **Jumlah baris:** 318 · **Seeder:** `SpecialVideo53Seeder.php` · **Baris `video_progress_special.md`:** #8
-- **Isu:** 125 — 🔴 0 · 🟠 123 · 🔵 2
+- **Isu:** 139 — 🔴 139 · 🟠 0 · 🔵 0 · 🤖 142 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **155–259** (52 baris ditanda; BM sepadan dgn baris SELEPASNYA); baris **270–293** (11 baris ditanda; BM sepadan dgn baris SELEPASNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 140 | 15:06 | back with handsome prophets, his character, his conduct, the way he spoke, the way he addressed She says, you know what? | dengan keuntungan yang lumayan; akhlak baginda, keperibadian baginda, tutur kata dan budi bicaranya sungguh memikat hati. Khadijah berkata: | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 147 | 16:06 | I was dealing with the case And that's why I tell you, Allah, he most of us, our fathers will just say, you know what? | saya sendiri pernah mengendalikan kes tersebut. Sebab itulah saya beritahu anda, demi Allah, kebanyakan bapa kita akan berkata: 'Tahukah kamu, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 155 | 16:42 | I'm thinking, oh, how are you going to talk to this person? | saya terfikir, bagaimana hendak berbincang dengannya? Dia ada benarnya dalam satu sudut, tetapi maksud saya temuilah orang itu dahulu, anda pasti terkejut betapa mulianya keperibadian mereka! | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 26 patah, EN 12 patah; nisbah 2.2×, median video 0.9×). |
-| 155 | 16:42 | I'm thinking, oh, how are you going to talk to this person? | saya terfikir, bagaimana hendak berbincang dengannya? Dia ada benarnya dalam satu sudut, tetapi maksud saya temuilah orang itu dahulu, anda pasti terkejut betapa mulianya keperibadian mereka! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#156): padanan they, but, nombor [1]; tidak sepadan dengan EN baris ini: they, but. |
-| 161 | 17:20 | who fears Allah, not talking of culture, culture is one thing You fear Allah, at least meet the person and then say no, at | sambutlah mereka dengan penghormatan dan kemuliaan. Boleh jadi mereka lebih mulia daripada anda di sisi Allah. Suatu pengajaran indah untuk dipelajari, betul atau | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#162): padanan they; tidak sepadan dengan EN baris ini: they, neg, people. |
-| 162 | 17:29 | least meet them with honor, dignity They could be better than you in the eyes of Allah, beautiful lesson to learn, right or | salah? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 23 patah; nisbah 0.0×, median video 0.9×). |
-| 163 | 17:35 | wrong | Saya duduk di sini melihat wajah-wajah anda. Perth! Ini kali pertama saya ke Perth ini; saya pernah ke satu lagi bandar bernama Perth di muka bumi. Tahukah anda di mana | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#164): padanan I, you, nombor [1]; tidak sepadan dengan EN baris ini: I, you. |
-| 164 | 17:37 | I'm sitting here watching the faces, Perth, my first time in this Perth, I've been to another Perth on earth You know where | letaknya? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 23 patah; nisbah 0.0×, median video 0.9×). |
-| 165 | 17:44 | it is? | Australia! Saya mengambil gambar tempat ini, tertulis Perth Central Mosque (Masjid Pusat Perth). Saya amat menyukai masjid ini demi Allah; ia sungguh indah, suasananya | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 165 | 17:44 | it is? | Australia! Saya mengambil gambar tempat ini, tertulis Perth Central Mosque (Masjid Pusat Perth). Saya amat menyukai masjid ini demi Allah; ia sungguh indah, suasananya | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#166): padanan istilah Masjid; tidak sepadan dengan EN baris ini: tanda tanya. |
-| 167 | 17:53 | is amazing, the place is amazing, the sound is beautiful, the people are lovely And everything, and I see here, it says the | saya berkata: 'Demi Allah, lihatlah limpahan cahaya di atas sana!' Saya yakin ada projek cahaya yang hebat di sini, masya-Allah, penuh limpahan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#168): padanan istilah Mashallah; tidak sepadan dengan EN baris ini: people. |
-| 168 | 18:00 | light project, I say, Allah, he look at the light at the top I'm sure there's a big light project here, Mashallah, so much | nur dan keberkatan! Dan saya kongsikan sesuatu: saya menghantar foto ini kepada sahabat saya di Perth Australia dan memberitahunya: 'Jangan sangka | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#169): padanan neg; tidak sepadan dengan EN baris ini: neg, istilah Mashallah. |
-| 170 | 18:13 | it's the only Perth that you guys know on earth I found another Perth | 'Perth yang lebih baik demi Allah!' Pernahkah anda ke Perth yang satu lagi? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#171): padanan nombor [1]; tidak sepadan dengan EN baris ini: I, tanda tanya. |
-| 171 | 18:18 | A better Perth, Allah, have you been to the other one? | Sekurang-kurangnya ziarahilah dahulu sebelum menolak! Bagaimana | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 172 | 18:21 | At least meet him before you say no, how | dengan pandangan itu? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 9 patah; nisbah 0.3×, median video 0.9×). |
-| 173 | 18:25 | was that point? | Sekurang-kurangnya temuilah dahulu sebelum menolak, bukan? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 7 patah, EN 3 patah; nisbah 2.3×, median video 0.9×). |
-| 174 | 18:26 | At least meet him before you say no, right? | Pergilah ke sana dan lihatlah sendiri, masya-Allah, mungkin anda tak mahu pulang lagi! Allahu Akbar. Tidaklah, setiap Perth ada kelebihan dan kekurangannya, adakah | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 174 | 18:26 | At least meet him before you say no, right? | Pergilah ke sana dan lihatlah sendiri, masya-Allah, mungkin anda tak mahu pulang lagi! Allahu Akbar. Tidaklah, setiap Perth ada kelebihan dan kekurangannya, adakah | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 24 patah, EN 9 patah; nisbah 2.7×, median video 0.9×). |
-| 174 | 18:26 | At least meet him before you say no, right? | Pergilah ke sana dan lihatlah sendiri, masya-Allah, mungkin anda tak mahu pulang lagi! Allahu Akbar. Tidaklah, setiap Perth ada kelebihan dan kekurangannya, adakah | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#175): padanan istilah Mashallah; tidak sepadan dengan EN baris ini: want, tanda tanya. |
-| 175 | 18:28 | Go there, go and see it, Mashallah, you might never come back Allah Akbar, no, no, every Perth has its plus and minus, do | anda bersetuju? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 24 patah; nisbah 0.1×, median video 0.9×). |
-| 176 | 18:36 | you agree? | Biar saya beritahu kelebihan Perth di sana, yang menjadi kekurangan di Perth ini. Hanya satu perkara mencabar yang saya temui di sini, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 176 | 18:36 | you agree? | Biar saya beritahu kelebihan Perth di sana, yang menjadi kekurangan di Perth ini. Hanya satu perkara mencabar yang saya temui di sini, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#177): padanan I, nombor [1]; tidak sepadan dengan EN baris ini: I, you, tanda tanya. |
-| 177 | 18:37 | So let me tell you the positive of that Perth, and it is a negative of this Perth, there's only one negative here that I found | tahukah anda apakah ia? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 26 patah; nisbah 0.2×, median video 0.9×). |
-| 178 | 18:44 | You know what it is? | Waktu solat anda merentasi musim yang berbeza amat ketara perubahannya! Menjadikan satu cabaran besar untuk menyesuaikan | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 178 | 18:44 | You know what it is? | Waktu solat anda merentasi musim yang berbeza amat ketara perubahannya! Menjadikan satu cabaran besar untuk menyesuaikan | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 5 patah; nisbah 3.2×, median video 0.9×). |
-| 179 | 18:46 | The timings of your prayers in the different seasons is very, very different Making it very challenging to be able to navigate | waktu solat di Perth ini. Tetapi Perth di Australia berada di hemisfera selatan di mana terbit dan terbenam matahari tidak mempunyai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#180): padanan but, neg; tidak sepadan dengan EN baris ini: you, but, neg. |
-| 181 | 19:02 | such a big disparity like this Throughout the year, the difference is not as big as here and the weather is far better Now | di manakah anda mahu tinggal? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 5 patah, EN 24 patah; nisbah 0.2×, median video 0.9×). |
-| 181 | 19:02 | such a big disparity like this Throughout the year, the difference is not as big as here and the weather is far better Now | di manakah anda mahu tinggal? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#182): padanan you, want; tidak sepadan dengan EN baris ini: you, neg, want, tanda tanya. |
-| 184 | 19:12 | Still here, right? | Kerana inilah zon selesa anda, tepat sekali! Ini zon selesa anda. Masya-Allah, saya amat menyukai tempat ini, jujur saya katakan, saya sukakan | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 184 | 19:12 | Still here, right? | Kerana inilah zon selesa anda, tepat sekali! Ini zon selesa anda. Masya-Allah, saya amat menyukai tempat ini, jujur saya katakan, saya sukakan | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 23 patah, EN 3 patah; nisbah 7.7×, median video 0.9×). |
-| 184 | 19:12 | Still here, right? | Kerana inilah zon selesa anda, tepat sekali! Ini zon selesa anda. Masya-Allah, saya amat menyukai tempat ini, jujur saya katakan, saya sukakan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#185): padanan I, you, because, istilah Mashallah; tidak sepadan dengan EN baris ini: I, you, because, tanda tanya. |
-| 185 | 19:13 | Because it's your comfort zone, that's right It's your comfort zone, Mashallah, I love this place, I won't lie to you, I love | suasananya, jemaahnya dan alunan suaranya. Dan masya-Allah, kita agak pemalu, tetapi jika saya tinggal bersama anda | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#186): padanan we, but; tidak sepadan dengan EN baris ini: we, but, because, neg. |
-| 187 | 19:25 | for a while, the shyness would go away, Mashallah | Jadi pokok persoalan yang saya bawakan ialah: Khadijah mengambil inisiatif lalu menyampaikan hasrat meminang, dan teka apa yang berlaku? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#188): padanan I; tidak sepadan dengan EN baris ini: I, istilah Mashallah, tanda tanya. |
-| 189 | 19:35 | The proposal was accepted, who was it? | Dialah Muhammad bin Abdullah yang bakal menjadi Nabi utusan Allah! Allah memilih Khadijah radhiyallahu 'anha sebagai | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 189 | 19:35 | The proposal was accepted, who was it? | Dialah Muhammad bin Abdullah yang bakal menjadi Nabi utusan Allah! Allah memilih Khadijah radhiyallahu 'anha sebagai | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 7 patah; nisbah 2.3×, median video 0.9×). |
-| 189 | 19:35 | The proposal was accepted, who was it? | Dialah Muhammad bin Abdullah yang bakal menjadi Nabi utusan Allah! Allah memilih Khadijah radhiyallahu 'anha sebagai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#190): padanan istilah Muhammad; tidak sepadan dengan EN baris ini: tanda tanya. |
-| 190 | 19:37 | It was Muhammad ibn Abdullah to be the prophet of Allah, Allah chose Khadija Raviyallahu anna Allah chose her to be a massive | pendukung dan penenang terhebat buat suaminya. Allah memilih wanita kaya raya yang tidak perlu bimbang tentang harta. Anda tahu apabila saya bermusafir, orang bertanya: 'Syeikh, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#191): padanan I, neg, people; tidak sepadan dengan EN baris ini: I, neg, people, istilah Muhammad. |
-| 191 | 19:47 | support to her husband, Allah chose her wealthy woman, didn't need to worry You know when I travel along people say, Sheikh, | apakah pekerjaan syeikh untuk menyara hidup?' | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 22 patah; nisbah 0.3×, median video 0.9×). |
-| 193 | 19:59 | They must have asked me that question a thousand times What do you do for a living? | Dan biasanya saya sebut apa sahaja yang terlintas di fikiran, kerana apa perlunya mereka tahu? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#194): padanan because; tidak sepadan dengan EN baris ini: you, because. |
-| 194 | 20:03 | And usually I just say something, anything comes to my mind because what do they need to know? | Betul tak? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 18 patah; nisbah 0.1×, median video 0.9×). |
-| 195 | 20:09 | Right? | Hari itu saya sedang membasuh kereta, lalu ditanya: 'Apa pekerjaan anda untuk hidup?' | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#196): padanan I, you; tidak sepadan dengan EN baris ini: I, you. |
-| 197 | 20:12 | I said, I wash cars Meaning, what more do you want to know? | Ayuhlah, saya sedang basuh kereta, itu sebahagian aktiviti hidup saya. Bukannya saya cari makan dengan mencuci kereta, tetapi tiada kena-mengena | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 197 | 20:12 | I said, I wash cars Meaning, what more do you want to know? | Ayuhlah, saya sedang basuh kereta, itu sebahagian aktiviti hidup saya. Bukannya saya cari makan dengan mencuci kereta, tetapi tiada kena-mengena | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#198): padanan neg; tidak sepadan dengan EN baris ini: you, but, neg, want, tanda tanya. |
-| 198 | 20:15 | Come on, I was washing a car, it's part of my living, I'm living Not that I'm earning through that, it's good nothing to do | dengan urusan anda mahupun saya. Namun orang ramai memang sentiasa ingin tahu: 'Apa kerja anda?' | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#199): padanan you, but, people; tidak sepadan dengan EN baris ini: you, but, neg, want, people, tanda tanya. |
-| 199 | 20:21 | with you and I, but people are normally keen, what do you do for a living? | 'Orang ini pandu kereta Porsche!' Saudaraku, itu kereta sewa sahaja, jangan risau! Jangan ukur nilai hidup anda berasaskan | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 199 | 20:21 | with you and I, but people are normally keen, what do you do for a living? | 'Orang ini pandu kereta Porsche!' Saudaraku, itu kereta sewa sahaja, jangan risau! Jangan ukur nilai hidup anda berasaskan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#200): padanan neg; tidak sepadan dengan EN baris ini: I, but, neg, tanda tanya. |
-| 200 | 20:24 | This guy is driving a Porsche, brother it's a rented car, don't worry Don't base your thoughts on your life, on somebody else's | harta kepunyaan orang lain yang belum tentu milik hakiki mereka. Saya selalu berpesan tentang media sosial: anda membandingkan hidup anda dengan individu yang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#201): padanan they, people; tidak sepadan dengan EN baris ini: they, people. |
-| 201 | 20:32 | belongings, they may not be I always speak about social media and I say you are comparing your life to another person who | sebenarnya tidak wujud, kerana segalanya disunting dan diletakkan penapis (filter)! Mereka sebenarnya jauh lebih murung daripada anda, namun anda berkata 'aku mahu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#202): padanan because, want; tidak sepadan dengan EN baris ini: they, but, because, want, people. |
-| 202 | 20:40 | doesn't exist because there is all photoshopped and filtered They are more depressed than you are and you're saying I want | hidup seperti ini'. Kemudian apabila anda mengalami depresi anda hairan mengapa, padahal anda yang berdoa ingin hidup seperti orang itu! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#203): padanan people; tidak sepadan dengan EN baris ini: I, they, because, neg, people. |
-| 203 | 20:47 | to be like this Then when you get depressed you're wondering why, but you said Allah I want to be like this person You don't | Anda tidak tahu bahawa insan itu sedang tertekan dan hidup berpura-pura di sebalik penapis kamera; rupa asal mereka pun tidak sama seperti yang dipaparkan! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#204): padanan they; tidak sepadan dengan EN baris ini: I, you, they, but, want, people. |
-| 204 | 20:53 | even know that person is depressed and they are living a filtered life, they don't even look like what they claim to look | Demi Allah, tahukah anda fungsi pengecaman wajah pada telefon pintar? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#205): padanan you; tidak sepadan dengan EN baris ini: you, they, neg, people, tanda tanya. |
-| 205 | 21:00 | like So, Allah, you know you have facial recognition on the phone? | Kadangkala telefon itu sendiri tidak dapat mengecam wajah mereka! Semoga Allah melindungi kita semua. Maksud saya, marilah kita bersyukur dan berbahagia dengan diri kita, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 205 | 21:00 | like So, Allah, you know you have facial recognition on the phone? | Kadangkala telefon itu sendiri tidak dapat mengecam wajah mereka! Semoga Allah melindungi kita semua. Maksud saya, marilah kita bersyukur dan berbahagia dengan diri kita, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#206): padanan I, we, they, neg; tidak sepadan dengan EN baris ini: I, you, we, they, neg, tanda tanya. |
-| 206 | 21:05 | The phone doesn't even recognize them sometimes, they Allah protect all of us All I mean is let's be happy with who we are, | berbahagia dengan apa yang kita miliki dan nikmati; Allah telah melimpahkan rahmat kepada anda. Semuanya rezeki. Khadijah radhiyallahu 'anha telah membiayai perjuangan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#207): padanan you; tidak sepadan dengan EN baris ini: I, you, they, neg. |
-| 207 | 21:12 | let's be happy with what we have and what we hold, Allah has blessed you It's a blessing, so Khadija, Allah who was financing | Nabi sallallahu 'alaihi wasallam pada suatu fasa. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 24 patah; nisbah 0.3×, median video 0.9×). |
-| 208 | 21:19 | the Prophet peace be upon him at one stage | Menurut riwayat, beliau telah pun bernikah dengan baginda selama 15 tahun sebelum fasa Kenabian. Itu tempoh yang sangat panjang! Jika seseorang | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 21 patah, EN 9 patah; nisbah 2.3×, median video 0.9×). |
-| 208 | 21:19 | the Prophet peace be upon him at one stage | Menurut riwayat, beliau telah pun bernikah dengan baginda selama 15 tahun sebelum fasa Kenabian. Itu tempoh yang sangat panjang! Jika seseorang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#209): padanan nombor [15]; tidak sepadan dengan EN baris ini: nombor [1]≠[15]. |
-| 209 | 21:23 | She was already married to him according to the narrations for 15 years before Prophethood That's a lifetime man, if someone | bertanya berapa lama usia perkahwinan anda dan dijawab 15 tahun, itu membuktikan ikatan yang kukuh dan kestabilan rumah tangga yang utuh, masya-Allah. Ada | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#210): padanan you, istilah Mashallah; tidak sepadan dengan EN baris ini: you. |
-| 211 | 21:37 | got children and these are the children And so on Mashallah it's a sign of great stability, this man comes and says, oh people | aku memberi peringatan tentang azab sesudah mati jika kalian tidak kembali kepada Allah dan meninggalkan amalan buruk!' Pada masa itu apakah | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#212): padanan I, you, neg; tidak sepadan dengan EN baris ini: I, you, neg, people, istilah Mashallah. |
-| 211 | 21:37 | got children and these are the children And so on Mashallah it's a sign of great stability, this man comes and says, oh people | aku memberi peringatan tentang azab sesudah mati jika kalian tidak kembali kepada Allah dan meninggalkan amalan buruk!' Pada masa itu apakah | 🔵 Rendah | Istilah 'Mashallah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 212 | 21:43 | I want to warn you of a punishment after you die If you don't turn to Allah and leave your bad ways and habits, what were | yang sedang mereka lakukan? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 26 patah; nisbah 0.2×, median video 0.9×). |
-| 212 | 21:43 | I want to warn you of a punishment after you die If you don't turn to Allah and leave your bad ways and habits, what were | yang sedang mereka lakukan? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#213): padanan they; tidak sepadan dengan EN baris ini: I, you, they, neg, want, tanda tanya. |
-| 213 | 21:51 | they doing? | Mereka melakukan segala kejahatan dan kerosakan yang tercatat dalam kitab! Segala keburukan dilakukan, dinamakan zaman Jahiliah, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 215 | 22:00 | the period of ignorance and darkness They were doing all nonsense and Allah says, come out of this, come out of it Allah says, | mengutuskan Rasul dan berfirman: | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 24 patah; nisbah 0.2×, median video 0.9×). |
-| 216 | 22:08 | sin to messenger and Allah says, | Allah berfirman: | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 6 patah; nisbah 0.3×, median video 0.9×). |
-| 218 | 22:18 | indeed | Allah telah mengurniakan nikmat agung kepada orang beriman dengan mengutus seorang Rasul dari kalangan mereka.' Apakah bentuk nikmat itu? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#219): padanan they; tidak sepadan dengan EN baris ini: they, people, tanda tanya. |
-| 219 | 22:20 | Allah favoured the believers by sending to them a messenger From among them, what was the favor? | Seorang pembimbing yang datang mengajar anda cara hidup dan memandu jalan keselamatan! Kadangkala saya melawat sesetengah komuniti dan saya dapati | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 219 | 22:20 | Allah favoured the believers by sending to them a messenger From among them, what was the favor? | Seorang pembimbing yang datang mengajar anda cara hidup dan memandu jalan keselamatan! Kadangkala saya melawat sesetengah komuniti dan saya dapati | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#220): padanan I, you; tidak sepadan dengan EN baris ini: I, you, they, tanda tanya. |
-| 222 | 22:44 | no morals, no values And they don't hold themselves on a level that you and I would consider beautiful, amazing, helpful and | yang kita sanjungi. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 22 patah; nisbah 0.1×, median video 0.9×). |
-| 223 | 22:56 | so on | Maka kita bersyukur kepada Allah atas nikmat ini. Namun lihatlah junjungan Rasulullah, tatkala Allah memerintahkan baginda berdakwah kepada kaumnya, mereka terus menuduh | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#224): padanan we, they, but; tidak sepadan dengan EN baris ini: we, they, but. |
-| 224 | 22:58 | So we thank Allah, Allah favoured us, but look at the messenger, the minute Allah tells him, talk to your people, they said | baginda seorang pendusta! Selama 40 tahun baginda terkenal jujur dan amanah, tiba-tiba pada usia 40 tahun digelar pendusta, dituduh mengejar wang, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#225): padanan nombor [40]; tidak sepadan dengan EN baris ini: you, we, they, but, people. |
-| 226 | 23:15 | after wealth and he's after women and he's after whatever And he's after, he was the most handsome, he was the most handsome | Tetapi siapakah yang mampu melihat kebenaran itu? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 23 patah; nisbah 0.3×, median video 0.9×). |
-| 226 | 23:15 | after wealth and he's after women and he's after whatever And he's after, he was the most handsome, he was the most handsome | Tetapi siapakah yang mampu melihat kebenaran itu? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#227): padanan but; tidak sepadan dengan EN baris ini: but, tanda tanya. |
-| 227 | 23:24 | But who could see that? | Tahukah anda seperti yang saya katakan di Glasgow tempoh hari, adakah anda mendengar ceramah tersebut? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 15 patah, EN 5 patah; nisbah 3.0×, median video 0.9×). |
-| 227 | 23:24 | But who could see that? | Tahukah anda seperti yang saya katakan di Glasgow tempoh hari, adakah anda mendengar ceramah tersebut? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#228): padanan I, you; tidak sepadan dengan EN baris ini: I, you, but. |
-| 229 | 23:29 | Some of you might have heard the talk, the topic of the talk is are the men of Glasgow, the most handsome, that's the topic | Jadi saya ke Glasgow dan melihat para lelakinya yang kacak, masya-Allah, rupa paras yang elok. Penuh keceriaan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#230): padanan I, istilah Mashallah; tidak sepadan dengan EN baris ini: I, you. |
-| 230 | 23:35 | of the talk So I went into Glasgow and see all these handsome men, Mashallah, guys good looking, Mashallah, I am the love | Maka saya katakan lelaki Glasgow agak tampan, tetapi lelaki di Perth ini pun tidak kurang hebatnya, alhamdulillah! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#231): padanan neg; tidak sepadan dengan EN baris ini: but, neg, istilah Mashallah. |
-| 231 | 23:42 | So I said you know what, the men of Glasgow are quite good looking, by the way Perth not too bad, Hamdulillah | Dan apakah sebenarnya erti ketampanan dan kecantikan? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 22 patah; nisbah 0.3×, median video 0.9×). |
-| 232 | 23:50 | And what is handsomeness and beauty? | 'Kecantikan terletak pada pandangan mata yang memandang.' Rezeki seorang mungkin racun buat yang lain, ayuh katakanlah: 'Racun!' Dari manakah asal saudara? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 23 patah, EN 6 patah; nisbah 3.8×, median video 0.9×). |
-| 233 | 23:54 | Beauty lies in the eyes of, they beholder One man's meat is another man's, come on say it Poison, where are you from brother? | 'Gambia!' Saya dari Zimbabwe, tidaklah terlalu jauh, sebab itulah kita faham peribahasa racun itu! Mereka di sini mungkin belum tahu, atau | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 233 | 23:54 | Beauty lies in the eyes of, they beholder One man's meat is another man's, come on say it Poison, where are you from brother? | 'Gambia!' Saya dari Zimbabwe, tidaklah terlalu jauh, sebab itulah kita faham peribahasa racun itu! Mereka di sini mungkin belum tahu, atau | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#234): padanan we, neg; tidak sepadan dengan EN baris ini: you, we, they, because, neg, tanda tanya. |
-| 234 | 24:06 | Gambia, I come from Zimbabwe, not too far, that's why we know that it's poison These people don't know, or maybe they were | mereka terlalu pemalu dan tidak mahu meracuni kita! Namun apa pun, ia benar: apa yang elok pada pandangan anda, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#235): padanan you, but, want; tidak sepadan dengan EN baris ini: I, you, but, want, people. |
-| 235 | 24:12 | too shy, they didn't want to poison us But nonetheless, it's true, what's good for you? | orang lain mungkin menggemari perkara yang berbeza. Jika anda singgah di kafe HD berdekatan sini baru-baru ini, adakah bila memesan menu, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 236 | 24:18 | Someone else might like something else, if you entered into HD lately, round the corner from here, when you order, do you | anda semua memesan hidangan yang serupa? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 22 patah; nisbah 0.3×, median video 0.9×). |
-| 238 | 24:25 | No? | Seseorang memesan hidangan ini, seorang lagi memesan itu. Saya boleh bacakan menu itu kerana sebentar tadi saya membacanya, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 238 | 24:25 | No? | Seseorang memesan hidangan ini, seorang lagi memesan itu. Saya boleh bacakan menu itu kerana sebentar tadi saya membacanya, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#239): padanan I, because; tidak sepadan dengan EN baris ini: I, because, neg, tanda tanya. |
-| 239 | 24:26 | One order is this, one order is that, the other one orders, I can read out the menu for you because a few moments ago I read | maklumlah sebagai penghafal al-Quran, ingatan kita masih tajam untuk mengingati beberapa menu dan harga-harganya sekali, masya-Allah! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#240): padanan we, istilah Quran; tidak sepadan dengan EN baris ini: I, you, we, because. |
-| 241 | 24:36 | as well, Mashallah But nonetheless, everyone orders different because that's how Allah made you So Subhanallah, here up in | tatkala Nabi utusan Allah tampil memberi peringatan dan mengajak mereka menyembah Allah Yang Maha Esa, | 🔵 Rendah | Istilah 'Mashallah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 244 | 25:04 | give you a few examples Try not to dress this way or try not to do this or that, what do they say? | 'Jangan hakimi aku, Allah tahu isi hatiku!' Wahai saudaraku, janganlah cepat berkata begitu. Saya bukan menghukum anda, saya menasihati anda! Ada jurang perbezaan besar | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 244 | 25:04 | give you a few examples Try not to dress this way or try not to do this or that, what do they say? | 'Jangan hakimi aku, Allah tahu isi hatiku!' Wahai saudaraku, janganlah cepat berkata begitu. Saya bukan menghukum anda, saya menasihati anda! Ada jurang perbezaan besar | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#245): padanan I; tidak sepadan dengan EN baris ini: I, they, tanda tanya. |
-| 245 | 25:13 | Don't judge me, Allah knows my heart O brother, don't say don't judge me, I'm not judging you, I'm advising you, big difference | antara menghakimi dengan menasihati. Menghakimi bermaksud saya datang ke masjid dan mengumumkan: 'Tuan-tuan, saudara Muhammad ini...' Saya teringat sebuah komuniti, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#246): padanan istilah Muhammad, istilah Masjid; tidak sepadan dengan EN baris ini: you, neg. |
-| 246 | 25:21 | Between judging means I'll come to the mosque and make an announcement, guys, brother Muhammad, I remember there's a community | saya tidak mahu sebut lokasinya kerana ceramah ini akan didengar kelak. Ada sebuah komuniti di Afrika di mana | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#247): padanan because, neg, want; tidak sepadan dengan EN baris ini: because, neg, want, istilah Muhammad, istilah Masjid. |
-| 249 | 25:42 | know the brother there, he drinks every weekend, brother, stand up and tell us How is it to drink alcohol when you go to the | dan pub? Apa perasaan kamu?' | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 25 patah; nisbah 0.2×, median video 0.9×). |
-| 250 | 25:50 | club and pub, how do you feel? | Lelaki itu tergamam dan kelu seraya berkata: 'Ya Allah, apa yang sedang menimpa aku ini?!' | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 7 patah; nisbah 2.3×, median video 0.9×). |
-| 251 | 25:51 | And the guy is just saying, oh no, man, shucks, what just happened? | Itulah yang dinamakan menghukum dan mengaibkan seseorang secara terang-terangan! Tetapi demi Allah perkara itu benar-benar berlaku dalam masyarakat dan kami terpaksa campur tangan | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 251 | 25:51 | And the guy is just saying, oh no, man, shucks, what just happened? | Itulah yang dinamakan menghukum dan mengaibkan seseorang secara terang-terangan! Tetapi demi Allah perkara itu benar-benar berlaku dalam masyarakat dan kami terpaksa campur tangan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#252): padanan we, but; tidak sepadan dengan EN baris ini: we, but, neg, tanda tanya. |
-| 252 | 25:55 | That's now judging someone, that's called belittling someone But I swear it has happened in the community and we've got involved | pada masa dahulu. Imam itu ditegur: 'Ketahuilah, para jemaah tidak lagi mahu hadir ke masjid ini kerana | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#253): padanan because, neg, istilah Masjid; tidak sepadan dengan EN baris ini: I, we, but, because, neg, want. |
-| 255 | 26:13 | guys are not married Tell us how you felt while you were walking, could you feel the heat of Jahannam, etc. | Bertenanglah, bersabarlah! Itu bukan cara dakwah; itu tindakan menghukum, mengaibkan dan menjauhkan orang daripada agama! | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#256): padanan people; tidak sepadan dengan EN baris ini: you, we, people. |
-| 258 | 26:31 | know what, just think of one, I might be wrong, I might be worse than you in a few things But perhaps I can give you one good | kata nasihat buat kebaikan bersama.' Itu tidak salah sama sekali! Namun yang rugi adalah mereka yang terus membentak: 'Jangan hakimi aku!' Jangan begitu, muhasabahlah | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#259): padanan they, neg; tidak sepadan dengan EN baris ini: you, they, neg. |
-| 259 | 26:37 | word of advice and then you give it to them There's nothing wrong, but the losers are those who say don't judge me No, think | diri sendiri dan jangan bertindak melulu. Kerana kaum kafir Quraisy dahulu bertindak sedemikian rupa apabila Rasulullah sallallahu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#260): padanan because; tidak sepadan dengan EN baris ini: I, you, they, but, because. |
-| 262 | 26:58 | guy is a liar, he's a magician, he's after this and no It was a proper message, those who accepted it up to today, we hear | nama-nama mulia mereka seraya melafazkan: Radhiyallahu 'anhum! Begitu tinggi darjat mereka diangkat. Sahabat-sahabat rapat baginda sallallahu 'alaihi wasallam, siapakah | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#261): padanan they; tidak sepadan dengan EN baris ini: we, they, neg. |
-| 263 | 27:05 | their names and we say, Rati Allahu anna That's how high they became, the friends of the Prophet Salallahu alaikum, who were | mereka? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 22 patah; nisbah 0.0×, median video 0.9×). |
-| 265 | 27:13 | Can I tell you who they were? | Abu Bakar radhiyallahu 'anhu, Ali, Uthman; mereka inilah sahabat karib Nabi sallallahu 'alaihi wasallam sebelum fasa Kenabian lagi. Sebaik | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 265 | 27:13 | Can I tell you who they were? | Abu Bakar radhiyallahu 'anhu, Ali, Uthman; mereka inilah sahabat karib Nabi sallallahu 'alaihi wasallam sebelum fasa Kenabian lagi. Sebaik | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 7 patah; nisbah 2.7×, median video 0.9×). |
-| 270 | 27:43 | That's who they were Allah gave them good news of paradise | Masya-Allah, tabarakallah! Selepas itu, apakah yang berlaku? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#271): padanan istilah Mashallah; tidak sepadan dengan EN baris ini: they, tanda tanya. |
-| 271 | 27:49 | MashaAllah, TabarakAllah So, after that what happened? | Ujian yang perit melanda; mereka memerangi baginda dan memulaukan Bani Hasyim di Syi'ib Abi Talib. Mereka mengenakan sekatan ekonomi dan memboikot | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 271 | 27:49 | MashaAllah, TabarakAllah So, after that what happened? | Ujian yang perit melanda; mereka memerangi baginda dan memulaukan Bani Hasyim di Syi'ib Abi Talib. Mereka mengenakan sekatan ekonomi dan memboikot | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 21 patah, EN 7 patah; nisbah 3.0×, median video 0.9×). |
-| 271 | 27:49 | MashaAllah, TabarakAllah So, after that what happened? | Ujian yang perit melanda; mereka memerangi baginda dan memulaukan Bani Hasyim di Syi'ib Abi Talib. Mereka mengenakan sekatan ekonomi dan memboikot | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#270): padanan they; tidak sepadan dengan EN baris ini: they, istilah Mashallah, tanda tanya. |
-| 274 | 28:16 | on them, help them and support them Because it, the Qafar of Koresh used to harm them In their families, there might be people | yang meminggirkan, mengusir dan menyusahkan hidup mereka. Dan di sini anda sebagai Muslim sejak lahir, janganlah pula bersikap dingin dan acuh tak acuh | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#275): padanan you, neg; tidak sepadan dengan EN baris ini: you, because, neg, people. |
-| 277 | 28:39 | towards those who are reverts in particular is a teaching of Islam One uncle comes to me and says, you know my daughter has | lamaran daripada seorang pemuda yang solat bersama saya lima waktu di masjid, tetapi dia seorang mualaf.' Saya bertanya: 'Mengapa pak cik kata TETAPI | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#278): padanan but, nombor [5]; tidak sepadan dengan EN baris ini: you, but, nombor [1]≠[5]. |
-| 278 | 28:46 | a proposal from a guy who prays with me five times a day in the must -cheat But he's a revered I said, why do you say but | dia seorang mualaf?' | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 28 patah; nisbah 0.1×, median video 0.9×). |
-| 280 | 28:53 | What's the butthole about? | Saya kata: 'Pak cik sendiri beritahu dia solat lima waktu berjemaah, terimalah lamarannya!' Dia berdalih: 'Dia mualaf, saya sukar terima | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 280 | 28:53 | What's the butthole about? | Saya kata: 'Pak cik sendiri beritahu dia solat lima waktu berjemaah, terimalah lamarannya!' Dia berdalih: 'Dia mualaf, saya sukar terima | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 21 patah, EN 4 patah; nisbah 5.2×, median video 0.9×). |
-| 280 | 28:53 | What's the butthole about? | Saya kata: 'Pak cik sendiri beritahu dia solat lima waktu berjemaah, terimalah lamarannya!' Dia berdalih: 'Dia mualaf, saya sukar terima | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#281): padanan I, nombor [5]; tidak sepadan dengan EN baris ini: I, tanda tanya. |
-| 283 | 29:09 | these asher, all of the sahab are reverts Do you know that? | 'Mereka semua melafazkan kalimah syahadah dan memeluk Islam. Mereka bukan dilahirkan Muslim sebelum itu!' | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 283 | 29:09 | these asher, all of the sahab are reverts Do you know that? | 'Mereka semua melafazkan kalimah syahadah dan memeluk Islam. Mereka bukan dilahirkan Muslim sebelum itu!' | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#284): padanan neg; tidak sepadan dengan EN baris ini: you, neg, tanda tanya. |
-| 284 | 29:11 | They all uttered the Shahada, came into Islam They were not Muslims before | Pak cik itu terdiam kaku kerana kata-kata saya itu benar-benar menusuk sanubarinya sejurus kemudian. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#285): padanan I, because; tidak sepadan dengan EN baris ini: I, they, because, neg. |
-| 287 | 29:30 | know what best thing ever, this guy is amazing | Syukur kepada Allah, beliau memberi peluang kerana Allah SWT, dan pemuda itu terbukti seorang saudara seagama yang amat berbudi pekerti. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 20 patah, EN 9 patah; nisbah 2.2×, median video 0.9×). |
-| 288 | 29:34 | Thank you all, gave him a chance for the sake of Allah And he's amazing, he's a beautiful brother | Sekarang mari saya kembali kepada mukadimah saya tadi kerana masa kian mencemburui kita. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#289): padanan I, because; tidak sepadan dengan EN baris ini: I, you, we, because. |
-| 290 | 29:46 | When the challenges came, there was a year where the biggest number of disasters happened Or should I say the saddest point | dalam lembaran sirah Nabi sallallahu 'alaihi wasallam; bukan kesedihan yang mempersoalkan takdir Allah, tetapi kesedihan fitrah insani. Apabila musibah melanda dan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#291): padanan but, neg; tidak sepadan dengan EN baris ini: I, but, neg. |
-| 291 | 29:57 | in the life of the Prophet of As -Sallam, not a sadness of questioning Allah but a human sadness When something happens and | air mata mengalir, saya bukan menangis kerana mempertikaikan ketentuan Allah: 'Mengapa aku?' | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#292): padanan I, because; tidak sepadan dengan EN baris ini: I, but, because, tanda tanya. |
-| 292 | 30:05 | I cry, I'm not crying because I don't like Allah or I want to question Allah, why me? | Tidak, saya menangis kerana saya seorang manusia biasa; saya merindui insan tersayang yang telah pergi atau sedih atas kehilangan yang menimpa. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 292 | 30:05 | I cry, I'm not crying because I don't like Allah or I want to question Allah, why me? | Tidak, saya menangis kerana saya seorang manusia biasa; saya merindui insan tersayang yang telah pergi atau sedih atas kehilangan yang menimpa. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#293): padanan people; tidak sepadan dengan EN baris ini: want, people, tanda tanya. |
-| 293 | 30:10 | No I'm crying because I'm a human, I'm going to miss the person who passed away or perhaps something happened It's a loss, | Saya berduka, dan menangis itu fitrah insan. Selagi tangisan itu membawa jiwa anda semakin dekat kepada Allah, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#294): padanan you; tidak sepadan dengan EN baris ini: I, you, because, neg, people. |
-| 297 | 30:37 | way What happened? | dengan cara yang amat buruk. Dan apakah yang berlaku selepas itu? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 3 patah; nisbah 3.7×, median video 0.9×). |
+| 155 | 16:42 | I'm thinking, oh, how are you going to talk to this person? | saya terfikir, bagaimana hendak berbincang dengannya? Dia ada benarnya dalam satu sudut, tetapi maksud saya temuilah orang itu dahulu, anda pasti terkejut betapa mulianya keperibadian mereka! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 156 | 16:45 | He's right in one way, but all I'm saying is meet the person, you'll be surprised how amazing they are You'll be surprised | Belajarlah memberi peluang kepada orang lain. Apabila pinangan tiba, anda boleh menolak, tetapi bersemukalah dahulu secara beradab. Kenalilah mereka, barangkali | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 157 | 16:51 | how to give people a chance, a proposal comes in, you may say no, but first meet them, that's your duty Meet them, they could | mereka insan yang Allah utuskan untuk mengubah hidup anda ke arah kebaikan, tetapi anda terus menolaknya mentah-mentah! Kemudian anda mengeluh tiada jodoh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 158 | 16:58 | be someone Allah sent in order to change your lives positively, and you just kick them out And then you complain, no proposal, | tiada pinangan. Allah berfirman: 'Lihatlah, Aku telah hantarkan insan terbaik buatmu, tetapi kamu menolaknya, selamat tinggal!' Ia boleh berlaku. Jadi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 159 | 17:06 | no proposal, Allah says, look, I sent you the best of the lot, you kick them out, good bye It can happen, it's possible, so | apa yang saya pesankan hari ini, apabila Allah mengirimkan rezeki kepada anda, sekalipun bukan sekadar pinangan, jika insan itu bermaruah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 160 | 17:12 | all I am teaching you today, when Allah sends some sustenance to you Even if it's not a good proposal, an honorable person | dan bertakwa kepada Allah—bukan soal adat budaya semata-mata kerana adat hal lain—jika takutkan Allah, temuilah orang itu sebelum menolak, sekurang-kurangnya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 161 | 17:20 | who fears Allah, not talking of culture, culture is one thing You fear Allah, at least meet the person and then say no, at | sambutlah mereka dengan penghormatan dan kemuliaan. Boleh jadi mereka lebih mulia daripada anda di sisi Allah. Suatu pengajaran indah untuk dipelajari, betul atau | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 162 | 17:29 | least meet them with honor, dignity They could be better than you in the eyes of Allah, beautiful lesson to learn, right or | salah? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 163 | 17:35 | wrong | Saya duduk di sini melihat wajah-wajah anda. Perth! Ini kali pertama saya ke Perth ini; saya pernah ke satu lagi bandar bernama Perth di muka bumi. Tahukah anda di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 164 | 17:37 | I'm sitting here watching the faces, Perth, my first time in this Perth, I've been to another Perth on earth You know where | letaknya? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 165 | 17:44 | it is? | Australia! Saya mengambil gambar tempat ini, tertulis Perth Central Mosque (Masjid Pusat Perth). Saya amat menyukai masjid ini demi Allah; ia sungguh indah, suasananya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 166 | 17:46 | Australia, I took a photo of this, it says Perth Central Mosque, I love the must -cheat Allah, it's beautiful, the ambience | menakjubkan, tempatnya mempesonakan, kualiti bunyinya merdu, para jemaahnya ramah dan segalanya serba indah. Dan saya lihat di sini tertulis 'Projek Cahaya' (The Light Project), | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 167 | 17:53 | is amazing, the place is amazing, the sound is beautiful, the people are lovely And everything, and I see here, it says the | saya berkata: 'Demi Allah, lihatlah limpahan cahaya di atas sana!' Saya yakin ada projek cahaya yang hebat di sini, masya-Allah, penuh limpahan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 168 | 18:00 | light project, I say, Allah, he look at the light at the top I'm sure there's a big light project here, Mashallah, so much | nur dan keberkatan! Dan saya kongsikan sesuatu: saya menghantar foto ini kepada sahabat saya di Perth Australia dan memberitahunya: 'Jangan sangka | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 169 | 18:06 | of light and goodness And I can tell you something, I'm sending the picture to my friend in Perth and telling him, don't think | hanya Perth kalian sahaja yang wujud di bumi. Aku telah temui satu lagi Perth (di Scotland)!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 170 | 18:13 | it's the only Perth that you guys know on earth I found another Perth | 'Perth yang lebih baik demi Allah!' Pernahkah anda ke Perth yang satu lagi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 171 | 18:18 | A better Perth, Allah, have you been to the other one? | Sekurang-kurangnya ziarahilah dahulu sebelum menolak! Bagaimana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 172 | 18:21 | At least meet him before you say no, how | dengan pandangan itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 173 | 18:25 | was that point? | Sekurang-kurangnya temuilah dahulu sebelum menolak, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 174 | 18:26 | At least meet him before you say no, right? | Pergilah ke sana dan lihatlah sendiri, masya-Allah, mungkin anda tak mahu pulang lagi! Allahu Akbar. Tidaklah, setiap Perth ada kelebihan dan kekurangannya, adakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 175 | 18:28 | Go there, go and see it, Mashallah, you might never come back Allah Akbar, no, no, every Perth has its plus and minus, do | anda bersetuju? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 176 | 18:36 | you agree? | Biar saya beritahu kelebihan Perth di sana, yang menjadi kekurangan di Perth ini. Hanya satu perkara mencabar yang saya temui di sini, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 177 | 18:37 | So let me tell you the positive of that Perth, and it is a negative of this Perth, there's only one negative here that I found | tahukah anda apakah ia? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 178 | 18:44 | You know what it is? | Waktu solat anda merentasi musim yang berbeza amat ketara perubahannya! Menjadikan satu cabaran besar untuk menyesuaikan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 179 | 18:46 | The timings of your prayers in the different seasons is very, very different Making it very challenging to be able to navigate | waktu solat di Perth ini. Tetapi Perth di Australia berada di hemisfera selatan di mana terbit dan terbenam matahari tidak mempunyai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 180 | 18:55 | prayer times in this Perth But that Perth, it's in the southern hemisphere in a way that the sunrise and the sunset is not | perbezaan jurang yang begitu drastik seperti di sini. Sepanjang tahun perbezaannya tidak terlalu ketara dan cuacanya jauh lebih nyaman. Sekarang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 181 | 19:02 | such a big disparity like this Throughout the year, the difference is not as big as here and the weather is far better Now | di manakah anda mahu tinggal? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 182 | 19:10 | where do you want to live? | Di sini atau di sana? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 183 | 19:11 | Here or there? | Masih di sini juga, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 184 | 19:12 | Still here, right? | Kerana inilah zon selesa anda, tepat sekali! Ini zon selesa anda. Masya-Allah, saya amat menyukai tempat ini, jujur saya katakan, saya sukakan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 185 | 19:13 | Because it's your comfort zone, that's right It's your comfort zone, Mashallah, I love this place, I won't lie to you, I love | suasananya, jemaahnya dan alunan suaranya. Dan masya-Allah, kita agak pemalu, tetapi jika saya tinggal bersama anda | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 186 | 19:18 | the ambience, I love the people and the sound And Mashallah, we are a little bit shy, but if I were to live in your midst | untuk seketika waktu, rasa segan itu pasti hilang, masya-Allah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 187 | 19:25 | for a while, the shyness would go away, Mashallah | Jadi pokok persoalan yang saya bawakan ialah: Khadijah mengambil inisiatif lalu menyampaikan hasrat meminang, dan teka apa yang berlaku? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 188 | 19:30 | So the point I was raising is she tried this and she they proposed and guess what? | Pinangan tersebut diterima! Siapakah lelaki itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 189 | 19:35 | The proposal was accepted, who was it? | Dialah Muhammad bin Abdullah yang bakal menjadi Nabi utusan Allah! Allah memilih Khadijah radhiyallahu 'anha sebagai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 190 | 19:37 | It was Muhammad ibn Abdullah to be the prophet of Allah, Allah chose Khadija Raviyallahu anna Allah chose her to be a massive | pendukung dan penenang terhebat buat suaminya. Allah memilih wanita kaya raya yang tidak perlu bimbang tentang harta. Anda tahu apabila saya bermusafir, orang bertanya: 'Syeikh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 191 | 19:47 | support to her husband, Allah chose her wealthy woman, didn't need to worry You know when I travel along people say, Sheikh, | apakah pekerjaan syeikh untuk menyara hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 192 | 19:58 | what do you do for a living? | Sudah beribu kali mereka bertanyakan soalan yang sama: 'Apakah pekerjaan anda untuk hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 193 | 19:59 | They must have asked me that question a thousand times What do you do for a living? | Dan biasanya saya sebut apa sahaja yang terlintas di fikiran, kerana apa perlunya mereka tahu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 194 | 20:03 | And usually I just say something, anything comes to my mind because what do they need to know? | Betul tak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 195 | 20:09 | Right? | Hari itu saya sedang membasuh kereta, lalu ditanya: 'Apa pekerjaan anda untuk hidup?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 196 | 20:10 | The other day I was washing my car, so what do you do for a living? | Saya jawab: 'Saya cuci kereta.' Maksudnya, apa lagi yang anda mahu tahu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 197 | 20:12 | I said, I wash cars Meaning, what more do you want to know? | Ayuhlah, saya sedang basuh kereta, itu sebahagian aktiviti hidup saya. Bukannya saya cari makan dengan mencuci kereta, tetapi tiada kena-mengena | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 198 | 20:15 | Come on, I was washing a car, it's part of my living, I'm living Not that I'm earning through that, it's good nothing to do | dengan urusan anda mahupun saya. Namun orang ramai memang sentiasa ingin tahu: 'Apa kerja anda?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 199 | 20:21 | with you and I, but people are normally keen, what do you do for a living? | 'Orang ini pandu kereta Porsche!' Saudaraku, itu kereta sewa sahaja, jangan risau! Jangan ukur nilai hidup anda berasaskan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 200 | 20:24 | This guy is driving a Porsche, brother it's a rented car, don't worry Don't base your thoughts on your life, on somebody else's | harta kepunyaan orang lain yang belum tentu milik hakiki mereka. Saya selalu berpesan tentang media sosial: anda membandingkan hidup anda dengan individu yang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 201 | 20:32 | belongings, they may not be I always speak about social media and I say you are comparing your life to another person who | sebenarnya tidak wujud, kerana segalanya disunting dan diletakkan penapis (filter)! Mereka sebenarnya jauh lebih murung daripada anda, namun anda berkata 'aku mahu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 202 | 20:40 | doesn't exist because there is all photoshopped and filtered They are more depressed than you are and you're saying I want | hidup seperti ini'. Kemudian apabila anda mengalami depresi anda hairan mengapa, padahal anda yang berdoa ingin hidup seperti orang itu! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 203 | 20:47 | to be like this Then when you get depressed you're wondering why, but you said Allah I want to be like this person You don't | Anda tidak tahu bahawa insan itu sedang tertekan dan hidup berpura-pura di sebalik penapis kamera; rupa asal mereka pun tidak sama seperti yang dipaparkan! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 204 | 20:53 | even know that person is depressed and they are living a filtered life, they don't even look like what they claim to look | Demi Allah, tahukah anda fungsi pengecaman wajah pada telefon pintar? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 205 | 21:00 | like So, Allah, you know you have facial recognition on the phone? | Kadangkala telefon itu sendiri tidak dapat mengecam wajah mereka! Semoga Allah melindungi kita semua. Maksud saya, marilah kita bersyukur dan berbahagia dengan diri kita, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 206 | 21:05 | The phone doesn't even recognize them sometimes, they Allah protect all of us All I mean is let's be happy with who we are, | berbahagia dengan apa yang kita miliki dan nikmati; Allah telah melimpahkan rahmat kepada anda. Semuanya rezeki. Khadijah radhiyallahu 'anha telah membiayai perjuangan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 207 | 21:12 | let's be happy with what we have and what we hold, Allah has blessed you It's a blessing, so Khadija, Allah who was financing | Nabi sallallahu 'alaihi wasallam pada suatu fasa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 208 | 21:19 | the Prophet peace be upon him at one stage | Menurut riwayat, beliau telah pun bernikah dengan baginda selama 15 tahun sebelum fasa Kenabian. Itu tempoh yang sangat panjang! Jika seseorang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 209 | 21:23 | She was already married to him according to the narrations for 15 years before Prophethood That's a lifetime man, if someone | bertanya berapa lama usia perkahwinan anda dan dijawab 15 tahun, itu membuktikan ikatan yang kukuh dan kestabilan rumah tangga yang utuh, masya-Allah. Ada | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 210 | 21:31 | says how long are you married for, say 15 years That means there's something solid and there is Mashallah stability, we've | zuriat anak-pinak dan sebagainya, petanda keharmonian keluarga. Tiba-tiba lelaki ini datang dan mengisytiharkan: 'Wahai sekalian manusia, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 211 | 21:37 | got children and these are the children And so on Mashallah it's a sign of great stability, this man comes and says, oh people | aku memberi peringatan tentang azab sesudah mati jika kalian tidak kembali kepada Allah dan meninggalkan amalan buruk!' Pada masa itu apakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 212 | 21:43 | I want to warn you of a punishment after you die If you don't turn to Allah and leave your bad ways and habits, what were | yang sedang mereka lakukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 213 | 21:51 | they doing? | Mereka melakukan segala kejahatan dan kerosakan yang tercatat dalam kitab! Segala keburukan dilakukan, dinamakan zaman Jahiliah, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 214 | 21:52 | They were doing everything negative you could think about in the book Everything they were doing, it was called a Jahiliya, | zaman kejahilan dan kegelapan! Mereka bergelumang dengan kesesatan lalu Allah menyeru: 'Keluarlah daripadanya, tinggalkanlah!' Allah berfirman, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 215 | 22:00 | the period of ignorance and darkness They were doing all nonsense and Allah says, come out of this, come out of it Allah says, | mengutuskan Rasul dan berfirman: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 216 | 22:08 | sin to messenger and Allah says, | Allah berfirman: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 217 | 22:13 | Allah says, | 'Sesungguhnya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 218 | 22:18 | indeed | Allah telah mengurniakan nikmat agung kepada orang beriman dengan mengutus seorang Rasul dari kalangan mereka.' Apakah bentuk nikmat itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 219 | 22:20 | Allah favoured the believers by sending to them a messenger From among them, what was the favor? | Seorang pembimbing yang datang mengajar anda cara hidup dan memandu jalan keselamatan! Kadangkala saya melawat sesetengah komuniti dan saya dapati | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 220 | 22:28 | Someone to come and teach you man, how to live, how to survive Sometimes I visit some communities and I can tell that sometimes | ada komuniti yang amat memerlukan bantuan dan didikan; adab bertutur tiada, akhlak runtuh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 221 | 22:37 | you enter a community where they need help, they need to learn They need things, they have no way of talking, no a Khlaq, | nilai moral dan integriti lenyap, dan keperibadian mereka jauh daripada tahap keindahan, keihsanan dan budi pekerti murni | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 222 | 22:44 | no morals, no values And they don't hold themselves on a level that you and I would consider beautiful, amazing, helpful and | yang kita sanjungi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 223 | 22:56 | so on | Maka kita bersyukur kepada Allah atas nikmat ini. Namun lihatlah junjungan Rasulullah, tatkala Allah memerintahkan baginda berdakwah kepada kaumnya, mereka terus menuduh | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 224 | 22:58 | So we thank Allah, Allah favoured us, but look at the messenger, the minute Allah tells him, talk to your people, they said | baginda seorang pendusta! Selama 40 tahun baginda terkenal jujur dan amanah, tiba-tiba pada usia 40 tahun digelar pendusta, dituduh mengejar wang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 225 | 23:07 | he's a liar Up to now 40 years, he was truthful, he was honest At the age of 40, he's a liar and he's after money and he's | mengejar kuasa dan memburu wanita. Padahal baginda adalah insan yang paling tampan dan berakhlak mulia. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 226 | 23:15 | after wealth and he's after women and he's after whatever And he's after, he was the most handsome, he was the most handsome | Tetapi siapakah yang mampu melihat kebenaran itu? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 227 | 23:24 | But who could see that? | Tahukah anda seperti yang saya katakan di Glasgow tempoh hari, adakah anda mendengar ceramah tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 228 | 23:26 | You know if I told you like I said in Glasgow, did you hear the talk? | Mungkin ada antara anda yang pernah mendengar ceramah itu bertajuk: 'Adakah lelaki Glasgow paling kacak di dunia?' Itulah tajuknya! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 229 | 23:29 | Some of you might have heard the talk, the topic of the talk is are the men of Glasgow, the most handsome, that's the topic | Jadi saya ke Glasgow dan melihat para lelakinya yang kacak, masya-Allah, rupa paras yang elok. Penuh keceriaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 230 | 23:35 | of the talk So I went into Glasgow and see all these handsome men, Mashallah, guys good looking, Mashallah, I am the love | Maka saya katakan lelaki Glasgow agak tampan, tetapi lelaki di Perth ini pun tidak kurang hebatnya, alhamdulillah! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 231 | 23:42 | So I said you know what, the men of Glasgow are quite good looking, by the way Perth not too bad, Hamdulillah | Dan apakah sebenarnya erti ketampanan dan kecantikan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 232 | 23:50 | And what is handsomeness and beauty? | 'Kecantikan terletak pada pandangan mata yang memandang.' Rezeki seorang mungkin racun buat yang lain, ayuh katakanlah: 'Racun!' Dari manakah asal saudara? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 233 | 23:54 | Beauty lies in the eyes of, they beholder One man's meat is another man's, come on say it Poison, where are you from brother? | 'Gambia!' Saya dari Zimbabwe, tidaklah terlalu jauh, sebab itulah kita faham peribahasa racun itu! Mereka di sini mungkin belum tahu, atau | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 234 | 24:06 | Gambia, I come from Zimbabwe, not too far, that's why we know that it's poison These people don't know, or maybe they were | mereka terlalu pemalu dan tidak mahu meracuni kita! Namun apa pun, ia benar: apa yang elok pada pandangan anda, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 235 | 24:12 | too shy, they didn't want to poison us But nonetheless, it's true, what's good for you? | orang lain mungkin menggemari perkara yang berbeza. Jika anda singgah di kafe HD berdekatan sini baru-baru ini, adakah bila memesan menu, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 236 | 24:18 | Someone else might like something else, if you entered into HD lately, round the corner from here, when you order, do you | anda semua memesan hidangan yang serupa? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 237 | 24:24 | all order the same thing? | Tidak, bukan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 238 | 24:25 | No? | Seseorang memesan hidangan ini, seorang lagi memesan itu. Saya boleh bacakan menu itu kerana sebentar tadi saya membacanya, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 239 | 24:26 | One order is this, one order is that, the other one orders, I can read out the menu for you because a few moments ago I read | maklumlah sebagai penghafal al-Quran, ingatan kita masih tajam untuk mengingati beberapa menu dan harga-harganya sekali, masya-Allah! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 240 | 24:31 | it By the way we are half of the Quran, we can still remember a few of that, few things on the menu and some of the prices | Walau bagaimanapun, setiap orang memesan hidangan berlainan kerana begitulah Allah mencipta kepelbagaian selera kita. Maka subhanallah, kembali kepada kisah tadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 241 | 24:36 | as well, Mashallah But nonetheless, everyone orders different because that's how Allah made you So Subhanallah, here up in | tatkala Nabi utusan Allah tampil memberi peringatan dan mengajak mereka menyembah Allah Yang Maha Esa, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 242 | 24:44 | the world, here is Allah, the minute the Nabi of Allah came across and said, I'm warning you and I want to remind you to worship, | mereka serta-merta menuduh baginda pendusta! Ia mengingatkan saya kepada keadaan zaman sekarang, apabila anda menegur seseorang: 'Wahai saudaraku, elakkan daripada melakukan sekian-sekian,' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 243 | 24:54 | but they said he's a liar, Allah's change It reminds me of today, when you tell someone brother, try not to do XYZ, | sebagai contoh: 'Elakkan berpakaian begini atau jangan lakukan perkara itu', apakah jawapan mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 244 | 25:04 | give you a few examples Try not to dress this way or try not to do this or that, what do they say? | 'Jangan hakimi aku, Allah tahu isi hatiku!' Wahai saudaraku, janganlah cepat berkata begitu. Saya bukan menghukum anda, saya menasihati anda! Ada jurang perbezaan besar | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 245 | 25:13 | Don't judge me, Allah knows my heart O brother, don't say don't judge me, I'm not judging you, I'm advising you, big difference | antara menghakimi dengan menasihati. Menghakimi bermaksud saya datang ke masjid dan mengumumkan: 'Tuan-tuan, saudara Muhammad ini...' Saya teringat sebuah komuniti, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 246 | 25:21 | Between judging means I'll come to the mosque and make an announcement, guys, brother Muhammad, I remember there's a community | saya tidak mahu sebut lokasinya kerana ceramah ini akan didengar kelak. Ada sebuah komuniti di Afrika di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 247 | 25:26 | I don't want to talk about where because people will hear this lecture later There's a community somewhere in Africa where | imamnya seorang yang lantang dan terus menyerang sesiapa sahaja. Beliau bangun berkhutbah pada hari Jumaat lalu berkata: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 248 | 25:33 | the Imam was a firebrand, like he used to just get up and say whatever And he gets up in Jumma on a Friday and he says, you | 'Kamu tahu saudara yang duduk di situ, dia minum arak setiap hujung minggu! Bangun saudara, ceritakan kepada kami bagaimana rasanya minum arak bila ke kelab malam | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 249 | 25:42 | know the brother there, he drinks every weekend, brother, stand up and tell us How is it to drink alcohol when you go to the | dan pub? Apa perasaan kamu?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 250 | 25:50 | club and pub, how do you feel? | Lelaki itu tergamam dan kelu seraya berkata: 'Ya Allah, apa yang sedang menimpa aku ini?!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 251 | 25:51 | And the guy is just saying, oh no, man, shucks, what just happened? | Itulah yang dinamakan menghukum dan mengaibkan seseorang secara terang-terangan! Tetapi demi Allah perkara itu benar-benar berlaku dalam masyarakat dan kami terpaksa campur tangan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 252 | 25:55 | That's now judging someone, that's called belittling someone But I swear it has happened in the community and we've got involved | pada masa dahulu. Imam itu ditegur: 'Ketahuilah, para jemaah tidak lagi mahu hadir ke masjid ini kerana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 253 | 26:02 | some time, long, long back And then the Imam was told, listen, you know people are no longer coming to this mosque because | anda mengaibkan sesiapa sahaja!' Minggu lepas dia berkata: 'Aku nampak kamu Abdullah berjalan dengan seorang perempuan, kamu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 254 | 26:07 | you see you're picking on everyone and anyone Last week I saw you Abdullah walking around with some other girl there, you | berdua belum berkahwin! Ceritakan bagaimana perasaan kamu berjalan dengannya, adakah kamu dapat merasakan kepanasan api neraka Jahanam?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 255 | 26:13 | guys are not married Tell us how you felt while you were walking, could you feel the heat of Jahannam, etc. | Bertenanglah, bersabarlah! Itu bukan cara dakwah; itu tindakan menghukum, mengaibkan dan menjauhkan orang daripada agama! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 256 | 26:18 | Come on, relax Chill, that's not a way of that, that is now judging, that is now belittling, that is now chasing people away, | Jangan lakukan sedemikian rupa! Sebaliknya dekati, beri semangat, panggil secara peribadi di tepi dan katakan: 'Wahai saudaraku, kamu insan yang baik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 257 | 26:25 | you don't do that But to encourage you and to advise you and to call you aside and say my brother, you are a good guy You | Ketahuilah, mungkin aku sendiri ada kekurangan dan lebih banyak khilaf berbanding dirimu, tetapi sudilah kiranya aku menitipkan sepatah dua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 258 | 26:31 | know what, just think of one, I might be wrong, I might be worse than you in a few things But perhaps I can give you one good | kata nasihat buat kebaikan bersama.' Itu tidak salah sama sekali! Namun yang rugi adalah mereka yang terus membentak: 'Jangan hakimi aku!' Jangan begitu, muhasabahlah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 259 | 26:37 | word of advice and then you give it to them There's nothing wrong, but the losers are those who say don't judge me No, think | diri sendiri dan jangan bertindak melulu. Kerana kaum kafir Quraisy dahulu bertindak sedemikian rupa apabila Rasulullah sallallahu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 260 | 26:45 | of yourself, look at yourself, don't say that Because the Qufar of Quraysh, they did the same thing when the Prophet Salah | 'alaihi wasallam membacakan ayat al-Quran kepada mereka. Mereka menuduh baginda ahli sihir, penilik nasib, gila dan bermacam tohmahan lagi kononnya: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 261 | 26:51 | Salam went to them a verse of the Qur 'an They said, sahah, Qahd, shahah, they ate so many things they started saying, this | 'Lelaki ini pendusta, ahli sihir, dia mengejar kepentingan duniawi!' Padahal ia adalah wahyu kebenaran. Mereka yang menyahutnya, hingga ke hari ini kita mendengar | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 262 | 26:58 | guy is a liar, he's a magician, he's after this and no It was a proper message, those who accepted it up to today, we hear | nama-nama mulia mereka seraya melafazkan: Radhiyallahu 'anhum! Begitu tinggi darjat mereka diangkat. Sahabat-sahabat rapat baginda sallallahu 'alaihi wasallam, siapakah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 263 | 27:05 | their names and we say, Rati Allahu anna That's how high they became, the friends of the Prophet Salallahu alaikum, who were | mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 264 | 27:12 | they? | Bolehkah saya beritahu siapakah mereka? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 265 | 27:13 | Can I tell you who they were? | Abu Bakar radhiyallahu 'anhu, Ali, Uthman; mereka inilah sahabat karib Nabi sallallahu 'alaihi wasallam sebelum fasa Kenabian lagi. Sebaik | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 266 | 27:14 | Abu Bakr, Rati Allahu anna Ali, Othman, these were the close friends of the Prophet peace be upon him before Prophethood As | sahaja baginda menyampaikan dakwah kenabian, orang yang jauh dan yang sibuk dengan urusan perniagaan duniawi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 267 | 27:21 | soon as he opened his mouth with Nubuwa, the people who were a little bit distant and those who were into their businesses | menolak mentah-mentah kononnya baginda silap. Namun insan-insan yang paling akrab dengan baginda, semuanya serta-merta memeluk Islam! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 268 | 27:28 | and so on They blind him, they said no, he's wrong, but those who were his closest friends, all of them accepted Islam All | Semuanya menyahut seruan seorang demi seorang. Dan ramai antara mereka tergolong dalam Al-Asyarah Al-Mubasysyaruna bil-Jannah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 269 | 27:36 | of them, they came in one by one And many of them, apart of the Aashara, they known as al -Aashara al -Mubashsharina bil -Jannah | (sepuluh sahabat yang dijamin syurga). Itulah kedudukan mereka; Allah mengurniakan khabar gembira syurga buat mereka! | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 270 | 27:43 | That's who they were Allah gave them good news of paradise | Masya-Allah, tabarakallah! Selepas itu, apakah yang berlaku? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 271 | 27:49 | MashaAllah, TabarakAllah So, after that what happened? | Ujian yang perit melanda; mereka memerangi baginda dan memulaukan Bani Hasyim di Syi'ib Abi Talib. Mereka mengenakan sekatan ekonomi dan memboikot | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 272 | 27:52 | It was a negative, they fought him, they did a in Shia, Abu -Abi -Talim They actually had sanctions against the Muslims, boy | umat Islam untuk tempoh yang panjang, serta menyeksa mereka bertubi-tubi. Oleh itu, apabila seseorang saudara baru memeluk Islam, santunilah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 273 | 28:06 | cutted them for a while And they punished them, penalized them one after the other When a person reverts to Islam, go easy | mereka dengan lemah-lembut, bantu dan sokonglah mereka. Kerana kafir Quraisy dahulu menyakiti mereka; dalam keluarga mualaf juga mungkin ada kaum keluarga | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 274 | 28:16 | on them, help them and support them Because it, the Qafar of Koresh used to harm them In their families, there might be people | yang meminggirkan, mengusir dan menyusahkan hidup mereka. Dan di sini anda sebagai Muslim sejak lahir, janganlah pula bersikap dingin dan acuh tak acuh | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 275 | 28:23 | who have rejected them, thrown them out, made it hard for them And here you are as a born Muslim, you are also not really | untuk mengambil tahu kesukaran yang mereka hadapi dalam kehidupan. Oleh itu, mendekati, menyantuni dan berbuat ihsan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 276 | 28:30 | keen on finding out what challenges they might have in their lives And so on So, to follow up and to go easy and to be good | terhadap saudara baru khususnya adalah ajaran mulia Islam. Seorang bapa datang mengadu kepada saya: 'Anak perempuan saya menerima | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 277 | 28:39 | towards those who are reverts in particular is a teaching of Islam One uncle comes to me and says, you know my daughter has | lamaran daripada seorang pemuda yang solat bersama saya lima waktu di masjid, tetapi dia seorang mualaf.' Saya bertanya: 'Mengapa pak cik kata TETAPI | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 278 | 28:46 | a proposal from a guy who prays with me five times a day in the must -cheat But he's a revered I said, why do you say but | dia seorang mualaf?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 279 | 28:52 | he's a revered? | 'Apa perlunya perkataan 'tetapi' itu?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 280 | 28:53 | What's the butthole about? | Saya kata: 'Pak cik sendiri beritahu dia solat lima waktu berjemaah, terimalah lamarannya!' Dia berdalih: 'Dia mualaf, saya sukar terima | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 281 | 28:55 | He said, you were just telling me he prays five times a day, he's an even so, take it, accept it He's a revered, I can't take | golongan mualaf.' Saya tegaskan: 'Pak cik, Abu Bakar asalnya mualaf, Umar asalnya mualaf, Uthman asalnya mualaf, Ali juga memeluk Islam! Kesemua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 282 | 29:01 | reverts I told him uncle, Abu Bakr was a revered, Omar was a revered, Atman was a revered, Ali Rulal was a revered All of | sepuluh sahabat utama dan para sahabat r.a. pada asalnya adalah mualaf yang memeluk Islam! Tahukah pak cik?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 283 | 29:09 | these asher, all of the sahab are reverts Do you know that? | 'Mereka semua melafazkan kalimah syahadah dan memeluk Islam. Mereka bukan dilahirkan Muslim sebelum itu!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 284 | 29:11 | They all uttered the Shahada, came into Islam They were not Muslims before | Pak cik itu terdiam kaku kerana kata-kata saya itu benar-benar menusuk sanubarinya sejurus kemudian. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 285 | 29:15 | He didn't know how to process it because he'd only struck him what I said a few moments later | Alhamdulillah beliau merestui perkahwinan tersebut, dan pemuda itu kini menjadi menantu kesayangannya! Beberapa tahun kemudian beliau berkata: | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 286 | 29:24 | And luckily for him he let that marriage happen and that became his favourite son -in -law A few years later he says, you | 'Ketahuilah, inilah keputusan terbaik pernah saya buat; menantu ini sungguh luar biasa baiknya!' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 287 | 29:30 | know what best thing ever, this guy is amazing | Syukur kepada Allah, beliau memberi peluang kerana Allah SWT, dan pemuda itu terbukti seorang saudara seagama yang amat berbudi pekerti. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 288 | 29:34 | Thank you all, gave him a chance for the sake of Allah And he's amazing, he's a beautiful brother | Sekarang mari saya kembali kepada mukadimah saya tadi kerana masa kian mencemburui kita. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 289 | 29:42 | So now let me go back to how I started because I want to end | Tatkala gelombang ujian melanda, wujud suatu tahun di mana berlakunya kedukaan paling berat, atau detik paling menyayat hati | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 290 | 29:46 | When the challenges came, there was a year where the biggest number of disasters happened Or should I say the saddest point | dalam lembaran sirah Nabi sallallahu 'alaihi wasallam; bukan kesedihan yang mempersoalkan takdir Allah, tetapi kesedihan fitrah insani. Apabila musibah melanda dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 291 | 29:57 | in the life of the Prophet of As -Sallam, not a sadness of questioning Allah but a human sadness When something happens and | air mata mengalir, saya bukan menangis kerana mempertikaikan ketentuan Allah: 'Mengapa aku?' | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 292 | 30:05 | I cry, I'm not crying because I don't like Allah or I want to question Allah, why me? | Tidak, saya menangis kerana saya seorang manusia biasa; saya merindui insan tersayang yang telah pergi atau sedih atas kehilangan yang menimpa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 293 | 30:10 | No I'm crying because I'm a human, I'm going to miss the person who passed away or perhaps something happened It's a loss, | Saya berduka, dan menangis itu fitrah insan. Selagi tangisan itu membawa jiwa anda semakin dekat kepada Allah, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
 ### 2. `vVFL3k361A0` — Learn English Naturally with Me! \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 752 · **Seeder:** `YoutubeVideoSeeder.php › blok #15`
-- **Isu:** 61 — 🔴 0 · 🟠 61 · 🔵 0
+- **Isu:** 131 — 🔴 131 · 🟠 0 · 🔵 0 · 🤖 133 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **507–528** (6 baris ditanda; BM sepadan dgn baris SELEPASNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 216 | 10:09 | These are both mittens and gloves. | Ini berfungsi sebagai sarung tangan tanpa jari (mittens) dan sarung tangan biasa (gloves). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 13 patah, EN 6 patah; nisbah 2.2×, median video 0.9×). |
-| 330 | 15:38 | just very small. | cuma dalam saiz yang jauh lebih kecil. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 7 patah, EN 3 patah; nisbah 2.3×, median video 0.9×). |
-| 472 | 22:01 | >> See the cross up there? | >> Oh ya, di sebelah sana. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 475 | 22:04 | Like with all the pointy stuff? | >> Ya, saya nampak. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 475 | 22:04 | Like with all the pointy stuff? | >> Ya, saya nampak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#476): padanan I; tidak sepadan dengan EN baris ini: I, tanda tanya. |
-| 477 | 22:06 | >> That whole glass building is a church. | >> gereja kaca. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 7 patah; nisbah 0.3×, median video 0.9×). |
-| 480 | 22:09 | But, yeah, this right in front of us is Seoul Olympic Park. | Baiklah kawan-kawan, seperti yang anda lihat, ada penghadang dinding yang menghalang kita daripada masuk terus ke Taman Olimpik. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#481): padanan you; tidak sepadan dengan EN baris ini: you, but. |
-| 481 | 22:12 | Okay, guys, so as you can see, there is this wall blocking us from going through to the Olympic Park. | Struktur ini berada tepat di hadapan kita, tetapi saya rasa mereka akan memasang laluan air di tepi, jadi kawasan tepat | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#482): padanan I, they, but; tidak sepadan dengan EN baris ini: I, you, they, but. |
-| 482 | 22:19 | So, this is right in front of us, this thing, but I guess they're going to be putting water on the side, so the area right | di belakang dinding ini sedang dalam pembinaan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 26 patah; nisbah 0.3×, median video 0.9×). |
-| 485 | 22:29 | But, yeah, right now we're right here. | Saya rasa hanya kawasan ini yang terlibat dengan pembinaan, jadi kita tidak boleh lalu di situ tetapi kita akan pusing mengikut jalan lain. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 23 patah, EN 7 patah; nisbah 3.3×, median video 0.9×). |
-| 486 | 22:31 | I think just this area is under construction, so we can't go there, but we'll go around it now. | >> Apa maksud papan tanda ini? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 5 patah, EN 19 patah; nisbah 0.3×, median video 0.9×). |
-| 487 | 22:36 | >> What does this sign say? | Sekarang Leon mengeluarkan telefonnya dan menggunakan Google Translate untuk mengambil gambar papan tanda ini dan menterjemahkannya. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 487 | 22:36 | >> What does this sign say? | Sekarang Leon mengeluarkan telefonnya dan menggunakan Google Translate untuk mengambil gambar papan tanda ini dan menterjemahkannya. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 5 patah; nisbah 3.2×, median video 0.9×). |
-| 488 | 22:37 | So, now Leon's taking out his phone and using Google Translate to take a picture of this sign and translate it. | Stesen ke arah sana. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 21 patah; nisbah 0.2×, median video 0.9×). |
-| 490 | 22:44 | Oh, the station. | >> Ya, ia tertulis, 'Kami memohon maaf atas kesulitan. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 0.9×). |
-| 495 | 22:56 | The entrance was really nice. | Malangnya kita tidak dapat lalu di pintu masuk utama tadi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#496): padanan we, neg; tidak sepadan dengan EN baris ini: we, neg. |
-| 503 | 23:12 | >> Persimmons? | >> Ya betul. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 507 | 23:18 | >> Yeah, I think this is an art piece. | >> Oh, jadi mereka ada pelbagai jenis karya seni di serata tempat. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#508): padanan they; tidak sepadan dengan EN baris ini: I, they. |
-| 508 | 23:19 | >> Oh, so they have like different type of art pieces everywhere. | Menarik sekali. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 11 patah; nisbah 0.2×, median video 0.9×). |
-| 509 | 23:22 | Hmm, interesting. | Taman ini sangat luas dan saya sebenarnya belum pernah datang ke sini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#510): padanan I, neg; tidak sepadan dengan EN baris ini: I, neg. |
-| 511 | 23:28 | But you can see there's a cafe inside this park and there's probably more than one if I'm being honest. | Arca ini merupakan replika buah pisang kaki. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 20 patah; nisbah 0.3×, median video 0.9×). |
-| 513 | 23:37 | That's what this is called. | Anda boleh lihat terdapat sebiji buah pisang kaki di atas huruf S ini. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 13 patah, EN 5 patah; nisbah 2.6×, median video 0.9×). |
-| 514 | 23:39 | And you can see there's a persimmon on top of this S. | Fakta menarik, saya sebenarnya belum pernah makan buah pisang kaki seumur hidup saya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#515): padanan I, neg; tidak sepadan dengan EN baris ini: I, you, neg. |
-| 516 | 23:48 | I've never had one. | Jadi saya tidak tahu rasanya bagaimana, sama ada ia rangup, lembut, manis, atau masam. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 4 patah; nisbah 3.5×, median video 0.9×). |
-| 517 | 23:49 | So I don't even know what it tastes like and I don't know if it's crunchy or if it's soft or if it's sweet, if it's sour. | Saya tidak pasti. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 27 patah; nisbah 0.1×, median video 0.9×). |
-| 518 | 23:57 | I don't know. | Saya menganggap rasanya manis berdasarkan apa yang saya lihat dalam rancangan memasak. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 3 patah; nisbah 4.0×, median video 0.9×). |
-| 520 | 24:01 | So this right here is the sculpture park. | Taman arca. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 8 patah; nisbah 0.2×, median video 0.9×). |
-| 521 | 24:04 | The sculpture park. | Kita akan berjalan melintasi arca-arca ini dan terdapat banyak arca di sepanjang taman ini. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 15 patah, EN 3 patah; nisbah 5.0×, median video 0.9×). |
-| 522 | 24:05 | So you can see we'll walk past these ones but there are sculptures all along this park here. | Yang ini saya kurang faham apa maksudnya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#523): padanan I; tidak sepadan dengan EN baris ini: I, you, we, but. |
-| 524 | 24:12 | Oh, maybe it's like like a lock like it comes down and locks on. | >> Macam zip? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 14 patah; nisbah 0.1×, median video 0.9×). |
-| 525 | 24:16 | >> A zipper? | >> Ya mungkin. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 526 | 24:17 | >> Yep. | >> Saya tak nampak macam zip pun, tapi terpulanglah pada pandangan awak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#527): padanan you, but, neg; tidak sepadan dengan EN baris ini: you, but, neg. |
-| 528 | 24:19 | There's another sculpture there. | Dua orang tanpa mata dan kepala. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#529): padanan people, nombor [2]; tidak sepadan dengan EN baris ini: neg, people. |
-| 529 | 24:21 | Two people with their eyes and head | hilang. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 7 patah; nisbah 0.1×, median video 0.9×). |
-| 534 | 24:39 | >> They're like belly dancers. | Walaupun jika seseorang berdiri menjengket dengan hujung jari kaki. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 4 patah; nisbah 2.2×, median video 0.9×). |
-| 537 | 24:46 | Me personally, like I'm not a huge fan of interpretive art or like uh how would What's the proper way to describe art that | >> Seni moden. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 24 patah; nisbah 0.1×, median video 0.9×). |
-| 538 | 24:54 | isn't like a specific like thing? | >> Ya, seni moden. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 540 | 24:57 | >> Yeah, I guess like modern art. | Saya lebih menyukai seni klasik, seperti seni era Renaissance dengan lukisan manusia yang indah di mana | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 6 patah; nisbah 2.7×, median video 0.9×). |
-| 541 | 24:58 | I'm not really a huge fan of modern art since like it's up to your interpretation of what you see. | anda tahu dengan jelas apa yang digambarkan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 20 patah; nisbah 0.3×, median video 0.9×). |
-| 542 | 25:03 | I prefer uh like older art, like Renaissance art where it's like beautiful paintings of people and like different things where | Bagi saya karya seperti itu sangat indah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 21 patah; nisbah 0.3×, median video 0.9×). |
-| 543 | 25:11 | you clearly know what it is. | Arca ini ada keindahannya yang tersendiri, cuma ia bukan kegemaran saya (not my cup of tea). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 6 patah; nisbah 2.7×, median video 0.9×). |
-| 543 | 25:11 | you clearly know what it is. | Arca ini ada keindahannya yang tersendiri, cuma ia bukan kegemaran saya (not my cup of tea). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#544): padanan I; tidak sepadan dengan EN baris ini: I, you, neg. |
-| 545 | 25:15 | This is beautiful in its own way, but it's just not my cup of tea. | Bukan minat saya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 15 patah; nisbah 0.2×, median video 0.9×). |
-| 547 | 25:21 | It's not my thing. | Kita akan pergi melihat papan peta ini, tetapi saya perasan ada sarang burung di atas pokok. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 4 patah; nisbah 4.0×, median video 0.9×). |
-| 549 | 25:26 | Okay, we're going to go check out this map, but I noticed there's a bird nest in the tree. | Ini adalah peta penuh Taman Olimpik. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 19 patah; nisbah 0.3×, median video 0.9×). |
-| 550 | 25:31 | That's one thing about uh when all the leaves fall, you can see all the birds nests in the trees. | Di sinilah tempat kita bermula tadi. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 20 patah; nisbah 0.3×, median video 0.9×). |
-| 555 | 25:48 | Unfortunately, we could not. | Saya percaya hanya kawasan pintu masuk itu sahaja yang ditutup dengan bendera dan penghadang. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 4 patah; nisbah 3.5×, median video 0.9×). |
-| 563 | 26:14 | So, as you guys know, the Olympics were held here in Seoul in the Seoul Olympic Park in 1988, the Summer Olympics here, 1988. | Inilah salah satu arena yang digunakan semasa temasya Olimpik dahulu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#564): padanan nombor [1]; tidak sepadan dengan EN baris ini: you, nombor [1988]≠[1]. |
-| 564 | 26:23 | And this is one of the arenas. | Saya tidak pasti acara sukan apa yang berlangsung di sini, tetapi ia berbentuk arena bulat, dan kita akan melihat banyak lagi arena lain sebentar lagi. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 25 patah, EN 7 patah; nisbah 3.6×, median video 0.9×). |
-| 565 | 26:25 | This is one of the arenas that were used during the Olympics. | Sangat menarik. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 12 patah; nisbah 0.2×, median video 0.9×). |
-| 572 | 26:49 | Here, you can see two more arenas. | KSPO Dome. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 7 patah; nisbah 0.3×, median video 0.9×). |
-| 574 | 26:54 | The KSPO Dome. | Berjalan di sini sambil membayangkan betapa ramainya orang yang memenuhi kawasan ini pada tahun 1988 | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 15 patah, EN 3 patah; nisbah 5.0×, median video 0.9×). |
-| 575 | 26:56 | And this arena is a little bit smaller. | sungguh mengujakan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 8 patah; nisbah 0.2×, median video 0.9×). |
-| 578 | 27:06 | I think it would be a really nice place to come and see the Olympics, especially during the summer, the summer Olympics. | Dan bangunan ini dahulunya sebuah gimnasium. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 22 patah; nisbah 0.3×, median video 0.9×). |
-| 587 | 27:41 | That's what this arena right here is mainly used for. | Sangat menarik sejarahnya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 10 patah; nisbah 0.3×, median video 0.9×). |
-| 589 | 27:46 | That is quite interesting. | Sekarang kawan-kawan, saya akan paparkan gambar 10 sukan Olimpik musim panas terbesar satu demi satu di skrin. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 18 patah, EN 4 patah; nisbah 4.5×, median video 0.9×). |
-| 592 | 27:56 | Obviously, just the summer ones. | Ini untuk melatih bahasa Inggeris anda bagi melihat sama ada anda tahu nama sukan-sukan ini dalam bahasa Inggeris. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 5 patah; nisbah 3.8×, median video 0.9×). |
-| 593 | 27:57 | And I want you guys to guess the name of the sport. | Yang pertama. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 12 patah; nisbah 0.2×, median video 0.9×). |
-| 594 | 28:01 | So, it's to practice your English to see if you know what these sports are called, okay? | Ini adalah olahraga (track and field). | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 594 | 28:01 | So, it's to practice your English to see if you know what these sports are called, okay? | Ini adalah olahraga (track and field). | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 17 patah; nisbah 0.4×, median video 0.9×). |
-| 600 | 28:24 | So, that's what track and field is. | Saya tidak pasti di luar Amerika Utara, tetapi setiap sekolah menengah di Kanada dan Amerika Syarikat mempunyai pasukan olahraga. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 7 patah; nisbah 2.7×, median video 0.9×). |
+| 470 | 21:59 | Just huge. | Sangat luas. Di mana gerejanya? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 471 | 22:00 | Where's the church? | >> Nampak palang salib di atas sana? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 472 | 22:01 | >> See the cross up there? | >> Oh ya, di sebelah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 473 | 22:02 | >> Oh, yeah, over there. | >> Seluruh bangunan itu adalah gereja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 474 | 22:03 | >> That whole building is a church. | Yang ada banyak struktur runcing itu ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 475 | 22:04 | Like with all the pointy stuff? | >> Ya, saya nampak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 476 | 22:05 | >> Yeah, I see it. | >> Keseluruhan bangunan kaca itu adalah sebuah gereja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 477 | 22:06 | >> That whole glass building is a church. | >> gereja kaca. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 478 | 22:07 | >> glass church. | Hebat sungguh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 479 | 22:08 | Wow. | Tepat di hadapan kita ini adalah Taman Olimpik Seoul. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 480 | 22:09 | But, yeah, this right in front of us is Seoul Olympic Park. | Baiklah kawan-kawan, seperti yang anda lihat, ada penghadang dinding yang menghalang kita daripada masuk terus ke Taman Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 481 | 22:12 | Okay, guys, so as you can see, there is this wall blocking us from going through to the Olympic Park. | Struktur ini berada tepat di hadapan kita, tetapi saya rasa mereka akan memasang laluan air di tepi, jadi kawasan tepat | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 482 | 22:19 | So, this is right in front of us, this thing, but I guess they're going to be putting water on the side, so the area right | di belakang dinding ini sedang dalam pembinaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 483 | 22:25 | behind this wall is under construction right now. | Beginilah rupanya apabila ia siap kelak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 484 | 22:27 | But, yeah, this is what it'll look like when it's done. | Buat masa ini kita berada di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 485 | 22:29 | But, yeah, right now we're right here. | Saya rasa hanya kawasan ini yang terlibat dengan pembinaan, jadi kita tidak boleh lalu di situ tetapi kita akan pusing mengikut jalan lain. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 486 | 22:31 | I think just this area is under construction, so we can't go there, but we'll go around it now. | >> Apa maksud papan tanda ini? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 487 | 22:36 | >> What does this sign say? | Sekarang Leon mengeluarkan telefonnya dan menggunakan Google Translate untuk mengambil gambar papan tanda ini dan menterjemahkannya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 488 | 22:37 | So, now Leon's taking out his phone and using Google Translate to take a picture of this sign and translate it. | Stesen ke arah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 489 | 22:43 | The station's that way. | Oh, stesen kereta api. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 490 | 22:44 | Oh, the station. | >> Ya, ia tertulis, 'Kami memohon maaf atas kesulitan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 491 | 22:45 | >> Yeah, it says, \\"We apologize for the inconvenience. | Stesen Hansung Baekje ke arah sana.' >> Baiklah, jadi stesen berada di sebelah bawah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 492 | 22:48 | The Honk-so station's that way.\\" >> Okay, so the station's down over here. | Sekarang kita sudah berada di dalam Taman Olimpik, kita berjaya masuk. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 493 | 22:51 | We're in the Olympic Park right now, so we got in. | Taman ini memang bersaiz gergasi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 494 | 22:54 | The park is It really is massive. | Pintu masuknya sangat cantik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 495 | 22:56 | The entrance was really nice. | Malangnya kita tidak dapat lalu di pintu masuk utama tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 496 | 22:57 | Unfortunately, we could not go in. | Ini sebuah arca yang menarik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 497 | 22:58 | This is a nice sculpture. | Kawasan ini berada di laluan menurun (decline). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 498 | 23:00 | This right here is on a decline. | Laluan ini menurun ke bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 499 | 23:04 | It's on a decline. | Laluan landai ini condong ke bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 500 | 23:05 | It's slanted downwards. | Laluan landai ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 501 | 23:08 | This ramp. | Oh, nampak seperti buah epal di sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 502 | 23:09 | Oh, it looks like those are apples and those are apples. | >> Buah pisang kaki (persimmons)? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 503 | 23:12 | >> Persimmons? | >> Ya betul. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 504 | 23:13 | >> Yep. | >> Tapi buah-buah itu kelihatan seperti sudah busuk dan mereput. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 505 | 23:13 | >> But they're kind of like a rotten, decomposing. | Buah pisang kaki itu sedang mereput. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 506 | 23:16 | Those persimmons are decomposing. | >> Ya, saya rasa ini sebuah karya seni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 507 | 23:18 | >> Yeah, I think this is an art piece. | >> Oh, jadi mereka ada pelbagai jenis karya seni di serata tempat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 508 | 23:19 | >> Oh, so they have like different type of art pieces everywhere. | Menarik sekali. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 509 | 23:22 | Hmm, interesting. | Taman ini sangat luas dan saya sebenarnya belum pernah datang ke sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 510 | 23:24 | This park is huge and I've actually never been here. | Anda boleh lihat ada kafe di dalam taman ini dan sejujurnya saya rasa ada lebih daripada sebuah kafe di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 511 | 23:28 | But you can see there's a cafe inside this park and there's probably more than one if I'm being honest. | Arca ini merupakan replika buah pisang kaki. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 512 | 23:33 | But yeah, this one is uh imitation of a persimmon. | Itulah nama bagi arca ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 513 | 23:37 | That's what this is called. | Anda boleh lihat terdapat sebiji buah pisang kaki di atas huruf S ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 514 | 23:39 | And you can see there's a persimmon on top of this S. | Fakta menarik, saya sebenarnya belum pernah makan buah pisang kaki seumur hidup saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 515 | 23:43 | And fun fact, I've actually never had a persimmon before. | Saya belum pernah merasainya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 516 | 23:48 | I've never had one. | Jadi saya tidak tahu rasanya bagaimana, sama ada ia rangup, lembut, manis, atau masam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 517 | 23:49 | So I don't even know what it tastes like and I don't know if it's crunchy or if it's soft or if it's sweet, if it's sour. | Saya tidak pasti. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 518 | 23:57 | I don't know. | Saya menganggap rasanya manis berdasarkan apa yang saya lihat dalam rancangan memasak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 519 | 23:57 | I assume it's sweet though based on what I've seen in cooking shows. | Kawasan di sebelah sini ialah taman arca (sculpture park). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 520 | 24:01 | So this right here is the sculpture park. | Taman arca. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 521 | 24:04 | The sculpture park. | Kita akan berjalan melintasi arca-arca ini dan terdapat banyak arca di sepanjang taman ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 522 | 24:05 | So you can see we'll walk past these ones but there are sculptures all along this park here. | Yang ini saya kurang faham apa maksudnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 523 | 24:10 | This one I'm not really sure what that means. | Mungkin ia seperti mangga kunci yang turun dan mengunci. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 524 | 24:12 | Oh, maybe it's like like a lock like it comes down and locks on. | >> Macam zip? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 525 | 24:16 | >> A zipper? | >> Ya mungkin. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 526 | 24:17 | >> Yep. | >> Saya tak nampak macam zip pun, tapi terpulanglah pada pandangan awak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 527 | 24:17 | >> I don't see that but if you say so. | Ada satu lagi arca di sebelah sana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 528 | 24:19 | There's another sculpture there. | Dua orang tanpa mata dan kepala. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 529 | 24:21 | Two people with their eyes and head | hilang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 530 | 24:26 | gone. | Arca-arca ini tidak melambangkan sesuatu secara harfiah, ia bergantung pada tafsiran anda sendiri dan itulah tujuan seni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 531 | 24:27 | They're not sculptures of anything literal but maybe it's just your interpretation of how you see it and that's the point | Kecuali yang ini, arca ini sangat jelas kelihatan seperti struktur tulang kaki tetapi dalam bentuk yang berbeza. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 532 | 24:32 | of it. | >> Macam penari gelek. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 533 | 24:33 | Except for this one, this one's pretty obviously the bones of your feet but they're kind of shaped differently. | >> Ya, cara kedudukan kakinya nampak tidak semula jadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 534 | 24:39 | >> They're like belly dancers. | Walaupun jika seseorang berdiri menjengket dengan hujung jari kaki. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 535 | 24:40 | >> Yeah, it looks like someone It doesn't look natural the way they're standing. | Bagi diri saya secara peribadi, saya bukanlah peminat tegar seni abstrak atau seni interpretatif... | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 536 | 24:44 | Even if they're standing on their tippy-toes. | apakah istilah yang betul untuk menggambarkan seni yang tidak mewakili objek nyata? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 537 | 24:46 | Me personally, like I'm not a huge fan of interpretive art or like uh how would What's the proper way to describe art that | >> Seni moden. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 538 | 24:54 | isn't like a specific like thing? | >> Ya, seni moden. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 539 | 24:56 | >> Modern. | Saya kurang meminati seni moden kerana maknanya bergantung kepada tafsiran masing-masing. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 540 | 24:57 | >> Yeah, I guess like modern art. | Saya lebih menyukai seni klasik, seperti seni era Renaissance dengan lukisan manusia yang indah di mana | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 541 | 24:58 | I'm not really a huge fan of modern art since like it's up to your interpretation of what you see. | anda tahu dengan jelas apa yang digambarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 542 | 25:03 | I prefer uh like older art, like Renaissance art where it's like beautiful paintings of people and like different things where | Bagi saya karya seperti itu sangat indah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 543 | 25:11 | you clearly know what it is. | Arca ini ada keindahannya yang tersendiri, cuma ia bukan kegemaran saya (not my cup of tea). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 544 | 25:13 | That I think is really beautiful. | Ia bukan citarasa saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 545 | 25:15 | This is beautiful in its own way, but it's just not my cup of tea. | Bukan minat saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 546 | 25:20 | It's not my cup of tea. | Ia bukan sesuatu yang benar-benar menarik minat atau perhatian saya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 547 | 25:21 | It's not my thing. | Kita akan pergi melihat papan peta ini, tetapi saya perasan ada sarang burung di atas pokok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 548 | 25:22 | It's not something that really interests me or gets my attention. | Satu kelebihan bila daun-daun berguguran ialah anda boleh melihat sarang burung dengan jelas pada dahan pokok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 549 | 25:26 | Okay, we're going to go check out this map, but I noticed there's a bird nest in the tree. | Ini adalah peta penuh Taman Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 550 | 25:31 | That's one thing about uh when all the leaves fall, you can see all the birds nests in the trees. | Di sinilah tempat kita bermula tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 551 | 25:36 | Anyways, if you come here, this is the map of the Olympic Park. | Ingat tak, laluan tadi ditutup dengan dinding sementara untuk kerja pembinaan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 552 | 25:40 | This is where we started. | Saya sebenarnya teringin sangat lalu di situ. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 553 | 25:42 | Remember, it was closed off with that wall, the temporary wall for construction. | Malangnya kita tidak dapat melaluinya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 554 | 25:47 | I really wanted to walk through here. | Namun begitu, taman ini sangat besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 555 | 25:48 | Unfortunately, we could not. | Saya percaya hanya kawasan pintu masuk itu sahaja yang ditutup dengan bendera dan penghadang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 556 | 25:50 | However, the park is very big. | Sekarang kita berada di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 557 | 25:52 | I believe it was just this area that was blocked off with the flags and everything. | Kita masuk melalui sini dan kini berada di sini, dan kita akan terus berjalan ke arah ini kemudian | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 558 | 25:57 | But now we are right here, I believe. | berjalan melalui laluan tengah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 559 | 26:00 | So, we enter through here, and now we're right here, and we're going to keep on walking down here until we get here, and then | Bila kita sampai di kawasan bangunan-bangunan ini, kita akan bercerita tentang matlamat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 560 | 26:06 | walk down the middle. | Jom kita teruskan berjalan buat masa ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 561 | 26:07 | Yeah, once we get around here, maybe where these buildings are, we'll talk about goals. | Seperti yang anda tahu, Sukan Olimpik telah diadakan di Taman Olimpik Seoul ini pada tahun 1988, Sukan Olimpik Musim Panas 1988. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 562 | 26:12 | Let's keep on walking for now though. | Dan ini adalah salah satu arena sukan tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 563 | 26:14 | So, as you guys know, the Olympics were held here in Seoul in the Seoul Olympic Park in 1988, the Summer Olympics here, 1988. | Inilah salah satu arena yang digunakan semasa temasya Olimpik dahulu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 564 | 26:23 | And this is one of the arenas. | Saya tidak pasti acara sukan apa yang berlangsung di sini, tetapi ia berbentuk arena bulat, dan kita akan melihat banyak lagi arena lain sebentar lagi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 565 | 26:25 | This is one of the arenas that were used during the Olympics. | Sangat menarik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 566 | 26:28 | I'm not sure what sport this was in here or what sports, but it looks like a circular arena, but we're about to see a bunch | Saya sangka Sukan Olimpik di sini dianjurkan baru-baru ini sekitar tahun 2000-an, tetapi ia diadakan pada tahun 1988, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 567 | 26:34 | more arenas, but uh yeah, super nice. | namun semua bangunannya masih kelihatan sangat elok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 568 | 26:36 | And I thought the Olympics were more recent, like in the 2000s here at least, but uh the Olympics were here in 1988, but all | Ia tidak nampak terlalu usang, dan tamannya terjaga dengan sangat rapi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 569 | 26:43 | the buildings and stuff look quite nice still. | Mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 570 | 26:46 | They don't look too old, and the park looks well maintained. | Di sini anda boleh melihat dua lagi arena sukan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 571 | 26:48 | Let's continue. | Arena yang itu bersaiz tersangat besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 572 | 26:49 | Here, you can see two more arenas. | KSPO Dome. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 573 | 26:52 | That arena is really, really big. | Dan arena yang ini pula lebih kecil sedikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 574 | 26:54 | The KSPO Dome. | Berjalan di sini sambil membayangkan betapa ramainya orang yang memenuhi kawasan ini pada tahun 1988 | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 575 | 26:56 | And this arena is a little bit smaller. | sungguh mengujakan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 576 | 26:58 | But the This is actually really cool walking through here and just imagining how many people would have been here in 1988 | Saya rasa ia pasti tempat yang amat meriah untuk menyaksikan Sukan Olimpik, terutamanya temasya Olimpik Musim Panas. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 577 | 27:05 | just packed. | Arena di sebelah sini dahulunya digunakan untuk acara lawan pedang (fencing) dan bola baling (handball) Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 578 | 27:06 | I think it would be a really nice place to come and see the Olympics, especially during the summer, the summer Olympics. | Dan bangunan ini dahulunya sebuah gimnasium. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 579 | 27:12 | So, this arena right here was used for Olympic fencing and Olympic handball. | Dan arena besar di sebelah sana itu, KSPO Dome. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 580 | 27:16 | And this was a gymnasium. | Ini adalah arena terbesar di seluruh Taman Olimpik ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 581 | 27:18 | And that arena, the big boy, the KSP. | Ini adalah arena yang paling besar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 582 | 27:21 | This is the biggest arena in the Olympic Park. | Dan arena ini dahulunya digunakan untuk acara gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 583 | 27:24 | This is the biggest arena. | Seluruh arena ini dikhaskan untuk gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 584 | 27:25 | And this is now used or this was used for Olympic gymnastics. | Dan kini ia digunakan terutamanya untuk konsert berskala besar, acara mega, konsert K-pop, dan persembahan antarabangsa. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 585 | 27:29 | So, this whole arena was just Olympic gymnastics. | Itulah fungsi utama arena ini sekarang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 586 | 27:32 | And now it's mainly used for large concerts, large-scale events, K-pop concerts, and international pop-up shows. | Tetapi dahulunya ia adalah gelanggang gimnastik Olimpik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 587 | 27:41 | That's what this arena right here is mainly used for. | Sangat menarik sejarahnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 588 | 27:43 | But before, it was just Olympic gymnastics. | Mari kita teruskan berjalan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 589 | 27:46 | That is quite interesting. | Sekarang kawan-kawan, saya akan paparkan gambar 10 sukan Olimpik musim panas terbesar satu demi satu di skrin. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 590 | 27:48 | Let's Let's keep going. | Khusus untuk sukan musim panas sahaja. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 591 | 27:50 | So, now guys, I'm going to put an image on screen of the 10 biggest Olympic sports one by one. | Dan saya mahu anda semua meneka nama sukan tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 592 | 27:56 | Obviously, just the summer ones. | Ini untuk melatih bahasa Inggeris anda bagi melihat sama ada anda tahu nama sukan-sukan ini dalam bahasa Inggeris. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 593 | 27:57 | And I want you guys to guess the name of the sport. | Yang pertama. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 594 | 28:01 | So, it's to practice your English to see if you know what these sports are called, okay? | Ini adalah olahraga (track and field). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 595 | 28:06 | First one. | Olahraga merangkumi acara lari pecut, lari jarak jauh, lari berpagar, lompat jauh, lompat tinggi, lompat bergalah, dan merejam lembing. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 596 | 28:08 | This is track and field. | Merejam lembing sangat menyeronokkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 597 | 28:10 | Track and field consists of sprints, you know, distance races, hurdles, long jump, high jump, pole vaulting, javelin. | Saya pernah menyertai acara merejam lembing semasa di sekolah menengah dan banyak acara lain juga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 598 | 28:19 | Javelin was a fun one. | Itulah yang terkandung dalam sukan olahraga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 599 | 28:20 | I used to do javelin javelin in high school and many other ones as well. | Dan fakta menarik, sukan olahraga sebenarnya sangat popular. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 600 | 28:24 | So, that's what track and field is. | Saya tidak pasti di luar Amerika Utara, tetapi setiap sekolah menengah di Kanada dan Amerika Syarikat mempunyai pasukan olahraga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 3. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
-
-- **Kategori:** Daily Life · **Jumlah baris:** 470 · **Seeder:** `YoutubeVideoSeeder.php › blok #44`
-- **Isu:** 27 — 🔴 0 · 🟠 27 · 🔵 0
-- 🔀 **Kemungkinan anjakan berterusan:** baris **252–282** (10 baris ditanda; BM sepadan dgn baris SELEPASNYA)
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 251 | 09:16 | >> Oh, \\"I'm not a plastic bag. | \\"Saya bukan beg plastik. Saya 100% boleh dikomposkan.\\" Ini boleh terurai secara biologi (biodegradable), jadi kalau dibiarkan, lama-kelamaan ia akan hancur | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 22 patah, EN 6 patah; nisbah 3.7×, median video 1.0×). |
-| 252 | 09:18 | I'm 100% compostable.\\" This is biodegradable, so you can leave this and eventually it'll just, you know, degrade compared | berbanding plastik biasa yang langsung tidak terurai. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 7 patah, EN 19 patah; nisbah 0.4×, median video 1.0×). |
-| 252 | 09:18 | I'm 100% compostable.\\" This is biodegradable, so you can leave this and eventually it'll just, you know, degrade compared | berbanding plastik biasa yang langsung tidak terurai. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#253): padanan neg; tidak sepadan dengan EN baris ini: I, you, neg. |
-| 253 | 09:26 | to plastic which like never decomposes. | Jadi, kalau awak biarkan sahaja beg ini, ia akan terurai akhirnya, tetapi plastik biasa tidak akan terurai. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 17 patah, EN 6 patah; nisbah 2.8×, median video 1.0×). |
-| 253 | 09:26 | to plastic which like never decomposes. | Jadi, kalau awak biarkan sahaja beg ini, ia akan terurai akhirnya, tetapi plastik biasa tidak akan terurai. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#254): padanan you, but; tidak sepadan dengan EN baris ini: you, but. |
-| 254 | 09:28 | So, if you just leave this, it'll decompose eventually, but regular plastic wouldn't decompose. | Ia akan kekal sebagai plastik selama mungkin 1,000 tahun. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#255): padanan nombor [1000]; tidak sepadan dengan EN baris ini: you, but, neg. |
-| 255 | 09:34 | It would stay as plastic for, I don't know, 1,000 years. | Wah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 12 patah; nisbah 0.1×, median video 1.0×). |
-| 257 | 09:38 | >> However long plastic lasts. | Sebab itulah ia terasa sangat berbeza bila dipegang, saya macam hairan rasa beg ini lain macam. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 4 patah; nisbah 4.0×, median video 1.0×). |
-| 258 | 09:39 | That's why it feels so different cuz I I was like this feels really different. | Ia tidak rasa seperti plastik. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 5 patah, EN 15 patah; nisbah 0.3×, median video 1.0×). |
-| 258 | 09:39 | That's why it feels so different cuz I I was like this feels really different. | Ia tidak rasa seperti plastik. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#259): padanan neg; tidak sepadan dengan EN baris ini: I, neg. |
-| 259 | 09:42 | It doesn't feel like plastic. | Ya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 5 patah; nisbah 0.2×, median video 1.0×). |
-| 261 | 09:44 | >> And I guess that's why. | Saya rasa mereka lebih peka terhadap alam sekitar di Malaysia, sebab straw minuman pun mereka masih guna straw kertas | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 5 patah; nisbah 3.8×, median video 1.0×). |
-| 262 | 09:45 | >> Well, I think they're more environmentally conscious in Malaysia cuz even the straws and stuff, they're still on the paper | di mana-mana sahaja awak pergi. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 20 patah; nisbah 0.3×, median video 1.0×). |
-| 262 | 09:45 | >> Well, I think they're more environmentally conscious in Malaysia cuz even the straws and stuff, they're still on the paper | di mana-mana sahaja awak pergi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#263): padanan you; tidak sepadan dengan EN baris ini: I, you, they. |
-| 264 | 09:53 | And now the fully compostable bags. | Ya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 6 patah; nisbah 0.2×, median video 1.0×). |
-| 267 | 09:57 | I guess we'll just throw these away. | Saya tak pasti sama ada kita ada kegunaan lain untuknya, tapi ya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#268): padanan but, neg; tidak sepadan dengan EN baris ini: I, but, neg. |
-| 270 | 10:04 | Let's just uh put this in the fridge, eh? | Ya, elok juga. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 270 | 10:04 | Let's just uh put this in the fridge, eh? | Ya, elok juga. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 9 patah; nisbah 0.3×, median video 1.0×). |
-| 271 | 10:06 | >> Yeah, might as well. | Jadi, Leon baru saja koyakkan plastik bungkusan botol air ini, dan sekarang dia sedang masukkan semua botol air ke dalam peti sejuk. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 22 patah, EN 4 patah; nisbah 5.5×, median video 1.0×). |
-| 272 | 10:07 | >> So, Leon just tore open this water bottle plastic here, and now he's putting them in the fridge, all the water bottles. | Jadi, kita dapat banyak bekalan air di sini. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 8 patah, EN 22 patah; nisbah 0.4×, median video 1.0×). |
-| 272 | 10:07 | >> So, Leon just tore open this water bottle plastic here, and now he's putting them in the fridge, all the water bottles. | Jadi, kita dapat banyak bekalan air di sini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#273): padanan we; tidak sepadan dengan EN baris ini: we, they. |
-| 274 | 10:16 | How long do you think this will last? | Maksud saya, saya biasanya minum sebotol sehari, jadi Okey, kita bahagikan separuh, dan bila air ini habis, awak kena | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 274 | 10:16 | How long do you think this will last? | Maksud saya, saya biasanya minum sebotol sehari, jadi Okey, kita bahagikan separuh, dan bila air ini habis, awak kena | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#275): padanan I, we; tidak sepadan dengan EN baris ini: I, we, tanda tanya. |
-| 276 | 10:25 | to go and fill these up cuz we do have a area to fill up the water bottles up a couple floors. | Jadi, kita tidak semestinya perlu pergi beli lagi. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 8 patah, EN 22 patah; nisbah 0.4×, median video 1.0×). |
-| 279 | 10:37 | >> Imagine if these waters tasted like Dasani. | Sebab kita belum cuba lagi jenama yang ini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#280): padanan we, neg; tidak sepadan dengan EN baris ini: we, because, neg. |
-| 282 | 10:44 | But honestly, as long as water's cold, it's not that bad. | Jadi, sekarang saya akan hulurkan botol ini kepada Leon. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#283): padanan I; tidak sepadan dengan EN baris ini: I, but, neg. |
-| 374 | 15:39 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-
-### 4. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
+### 3. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #67`
-- **Isu:** 26 — 🔴 0 · 🟠 26 · 🔵 0
+- **Isu:** 61 — 🔴 61 · 🟠 0 · 🔵 0 · 🤖 63 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **160–173** (4 baris ditanda; BM sepadan dgn baris SELEPASNYA); baris **196–218** (11 baris ditanda; BM sepadan dgn baris SELEPASNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 129 | 09:44 | cost $1349. If it was brand new, this might have | cuma berharga $13.49 dolar. Kalau beli yang baharu, | 🟠 Sederhana | Nombor EN [1349] tiada dalam nombor BM [13, 49]. |
-| 160 | 12:05 | happened. It didn't like blow up or anything. It's just uh there's no more | cuma bateri kereta dah habis kuasa langsung. Jadi sekarang kita kena beli bateri baharu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#161): padanan we; tidak sepadan dengan EN baris ini: we, neg. |
-| 165 | 12:25 | hopefully be on our way. Hopefully, that's the problem. Yeah, we're still | tengah tunggu adik aku dengan ayah aku sampai. Rasanya ayah aku yang bawa bateri baharu tu, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#166): padanan I; tidak sepadan dengan EN baris ini: I, we. |
-| 166 | 12:28 | waiting for my brother and my dad. I think my dad is bringing the new | tapi ya, kita masih tunggu diorang berdua. Bahagian tepi jalan ni kawan-kawan, sepanjang laluan ni dan sebelah sana juga, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#167): padanan we, but; tidak sepadan dengan EN baris ini: I, we, but. |
-| 171 | 12:50 | There's a ditch on each side of the highway. My dad just got here. So, those | Dan juga | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 16 patah; nisbah 0.1×, median video 0.9×). |
-| 173 | 13:03 | >> you got can you get the one I sent you the | kita ada satu... terbalik. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 11 patah; nisbah 0.4×, median video 0.9×). |
-| 173 | 13:03 | >> you got can you get the one I sent you the | kita ada satu... terbalik. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#174): padanan we; tidak sepadan dengan EN baris ini: I, you, we. |
-| 174 | 13:05 | >> we have we have one >> backwards. | Bateri kereta ni terletak kat bawah kerusi kenderaan. Jadi kita kena buka dari situ. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 6 patah; nisbah 2.3×, median video 0.9×). |
-| 185 | 13:46 | I'll unhook this side. | Ayah aku tengah siapkan pemasangan bateri baharu tu, dan aku dengan adik aku nak | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 4 patah; nisbah 3.5×, median video 0.9×). |
-| 194 | 14:30 | This is the grill. And this is the bumper, | tayar, rim, roda, | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 9 patah; nisbah 0.3×, median video 0.9×). |
-| 195 | 14:33 | tire, rim, wheel, | lampu brek, dan lampu isyarat membelok. Sekarang dia dah memandu pergi. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 3 patah; nisbah 3.7×, median video 0.9×). |
-| 196 | 14:37 | brake lights, and signal lights. And now he's driving away. | Okey korang, kita baru je sampai rumah. Kita bermalam kat bandar dengan adik aku lepas tu kereta pula rosak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#197): padanan I, we; tidak sepadan dengan EN baris ini: I, we. |
-| 197 | 14:43 | So guys, we just got home. We spent the night in the city with my brother and we | Tapi akhirnya selamat sampai rumah juga. Kan mak? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#198): padanan but; tidak sepadan dengan EN baris ini: I, we, but, tanda tanya. |
-| 198 | 14:50 | broke down. But finally made it home. Isn't that right? | Ya betul. Kita selamat sampai rumah lepas skuad bantuan pit-stop datang selamatkan kita. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 198 | 14:50 | broke down. But finally made it home. Isn't that right? | Ya betul. Kita selamat sampai rumah lepas skuad bantuan pit-stop datang selamatkan kita. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#199): padanan we; tidak sepadan dengan EN baris ini: we, but, neg, tanda tanya. |
-| 200 | 14:59 | >> Yes. So, yeah, now we're home. What are you guys doing over here? | Mak nak punggah barang-barang beli-belah dari kereta. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 201 | 15:04 | >> I'm going to take out the shopping from the car. | Okey. Semua barang yang kita beli nak bawa masuk ke dalam | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#202): padanan we; tidak sepadan dengan EN baris ini: I, we, want. |
-| 208 | 15:34 | to the Honda store to the Honda store to buy these parts. So, let me show you | apa yang aku dapat. Benda pertama sekali ialah penapis udara (air filter). Ini penapis udara. Lepas | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#209): padanan nombor [1]; tidak sepadan dengan EN baris ini: you. |
-| 210 | 15:44 | then I bought oil, spray on oil for the air filter. So you can see spray on air | udara. Yang ni tin aerosol. Ni sebotol minyak 1 liter sebab kita kat Kanada, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#211): padanan we; tidak sepadan dengan EN baris ini: I, you, we, because. |
-| 211 | 15:50 | filter oil. So this is an aerosol can. So this is a liter cuz we're in Canada, | tapi kalau kat Amerika, sukatan ni dipanggil 'quart' sebab suku daripada segelen, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#212): padanan but, because; tidak sepadan dengan EN baris ini: we, but, because. |
-| 212 | 15:56 | but if we were in the US, this would be called a quart because it's a quarter of | dan segelen hampir 4 liter. Quart tu unit ukuran bermaksud suku gelen. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#213): padanan nombor [4]; tidak sepadan dengan EN baris ini: we, but, because. |
-| 213 | 16:00 | a gallon and a gallon is almost 4 L. >> Yeah. So quart is a measurement and it | Tapi kita kat Kanada, jadi kita guna ukuran liter. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#214): padanan we, but; tidak sepadan dengan EN baris ini: we, but. |
-| 214 | 16:06 | just means quarter of a gallon. But we're in Canada, so we're using liters | Ini sebotol satu liter. Ini pula penapis minyak enjin (oil filter). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#215): padanan nombor [1]; tidak sepadan dengan EN baris ini: we, but. |
-| 218 | 16:23 | change the air filter, you also have to oil the air filter. So, we got all this | barang ni. Total harga sekitar $130 dolar untuk semua barang ni. Nanti aku servis pasang kat motor, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#219): padanan I, nombor [130]; tidak sepadan dengan EN baris ini: I, you, we. |
-| 220 | 16:34 | change the oil, change the air filter, and then I'll ride the dirt bike. And | Dan | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 15 patah; nisbah 0.1×, median video 0.9×). |
-| 282 | 20:52 | vacuum is a key fob. Now I'm going to kick my shoes off. It cost $1349. | vakum dan ini alat kunci kereta. Sekarang aku nak tanggalkan kasut. Harga dia $13.49 dolar. | 🟠 Sederhana | Nombor EN [1349] tiada dalam nombor BM [13, 49]. |
+| 160 | 12:05 | happened. It didn't like blow up or anything. It's just uh there's no more | cuma bateri kereta dah habis kuasa langsung. Jadi sekarang kita kena beli bateri baharu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 161 | 12:09 | power left in the battery. So, we now we need to buy a new battery. We're just | Kita tunggu kat tepi jalan raya ni dulu. Adik aku tengah dalam perjalanan hantarkan bateri baharu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 162 | 12:13 | waiting on the side here on the side of the road. My brother is going to bring a | untuk kita. Dia pergi beli bateri kat Canadian Tire dan mungkin sampai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 163 | 12:18 | battery for us. So, he went to go buy a battery from Canadian Tire and he'll be | dalam setengah jam lagi, lepas tu kita pasang bateri baharu ni dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 164 | 12:21 | here maybe in half an hour and then we'll put the new battery in and | harapnya kereta boleh hidup balik jalan macam biasa. Harap-harap memang bateri lah puncanya. Ya, kita masih | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 165 | 12:25 | hopefully be on our way. Hopefully, that's the problem. Yeah, we're still | tengah tunggu adik aku dengan ayah aku sampai. Rasanya ayah aku yang bawa bateri baharu tu, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 166 | 12:28 | waiting for my brother and my dad. I think my dad is bringing the new | tapi ya, kita masih tunggu diorang berdua. Bahagian tepi jalan ni kawan-kawan, sepanjang laluan ni dan sebelah sana juga, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 167 | 12:32 | battery, but uh yeah, we're still waiting for them. And this part of the | dan kat seberang jalan sana, bahagian ni dipanggil parit jalan (ditch). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 168 | 12:37 | road, guys, all along there and on this side, too. And on the other side of the | Ini parit tepi jalan. Ditch ni sentiasa ada kat tepi jalan raya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 169 | 12:41 | road, this is called the ditch. This is the ditch. The ditch is on the side of | Kat kedua-dua belah jalan raya ada parit ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 170 | 12:46 | the road. Always on the side of the road. And there's one on each side. | Ayah aku baru je sampai. Haa tu kabel jumper bateri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 171 | 12:50 | There's a ditch on each side of the highway. My dad just got here. So, those | Dan juga | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 172 | 12:56 | are the jumper cables. And also | kamu dapat tak gambar yang ayah hantar tadi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 173 | 13:03 | >> you got can you get the one I sent you the | kita ada satu... terbalik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 174 | 13:05 | >> we have we have one >> backwards. | Bateri kereta ni terletak kat bawah kerusi kenderaan. Jadi kita kena buka dari situ. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 175 | 13:08 | >> The battery is underneath the seat in the vehicle. So we have to access the | Besar macam nilah saiz bateri kereta Audi mak dulu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 176 | 13:12 | battery from there. >> This is how big the battery was in my | Mak oi, besarnya saiz bateri ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 177 | 13:14 | Audi. >> This is Dude, that battery is huge. | Ya, ini bateri baharu dan ini set alatan pertukangan aku. Ini sepana (wrenches). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 178 | 13:17 | Yeah. So this is a new battery and this is my uh tool kit. These are wrenches. | Yang ni mata soket. Dan ni pula perengkuh ratchet untuk soket. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 179 | 13:22 | These right here these are sockets. This is a ratchet | Keluarkan bateri lama ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 180 | 13:27 | for the sockets. >> Get this thing out. | Oh ada cecair keluar. Tu asid bateri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 181 | 13:34 | >> Oh, that's liquid. >> That's acid. | Goncang sikit biar diorang nampak cecair tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 182 | 13:36 | >> So, shake it a little bit so they can see it. | Bateri jenis ni ialah bateri asid plumbum (lead acid battery). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 183 | 13:38 | >> So, this type of battery is a lead acid battery. | Ada cecair asid dalam bateri ni. Cabut klip bateri tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 184 | 13:41 | >> So, there's liquid in this battery. So, unhook that battery. | Biar aku cabut bahagian sebelah sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 185 | 13:46 | I'll unhook this side. | Ayah aku tengah siapkan pemasangan bateri baharu tu, dan aku dengan adik aku nak | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 186 | 13:52 | and my dad are just finishing installing that new battery and me and are going to | uji bateri lama ni kat sini. Gantikan balik. Kita baru je uji bateri lama ni | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 187 | 13:56 | test the old battery right here. Replace it. So, we just tested the old battery | guna alat penguji bateri ni. Kita cuma kapitkan dua penyepit ni pada kepala | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 188 | 14:02 | with the with this battery tester. We just attached these two clamps to the | bateri untuk uji. Mak dan ayah aku naik lori pikap, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 189 | 14:06 | battery and we tested that. So, uh my mom and dad are taking the pickup truck | dan aku dengan Oz naik kereta dia. Jadi kita ada tiga biji kereta berbeza kat sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 190 | 14:11 | and me and OS were taking his vehicle. So, we're in three different vehicles | Elok aku pakai tali pinggang keledar dulu. Aku dengan Oz tengah memandu balik ke rumah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 191 | 14:16 | here. Maybe I should strap in. So yeah, me and us are now going home in | naik kereta dia. Manalah tahu kot-kot terserempak dengan Leon tersadai kat tepi jalan atau masuk parit ke. Hai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 192 | 14:20 | his vehicle. Maybe we'll see Leon on the side of the road or in the ditch. Hey | kawan, sihat ke? Hai brader. Ini lampu hadapan kereta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 193 | 14:24 | buddy, how you doing? Hey buddy. These are the headlights. | Ini gril depan. Dan ini bampar, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 194 | 14:30 | This is the grill. And this is the bumper, | tayar, rim, roda, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 195 | 14:33 | tire, rim, wheel, | lampu brek, dan lampu isyarat membelok. Sekarang dia dah memandu pergi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 196 | 14:37 | brake lights, and signal lights. And now he's driving away. | Okey korang, kita baru je sampai rumah. Kita bermalam kat bandar dengan adik aku lepas tu kereta pula rosak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 197 | 14:43 | So guys, we just got home. We spent the night in the city with my brother and we | Tapi akhirnya selamat sampai rumah juga. Kan mak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 198 | 14:50 | broke down. But finally made it home. Isn't that right? | Ya betul. Kita selamat sampai rumah lepas skuad bantuan pit-stop datang selamatkan kita. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 199 | 14:54 | >> Yes, that's right. We made it home after the pit crew came and saved us. | Ya betul. Sekarang kita dah sampai rumah. Korang tengah buat apa kat sini? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 200 | 14:59 | >> Yes. So, yeah, now we're home. What are you guys doing over here? | Mak nak punggah barang-barang beli-belah dari kereta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 201 | 15:04 | >> I'm going to take out the shopping from the car. | Okey. Semua barang yang kita beli nak bawa masuk ke dalam | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 202 | 15:07 | >> Okay. >> All the stuff we purchased and take to | rumah. Dan mak rasa kita kena beli alternator baharu untuk kereta mak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 203 | 15:09 | the house. And I think we're going to need an alternator for my car. So, | Okey, sekarang kita ada kat dalam bengkel. Ini tangga. Dan inilah motor lasak scrambler (dirt bike). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 204 | 15:13 | >> okay. So, yeah, we're in the shop right now. This is a ladder. And this guys is | Aku tahu ramai antara korang yang suruh aku tunggang motor ni, nanti aku buat, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 205 | 15:18 | the dirt bike. I know a lot of you have been asking me to ride this, and I will, | cuma sebelum ni aku kena beli beberapa barang dulu sebelum boleh tunggang. Hari ni aku dah beli barang-barang tu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 206 | 15:24 | but I needed to buy a few things before I could ride it. I bought the things I | kat bandar tadi, meh aku tunjuk kat korang. Tadi aku singgah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 207 | 15:28 | needed today from the city, and let me show you. So, I had I had to go to the | kedai Honda untuk beli alat ganti ni. Meh aku tunjuk | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 208 | 15:34 | to the Honda store to the Honda store to buy these parts. So, let me show you | apa yang aku dapat. Benda pertama sekali ialah penapis udara (air filter). Ini penapis udara. Lepas | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 209 | 15:39 | what I got. The first thing I got is an air filter. This is an air filter. And | tu aku beli minyak semburan khas untuk penapis udara. Nampak ni, minyak semburan penapis | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 210 | 15:44 | then I bought oil, spray on oil for the air filter. So you can see spray on air | udara. Yang ni tin aerosol. Ni sebotol minyak 1 liter sebab kita kat Kanada, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 211 | 15:50 | filter oil. So this is an aerosol can. So this is a liter cuz we're in Canada, | tapi kalau kat Amerika, sukatan ni dipanggil 'quart' sebab suku daripada segelen, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 212 | 15:56 | but if we were in the US, this would be called a quart because it's a quarter of | dan segelen hampir 4 liter. Quart tu unit ukuran bermaksud suku gelen. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 213 | 16:00 | a gallon and a gallon is almost 4 L. >> Yeah. So quart is a measurement and it | Tapi kita kat Kanada, jadi kita guna ukuran liter. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 214 | 16:06 | just means quarter of a gallon. But we're in Canada, so we're using liters | Ini sebotol satu liter. Ini pula penapis minyak enjin (oil filter). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 215 | 16:10 | here. So this is one liter. This is an oil filter. | Barang ni diganti sekali. Setiap kali korang tukar minyak hitam motor, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 216 | 16:13 | >> So, this goes together. So, every time you uh change the oil on your bike, you | korang kena tukar sekali penapis minyak hitam tu. Dan pada motor scrambler ni, setiap kali | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 217 | 16:19 | also need to change the oil filter. And every time on these dirt bikes, you | korang tukar penapis udara, korang kena sembur minyak pada penapis udara tu sekali. Kita dah beli semua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 218 | 16:23 | change the air filter, you also have to oil the air filter. So, we got all this | barang ni. Total harga sekitar $130 dolar untuk semua barang ni. Nanti aku servis pasang kat motor, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 219 | 16:28 | stuff. It cost about like $130 for all this. I'll change the stuff on the bike, | tukar minyak hitam, tukar penapis udara, lepas tu barulah aku tunggang motor scrambler ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 220 | 16:34 | change the oil, change the air filter, and then I'll ride the dirt bike. And | Dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+
+### 4. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
+
+- **Kategori:** Speaking · **Jumlah baris:** 311 · **Seeder:** `YoutubeVideoSeeder.php › blok #42`
+- **Isu:** 47 — 🔴 47 · 🟠 0 · 🔵 0 · 🤖 50 baris disemak AI
+
+| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
+|---|---|---|---|---|---|
+| 34 | 02:13 | I'm Leon. | I'm Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 40 | 02:26 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 47 | 02:48 | I'm a student. | I'm a student. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 58 | 03:12 | I'm learning English. | I'm learning English. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 63 | 03:27 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 66 | 03:35 | Hi, I'm Volkan. | Hi, I'm Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 67 | 03:37 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 68 | 03:38 | I'm a teacher. | I'm a teacher. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 69 | 03:40 | I like snowboarding. | I like snowboarding. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 70 | 03:41 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 73 | 03:49 | Hi, I'm Leon. | Hi, I'm Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 74 | 03:52 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 75 | 03:53 | I'm a student, and I'm learning English. | I'm a student, and I'm learning English. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 76 | 03:56 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 82 | 04:09 | Hi, I'm Volkan. | Hi, I'm Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 83 | 04:11 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 84 | 04:12 | I'm a teacher. | I'm a teacher. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 85 | 04:13 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 88 | 04:18 | Hi, I'm Leon. | Hi, I'm Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 89 | 04:21 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 90 | 04:22 | I'm a student, and it's nice to meet you. | I'm a student, and it's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 93 | 04:29 | Hi, I'm Volkan. | Hi, I'm Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 94 | 04:31 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 95 | 04:32 | I teach English online through YouTube videos. | I teach English online through YouTube videos. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 96 | 04:36 | I love to travel the world. | I love to travel the world. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 97 | 04:38 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 100 | 04:44 | Hey, I'm Leon. | Hey, I'm Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 101 | 04:46 | I live in Canada. | I live in Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 102 | 04:48 | I'm a student. | I'm a student. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 103 | 04:49 | I like to play sports like hockey. | I like to play sports like hockey. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 104 | 04:52 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 148 | 06:55 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 149 | 06:56 | I'm Volkan. | I'm Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 152 | 07:04 | My name is. | My name is. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 155 | 07:24 | My name is Volkan. | My name is Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 156 | 07:27 | My name is Volkan. | My name is Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 157 | 07:29 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 158 | 07:32 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 159 | 07:33 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 160 | 07:35 | Nice to meet you. | Nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 162 | 07:38 | I'm Volkan. | I'm Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 163 | 07:40 | I'm Leon. | I'm Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 164 | 07:42 | My name is Volkan. | My name is Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 165 | 07:45 | My name is Leon. | My name is Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 173 | 08:06 | My name is Volkan. | My name is Volkan. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 177 | 08:13 | My name is Leon. | My name is Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 184 | 08:32 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
 ### 5. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #69`
-- **Isu:** 26 — 🔴 0 · 🟠 26 · 🔵 0
+- **Isu:** 44 — 🔴 44 · 🟠 0 · 🔵 0 · 🤖 49 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **277–301** (10 baris ditanda; BM sepadan dgn baris SELEPASNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 55 | 04:01 | >> Can you pop it in the oven for me, please? | Tolong masukkan ayam ni dalam ketuhar untuk mak ya. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 97 | 06:54 | knife. >> What do you guys think? My mom, she | pisau je. Korang rasa macam mana? Mak aku, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#96): padanan I; tidak sepadan dengan EN baris ini: I, you, tanda tanya. |
-| 138 | 09:23 | area that cook Ukrainian food and then they sell it. So, | kita ni yang masak makanan tradisi diorang dan jual kepada orang ramai. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#137): padanan we, people; tidak sepadan dengan EN baris ini: we, they, people. |
-| 152 | 10:24 | day. So, you learn directly from people you admire. [music] You can take classes | amalkan setiap hari. Jadi korang belajar terus daripada mereka yang berpengalaman. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#151): padanan they; tidak sepadan dengan EN baris ini: you, they, people. |
-| 208 | 14:19 | >> Uh cranberries. Um some a little bit of water. Um some | Buah kranberi, sedikit air, | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 11 patah; nisbah 0.4×, median video 0.9×). |
-| 277 | 18:59 | >> It looks good. The cranberry stuff looks good. I don't like stuffing, but that | kita kena buat inti sumbat sekarang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#278): padanan we; tidak sepadan dengan EN baris ini: I, we, but, neg. |
-| 281 | 19:12 | >> Bread. In In South Africa, we use our own. We make our own like with rice | tapi kat sini orang beli je inti roti segera yang siap dalam kotak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#282): padanan but, people; tidak sepadan dengan EN baris ini: we, but, people. |
-| 282 | 19:17 | normally, >> but here people just buy stuffing. | Kat sini orang beli je. Aku tak suka sangat. Ini jenama roti sumbat yang kita beli sebab | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 17 patah, EN 7 patah; nisbah 2.4×, median video 0.9×). |
-| 282 | 19:17 | normally, >> but here people just buy stuffing. | Kat sini orang beli je. Aku tak suka sangat. Ini jenama roti sumbat yang kita beli sebab | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#283): padanan we, because, neg; tidak sepadan dengan EN baris ini: we, but, because, neg. |
-| 284 | 19:23 | my younger brother says he likes this one. | Kita buat yang ni lah. Kat kotak tulis untuk ayam belanda saiz 12 hingga 16 paun, guna empat kotak. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 8 patah; nisbah 2.4×, median video 0.9×). |
-| 284 | 19:23 | my younger brother says he likes this one. | Kita buat yang ni lah. Kat kotak tulis untuk ayam belanda saiz 12 hingga 16 paun, guna empat kotak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#285): padanan nombor [4, 12, 16]; tidak sepadan dengan EN baris ini: I, nombor [1]≠[4, 12, 16]. |
-| 285 | 19:26 | >> We'll make that. It says turkey size 12 to 16 lbs. Four boxes. | Biasanya mak buat sekotak je, tapi dia nak banyak, jadi mak buat dua kotak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#286): padanan but, want; tidak sepadan dengan EN baris ini: we, but, want, nombor [4, 12, 16]≠[2]. |
-| 288 | 19:42 | and I will read them out loud for you. Now, reading them out loud just means | baca supaya orang lain kat sekeliling pun boleh dengar. 1/4 cawan kranberi kering dan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#289): padanan people, nombor [1, 4]; tidak sepadan dengan EN baris ini: I, you, they, people. |
-| 289 | 19:46 | reading it so other people can also hear me. 1/4 cup dried cranberries and | kacang pecan atau walnut bakar. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 5 patah, EN 15 patah; nisbah 0.3×, median video 0.9×). |
-| 294 | 20:04 | add-ins. Stuff you could add. So, you could add 1/4 cup of dried cranberries. | Cuma boleh tambah satu jenis bahan sampingan je untuk setiap kotak. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#295): padanan nombor [1]; tidak sepadan dengan EN baris ini: you, nombor [1, 4]≠[1]. |
-| 296 | 20:12 | >> I think we'll do the nuts. I have uh walnuts. | Aku tak nampak pun arahan memasak kat bahagian depan ni. Mungkin ada kat tepi kotak kot. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#297): padanan neg; tidak sepadan dengan EN baris ini: I, we, neg. |
-| 299 | 20:23 | need to boil one cup of water. So, you need to boil one cup of water and two | sudu besar marjerin atau mentega. 30 mililiter dalam periuk sederhana. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#300): padanan nombor [30]; tidak sepadan dengan EN baris ini: you, nombor [1, 2]≠[30]. |
-| 301 | 20:34 | saucepan. >> We don't even have margarine in the | sebab kita cuma guna mentega asli je. Sekarang aku buka kotak ni. Jadi aku | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#302): padanan I, because; tidak sepadan dengan EN baris ini: I, because, neg. |
-| 303 | 20:44 | just going to add it right now then. >> Yep. | Sekarang aku masukkan dua uncang serbuk roti ni ke dalam periuk sebab rasanya benda ni | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#302): padanan I, because; tidak sepadan dengan EN baris ini: I, because. |
-| 306 | 20:54 | to absorb the water. So it's honestly it's kind of like croutons. It's just | Kotak kedua. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 14 patah; nisbah 0.1×, median video 0.9×). |
-| 312 | 21:28 | >> Actually, h >> I need something to cover it with. | Sekarang kita biarkan rehat sekejap. Dah berlalu kira-kira setengah jam. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#313): padanan we; tidak sepadan dengan EN baris ini: I, we. |
-| 318 | 22:03 | again, Ukrainian food. Lots of cream and garlic. So, if you want to put | 2/3 cawan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 14 patah; nisbah 0.2×, median video 0.9×). |
-| 318 | 22:03 | again, Ukrainian food. Lots of cream and garlic. So, if you want to put | 2/3 cawan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#319): padanan nombor [2, 3]; tidak sepadan dengan EN baris ini: you, want. |
-| 319 | 22:07 | >> 2/3. | Mak nak aku tutup bekas ni dengan apa-apa ke? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#320): padanan I, want; tidak sepadan dengan EN baris ini: I, want, tanda tanya. |
-| 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 9 patah; nisbah 0.3×, median video 0.9×). |
+| 277 | 18:59 | >> It looks good. The cranberry stuff looks good. I don't like stuffing, but that | kita kena buat inti sumbat sekarang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 278 | 19:02 | reminds me. We need to make the stuffing. | Terima kasih ingatkan mak. Rasanya kena didihkan air untuk buat benda tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 279 | 19:06 | >> Thanks for reminding me. >> I think I have to boil water for that. | Sebenarnya apa benda inti sumbat (stuffing) ni? Roti semata-mata ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 280 | 19:10 | >> What What is stuffing anyways? Just like bread. | Roti. Kat Afrika Selatan, kita buat inti sumbat sendiri guna beras selalunya, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 281 | 19:12 | >> Bread. In In South Africa, we use our own. We make our own like with rice | tapi kat sini orang beli je inti roti segera yang siap dalam kotak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 282 | 19:17 | normally, >> but here people just buy stuffing. | Kat sini orang beli je. Aku tak suka sangat. Ini jenama roti sumbat yang kita beli sebab | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 283 | 19:20 | >> Here, they just buy it. I don't like it. >> This is the stuffing we bought because | adik lelaki aku kata dia suka jenama yang ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 284 | 19:23 | my younger brother says he likes this one. | Kita buat yang ni lah. Kat kotak tulis untuk ayam belanda saiz 12 hingga 16 paun, guna empat kotak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 285 | 19:26 | >> We'll make that. It says turkey size 12 to 16 lbs. Four boxes. | Biasanya mak buat sekotak je, tapi dia nak banyak, jadi mak buat dua kotak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 286 | 19:32 | >> Normally I only do one, but he wants a lot, so I'll do two boxes. | Okey. Ini arahan memasak dia. Yang kat bahagian ni arahan cara buat, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 287 | 19:36 | >> Okay. It says the instructions. These right here are the instructions, | dan aku akan bacakan kuat-kuat untuk korang. Baca kuat-kuat maksudnya | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 288 | 19:42 | and I will read them out loud for you. Now, reading them out loud just means | baca supaya orang lain kat sekeliling pun boleh dengar. 1/4 cawan kranberi kering dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 289 | 19:46 | reading it so other people can also hear me. 1/4 cup dried cranberries and | kacang pecan atau walnut bakar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 290 | 19:51 | toasted pecans or walnuts. >> Oh, I have | Eh mak ada simpan... | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 291 | 19:54 | >> Oh, no. These aren't the instructions. These are the add-ons. add in. | Oh silap, ini bukan arahan memasak. Ini senarai bahan sampingan tambahan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 292 | 19:57 | >> Okay, let's let's do the add. >> Let me find Let me find it. So, you can | Okey, jom kita masukkan bahan tambahan tu. Biar aku cari arahan dia. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 293 | 20:00 | This is the stuff you can add. It wasn't the instructions. My mistake. It was the | Ini senarai bahan yang boleh ditambah. Bukan arahan cara buat tadi, silap aku. Boleh tambah 1/4 cawan kranberi kering. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 294 | 20:04 | add-ins. Stuff you could add. So, you could add 1/4 cup of dried cranberries. | Cuma boleh tambah satu jenis bahan sampingan je untuk setiap kotak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 295 | 20:08 | You could only add one of these add-ins per box. | Rasanya kita guna kekacang kot. Mak ada simpan kacang walnut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 296 | 20:12 | >> I think we'll do the nuts. I have uh walnuts. | Aku tak nampak pun arahan memasak kat bahagian depan ni. Mungkin ada kat tepi kotak kot. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 297 | 20:16 | >> I don't see the instructions on here. >> Might be on the side. | Haa ya betul, arahan dia ada kat bahagian tepi kotak. Dalam periuk sos, korang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 298 | 20:19 | >> Oh, yeah. So, the instructions were on the side of the box. In a saucepan, you | kena didihkan secawan air. Jadi didihkan secawan air dan dua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 299 | 20:23 | need to boil one cup of water. So, you need to boil one cup of water and two | sudu besar marjerin atau mentega. 30 mililiter dalam periuk sederhana. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 300 | 20:29 | tablespoons. And then 30 milliliters non-hydrogenated margarine in medium | Kita langsung tak ada simpan marjerin dalam rumah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 301 | 20:34 | saucepan. >> We don't even have margarine in the | sebab kita cuma guna mentega asli je. Sekarang aku buka kotak ni. Jadi aku | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 302 | 20:37 | house because we only use real butter. >> So, now I'm opening the box. So, I'm | terus campurkan ke dalam air mendidih sekarang ya mak? Ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 303 | 20:44 | just going to add it right now then. >> Yep. | Sekarang aku masukkan dua uncang serbuk roti ni ke dalam periuk sebab rasanya benda ni | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 304 | 20:46 | And now I'm going to add the the two pouches to this cuz I guess you don't | tak payah masak beria pun. Tak perlu masak lama, cuma perlu serap air panas je. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 305 | 20:51 | actually have to cook or anything. You don't have to cook this. You just have | Sebenarnya tekstur dia macam roti kering croutons je, roti kering dipotong dadu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 306 | 20:54 | to absorb the water. So it's honestly it's kind of like croutons. It's just | Kotak kedua. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 307 | 20:58 | dried bread. | Lepas tu arahan kata gaul kacau rata. Agak susah sikit nak kacau sebab bekas ni penuh, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 308 | 21:03 | Second box. | takut tumpah keluar. Tapi bau dia wangi gila. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 309 | 21:15 | And then it said to stir. A little bit hard to stir here because I | Ada bau herba sej (sage) dan rempah-ratus. Hulurkan penutup periuk kejap. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 310 | 21:19 | don't want it to fall out. But smells good. | Sebenarnya... mak perlukan sesuatu untuk tutup periuk ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 311 | 21:23 | >> Got like sage and like some spices. >> Pass me something to cover. | Nanti kita bakar dalam ketuhar. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 312 | 21:28 | >> Actually, h >> I need something to cover it with. | Sekarang kita biarkan rehat sekejap. Dah berlalu kira-kira setengah jam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 313 | 21:30 | >> We're going to bake it in the oven. | Sejak kita masukkan ubi kentang dalam ketuhar tadi. Sekarang aku nak | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 314 | 21:39 | Now we'll let that rest. Okay. So, it's been about half an hour. Yes, | kacau krep ni... eh bukan krep, nak kacau ladu perogies ni, bukan krep. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 315 | 21:45 | >> since we put the potatoes in the oven. And now I'm just | Dah siap kacau. Mak nak aku buat apa kat sini? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 316 | 21:50 | going to stir these creps. Or no, I'm going to stir these perogis, not creps. | Kalau boleh tolong tuangkan 2/3 cawan krim pekat. Sekali lagi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 317 | 21:57 | That's done. What do you want here? >> If you can put 2/3 cup of cream. Once | masakan Ukraine memang kaya dengan krim pekat dan bawang putih. Tolong tuangkan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 318 | 22:03 | again, Ukrainian food. Lots of cream and garlic. So, if you want to put | 2/3 cawan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 319 | 22:07 | >> 2/3. | Mak nak aku tutup bekas ni dengan apa-apa ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 6. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
+### 6. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
 
-- **Kategori:** Speaking · **Jumlah baris:** 311 · **Seeder:** `YoutubeVideoSeeder.php › blok #42`
-- **Isu:** 25 — 🔴 0 · 🟠 25 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 39 | 02:23 | Where are you from? | Dari mana anda berasal? (Where are you from?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 46 | 02:45 | What do you do? | Apa kerja anda? (What do you do?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 52 | 02:59 | I'm learning English. | 'I'm learning English' (Saya sedang belajar bahasa Inggeris). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 63 | 03:27 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 70 | 03:41 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 75 | 03:53 | I'm a student, and I'm learning English. | I'm a student, and I'm learning English. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 76 | 03:56 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 85 | 04:13 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 90 | 04:22 | I'm a student, and it's nice to meet you. | I'm a student, and it's nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 95 | 04:32 | I teach English online through YouTube videos. | I teach English online through YouTube videos. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 96 | 04:36 | I love to travel the world. | I love to travel the world. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 97 | 04:38 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 103 | 04:49 | I like to play sports like hockey. | I like to play sports like hockey. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 104 | 04:52 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 152 | 07:04 | My name is. | My name is. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 155 | 07:24 | My name is Volkan. | My name is Volkan. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 156 | 07:27 | My name is Volkan. | My name is Volkan. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 157 | 07:29 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 158 | 07:32 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 159 | 07:33 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 160 | 07:35 | Nice to meet you. | Nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 164 | 07:42 | My name is Volkan. | My name is Volkan. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 165 | 07:45 | My name is Leon. | My name is Leon. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 173 | 08:06 | My name is Volkan. | My name is Volkan. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 177 | 08:13 | My name is Leon. | My name is Leon. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-
-### 7. `wXZxTkGD_YQ` — Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026
-
-- **Kategori:** Special · **Jumlah baris:** 967 · **Seeder:** `SpecialVideo55Seeder.php` · **Baris `video_progress_special.md`:** #10
-- **Isu:** 16 — 🔴 0 · 🟠 11 · 🔵 5
+- **Kategori:** Daily Life · **Jumlah baris:** 470 · **Seeder:** `YoutubeVideoSeeder.php › blok #44`
+- **Isu:** 32 — 🔴 32 · 🟠 0 · 🔵 0 · 🤖 33 baris disemak AI
+- 🔀 **Kemungkinan anjakan berterusan:** baris **252–282** (10 baris ditanda; BM sepadan dgn baris SELEPASNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 17 | 01:06 | And I know in this masid I'm going to ask you who was it? | Dan saya tahu di dalam masjid ini, apabila saya bertanya kepada anda siapakah insan itu, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 57 | 04:12 | But Muhammad | Namun Rasulullah ﷺ, | 🔵 Rendah | Istilah 'Muhammad' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 225 | 13:24 | Imagine, think of some of the most religious people ever, would anyone go to them and say, "You know what? | Bayangkan, fikirkan tentang sesetengah agamawan yang paling warak, adakah orang berani datang lalu berkata: | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 496 | 29:19 | Imagine peeing halfway. | Bayangkan anda sedang kencing lalu tiba-tiba terpaksa menahannya. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 3 patah; nisbah 3.0×, median video 1.0×). |
-| 571 | 33:18 | They will never forget it. | Manusia tidak akan sesekali melupakan kesilapan anda, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#570): padanan you, people; tidak sepadan dengan EN baris ini: you, they, people. |
-| 636 | 36:12 | Alhamdulillah belongs to Allah. | Segala puji bagi Allah, syurga itu adalah milik mutlak Allah. | 🔵 Rendah | Istilah 'Alhamdulillah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 665 | 37:53 | You know that's a sign. | Anda tahu, itu adalah satu tanda. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#664): padanan nombor [1]; tidak sepadan dengan EN baris ini: you. |
-| 687 | 38:57 | and he presented himself in front of the prophet Muhammad sallallahu alaihi wasallam and he says assalamuay roolah and he | Dia berdiri di hadapan makam Rasulullah ﷺ seraya mengucapkan: "Assalamu'alaika ya Rasulullah," lalu dia | 🔵 Rendah | Istilah 'Muhammad' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 707 | 40:05 | The time is 300 a.m. | Jam menunjukkan pukul 3:00 pagi. | 🟠 Sederhana | Nombor EN [300] tiada dalam nombor BM [0, 3]. |
-| 736 | 41:18 | 700 p.m. | Jam 7:00 malam? | 🟠 Sederhana | Nombor EN [700] tiada dalam nombor BM [0, 7]. |
-| 736 | 41:18 | 700 p.m. | Jam 7:00 malam? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#737): padanan nombor [0, 7]; tidak sepadan dengan EN baris ini: nombor [700]≠[0, 7], tanda tanya. |
-| 738 | 41:22 | Allah abbar? | Allahu Akbar! | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 795 | 43:26 | Hey, you know what? | "Eh, kalau macam tu boleh saya tukar doktor lain?" Mana boleh tukar begitu sahaja! | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 4 patah; nisbah 3.5×, median video 1.0×). |
-| 813 | 44:04 | Let's get on with the fourth one and the fifth one. | Mari kita mula melangkah menunaikan waktu keempat dan kelima. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#814): padanan we; tidak sepadan dengan EN baris ini: we, nombor [1, 4, 5]≠[4, 5]. |
-| 827 | 45:04 | Dan Azumi, her name was Mariam, I think. | Namanya Dan Azumi, Mariam rasanya. | 🔵 Rendah | Istilah 'Maryam' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 967 | 51:35 | and alhamdulillah. | dan segala puji hanya bagi Allah Tuhan sekalian alam. | 🔵 Rendah | Istilah 'Alhamdulillah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
+| 251 | 09:16 | >> Oh, \\"I'm not a plastic bag. | \\"Saya bukan beg plastik. Saya 100% boleh dikomposkan.\\" Ini boleh terurai secara biologi (biodegradable), jadi kalau dibiarkan, lama-kelamaan ia akan hancur | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 252 | 09:18 | I'm 100% compostable.\\" This is biodegradable, so you can leave this and eventually it'll just, you know, degrade compared | berbanding plastik biasa yang langsung tidak terurai. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 253 | 09:26 | to plastic which like never decomposes. | Jadi, kalau awak biarkan sahaja beg ini, ia akan terurai akhirnya, tetapi plastik biasa tidak akan terurai. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 254 | 09:28 | So, if you just leave this, it'll decompose eventually, but regular plastic wouldn't decompose. | Ia akan kekal sebagai plastik selama mungkin 1,000 tahun. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 255 | 09:34 | It would stay as plastic for, I don't know, 1,000 years. | Wah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 256 | 09:38 | >> Wow. | Selama mana plastik boleh bertahan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 257 | 09:38 | >> However long plastic lasts. | Sebab itulah ia terasa sangat berbeza bila dipegang, saya macam hairan rasa beg ini lain macam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 258 | 09:39 | That's why it feels so different cuz I I was like this feels really different. | Ia tidak rasa seperti plastik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 259 | 09:42 | It doesn't feel like plastic. | Ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 260 | 09:44 | >> Yeah. | Dan saya rasa itulah sebabnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 261 | 09:44 | >> And I guess that's why. | Saya rasa mereka lebih peka terhadap alam sekitar di Malaysia, sebab straw minuman pun mereka masih guna straw kertas | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 262 | 09:45 | >> Well, I think they're more environmentally conscious in Malaysia cuz even the straws and stuff, they're still on the paper | di mana-mana sahaja awak pergi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 263 | 09:52 | straws everywhere you go. | Dan sekarang beg yang boleh dikomposkan sepenuhnya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 264 | 09:53 | And now the fully compostable bags. | Ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 265 | 09:56 | >> Yeah. | Itu sangat bagus. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 266 | 09:56 | That's cool. | Saya rasa kita buang sahaja beg-beg ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 267 | 09:57 | I guess we'll just throw these away. | Saya tak pasti sama ada kita ada kegunaan lain untuknya, tapi ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 268 | 09:58 | I don't really know if we have any use for them, but uh yeah. | Selain itu, kita cuma ada banyak botol air. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 269 | 10:02 | Besides that, we just have a bunch of water. | Jom kita masukkan semua ini ke dalam peti sejuk, ya? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 270 | 10:04 | Let's just uh put this in the fridge, eh? | Ya, elok juga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 271 | 10:06 | >> Yeah, might as well. | Jadi, Leon baru saja koyakkan plastik bungkusan botol air ini, dan sekarang dia sedang masukkan semua botol air ke dalam peti sejuk. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 272 | 10:07 | >> So, Leon just tore open this water bottle plastic here, and now he's putting them in the fridge, all the water bottles. | Jadi, kita dapat banyak bekalan air di sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 273 | 10:14 | So, we got a lot of water here. | Agak-agak berapa lama bekalan ini boleh bertahan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 274 | 10:16 | How long do you think this will last? | Maksud saya, saya biasanya minum sebotol sehari, jadi Okey, kita bahagikan separuh, dan bila air ini habis, awak kena | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 275 | 10:19 | >> Uh I mean, I usually drink one a day, so >> Okay, we'll divide it in half, and then if these are up, you're going to have | pergi isi semula botol-botol ini sebab ada tempat isi air di tingkat atas. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 276 | 10:25 | to go and fill these up cuz we do have a area to fill up the water bottles up a couple floors. | Jadi, kita tidak semestinya perlu pergi beli lagi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 277 | 10:32 | So, we don't necessarily need to go buy more. | Kita cuma boleh naik ke atas dan isi semula botol-botol ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 278 | 10:34 | We can just go upstairs and refill these. | Bayangkan kalau rasa air ini macam Dasani. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 279 | 10:37 | >> Imagine if these waters tasted like Dasani. | Sebab kita belum cuba lagi jenama yang ini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 280 | 10:41 | Cuz we haven't tried this one yet. | Ya, itu memang tak seronok. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 281 | 10:43 | >> Yeah, that would suck. | Tapi sejujurnya, asalkan air sejuk, rasanya tidaklah teruk sangat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 282 | 10:44 | But honestly, as long as water's cold, it's not that bad. | Jadi, sekarang saya akan hulurkan botol ini kepada Leon. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 8. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
+### 7. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #70`
-- **Isu:** 16 — 🔴 0 · 🟠 16 · 🔵 0
+- **Isu:** 26 — 🔴 26 · 🟠 0 · 🔵 0 · 🤖 29 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **125–150** (7 baris ditanda; BM sepadan dgn baris SEBELUMNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 84 | 06:29 | sound there. >> Okay. | Okey. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 125 | 09:28 | guys want to do this one? We'll do this. This is the biggest box. | Oh ya ke, biar aku buka kotak yang ini dulu. Korang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#124): padanan I; tidak sepadan dengan EN baris ini: I, we, want. |
-| 126 | 09:36 | >> Okay. >> Okay. | nak kita buka yang ni ke? Jom kita buka. Ini kotak paling besar sekali. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#125): padanan we, want; tidak sepadan dengan EN baris ini: we, want, tanda tanya. |
-| 127 | 09:37 | >> Let's put it down here. >> Before we open it, you guys have any | Okey. Baik. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 13 patah; nisbah 0.2×, median video 1.0×). |
-| 128 | 09:40 | guesses? Do you have any guesses what this might be? Any guesses? I guess. | Jom kita letak kat bawah ni. Sebelum kita buka, korang ada tekaan apa-apa tak? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#127): padanan we; tidak sepadan dengan EN baris ini: I, you, we, neg, tanda tanya. |
-| 131 | 09:52 | want to give it away. >> What's your guess? | Mak memang dah tahu apa benda dalam tu, jadi mak tak nak bocorkan rahsia. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 132 | 09:54 | >> It's a suitcase. >> My guess is it's a suitcase, too. And I | Apa tekaan mak? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 12 patah; nisbah 0.2×, median video 1.0×). |
-| 134 | 10:03 | >> So, I'm going to cut it open. This package is not from Amazon. As you can | teka macam tu sebab aku yang beli beg ni. Dan mak teka sebab kamu yang beritahu mak tadi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#133): padanan because; tidak sepadan dengan EN baris ini: because, neg. |
-| 137 | 10:16 | So this right here, guys, this is a suitcase. | Awas hati-hati. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 9 patah; nisbah 0.3×, median video 1.0×). |
-| 142 | 10:43 | here. Let me open it. | Dan memandangkan kita tengah buka bungkusan besar, biar aku buka bungkusan kedua paling besar | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 14 patah, EN 5 patah; nisbah 2.8×, median video 1.0×). |
-| 142 | 10:43 | here. Let me open it. | Dan memandangkan kita tengah buka bungkusan besar, biar aku buka bungkusan kedua paling besar | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#141): padanan we, nombor [2]; tidak sepadan dengan EN baris ini: we. |
-| 147 | 11:17 | backpacks. Wow. So, | aku hubungi syarikat beg galas kegemaran aku iaitu Aer, dan diorang hantarkan dua buah beg | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 15 patah, EN 3 patah; nisbah 5.0×, median video 1.0×). |
-| 147 | 11:17 | backpacks. Wow. So, | aku hubungi syarikat beg galas kegemaran aku iaitu Aer, dan diorang hantarkan dua buah beg | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#146): padanan I, nombor [2]; tidak sepadan dengan EN baris ini: I. |
-| 150 | 11:26 | free. And the reason I chose Air and reached out to them was because this was | Video ini bukan tajaan syarikat Aer, tapi Aer memang hadiahkan beg galas ni secara | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#149): padanan but, neg; tidak sepadan dengan EN baris ini: I, they, but, because, neg. |
-| 160 | 12:10 | L and one 124. >> That was fast, | liter dan satu lagi 24 liter. Cepatnya sampai, | 🟠 Sederhana | Nombor EN [124] tiada dalam nombor BM [24]. |
-| 204 | 15:09 | runner. So, >> so I got this running vest because I | pelari tegar pun. Jadi... | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 10 patah; nisbah 0.4×, median video 1.0×). |
+| 125 | 09:28 | guys want to do this one? We'll do this. This is the biggest box. | Oh ya ke, biar aku buka kotak yang ini dulu. Korang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 126 | 09:36 | >> Okay. >> Okay. | nak kita buka yang ni ke? Jom kita buka. Ini kotak paling besar sekali. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 127 | 09:37 | >> Let's put it down here. >> Before we open it, you guys have any | Okey. Baik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 128 | 09:40 | guesses? Do you have any guesses what this might be? Any guesses? I guess. | Jom kita letak kat bawah ni. Sebelum kita buka, korang ada tekaan apa-apa tak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 129 | 09:46 | What do you guess? What do you What do you think is in here? Do you have any | Korang boleh teka apa isi dalam kotak ni? Boleh teka? Biar aku teka. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 130 | 09:49 | guesses? >> Well, I have a good idea, so I don't | Mak nak teka apa? Mak rasa apa yang ada kat dalam kotak ni? Ada tekaan tak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 131 | 09:52 | want to give it away. >> What's your guess? | Mak memang dah tahu apa benda dalam tu, jadi mak tak nak bocorkan rahsia. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 132 | 09:54 | >> It's a suitcase. >> My guess is it's a suitcase, too. And I | Apa tekaan mak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 133 | 09:57 | guessed that because I bought it, >> and I guessed it cuz you told me so. | Itu beg pakaian bagasi (suitcase). Aku pun teka beg bagasi juga. Dan aku | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 134 | 10:03 | >> So, I'm going to cut it open. This package is not from Amazon. As you can | teka macam tu sebab aku yang beli beg ni. Dan mak teka sebab kamu yang beritahu mak tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 135 | 10:07 | see, it doesn't have the same packaging as the other boxes. | Sekarang biar aku potong buka kotak ni. Bungkusan yang ni bukan dari Amazon. Macam korang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 136 | 10:13 | Watch out. | boleh nampak, rupa pembungkusan dia tak sama macam kotak-kotak parcel yang lain. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 137 | 10:16 | So this right here, guys, this is a suitcase. | Awas hati-hati. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 138 | 10:22 | This is a suitcase. And a suitcase is used for traveling. So you put your | Jadi yang ini kawan-kawan, inilah sebuah beg pakaian bagasi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 139 | 10:28 | clothes and different items inside your suitcase when you travel. | Ini beg bagasi. Beg bagasi digunakan semasa melancong. Jadi korang masukkan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 140 | 10:32 | >> And it has a lock um on this side. >> Yeah. So there's a lock on this side. | pakaian dan pelbagai barang peribadi ke dalam beg bagasi bila korang pergi melancong. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 141 | 10:38 | And since we're opening big packages, I'll open the second biggest package | Dan beg ni ada kunci mangga keselamatan kat bahagian sebelah tepi ni. Ya, ada kunci kat sebelah tepi ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 142 | 10:43 | here. Let me open it. | Dan memandangkan kita tengah buka bungkusan besar, biar aku buka bungkusan kedua paling besar | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 143 | 10:48 | Oh. >> Oh, what is that? Looks like a backpack. | kat sini pula. Biar aku potong buka. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 144 | 10:53 | >> I think we got a surprise gift here. | Wah. Eh, apa benda tu? Nampak macam beg galas (backpack). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 145 | 11:03 | >> This is a free backpack. I asked I asked for | Rasanya kita dapat hadiah kejutan yang istimewa kat sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 146 | 11:07 | >> I reached out to uh my favorite backpack company Air and uh they sent me two free | Ini beg galas percuma. Hari tu aku ada minta... aku ada hubungi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 147 | 11:17 | backpacks. Wow. So, | aku hubungi syarikat beg galas kegemaran aku iaitu Aer, dan diorang hantarkan dua buah beg | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 148 | 11:20 | >> wow, that's a really nice gift. Let's take it out. | galas percuma kepada aku. Wah hebatnya. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 149 | 11:22 | >> So, this video isn't sponsored by Air, but Air did send me this backpack for | wah, memang satu hadiah yang sangat menarik. Jom kita keluarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 150 | 11:26 | free. And the reason I chose Air and reached out to them was because this was | Video ini bukan tajaan syarikat Aer, tapi Aer memang hadiahkan beg galas ni secara | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 9. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
-
-- **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
-- **Isu:** 15 — 🔴 0 · 🟠 15 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 19 | 00:46 | But yeah, you can see it just goes that way. | Korang boleh nampak aliran jalan memang menuju ke satu arah tu je. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#18): padanan nombor [1]; tidak sepadan dengan EN baris ini: you, but. |
-| 70 | 03:04 | All of these boats here, all of these boats are all anchored. | gigitan kecil. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 12 patah; nisbah 0.2×, median video 0.9×). |
-| 76 | 03:18 | So that's a ferry. | Ya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 4 patah; nisbah 0.2×, median video 0.9×). |
-| 77 | 03:19 | >> It doesn't look like a traditional big ferry, but that's >> these these fairies are just small. | Itulah bot feri. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 16 patah; nisbah 0.2×, median video 0.9×). |
-| 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 7 patah; nisbah 2.3×, median video 0.9×). |
-| 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#77): padanan but, neg; tidak sepadan dengan EN baris ini: you, but, neg. |
-| 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 4 patah; nisbah 2.2×, median video 0.9×). |
-| 82 | 03:35 | I think 100 is the max you can have here. | Rasanya 100 orang had maksimum yang dibenarkan kat sini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#81): padanan people; tidak sepadan dengan EN baris ini: I, you, people. |
-| 109 | 04:29 | >> It's only one cuz he's so big. | Seekor je rupanya, badan dia besar sangat sampai nampak macam dua ekor. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#110): padanan nombor [2]; tidak sepadan dengan EN baris ini: nombor [1]≠[2]. |
-| 114 | 04:35 | Two, but he's it's only one big >> big boy. | Dua ekor, rupanya cuma seekor je yang besar gila. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#113): padanan nombor [2]; tidak sepadan dengan EN baris ini: but, nombor [1, 2]≠[2]. |
-| 139 | 05:38 | >> Recently or current? | Baru-baru ni ke atau tengah bercuti sekarang? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 0.9×). |
-| 142 | 05:48 | >> No, it's really really good. | Memang elok sangat. Nanti bila kau balik rumah bawakan lagi untuk mak. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 0.9×). |
-| 227 | 10:02 | >> $950. | Harga $9.50 dolar. | 🟠 Sederhana | Nombor EN [950] tiada dalam nombor BM [9, 50]. |
-| 371 | 15:36 | They're harmless though. | Tapi jerung-jerung tu jinak je tak berbahaya. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 0.9×). |
-| 496 | 21:03 | They were $150 each, >> but they're heavy. | Harga $1.50 sebiji, tapi berat juga. | 🟠 Sederhana | Nombor EN [150] tiada dalam nombor BM [1, 50]. |
-
-### 10. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
-
-- **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
-- **Isu:** 14 — 🔴 0 · 🟠 14 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 10 | 00:27 | You can say old >> It's just like a domino effect. | Boleh sebut orang tua >> Kesan dia macam domino. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#9): padanan people; tidak sepadan dengan EN baris ini: you, people. |
-| 29 | 01:15 | the tour [music] and film the video for you guys because one, it was really hard to hear the person cuz the audio on the microphone | sesi lawatan tu [muzik] dan rakam video khas untuk korang sebab pertamanya, suara pemandu pelancong tu tak berapa dengar dari mikrofon, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#30): padanan neg; tidak sepadan dengan EN baris ini: you, neg, people. |
-| 50 | 02:23 | I've never seen that. | Saya tak pernah tengok orang buat macam tu sebelum ni. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 4 patah; nisbah 2.5×, median video 1.0×). |
-| 61 | 02:57 | Now, this is really uneven and you can easily roll your ankle, I imagine, because it's not like it's not perfect, you know? | Lantai ni berbonggol tak rata dan senang sangat terseliuh buku lali sebab susunan batunya tak rata. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 104 | 05:21 | I think it was like a whole field trip. | Rasanya macam satu rombongan lawatan sekolah. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#105): padanan nombor [1]; tidak sepadan dengan EN baris ini: I. |
-| 139 | 06:45 | You could see everyone going up there. | Boleh nampak semua orang tengah berpusu-pusu naik ke atas. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#140): padanan people; tidak sepadan dengan EN baris ini: you, people. |
-| 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 4 patah; nisbah 2.8×, median video 1.0×). |
-| 255 | 12:14 | It's better to just say >> Well, you could say older. | Lebih elok sebut >> Boleh sebut 'older people' (orang yang lebih berumur). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#256): padanan people; tidak sepadan dengan EN baris ini: you, people. |
-| 295 | 13:35 | >> One photo, two photo, 100 photos. | >> Mula-mula sorang nak gambar, lepas tu dua orang, sampai berpuluh orang beratur nak bergambar. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 15 patah, EN 6 patah; nisbah 2.5×, median video 1.0×). |
-| 422 | 19:12 | So, now I'll go in here. | Jom kita masuk. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#423): padanan we; tidak sepadan dengan EN baris ini: I, we. |
-| 434 | 19:56 | It's in a package and you can see the package is filled with air. | Bungkusannya kembung berisi angin. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 14 patah; nisbah 0.3×, median video 1.0×). |
-| 441 | 20:20 | >> Nope. | >> Langsung tak ada. Rupa je macam coklat, tapi habuk rasa coklat pun tak ada. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#442): padanan but, neg; tidak sepadan dengan EN baris ini: but, neg. |
-| 460 | 21:07 | >> I think that's how they do it in Japan cuz only Gary's meant to be like food you take to your school or to work and you | >> Rasanya orang Jepun memang makan sejuk macam tu sebab onigiri ni makanan bekal ke sekolah atau tempat kerja bila tak ada tempat nak panaskan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#461): padanan neg; tidak sepadan dengan EN baris ini: I, you, they, because, neg, want, people. |
-
-### 11. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
-
-- **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
-- **Isu:** 10 — 🔴 0 · 🟠 10 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 15 | 01:08 | It's nice to meet you. | Selamat berkenalan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-| 16 | 01:09 | Where are you from? | Awak berasal dari mana? (Where are you from?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 22 | 01:21 | What do you do? | Awak kerja apa? (What do you do?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 92 | 04:33 | Where are you from? | Awak berasal dari mana? (Where are you from?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 94 | 04:41 | What do you do? | Awak bekerja sebagai apa? (What do you do?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 118 | 06:32 | How's it going? | Macam mana keadaan hidup sekarang? (How's it going?) | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 125 | 07:02 | It's nice to meet you. | Selamat berkenalan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-| 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 149 | 08:42 | What do you do? | Awak bekerja sebagai apa? (What do you do?) | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-
-### 12. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
-
-- **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
-- **Isu:** 10 — 🔴 0 · 🟠 10 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 22 | 01:38 | that Leon can have some >> coffee? | supaya Leon boleh minum | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 40 | 03:14 | support when you're climbing in. But you can see our campsite is clean. There's | sebagai sokongan bila korang nak naik. Korang boleh nampak tapak perkhemahan kita bersih. Tak ada | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#41): padanan neg; tidak sepadan dengan EN baris ini: you, but, neg, want. |
-| 69 | 05:32 | >> All good. Do you have uh Are you all ready, too? | Mak dah siap sedia. Telur mak pun dah siap rebus. Mak biarkan je dalam bekas tu. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 71 | 05:41 | >> The eggs are boiled. This is the one I accidentally cracked. You can see some | isi telur yang terkeluar masa mendidih tadi. Dan enam biji telur rebus ni diletakkan dalam mangkuk tin | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#72): padanan nombor [6]; tidak sepadan dengan EN baris ini: I, you, nombor [1]≠[6]. |
-| 72 | 05:46 | of the egg boiled out. And these eggs, these six eggs are inside this metal | atau bekas logam ni. Nah mak. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 15 patah; nisbah 0.4×, median video 1.0×). |
-| 77 | 06:10 | cuz it's cold. Do you have the temperature? | Bila kita hidupkan enjin trak nanti, kita akan nampak paparan suhunya. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 77 | 06:10 | cuz it's cold. Do you have the temperature? | Bila kita hidupkan enjin trak nanti, kita akan nampak paparan suhunya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#78): padanan we; tidak sepadan dengan EN baris ini: you, we, tanda tanya. |
-| 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 15 patah; nisbah 0.3×, median video 1.0×). |
-| 258 | 21:41 | >> Yeah. Area closed. No access. Last time I was here, you were able to walk down | Kawasan ditutup. Dilarang masuk. Masa kali terakhir aku datang sini, kita boleh turun berjalan kaki sampai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#259): padanan we; tidak sepadan dengan EN baris ini: you, we, neg. |
-| 301 | 25:48 | just some beautiful mountains. So this is called a coach bus. So this is the | gunung yang indah. Bas persiaran. Kulit | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 15 patah; nisbah 0.4×, median video 1.0×). |
-
-### 13. `L6QE6Vp7Oa4` — Lessons from African Roads & Safari \| Mufti Menk - Cape Town
-
-- **Kategori:** Special · **Jumlah baris:** 817 · **Seeder:** `SpecialVideoSeeder.php › blok #1` · **Baris `video_progress_special.md`:** #2
-- **Isu:** 9 — 🔴 0 · 🟠 9 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 103 | 04:36 | And then suddenly you navigated with a smile and you came out of it and you're thinking, "Gosh, you know what? | Dan kemudian tiba-tiba anda berjaya melaluinya dengan senyuman dan melepasi laluan itu lalu berfikir, "Wah, alhamdulillah! | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 232 | 11:50 | Wa a'udhu billahi min hali ahlin nar. | Wa a'udhu billahi min hali ahlin nar. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 426 | 21:54 | we would do, man." So, don't be fooled. | Jadi janganlah tertipu. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 8 patah; nisbah 0.4×, median video 1.1×). |
-| 432 | 22:11 | I gave a topic on Jumu'ah about respect and go and check it out. | Saya pernah menyampaikan khutbah Jumaat mengenai saling menghormati dan anda boleh mencarinya untuk ditonton. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#431): padanan you; tidak sepadan dengan EN baris ini: I, you. |
-| 464 | 23:40 | So, you know what? | Ketahuilah, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 464 | 23:40 | So, you know what? | Ketahuilah, | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 4 patah; nisbah 0.2×, median video 1.1×). |
-| 562 | 28:17 | To say, "They went through something. | Untuk kita sedar, "Mereka pernah melalui kepayahan itu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#561): padanan we; tidak sepadan dengan EN baris ini: we, they. |
-| 590 | 29:55 | Imagine I'm going with 150,000 rands and I and I and I'm giving a person and say, "You know what? | Bayangkan saya membawa wang 150,000 Rand untuk diagihkan kepada seseorang lalu berkata, "Tahukah anda, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 617 | 31:36 | Astaghfirullah, la hawla wala quwwata illa billah. | Astaghfirullah, la hawla wala quwwata illa billah. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-
-### 14. `030RzwpiK8U` — How to Talk About Your Home in English
-
-- **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
-- **Isu:** 9 — 🔴 0 · 🟠 9 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 161 | 10:33 | I make a shower, I take a shower, or I do a shower. | I make a shower, I take a shower, atau I do a shower. | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
-| 204 | 12:45 | You see kitchen scale, and this is just to weigh, you know, different products, so you know how much something weighs ingredient-wise. | Penimbang dapur ni digunakan untuk timbang pelbagai ramuan, supaya kita tahu sukatan berat bahan masakan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#205): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 266 | 16:34 | So, this is a dining table, and this is where you eat food. | Ini meja makan, tempat kita menjamu selera. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#265): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 292 | 17:58 | I sit on the table and eat dinner. | I sit on the table and eat dinner. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 293 | 18:01 | I sit at the table and eat dinner. | I sit at the table and eat dinner. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 294 | 18:03 | Or I sit inside the table and eat dinner. | Atau I sit inside the table and eat dinner. | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
-| 330 | 20:12 | situation or personality or character, you know? | faham tak? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 7 patah; nisbah 0.3×, median video 0.9×). |
-| 336 | 20:31 | So in the living room you can sit back, relax, kick your feet up, and just relax, you know? | Di ruang tamu nilah tempat kita boleh sandar baring, rehatkan badan, lunjurkan kaki dan santai-santai. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 386 | 23:01 | I sit on the table. | I sit on the table. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-
-### 15. `hsL5BTWD_wg` — Speak English With Me around the City
-
-- **Kategori:** Speaking · **Jumlah baris:** 564 · **Seeder:** `YoutubeVideoSeeder.php › blok #61`
-- **Isu:** 9 — 🔴 0 · 🟠 9 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 53 | 01:49 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 103 | 03:11 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 190 | 06:37 | Real speaking practice anytime, anywhere. | Latihan bercakap secara realiti pada bila-bila masa dan di mana jua. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 1.0×). |
-| 206 | 07:23 | >> Actually, you know what? | Sebenarnya, betul cakap awak. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 267 | 09:32 | I'm going to grab a basket. | Aku nak ambil satu bakul. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#268): padanan want, nombor [1]; tidak sepadan dengan EN baris ini: I, want. |
-| 277 | 09:52 | >> Let's get a thousand1 one. | Jom ambil yang harga 1,000 won. | 🟠 Sederhana | Nombor EN [1] tiada dalam nombor BM [1000]. |
-| 327 | 11:40 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 352 | 12:43 | That's just when you get like either data or data and calling or data calling and text messages. | Bila kita langgan pelan data, ada panggilan dan ada mesej teks sekali. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#353): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 540 | 21:15 | I'm going to grab a basket. | Aku nak ambil satu bakul. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#541): padanan want, nombor [1]; tidak sepadan dengan EN baris ini: I, want. |
-
-### 16. `xxzQDuyjWj4` — NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk
-
-- **Kategori:** Special · **Jumlah baris:** 570 · **Seeder:** `SpecialVideo3Seeder.php` · **Baris `video_progress_special.md`:** #4
-- **Isu:** 8 — 🔴 0 · 🟠 8 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 72 | 04:52 | Allah wants to see >> [clears throat] >> what are you going to do? | Allah ingin melihat apa yang bakal anda lakukan. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 215 | 13:46 | And I told these warring factions of the same family that you know what? | Dan saya berpesan kepada pihak yang bertelingkah dalam keluarga tersebut: | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 326 | 19:33 | Sometimes you look at someone, you really don't know should we greet them with salaam, should we not? | Kadang-kadang apabila anda melihat seseorang, anda benar-benar ragu-ragu sama ada patut memberi salam atau tidak. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 342 | 20:15 | We're almost there. | Sebahagian daripada kita sudah hampir mencecah usia itu. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 398 | 22:58 | That's why we gathered the people today, and we said, "You know what? | Sebab itulah kita menghimpunkan para jemaah pada hari ini dan berkata: | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 460 | 26:55 | Not too not too serious." And Allah loves this person because of their heart perhaps being in in the right place or a kind-hearted | Tidaklah terlalu bersungguh-sungguh." Namun Allah menyayangi hamba ini mungkin kerana hatinya masih ada kebaikan atau dia seorang yang pemurah dan berhati mulia, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#459): padanan but; tidak sepadan dengan EN baris ini: I, they, but, neg, people. |
-| 520 | 29:42 | Yadullahi ma'al jama'ah. | "Yadullahi ma'al jama'ah" (Pertolongan dan rahmat Allah sentiasa bersama jemaah). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 3 patah; nisbah 3.3×, median video 1.0×). |
-| 527 | 30:02 | By the will of Allah, this country is booming. | Dengan kehendak Allah, negara kita ini sedang berkembang pesat. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#526): padanan istilah Inshallah; tidak sepadan dengan EN baris ini: we. |
-
-### 17. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
-- **Isu:** 8 — 🔴 0 · 🟠 8 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 13 | 00:45 | And 50 ml of milk. | Dan 250 mililiter susu. | 🟠 Sederhana | Nombor EN [50] tiada dalam nombor BM [250]. |
-| 342 | 18:16 | Your body knows, okay, it's midnight. | Bila jam cecah pukul 12:00 tengah malam, jam biologi badan automatik tahu waktu untuk tidur. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 6 patah; nisbah 2.7×, median video 1.0×). |
-| 395 | 20:31 | But it is good. | Rasa dia memang kena sangat dengan selera saya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#396): padanan I; tidak sepadan dengan EN baris ini: I, but. |
-| 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 19 patah, EN 3 patah; nisbah 6.3×, median video 1.0×). |
-| 440 | 22:31 | Lowkey red flag. | Nampak macam petanda pelik (red flag) kalau layan Shorts ni. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 3 patah; nisbah 3.3×, median video 1.0×). |
-| 444 | 22:45 | out together and having a normal conversation and you know, we're just chilling, then let me know in the comments and I'll | bersama sambil bersembang kosong, | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 22 patah; nisbah 0.2×, median video 1.0×). |
-| 445 | 22:50 | make more videos like this where it's just like a chill casual conversation. | kongsikan kat ruangan komen dan saya akan buat lebih banyak video santai macam ni di mana kita berborak secara bersahaja. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#444): padanan I, we; tidak sepadan dengan EN baris ini: I, we. |
-| 449 | 23:04 | As promised, guys, at the end of the video, there will be a shadowing segment for you. | Seperti yang dijanjikan kawan-kawan, kat penghujung video ini ada satu segmen latihan sebutan (shadowing) khas untuk korang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#450): padanan nombor [1]; tidak sepadan dengan EN baris ini: you. |
-
-### 18. `FO-4eJwv1iE` — Learn Real English Naturally the Easy Way
-
-- **Kategori:** Speaking · **Jumlah baris:** 830 · **Seeder:** `YoutubeVideoSeeder.php › blok #54`
-- **Isu:** 8 — 🔴 0 · 🟠 8 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 380 | 11:20 | But let's try it. | Jom kita rasa. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#379): padanan we; tidak sepadan dengan EN baris ini: we, but. |
-| 395 | 11:44 | You have to eat it quick though. | Tapi kena makan laju-laju waktu panas. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#396): padanan but; tidak sepadan dengan EN baris ini: you, but. |
-| 464 | 13:40 | So, they're basically the same meat, though. | Tapi pada dasarnya ramuan daging yang sama. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#465): padanan but; tidak sepadan dengan EN baris ini: they, but. |
-| 549 | 16:43 | >> Why don't we just go inside? | Jomlah kita masuk dalam. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 560 | 16:59 | >> Okay, let's go in, I guess. | Okey, jomlah kita masuk ke dalam. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#561): padanan we; tidak sepadan dengan EN baris ini: I, we. |
-| 700 | 20:57 | Hopefully this helps. | Harap-harap roti ni dapat bantu bagi tenaga. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 780 | 23:37 | The big 26. | Tahun 2026. | 🟠 Sederhana | Nombor EN [26] tiada dalam nombor BM [2026]. |
-| 780 | 23:37 | The big 26. | Tahun 2026. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#779): padanan nombor [2026]; tidak sepadan dengan EN baris ini: nombor [26]≠[2026]. |
-
-### 19. `uHbYwDXIl04` — Speak English With Me This Christmas
-
-- **Kategori:** Speaking · **Jumlah baris:** 515 · **Seeder:** `YoutubeVideoSeeder.php › blok #60`
-- **Isu:** 8 — 🔴 0 · 🟠 8 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 190 | 08:16 | >> That's the third one. | Tu yang filem ketiga. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#191): padanan nombor [3]; tidak sepadan dengan EN baris ini: nombor [1, 3]≠[3]. |
-| 196 | 08:23 | Oh yeah, dude. | Mestilah bro, kat sini diorang tayang wayang dalam bahasa Inggeris. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 3 patah; nisbah 3.3×, median video 1.0×). |
-| 234 | 09:42 | >> Jingle bells, jingle bells, jingle all the way. | Jingle bells, jingle bells, jingle all the way. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 311 | 12:38 | Merry go around. | Karusel. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 325 | 13:19 | But let's try this chicken now. | Jom kita rasa ayam ni sekarang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#326): padanan we; tidak sepadan dengan EN baris ini: we, but. |
-| 353 | 14:38 | I'm going to be honest. | Sejujurnya lah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-| 382 | 16:00 | I like mine really tight around the ankle and then here moderately tight cuz it might crush my toe sometimes. | Aku suka bahagian buku lali ketat sangat, tapi kat depan ni sederhana je supaya tak penyekkan jari kaki. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#381): padanan neg; tidak sepadan dengan EN baris ini: I, but, neg. |
-| 441 | 18:28 | They're so uncomfortable, though. | Tapi tak selesa langsung bila pakai. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#442): padanan neg; tidak sepadan dengan EN baris ini: they, but, neg. |
-
-### 20. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
-
-- **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
-- **Isu:** 7 — 🔴 0 · 🟠 7 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 63 | 03:29 | But let's describe a little bit on the way there and talk about emotions. | Sambil jalan ke sana jom kita ceritakan serba sedikit suasana dan belajar sebut pasal emosi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#62): padanan we; tidak sepadan dengan EN baris ini: we, but. |
-| 122 | 05:53 | No, I'm okay. | 'Tak apalah, saya okey je kat sini.' | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 185 | 08:18 | I'm pretty excited to go. | I'm pretty excited to go. (Saya boleh tahan teruja juga nak pergi). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 1.0×). |
-| 208 | 09:00 | I'm extremely tired. | I'm extremely tired. (Saya teramat penat letih lesu). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 217 | 09:16 | How are you? | How are you? | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 220 | 09:20 | How are you? | How are you? | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 287 | 12:18 | That makes sense. | Patutlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-
-### 21. `mZ4W5zrMEzQ` — Follow Along While I Talk to You Like My Best Friend in Clear Natural English
-
-- **Kategori:** Beginner · **Jumlah baris:** 597 · **Seeder:** `YoutubeVideoSeeder.php › blok #5`
-- **Isu:** 7 — 🔴 0 · 🟠 7 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 76 | 02:58 | >> I don't know. | >> Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.1×). |
-| 77 | 02:59 | I prefer to go out earlier like around 10:00 to hang out, especially like in this country cuz it's just so hot, you know? | Aku lebih suka keluar awal sikit macam pukul 10:00 pagi kalau nak lepak, lebih-lebih lagi kat negara ni sebab cuaca panas terik gila kan. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 151 | 05:43 | >> Heaven and earth. | >> Syurga dan bumi. Ada ke tempat nama macam tu? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 3 patah; nisbah 3.0×, median video 1.1×). |
-| 183 | 07:51 | uh the style was like busted. | tapi corak gaya dia nampak pelik dan tak kena dengan selera aku. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#182): padanan I, but; tidak sepadan dengan EN baris ini: I, but, neg. |
-| 318 | 13:15 | So when I go out on the deck, I'm just like it's just nice and warm, you know? | Supaya bila kita lepak bersantai atas dek kapal, suasana terasa hangat dan mendamaikan. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 503 | 20:05 | So, that should tell you all you need to know. | Jadi daripada situ korang dah boleh tahu cita rasa aku macam mana kan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#502): padanan I; tidak sepadan dengan EN baris ini: I, you. |
-| 520 | 20:42 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.1×). |
-
-### 22. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
+### 8. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 225 · **Seeder:** `YoutubeVideoSeeder.php › blok #7`
-- **Isu:** 7 — 🔴 0 · 🟠 7 · 🔵 0
+- **Isu:** 21 — 🔴 21 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 172 | 12:36 | controlled the screen. | oleh sesiapa sahaja yang menguasai corong penyiaran tersebut. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.1×). |
-| 177 | 12:55 | That creates a strange situation. | Keadaan ini melahirkan satu bentuk ilusi kepuasan yang halus, di mana kita merasakan diri kita berilmu dan berpengetahuan sedangkan hakikatnya fikiran kita hanyalah sekadar dirangsang, | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 25 patah, EN 5 patah; nisbah 5.0×, median video 1.1×). |
-| 180 | 13:11 | Over time, that can make public conversation more emotional, more reactive, and less patient. | Soalan pertama. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 14 patah; nisbah 0.1×, median video 1.1×). |
-| 182 | 13:25 | The real danger is not that technology thinks for us. | Soalan kedua. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 10 patah; nisbah 0.2×, median video 1.1×). |
-| 184 | 13:33 | And slow thinking is where judgment, humility, and real understanding usually begin. | Soalan ketiga. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 12 patah; nisbah 0.2×, median video 1.1×). |
-| 186 | 13:41 | What does the speaker suggest about people's reactions to new technology? | Berikut adalah jawapan bagi ketiga-tiga soalan C2 tadi. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 188 | 13:49 | What is the main concern about algorithms and personalized feeds? | Bagaimanakah keputusan korang tadi? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 10 patah; nisbah 0.4×, median video 1.1×). |
+| 177 | 12:55 | That creates a strange situation. | Keadaan ini melahirkan satu bentuk ilusi kepuasan yang halus, di mana kita merasakan diri kita berilmu dan berpengetahuan sedangkan hakikatnya fikiran kita hanyalah sekadar dirangsang, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 178 | 12:58 | People feel more informed because they see more content, but they may actually be seeing a narrower version of reality. | dan kita keliru antara aliran berita yang pantas dengan kefahaman yang mendalam. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 179 | 13:04 | Not because someone is always lying to them, but because the system learns what keeps them watching. | Akibatnya bukanlah kita kekurangan maklumat, sebaliknya keupayaan kita untuk berfikir secara sabar dan kritis semakin terhakis secara perlahan-lahan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 180 | 13:11 | Over time, that can make public conversation more emotional, more reactive, and less patient. | Soalan pertama. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 181 | 13:17 | Complicated problems start to look simple, opponents start to look evil, and uncertainty starts to look like weakness. | Apakah dua tindak balas ekstrem yang sering berlaku apabila teknologi baharu muncul? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 182 | 13:25 | The real danger is not that technology thinks for us. | Soalan kedua. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 183 | 13:29 | The real danger is that it trains us to stop thinking slowly. | Menurut petikan tadi, apakah isu hakiki berkenaan suapan kandungan moden? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 184 | 13:33 | And slow thinking is where judgment, humility, and real understanding usually begin. | Soalan ketiga. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 185 | 13:40 | First question. | Apakah akibat utama daripada situasi tersebut mengikut hujah yang dikemukakan? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 186 | 13:41 | What does the speaker suggest about people's reactions to new technology? | Berikut adalah jawapan bagi ketiga-tiga soalan C2 tadi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 187 | 13:48 | Question two. | Sekarang adalah masa yang paling penting untuk korang menilai markah korang secara menyeluruh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 188 | 13:49 | What is the main concern about algorithms and personalized feeds? | Bagaimanakah keputusan korang tadi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 189 | 13:55 | Question three. | Apakah tahap penguasaan Bahasa Inggeris korang yang sebenar? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 190 | 13:56 | What does the speaker mean by technology trains us to stop thinking slowly? | Adakah korang berada di tahap A1, A2, B1, B2, C1, atau C2? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 191 | 14:03 | Here are the answers to those three questions. | Sila tinggalkan keputusan korang di ruangan komen di bawah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 192 | 14:06 | If you got two or more correct, then your English comprehension is very good. | Sekarang saya akan terangkan maksud di sebalik setiap tahap yang korang peroleh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 193 | 14:11 | That means you could understand fast, complex, and abstract English with layered ideas, implied meaning, and native style | Untuk lulus sesuatu tahap, korang mestilah mendapat sekurang-kurangnya dua daripada tiga soalan betul pada tahap tersebut. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 194 | 14:18 | phrasing. | Sebagai contoh, jika korang lulus tahap A1, A2, dan B1, tapi gagal pada tahap B2, C1, dan C2, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 195 | 14:19 | Again, guys, all the levels are only an estimate. | maka tahap kemahiran mendengar korang yang rasmi adalah pada tahap B1. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 196 | 14:22 | It's not exact, but it gives you a good idea where your English level is currently at. | Korang tidak berada di tahap B2 kerana korang tidak melepasi tahap B2. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 197 | 14:28 | Now, guys, time for your results. | Sekarang, apakah maksud setiap tahap tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 23. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
-
-- **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
-- **Isu:** 7 — 🔴 0 · 🟠 7 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 103 | 04:41 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 126 | 05:35 | Some common phrases are, \\"Could you, would you, can you, and may I? | Beberapa frasa lazim ialah, \\"Could you, would you, can you, dan may I? | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 209 | 10:16 | For example, \\"Could you help me, please? | Contohnya, \\"Could you help me, please? | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
-| 212 | 10:31 | \\"Excuse me.\\" The second word, \\"Would you.\\" Would you. | \\"Excuse me.\\" Perkataan kedua, \\"Would you.\\" Would you. | 🟠 Sederhana | Teks BM kelihatan masih dalam Bahasa Inggeris (banyak perkataan Inggeris). |
-| 215 | 10:39 | \\"Would you help me, please? | \\"Would you help me, please? | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-
-### 24. `6rXG_fPTbl8` — NEW \| Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2026
-
-- **Kategori:** Special · **Jumlah baris:** 1099 · **Seeder:** `SpecialVideo5Seeder.php` · **Baris `video_progress_special.md`:** #6
-- **Isu:** 6 — 🔴 0 · 🟠 4 · 🔵 2
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 247 | 13:06 | If I didn't open my mouth, I would finish the whole talk regretting that why didn't you say open the windows? | Sekiranya saya tidak bersuara, saya pasti akan menamatkan seluruh ceramah ini dengan rasa kesal mengapa saya tidak meminta agar tingkap dibuka. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 270 | 14:06 | Aberdeen all the time. | Aberdeen. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 4 patah; nisbah 0.2×, median video 1.1×). |
-| 500 | 27:19 | Is there a single person that Allah says is mustajabud dawah? | Adakah seseorang itu dikira oleh Allah sebagai mustajabud da'wah | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 870 | 44:19 | I felt good. | Maka saya berasa amat tenang dan lapang dada. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.1×). |
-| 900 | 45:35 | This is a masjid it's packed. | Ini rumah Allah dan suasananya terlalu padat dengan jemaah. | 🔵 Rendah | Istilah 'Masjid' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 922 | 46:24 | I just mashallah I delivered what I had to and I went away. | Saya telah menyampaikan apa yang diamanahkan dan kemudian saya beredar dengan tenang. | 🔵 Rendah | Istilah 'Mashallah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-
-### 25. `fEif1GIWhFg` — Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026
-
-- **Kategori:** Special · **Jumlah baris:** 826 · **Seeder:** `SpecialVideo54Seeder.php` · **Baris `video_progress_special.md`:** #9
-- **Isu:** 6 — 🔴 0 · 🟠 5 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 2 | 00:04 | Bismillahir Rahmanir Rahim, alhamdulillah, was-salatu was-salamu 'ala rasulillahi wa 'ala alihi wa sahbihi ajma'in. | Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang, segala puji bagi Allah, selawat dan salam ke atas Rasulullah, keluarga dan para sahabat baginda sekalian. | 🔵 Rendah | Istilah 'Alhamdulillah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 62 | 03:48 | How do you pronounce it? | Bagaimanakah sebutannya? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-| 453 | 23:44 | He says, no, there's a I said there's a early morning prayer just before sunrise. | Dia berkata: "Tidak, ada satu solat..." Saya membalas: "Ada solat awal pagi sejurus sebelum matahari terbit iaitu Subuh." | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#454): padanan nombor [1]; tidak sepadan dengan EN baris ini: I. |
-| 472 | 24:38 | You never know. | Anda tidak akan pernah tahu rahsia hati orang lain. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 3 patah; nisbah 3.0×, median video 1.0×). |
-| 485 | 25:04 | Wallahi I'm impressed. | Demi Allah, saya amat kagum dengan anda semua. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 519 | 26:32 | the day or too short of the day. | atau terlalu pendek. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 8 patah; nisbah 0.4×, median video 1.0×). |
-
-### 26. `Z2CZ8mkECpU` — Slow English Podcast #2 \| Eating, Talking, and Learning Natural English
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 524 · **Seeder:** `YoutubeVideoSeeder.php › blok #10`
-- **Isu:** 6 — 🔴 0 · 🟠 6 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 170 | 08:44 | >> Who would have guessed? | >> Dah agak dah. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 197 | 09:50 | >> I don't know. | >> Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 276 | 13:16 | >> Yeah, I don't know. | >> Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 4 patah; nisbah 0.2×, median video 1.0×). |
-| 354 | 17:10 | Like >> that you can go to. | Banyak gelanggang yang boleh kita pergi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#353): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 439 | 20:58 | And uh two, I don't know. | Keduanya, entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 6 patah; nisbah 0.3×, median video 1.0×). |
-| 470 | 22:27 | >> No, mine rotates. | >> Mana ada, aku punya gambar bertukar-tukar secara automatik. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 3 patah; nisbah 3.0×, median video 1.0×). |
-
-### 27. `H6qiRTJZSu0` — Learn English in Nature \| Think in English
-
-- **Kategori:** Listening · **Jumlah baris:** 739 · **Seeder:** `YoutubeVideoSeeder.php › blok #26`
-- **Isu:** 6 — 🔴 0 · 🟠 6 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 73 | 03:51 | They were mad at the zoo for, you know, killing this animal. | Diorang marah kat pihak zoo sebab bunuh haiwan yang tak bersalah tu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#72): padanan neg; tidak sepadan dengan EN baris ini: you, they, because, neg. |
-| 139 | 06:32 | >> Have you ever seen that video of like a hippo skeleton? | >> Awak pernah tengok tak video pasal rangka tulang badak air? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#138): padanan neg; tidak sepadan dengan EN baris ini: you, neg. |
-| 350 | 15:27 | >> I don't know. | >> Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 388 | 16:39 | Do you think they're happy? | Awak rasa diorang gembira tak? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#389): padanan neg; tidak sepadan dengan EN baris ini: you, they, neg. |
-| 639 | 25:23 | That thing ain't surviving nothing. | Gaya lembik macam tu sah-sah takkan dapat bertahan hidup di hutan. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 1.0×). |
-| 703 | 28:36 | And then, I would go join the UFC, beat everyone, get a couple hundred million dollars like Conor McGregor, beat everyone | Lepas tu saya pergi sertai kejohanan UFC, kalahkan semua peninju, kaut ratusan juta dolar macam Conor McGregor, belasah semua orang, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#704): padanan people; tidak sepadan dengan EN baris ini: people, nombor [100000000]≠[1000000]. |
-
-### 28. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
+### 9. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 572 · **Seeder:** `YoutubeVideoSeeder.php › blok #52`
-- **Isu:** 6 — 🔴 0 · 🟠 6 · 🔵 0
+- **Isu:** 20 — 🔴 20 · 🟠 0 · 🔵 0 · 🤖 20 baris disemak AI
 - 🔀 **Kemungkinan anjakan berterusan:** baris **76–91** (4 baris ditanda; BM sepadan dgn baris SEBELUMNYA)
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 76 | 02:31 | I'd recommend it. | >> tapi manis dan sangat sedap. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#75): padanan but; tidak sepadan dengan EN baris ini: I, but. |
-| 81 | 02:41 | Okay. | >> Jadi, kita kena jalan terus sampai ke pintu 72 untuk pertukaran pantas. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#80): padanan we, nombor [72]; tidak sepadan dengan EN baris ini: we. |
-| 82 | 02:41 | So, I just searched and it's called a moving walkway or auto walk. | Okey. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 13 patah; nisbah 0.1×, median video 0.9×). |
-| 83 | 02:45 | That's the technical term for that platform that just moves as you walk. | Jadi, saya baru cari tadi dan namanya laluan pejalan kaki bergerak (moving walkway atau auto walk). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#82): padanan I; tidak sepadan dengan EN baris ini: I, you. |
-| 88 | 02:53 | These doors are closed so that no one could go onto the railway and get hit by the train. | Kat sini dah cukup dekat. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 5 patah, EN 19 patah; nisbah 0.3×, median video 0.9×). |
-| 91 | 03:03 | So, we're heading that direction towards Cinchon. | Dan kat atas ni awak boleh nampak arah panduan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#90): padanan you; tidak sepadan dengan EN baris ini: you, we. |
+| 76 | 02:31 | I'd recommend it. | >> tapi manis dan sangat sedap. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 77 | 02:32 | >> Okay, you see this says 72. | Saya memang cadangkan cuba. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 78 | 02:34 | Says 72 fast transfer. | >> Okey, awak nampak ni tertulis 72. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 79 | 02:35 | And that's just a number on the floor. | Tertulis 72 pertukaran pantas (fast transfer). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 80 | 02:37 | >> So, we have to walk all the way down to door 72 for fast transfer. | Dan itu cuma nombor pada lantai. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 81 | 02:41 | Okay. | >> Jadi, kita kena jalan terus sampai ke pintu 72 untuk pertukaran pantas. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 82 | 02:41 | So, I just searched and it's called a moving walkway or auto walk. | Okey. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 83 | 02:45 | That's the technical term for that platform that just moves as you walk. | Jadi, saya baru cari tadi dan namanya laluan pejalan kaki bergerak (moving walkway atau auto walk). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 84 | 02:48 | Kind of like an escalator, but a flat one. | Itulah istilah teknikal untuk platform yang bergerak bila kita jalan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 85 | 02:50 | 72 is that one. | Macam eskalator, tapi jenis rata. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 86 | 02:51 | So, we'll just stay here. | 72 yang sebelah sana tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 87 | 02:52 | This is close enough. | Jadi, kita tunggu kat sini je. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 88 | 02:53 | These doors are closed so that no one could go onto the railway and get hit by the train. | Kat sini dah cukup dekat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 89 | 02:57 | And these open up automatically when the metro arrives. | Pintu-pintu ni ditutup supaya tak ada orang boleh masuk ke landasan dan dilanggar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 90 | 03:00 | So, and up here you can see the directions. | Dan pintu ni terbuka secara automatik bila metro sampai. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 91 | 03:03 | So, we're heading that direction towards Cinchon. | Dan kat atas ni awak boleh nampak arah panduan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 92 | 03:05 | And yeah, these are the stations, the different stations. | Jadi, kita menuju ke arah sana ke Sinchon. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 93 | 03:08 | I just got out of the subway. | Dan ya, ini stesen-stesennya, pelbagai stesen berbeza. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 94 | 03:09 | Now, we have to transfer. | Saya baru je keluar dari subway. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 95 | 03:10 | So, we have to go to line five, a purple line. | Sekarang, kita kena tukar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 29. `uZT3McCJHzQ` — The Ummah Can’t Heal Without This One Thing \| Mufti Menk
+### 10. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
 
-- **Kategori:** Special · **Jumlah baris:** 390 · **Seeder:** `SpecialVideo4Seeder.php` · **Baris `video_progress_special.md`:** #5
-- **Isu:** 5 — 🔴 0 · 🟠 4 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 92 | 06:27 | were looking for the people who were drunk and there was an accident there just some time before. | dan mereka mencari pemandu mabuk susulan kemalangan yang berlaku di kawasan itu tidak lama sebelumnya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#91): padanan they, neg; tidak sepadan dengan EN baris ini: they, neg, people. |
-| 254 | 14:48 | And guess what? | Dan cuba teka apa yang berlaku selepas itu? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 263 | 15:08 | It would have been good if someone came to me and told me, you know what? | Alangkah baiknya jika ada seseorang datang kepada saya dengan sopan dan berkata, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 375 | 22:41 | have left a job at your place simply because of how you spoke to them even though the packet is quite thick mashallah fat | sanggup berhenti kerja daripada syarikat anda hanya kerana cara pertuturan anda yang kasar terhadap mereka, walaupun bayaran gaji yang diterima sangat lumayan dan tebal. | 🔵 Rendah | Istilah 'Mashallah' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 390 | 23:54 | Sallallahu alaihi wasallam Muhammad | Selawat dan salam ke atas junjungan besar Nabi Muhammad SAW. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 4 patah; nisbah 2.5×, median video 1.0×). |
-
-### 30. `1hBMy6NRd98` — LEARN 50 English Action Verbs Through Real Actions
-
-- **Kategori:** Action Verbs · **Jumlah baris:** 623 · **Seeder:** `YoutubeVideoSeeder.php › blok #11`
-- **Isu:** 5 — 🔴 0 · 🟠 5 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 305 | 13:40 | >> Actually, you're not even going that fast. | >> Pusingan kau perlahan sangatlah, biar aku tolong pusingkan lagi laju. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#306): padanan I; tidak sepadan dengan EN baris ini: I, neg. |
-| 332 | 14:34 | >> [snorts] >> I feel so dizzy right now, too. | >> Aku pun rasa pening juga ni padahal aku duduk situ tak sampai 2 saat pun. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#333): padanan neg, nombor [2]; tidak sepadan dengan EN baris ini: neg. |
-| 364 | 16:25 | >> You smelt it, you dealt it? | >> 'You smelt it, you dealt it'? | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
-| 366 | 16:29 | It just means if someone's like, \\\\"Oh, who farted?\\\\" If someone says that, then they are probably the ones that farted. | Maksudnya kalau seseorang tiba-tiba tanya, 'Eh, siapa kentut ni?' Selalunya orang yang mula-mula tegur itulah sebenarnya yang terkentut. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#365): padanan people; tidak sepadan dengan EN baris ini: they, people, tanda tanya. |
-| 535 | 25:01 | I unpacked my suitcase. | Saya dah siap punggah semua barang dari beg baju saya. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 4 patah; nisbah 2.5×, median video 1.0×). |
-
-### 31. `EoOkWxc0-j0` — Learn English Naturally With This Easy Vlog
-
-- **Kategori:** Vlog · **Jumlah baris:** 520 · **Seeder:** `YoutubeVideoSeeder.php › blok #23`
-- **Isu:** 5 — 🔴 0 · 🟠 5 · 🔵 0
+- **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
+- **Isu:** 13 — 🔴 13 · 🟠 0 · 🔵 0 · 🤖 17 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 247 | 12:44 | >> [laughter] >> What the hell? | >> [ketawa] >> Kelakar betul. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 304 | 14:46 | It's only 40 It's $2. | Harganya cuma dua dolar. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#305): padanan nombor [2]; tidak sepadan dengan EN baris ini: nombor [2, 40]≠[2]. |
-| 329 | 15:22 | And we're looking at souvenirs? | Dan sekarang kami sedang melihat cenderamata. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 350 | 16:00 | I really like them, but I don't know if I can bring them. | Saya memang suka topi tu, cuma tak pasti sama ada muat nak bawa balik. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#351): padanan want; tidak sepadan dengan EN baris ini: I, they, but, want. |
-| 365 | 16:35 | >> No, surprise me. | >> Tak tahu, bawa mak ke mana-mana yang sedap. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 3 patah; nisbah 3.0×, median video 1.0×). |
+| 68 | 05:30 | >> All good. >> Yep. All good to go. | Semua dah elok. Mak pun dah siap sedia sekali ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 69 | 05:32 | >> All good. Do you have uh Are you all ready, too? | Mak dah siap sedia. Telur mak pun dah siap rebus. Mak biarkan je dalam bekas tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 70 | 05:36 | >> I'm all ready. My eggs are now boiled. I'll leave them in there. | Telur dah siap rebus. Ini telur yang aku tak sengaja terretakkan tadi. Korang boleh nampak ada sedikit | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 71 | 05:41 | >> The eggs are boiled. This is the one I accidentally cracked. You can see some | isi telur yang terkeluar masa mendidih tadi. Dan enam biji telur rebus ni diletakkan dalam mangkuk tin | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 72 | 05:46 | of the egg boiled out. And these eggs, these six eggs are inside this metal | atau bekas logam ni. Nah mak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 73 | 05:52 | tin. or this metal container. There you go. | Terima kasih. Sekarang kita dah boleh memulakan perjalanan. Boleh gerak sekarang. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 74 | 05:56 | >> Thank you. So, we can hit the road. >> You can hit the road. | Boleh. Korang boleh rasa suasana kat luar ni memang sejuk beku. Korang | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 75 | 06:00 | >> Yep. >> And you can see it's cold out here. And | boleh nampak wap panas keluar daripada periuk tu. Malah nafas aku pun berasap | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 76 | 06:03 | you can see the steam coming out from the pot. And also my breath | sebab cuaca sangat sejuk. Leon tahu tak berapa suhu sekarang? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 77 | 06:10 | cuz it's cold. Do you have the temperature? | Bila kita hidupkan enjin trak nanti, kita akan nampak paparan suhunya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 78 | 06:13 | >> Uh if we start up the truck, we'll be able to see the temperature. | Ya, sebab kat sini kita langsung tiada liputan rangkaian. Tiada rangkaian selular langsung, jadi | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 79 | 06:17 | >> Yeah, cuz uh we have no connection here. And there's no cellular connection, so | kita tak boleh guna internet atau data mudah alih kita. Semua barang kita dah sedia untuk bertolak. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 32. `cqSSuYojAfY` — Speak With Me and Shadow to Improve Your English
+### 11. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
 
-- **Kategori:** Speaking · **Jumlah baris:** 507 · **Seeder:** `YoutubeVideoSeeder.php › blok #47`
-- **Isu:** 5 — 🔴 0 · 🟠 4 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 82 | 02:57 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 128 | 04:50 | Recently, they've even introduced an angel tutor, and I especially love her. | Baru-baru ini, mereka juga memperkenalkan tutor 'angel', dan saya sangat sukakannya. | 🔵 Rendah | Istilah 'Malaikat' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-| 156 | 06:07 | I appreciate the help. | Saya sangat hargai bantuan anda. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#155): padanan you; tidak sepadan dengan EN baris ini: I, you. |
-| 274 | 11:51 | I think you got the fire right. | Saya rasa mereka bakar dengan api yang betul. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#275): padanan they; tidak sepadan dengan EN baris ini: I, you, they. |
-| 404 | 16:24 | Uh I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 4 patah; nisbah 0.2×, median video 1.0×). |
-
-### 33. `oD1smJjawsA` — If You Understand This Conversation, Your English Is Great
-
-- **Kategori:** Speaking · **Jumlah baris:** 732 · **Seeder:** `YoutubeVideoSeeder.php › blok #51`
-- **Isu:** 5 — 🔴 0 · 🟠 5 · 🔵 0
+- **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
+- **Isu:** 10 — 🔴 10 · 🟠 0 · 🔵 0 · 🤖 19 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 50 | 01:58 | not going to say anything else, cuz I'm going to Shoot and find out, you know? | tak nak bocorkan dulu, korang dengar dan nilai sendiri nanti. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 179 | 06:44 | >> bad about myself. | >> rasa bersalah pada diri sendiri kalau leka. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 7 patah, EN 3 patah; nisbah 2.3×, median video 0.9×). |
-| 186 | 06:59 | >> like you could still sleep on those, though. | >> tapi atas kerusi macam ni pun orang boleh tidur lagi sebenarnya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#185): padanan but, people; tidak sepadan dengan EN baris ini: you, but, people. |
-| 212 | 08:36 | Yeah, so for my major, right? | Ya, jadi untuk jurusan pengajian saya... | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 325 | 12:45 | Let me just Let me just have a quick look see. | Biar saya tengok sekejap. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 4 patah, EN 11 patah; nisbah 0.4×, median video 0.9×). |
+| 70 | 03:04 | All of these boats here, all of these boats are all anchored. | gigitan kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 71 | 03:08 | All these boats are anchored in the water here. | Semua bot kat sini, semua bot ni berlabuh sauh. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 72 | 03:11 | >> There's the That's a ferry. | Semua bot ni berlabuh campak sauh dalam air kat sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 73 | 03:13 | So you see the seats inside there. | Haa tu feri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 74 | 03:15 | So they go from island to island between islands. | Korang boleh nampak kerusi-kerusi penumpang kat dalam tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 75 | 03:18 | >> Yeah. | Feri ni bawa penumpang dari satu pulau ke pulau lain. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 76 | 03:18 | So that's a ferry. | Ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 77 | 03:19 | >> It doesn't look like a traditional big ferry, but that's >> these these fairies are just small. | Itulah bot feri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 34. `wtPMWMB1F20` — Learn English Naturally with this Comprehensible Input Vlog
+### 12. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
 
-- **Kategori:** Vlog · **Jumlah baris:** 443 · **Seeder:** `YoutubeVideoSeeder.php › blok #32`
-- **Isu:** 4 — 🔴 0 · 🟠 3 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 98 | 04:43 | I also like that Akiflow brings everything together with its universal inbox. | Saya juga suka Akiflow menggabungkan segalanya dalam satu peti masuk universal. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#99): padanan nombor [1]; tidak sepadan dengan EN baris ini: I. |
-| 107 | 05:23 | >> So, you can see this area is very crowded, very crowded. | >> Jadi korang boleh nampak kawasan ni sangat padat, sesak dengan orang ramai. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#108): padanan people; tidak sepadan dengan EN baris ini: you, people. |
-| 137 | 06:46 | >> Was the Dutch. | >> Belanda. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 220 | 09:43 | If I'm in Canada, I like to get Mary Brown's. | Kalau saya kat Kanada, saya suka makan Mary Brown's. | 🔵 Rendah | Istilah 'Maryam' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-
-### 35. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
-
-- **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
-- **Isu:** 4 — 🔴 0 · 🟠 4 · 🔵 0
+- **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
+- **Isu:** 9 — 🔴 9 · 🟠 0 · 🔵 0 · 🤖 14 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 63 | 02:30 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 119 | 04:30 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 270 | 10:03 | is what they look like. | inilah rupanya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-| 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
+| 141 | 06:22 | Relaxed worried. | Relaxed, worried. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 217 | 09:16 | How are you? | How are you? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 220 | 09:20 | How are you? | How are you? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 258 | 11:02 | I am feel happy. | I am feel happy. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 264 | 11:15 | I have nervous. | I have nervous. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 267 | 11:24 | I'm very stress. | I'm very stress. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 273 | 11:37 | I am exciting. | I am exciting. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 277 | 11:48 | He feel sad. | He feel sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 280 | 11:54 | He feels sad. | He feels sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 36. `pStPM6rMj10` — The Easiest Way to Learn Real English Naturally
+### 13. `030RzwpiK8U` — How to Talk About Your Home in English
 
-- **Kategori:** Speaking · **Jumlah baris:** 660 · **Seeder:** `YoutubeVideoSeeder.php › blok #59`
-- **Isu:** 4 — 🔴 0 · 🟠 4 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 177 | 05:39 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 381 | 12:44 | So, you guys know the drill. | Jadi, korang dah tahu rutin kita kan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#382): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 440 | 14:18 | >> Usually you get like a half and half one. | Biasanya korang boleh pilih gabungan dua perisa berbeza (separuh-separuh). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#441): padanan nombor [2]; tidak sepadan dengan EN baris ini: you, nombor [1]≠[2]. |
-| 490 | 15:47 | >> I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-
-### 37. `GnjL3s7p3Yw` — Learn Real English Naturally \| Comprehensible Input Method
-
-- **Kategori:** Listening · **Jumlah baris:** 234 · **Seeder:** `YoutubeVideoSeeder.php › blok #68`
-- **Isu:** 4 — 🔴 0 · 🟠 4 · 🔵 0
+- **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
+- **Isu:** 7 — 🔴 7 · 🟠 0 · 🔵 0 · 🤖 11 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 10 | 00:39 | in the winter you have to be careful or you might | pada musim sejuk korang kena berhati-hati, kalau tak korang mungkin | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#9): padanan neg; tidak sepadan dengan EN baris ini: you, neg. |
-| 39 | 03:01 | straight Oh, we have to sing O Canada. O Canada | Lagu O Canada. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 10 patah; nisbah 0.3×, median video 1.0×). |
-| 172 | 12:29 | locals say. We'll have to come back when there's | Kita kena datang balik bila orang tak ramai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#173): padanan people; tidak sepadan dengan EN baris ini: we, neg, people. |
-| 173 | 12:32 | less less people. It's just | sangat nanti. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
+| 161 | 10:33 | I make a shower, I take a shower, or I do a shower. | I make a shower, I take a shower, atau I do a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 292 | 17:58 | I sit on the table and eat dinner. | I sit on the table and eat dinner. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 293 | 18:01 | I sit at the table and eat dinner. | I sit at the table and eat dinner. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 294 | 18:03 | Or I sit inside the table and eat dinner. | Atau I sit inside the table and eat dinner. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 365 | 22:14 | I make a shower. | I make a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 373 | 22:27 | I'm taking a shower. | I'm taking a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 386 | 23:01 | I sit on the table. | I sit on the table. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 38. `PYbU9cRrtFc` — NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk
+### 14. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
 
-- **Kategori:** Special · **Jumlah baris:** 482 · **Seeder:** `SpecialVideo51Seeder.php` · **Baris `video_progress_special.md`:** #1
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 85 | 05:28 | to to be divorced from them. | tatkala anda telah bercerai dengannya. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#86): padanan you; tidak sepadan dengan EN baris ini: you, they. |
-| 108 | 06:44 | So then they start saying, no, do you know what? | Lalu mulalah timbul tuduhan: 'Awak tahu tak, sebenarnya | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 392 | 21:18 | That guy says, you know what? | Lalu orang perantara itu memberitahu: 'Tahu tak, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-
-### 39. `bxQEtrhjuXo` — Don't Lose Faith \| Mufti Menk - Dundee \| 2026
-
-- **Kategori:** Special · **Jumlah baris:** 805 · **Seeder:** `SpecialVideo52Seeder.php` · **Baris `video_progress_special.md`:** #7
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
+- **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
+- **Isu:** 5 — 🔴 5 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 238 | 13:29 | You know what, this Ramadan we're going to go to Makkah because you know, hey, it's a summer and you know what? | Tahukah kamu, Ramadan kali ini kita akan ke Makkah kerana waktu ini musim panas, dan putaran | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 416 | 24:45 | I tell you what, if someone said, "You know what? | Saya beritahu kalian, jika seseorang berkata: Tahukah kamu, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 528 | 31:01 | You depart it becomes aar | Kamu telah meninggal dunia, ia akan menjadi amal jariah yang berterusan pahalanya. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 1.0×). |
+| 213 | 10:37 | Would you. | Would you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 214 | 10:38 | Would you. | Would you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 215 | 10:39 | \\"Would you help me, please? | \\"Would you help me, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 40. `UGCfxQCA93w` — Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026
+### 15. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
 
-- **Kategori:** Special · **Jumlah baris:** 512 · **Seeder:** `SpecialVideo56Seeder.php` · **Baris `video_progress_special.md`:** #11
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 19 | 00:39 | Was it true? | Betulkah? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 0.9×). |
-| 201 | 12:11 | They say that guy is like this. | Mereka kata orang itu begini dan begitu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#202): padanan people; tidak sepadan dengan EN baris ini: they, people. |
-| 490 | 28:50 | As-salamu alaykum. | Assalamu'alaikum. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 0.9×). |
-
-### 41. `vPJvf9-RklY` — NEW \| Don't yell at people! - Mufti Menk in Sheffield - Full Lecture
-
-- **Kategori:** Special · **Jumlah baris:** 302 · **Seeder:** `SpecialVideo95Seeder.php` · **Baris `video_progress_special.md`:** #36
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
+- **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
+- **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 16 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 44 | 06:07 | know, someone you've met, someone who has a connection with you, someone who feels they need to visit you. That's who will come. So when you have a | pintu? Tidak, seseorang yang kamu kenal, seseorang yang mempunyai hubungan dengan kamu, seseorang yang merasakan dia perlu mengunjungi kamu. Itulah yang akan datang. Jadi apabila kamu mempunyai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#43): padanan neg; tidak sepadan dengan EN baris ini: they, neg, tanda tanya. |
-| 250 | 36:05 | you try applying here there I'm sure you'll get this one that you know what after 3 weeks he'll get a job when he gets a job what happened you are his friend then you can say brother when you | mencuba memohon di sini dan di sana, saya yakin kamu akan mendapat yang ini, kamu tahu apa selepas 3 minggu dia akan mendapat pekerjaan, apabila dia mendapat pekerjaan apa yang berlaku? Kamu adalah kawannya, kemudian kamu boleh berkata wahai saudara apabila kamu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#249): padanan nombor [3]; tidak sepadan dengan EN baris ini: nombor [1, 3]≠[3], tanda tanya. |
-| 299 | 42:01 | Even the uncle outside by the glass there wearing glasses sitting at the back there with the white in the corner there. We see him. I can see you guys. I see the guys at the top there. The guys here on this side here as well. | Bahkan bapa saudara di luar di tepi kaca itu yang memakai cermin mata, duduk di belakang sana dengan pakaian putih di sudut itu. Kami melihatnya. Saya boleh melihat kamu semua. Saya melihat orang-orang di tingkat atas sana. Orang-orang di sebelah sini juga. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#298): padanan people; tidak sepadan dengan EN baris ini: I, we, people. |
+| 166 | 08:40 | Damn, | Ia sememangnya sangat indah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 167 | 08:41 | it's beautiful. | Dan korang boleh nampak orang ramai sedang berjalan masuk. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
+| 169 | 08:43 | >> I think it's really nice but I really want to see inside. | Tapi ada terlalu ramai orang, jadi kita kena tunggu giliran sikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 42. `mNzj1eABGB0` — Daily Life English You Can Actually Understand
+### 16. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
 
-- **Kategori:** Beginner · **Jumlah baris:** 440 · **Seeder:** `YoutubeVideoSeeder.php › blok #2`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 282 | 15:22 | It's probably boring for you guys. | Mesti korang rasa bosan tengok saya mengemas. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#281): padanan I; tidak sepadan dengan EN baris ini: I, you. |
-| 362 | 19:17 | >> It's kimbap cuz it's >> What are they in the comments fighting over that? | >> Ni kimbap sebab ia... >> Nanti mesti ada orang bertekak kat ruangan komen pasal benda ni! | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 427 | 21:59 | Are you a homebody? | Adakah korang pun seorang yang suka lepak rumah (homebody)? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 4 patah; nisbah 2.2×, median video 0.9×). |
-
-### 43. `X3DKySerzZQ` — A Day Shopping in English \| Comprehensible Input Vlog
-
-- **Kategori:** Comprehensible Input · **Jumlah baris:** 457 · **Seeder:** `YoutubeVideoSeeder.php › blok #18`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
+- **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
+- **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 10 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 125 | 05:22 | I'm being honest. | Sejujurnya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 133 | 05:36 | If they are discounted, I'm interested in buying a scarf. | Kalau ada diskaun, saya berminat nak beli selendang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#132): padanan want; tidak sepadan dengan EN baris ini: they, want. |
-| 414 | 16:22 | >> What about the buildings were cold? | >> Bangunan di sini pun sejuk sangat. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
+| 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+| 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 44. `rzFS6eqyepw` — LEARN ENGLISH the Easy Way (Comprehensible input)
-
-- **Kategori:** Comprehensible Input · **Jumlah baris:** 573 · **Seeder:** `YoutubeVideoSeeder.php › blok #19`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 101 | 06:30 | Real speaking practice anytime, anywhere. | Latihan pertuturan sebenar pada bila-bila masa dan di mana jua. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 5 patah; nisbah 2.2×, median video 0.9×). |
-| 244 | 13:20 | What is the name of it? | Apakah namanya? | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 6 patah; nisbah 0.3×, median video 0.9×). |
-| 327 | 16:40 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 0.9×). |
-
-### 45. `md8u7i__omo` — Learn English NATURALLY With My Daily Routine
-
-- **Kategori:** Vlog · **Jumlah baris:** 492 · **Seeder:** `YoutubeVideoSeeder.php › blok #21`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 143 | 08:14 | \\"How do you do that?\\" >> I think you I think you just get used to it. | \\"Macam mana mereka tahan?\\" >> Rasanya orang kat sini dah terbiasa dengan cuaca macam tu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#142): padanan people; tidak sepadan dengan EN baris ini: I, you, they, people, tanda tanya. |
-| 223 | 13:20 | The thing with powder is you have to put it just a little bit in or else you will get some white streaks on your clothing. | Masalah sabun serbuk ni, kita kena letak sikit je kalau tak nanti ada kesan tompok putih berbelang pada baju. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#222): padanan we; tidak sepadan dengan EN baris ini: you, we, neg. |
-| 433 | 23:52 | So, we're like, \\"Okay, we'll just go for this one.\\" But, I think now we'll order lunch, have lunch, and also order groceries. | Jadi kami terus setuju ambil rumah ini. Tapi sekarang kami nak pesan makan tengah hari, makan, dan pesan barang dapur. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#432): padanan want; tidak sepadan dengan EN baris ini: I, want. |
-
-### 46. `dgQZx_ctsYc` — Learn 21 English Slang Words Native Speakers ACTUALLY Use
-
-- **Kategori:** Listening · **Jumlah baris:** 235 · **Seeder:** `YoutubeVideoSeeder.php › blok #27`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 11 | 00:52 | Let him cook. | Biar dia tunjuk bakat dia (Let him cook). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.1×). |
-| 160 | 09:16 | Let him cook. | Biar dia tunjuk bakat / Bagi dia ruang (Let him cook). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 3 patah; nisbah 3.3×, median video 1.1×). |
-| 164 | 09:29 | Let him cook. | Biar dia buat hal dia (Let him cook). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.1×). |
-
-### 47. `RRf3zJR872g` — City Streets English Practice \| Pronunciation & Vocabulary Vlog
-
-- **Kategori:** Vlog · **Jumlah baris:** 675 · **Seeder:** `YoutubeVideoSeeder.php › blok #30`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 222 | 08:15 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 522 | 18:42 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 652 | 24:12 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-
-### 48. `DZP5ZL-JxSQ` — Speak English Naturally With Me \| Easy Comprehensible Input Vlog
-
-- **Kategori:** Vlog · **Jumlah baris:** 367 · **Seeder:** `YoutubeVideoSeeder.php › blok #34`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 122 | 06:22 | >> I don't know. | >> Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 126 | 06:26 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 220 | 11:23 | We came here at night yesterday and the day before and this place was really crowded. | Kami datang sini waktu malam semalam dan kelmarin, tempat ni memang tersangat padat dengan orang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#221): padanan people; tidak sepadan dengan EN baris ini: we, people. |
-
-### 49. `8BZG12uRcMc` — How to Start Thinking in English \| A1-B2 Beginner Practice
-
-- **Kategori:** Speaking Practice · **Jumlah baris:** 274 · **Seeder:** `YoutubeVideoSeeder.php › blok #36`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 31 | 02:28 | I'm okay either way. | Bagi saya, ada anak atau tidak, dua-dua saya okay. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 4 patah; nisbah 2.5×, median video 1.0×). |
-| 45 | 03:15 | Women regret it later.\\" I kept brushing it off hoping it would fade. | Nanti wanita akan menyesal bila dah terlambat.' Saya cuba buat tak endah dengan harapan ibu akan berhenti sendiri. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#44): padanan neg; tidak sepadan dengan EN baris ini: I, neg. |
-| 64 | 04:45 | My mom hasn't been eating well, and mentioned she wants to move out. | Ibu saya hilang selera makan, dan menyatakan hasrat untuk berpindah keluar. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#65): padanan I; tidak sepadan dengan EN baris ini: I, neg, want. |
-
-### 50. `e0H-nCR3ypo` — Real-Life English Stories From Native Speakers \| A1–B2 Listening Practice
-
-- **Kategori:** Stories · **Jumlah baris:** 243 · **Seeder:** `YoutubeVideoSeeder.php › blok #39`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 105 | 08:30 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 0.9×). |
-| 126 | 10:01 | I hope this guy isn't like clueless and doesn't like say any really personal stories that they would obviously not want other | Saya harap lelaki ini tak lurus bendul sangat sampai terlepas cakap kisah-kisah peribadi yang orang lain tentu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#127): padanan people; tidak sepadan dengan EN baris ini: I, they, want, people. |
-| 188 | 15:04 | wedding so she could tear it apart and take the lace off it and do with the dress as she wanted for her wedding and it broke | majlis saya supaya sepupu itu boleh rombak semula, tanggalkan renda dan buat gaun ikut seleranya untuk majlisnya nanti, dan itu meremukkan hati | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#187): padanan I; tidak sepadan dengan EN baris ini: I, want. |
-
-### 51. `9Ca1P0xuytw` — Slow English Podcast #3 \| My trip to Thailand
-
-- **Kategori:** Listening · **Jumlah baris:** 443 · **Seeder:** `YoutubeVideoSeeder.php › blok #53`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 43 | 03:21 | Once we checked into our hotel, we went to the 711. | Sebaik sahaja kami daftar masuk hotel, kami terus pergi ke 7-Eleven. | 🟠 Sederhana | Nombor EN [711] tiada dalam nombor BM [7]. |
-| 199 | 13:00 | So it was very hard to walk across the bridge cuz the path was very narrow, right? | Jadi sangat sukar nak jalan seberang jambatan sebab laluan pejalan kaki agak sempit. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 355 | 23:01 | And then you know the the middle part of it was chocolate chip, a chocolate chip cookie. | Dan bahagian tengahnya kuki cip coklat. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 6 patah, EN 17 patah; nisbah 0.4×, median video 0.9×). |
-
-### 52. `K7ek9sYHV8U` — Learn English Naturally with Real-Life Comprehensible Input
-
-- **Kategori:** Listening · **Jumlah baris:** 413 · **Seeder:** `YoutubeVideoSeeder.php › blok #66`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 30 | 01:01 | I'll take the 12 for that one. | Saya ambil yang saiz 12 auns untuk yang tu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#29): padanan nombor [12]; tidak sepadan dengan EN baris ini: I, nombor [1, 12]≠[12]. |
-| 121 | 05:04 | Real speaking practice anytime, anywhere. | Latihan bertutur yang sebenar pada bila-bila masa dan di mana-mana saja. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 13 patah, EN 5 patah; nisbah 2.6×, median video 1.0×). |
-| 319 | 14:40 | So, this is the bridge or this is the bridge. | Ini jambatan. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 10 patah; nisbah 0.2×, median video 1.0×). |
-
-### 53. `bcuJw0fgNxo` — LEARN ENGLISH naturally while exploring the city
-
-- **Kategori:** Listening · **Jumlah baris:** 212 · **Seeder:** `YoutubeVideoSeeder.php › blok #97`
-- **Isu:** 3 — 🔴 0 · 🟠 3 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 7 | 00:28 | sleep early because I'm arriving Kito at 300 a.m. which is very early. So, I want | tidur awal kerana saya akan tiba di Quito pada jam 3:00 pagi iaitu sangat awal. Jadi saya nak | 🟠 Sederhana | Nombor EN [300] tiada dalam nombor BM [0, 3]. |
-| 23 | 01:47 | out. Yesterday, it was raining in Quanka. Today in Kito, it's sunny. I got | luar. Semalam hujan turun di Cuenca, tapi hari ini di Quito cuacanya panas berseri. Saya sampai | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#22): padanan but; tidak sepadan dengan EN baris ini: I, but. |
-| 79 | 06:03 | going to the mall and you can see in the park and stuff. So, let's go. This is | pergi ke pusat beli-belah, melawat taman dan sebagainya. Jom kita pergi! Ini | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#78): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-
-### 54. `Ivb_Nnop4xs` — NEW \| Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026
-
-- **Kategori:** Special · **Jumlah baris:** 472 · **Seeder:** `SpecialVideo2Seeder.php` · **Baris `video_progress_special.md`:** #3
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 12 | 01:11 | children. If it is a charity with someone whom | anak-anak anda. Jika dengan orang yang tiada | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#13): padanan you, neg; tidak sepadan dengan EN baris ini: you, neg, people. |
-| 91 | 07:22 | security. Learn to respect each other, Muslim or non-Muslim. Learn to honor | keselamatan diri anda sendiri. Belajarlah saling menghormati, sama ada sesama Muslim atau bukan Muslim. Belajarlah memuliakan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#92): padanan you, neg; tidak sepadan dengan EN baris ini: you, neg. |
-
-### 55. `wMEbaeg69sE` — You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025
-
-- **Kategori:** Special · **Jumlah baris:** 138 · **Seeder:** `SpecialVideo82Seeder.php` · **Baris `video_progress_special.md`:** #53
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 25 | 03:30 | of the primary signs of Allah, let's listen to the verse. | satu tanda utama Allah, mari kita dengar ayat itu. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#24): padanan we, nombor [1]; tidak sepadan dengan EN baris ini: we. |
-| 65 | 09:36 | poor, it's connected to both. On one hand, it's wealth. You are giving for the sake of Allah. I'm fulfilling the right of Allah. But the poor man also | orang miskin, ia berkaitan dengan kedua-duanya. Di satu pihak, ia adalah harta. Anda memberi kerana Allah. Saya memenuhi hak Allah. Tetapi orang miskin juga | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#66): padanan because, people; tidak sepadan dengan EN baris ini: I, you, because, people, nombor [1]≠[1, 2]. |
-
-### 56. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
+### 17. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
 
 - **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
+- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
 | 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
-| 169 | 20:40 | of the um | ummah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 0.9×). |
 
-### 57. `Fsy2AQYlvS8` — How Hardship Comes With Ease! \| Mufti Menk \| London - Excel 02
+### 18. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
-- **Kategori:** Special · **Jumlah baris:** 310 · **Seeder:** `SpecialVideo96Seeder.php` · **Baris `video_progress_special.md`:** #23
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 41 | 06:05 | They might even try to block it and stop it. And they might do something out of jealousy that will result in your downfall. So be careful. As much as the | Mereka mungkin cuba menyekat dan menghentikannya. Dan mereka mungkin melakukan sesuatu kerana cemburu yang akan menyebabkan kejatuhanmu. Jadi berhati-hatilah. Sebanyak mana pun | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#42): padanan because; tidak sepadan dengan EN baris ini: you, because. |
-| 122 | 17:43 | And the point of shan making someone forget is a very interesting point. I've spoken about it quite a lot recently to | Dan perkara tentang syaitan membuatkan seseorang lupa adalah perkara yang sangat menarik. Saya telah banyak membincangkannya baru-baru ini | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#121): padanan istilah Syaitan; tidak sepadan dengan EN baris ini: I. |
-
-### 58. `G5R5a3e6SsM` — NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast
-
-- **Kategori:** Special · **Jumlah baris:** 319 · **Seeder:** `SpecialVideo97Seeder.php` · **Baris `video_progress_special.md`:** #26
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
+- **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
+- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 172 | 25:00 | It's sitting on a balance and guess what? You are hoping that there is a small deed that can actually come and tip it. We make it 5149. Wow, we done. | Ia duduk seimbang dan teka apa? Kamu berharap ada amalan kecil yang boleh datang dan mencondongkannya. Kita jadikannya 51/49. Wah, kita berjaya. | 🟠 Sederhana | Nombor EN [5149] tiada dalam nombor BM [49, 51]. |
-| 210 | 30:57 | hopelessness. The world is filled with so much of hate and so much of negativity. We need the positivity. And | saya. Dunia ini dipenuhi begitu banyak kebencian dan begitu banyak perkara negatif. Kita memerlukan positif. Dan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#209): padanan I; tidak sepadan dengan EN baris ini: I, we. |
+| 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 59. `QRl7Qw5ecFQ` — NEW \| MAGIC! Protection & Cure - Mufti Menk
-
-- **Kategori:** Special · **Jumlah baris:** 174 · **Seeder:** `SpecialVideo106Seeder.php` · **Baris `video_progress_special.md`:** #45
-- **Isu:** 2 — 🔴 0 · 🟠 1 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 29 | 04:23 | You find innocent children suffering. | Kamu dapati kanak-kanak tidak berdosa menderita. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#28): padanan neg; tidak sepadan dengan EN baris ini: you, neg. |
-| 142 | 19:52 | Allah. In fact, the same verses speaking about magic in the Quran Bakar say that in fact they are harming | Allah. Malah, ayat-ayat yang sama tentang sihir dalam Surah Al-Baqarah menyatakan bahawa sebenarnya mereka mencederakan diri mereka sendiri. | 🔵 Rendah | Istilah 'Quran' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-
-### 60. `Zqg_ft2CSk4` — Solve Your Problems by Going Back to Basics - Mufti Menk
-
-- **Kategori:** Special · **Jumlah baris:** 193 · **Seeder:** `SpecialVideo108Seeder.php` · **Baris `video_progress_special.md`:** #14
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 19 | 02:38 | are getting rewarded for killing others on a game or a PlayStation. Maybe those games need to be banned or maybe those | mendapat ganjaran kerana membunuh orang lain dalam permainan atau PlayStation. Mungkin permainan itu perlu diharamkan, atau mungkin mereka | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#18): padanan they, people; tidak sepadan dengan EN baris ini: they, because, people. |
-| 30 | 04:08 | And that is the correct answer. I want paradise. You want paradise. We are trained and taught that you know what? | Dan itulah jawapan yang betul. Saya mahu syurga. Anda mahu syurga. Kita dilatih dan diajar, tahukah anda, | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-
-### 61. `mworzi0jO_Y` — Listen and Speak With a Natural Street Conversation
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 573 · **Seeder:** `YoutubeVideoSeeder.php › blok #9`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 428 | 15:44 | >> Well, I was going to take I won't take anymore. | >> Mak nak minum sikit je lagi, lepas tu bagi dekat awak balik. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#427): padanan you, want; tidak sepadan dengan EN baris ini: I, you, neg, want. |
-| 461 | 17:09 | You can't just like dust it off, you know? | Bukan boleh tepuk-tepuk kibas macam tu je. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-
-### 62. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 19. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
+- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🟠 Sederhana | Teks BM sama dengan teks EN (mungkin belum diterjemah). |
-| 141 | 07:20 | >> I'd say their movements are erratic. | >> Saya akan kata pergerakan mereka tidak menentu (erratic). | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#142): padanan neg; tidak sepadan dengan EN baris ini: I, neg. |
+| 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 63. `tvJEkq8IORg` — LEARN ENGLISH \| Think in English With This Easy Vlog
+### 20. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
-- **Kategori:** Vlog · **Jumlah baris:** 474 · **Seeder:** `YoutubeVideoSeeder.php › blok #22`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 286 | 10:24 | >> Facts, I'm hungry. | >> Betul sangat tu, perut saya pun dah lapar. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-| 464 | 17:52 | I guess let's go around the temple. | Mari kita berjalan mengelilingi kuil ini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#463): padanan we; tidak sepadan dengan EN baris ini: I, we. |
-
-### 64. `9A5220m-u2c` — A Day in Indonesia \| Comprehensible Input Vlog #73
-
-- **Kategori:** Vlog · **Jumlah baris:** 372 · **Seeder:** `YoutubeVideoSeeder.php › blok #24`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
+- **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
+- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 239 | 10:24 | And then they didn't really change at all. | Lepas tu power mata aku takde ubah apa-apa sangat. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#238): padanan I; tidak sepadan dengan EN baris ini: I, they, neg. |
-| 340 | 15:53 | >> Got to be rough being blind here, though, cuz once we get to the end, where are you going to go? | >> Tapi mesti susah jadi orang buta kat sini, sebab bila sampai hujung jalan, nak pergi mana pula? | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#339): padanan people; tidak sepadan dengan EN baris ini: you, we, but, because, want, people. |
+| 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 65. `Ia7BLZgz9ho` — Start Thinking in English With This Vlog \| Vlog #72
-
-- **Kategori:** Listening · **Jumlah baris:** 503 · **Seeder:** `YoutubeVideoSeeder.php › blok #25`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 311 | 12:05 | And now, let's show you guys the view. | Dan sekarang, jom kita tunjukkan pemandangan luar kepada korang. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#312): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-| 460 | 17:47 | Isn't that weird? | Pelik juga kan ada bahasa Sepanyol kat sini? | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 8 patah, EN 3 patah; nisbah 2.7×, median video 1.0×). |
-
-### 66. `SK0bkQXyTj8` — Easy English Shadowing Copy Me and Speak Better
-
-- **Kategori:** Speaking · **Jumlah baris:** 546 · **Seeder:** `YoutubeVideoSeeder.php › blok #50`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 118 | 07:12 | How would you describe this? | Macam mana korang akan gambarkan keadaan | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-| 465 | 22:54 | >> Maybe if you mess with them, they'll mess with you, but if you just leave them alone, then they'll leave you alone. | >> Mungkin kalau kita usik dorang baru dorang balas, tapi kalau kita tak kacau, dorang pun takkan kacau kita. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#464): padanan we; tidak sepadan dengan EN baris ini: you, we, they, neg. |
-
-### 67. `NW-n7gNBBEk` — Speak Along Real Life English Comprehensible Input
-
-- **Kategori:** Speaking · **Jumlah baris:** 430 · **Seeder:** `YoutubeVideoSeeder.php › blok #56`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 29 | 01:14 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-| 295 | 10:06 | That's how you say cheese in uh >> Oh, is it >> like when you know how people say cheese for the camera? | Macam tulah cara orang Korea sebut cheese masa bergambar. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-
-### 68. `R0BaGXVG29o` — Speak English With Me Real-Life Comprehensible Input
-
-- **Kategori:** Speaking · **Jumlah baris:** 435 · **Seeder:** `YoutubeVideoSeeder.php › blok #57`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 133 | 06:32 | So, really grateful for that. | Jadi kami sangat-sangat berterima kasih atas layanan mereka. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#132): padanan we, they; tidak sepadan dengan EN baris ini: we, they. |
-| 290 | 10:49 | I don't know. | Entahlah. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 1 patah, EN 3 patah; nisbah 0.3×, median video 1.0×). |
-
-### 69. `b9OVPcW1gfY` — Slow English Podcast #1 \| Listen and learn clear, slow, natural English
-
-- **Kategori:** Listening · **Jumlah baris:** 158 · **Seeder:** `YoutubeVideoSeeder.php › blok #58`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 8 | 00:37 | And we arrived in Bangkok at 400 p.m. | Dan kami tiba di Bangkok pada jam 4:00 petang. | 🟠 Sederhana | Nombor EN [400] tiada dalam nombor BM [0, 4]. |
-| 123 | 10:02 | and we arrived in Bangkok at 400 p.m. | dan kami tiba di Bangkok pada jam 4:00 petang. | 🟠 Sederhana | Nombor EN [400] tiada dalam nombor BM [0, 4]. |
-
-### 70. `N3UPBztxcUo` — Speak English With Me While I Pack
-
-- **Kategori:** Speaking · **Jumlah baris:** 306 · **Seeder:** `YoutubeVideoSeeder.php › blok #62`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 147 | 08:23 | So, I'm eyeballing it. | Jadi aku agak-agak je sukatan dia guna mata kasar (eyeball it). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 4 patah; nisbah 3.0×, median video 1.0×). |
-| 299 | 16:22 | so much and it was just like dangling. | sampai terkoyak isi. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 3 patah, EN 8 patah; nisbah 0.4×, median video 1.0×). |
-
-### 71. `CKfziSGU2-E` — Learn English Naturally Around The House With Comprehensible Input
-
-- **Kategori:** Speaking · **Jumlah baris:** 449 · **Seeder:** `YoutubeVideoSeeder.php › blok #63`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 94 | 04:05 | I'm letting the bike idle. | Aku biarkan motor ni melahu tanpa jalan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#95): padanan neg; tidak sepadan dengan EN baris ini: I, neg. |
-| 263 | 12:45 | Now, let's go inside the house and teach you guys some more words. | Sekarang jom kita masuk dalam rumah dan ajar korang beberapa perkataan lagi. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#262): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-
-### 72. `q29Gn4gQfxE` — Intermediate English Listening Practice (Comprehensible Input)
-
-- **Kategori:** Listening · **Jumlah baris:** 169 · **Seeder:** `YoutubeVideoSeeder.php › blok #71`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 85 | 06:04 | Oh, man. What do you know about that? Me eating a cinnamon bun, then fudge, then | Wah sedapnya. Tengoklah apa aku buat ni. Mula-mula makan roti kayu manis, lepas tu manisan fuj, lepas tu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#86): padanan I; tidak sepadan dengan EN baris ini: I, you. |
-| 90 | 06:23 | [Music] No, it's perfect. | Tak payah tambah apa-apa, rasa dia dah cukup sempurna. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 4 patah; nisbah 2.5×, median video 1.0×). |
-
-### 73. `0y4-1WIvDrI` — Intermediate English \| Live a Week in Canada & Learn English
-
-- **Kategori:** Listening · **Jumlah baris:** 263 · **Seeder:** `YoutubeVideoSeeder.php › blok #76`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 139 | 11:30 | Cats usually don't respond when you call their name, unlike dogs. That's why | Kucing biasanya tak menyahut bila kita panggil namanya, tak macam anjing. Sebab itulah | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#140): padanan we; tidak sepadan dengan EN baris ini: you, we, they, because. |
-| 205 | 16:55 | And look at that. $753 for all this, | Tengoklah tu. Cuma $7.53 untuk semua hidangan ini, | 🟠 Sederhana | Nombor EN [753] tiada dalam nombor BM [7, 53]. |
-
-### 74. `YCT3FcRnmSA` — Learn English in Nature w/ comprehensible input
-
-- **Kategori:** Listening · **Jumlah baris:** 204 · **Seeder:** `YoutubeVideoSeeder.php › blok #92`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 81 | 07:38 | Future I'm walking down. | Bentuk masa hadapan (future). Sekarang saya sedang berjalan turun, | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 4 patah; nisbah 2.2×, median video 0.9×). |
-| 164 | 14:42 | where would it be? Uh, probably somewhere in Asia. I like Asia a lot. I | kat mana kau nak tinggal? Mungkin suatu tempat di Asia. Aku memang suka Asia, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#163): padanan you; tidak sepadan dengan EN baris ini: I, you, want, tanda tanya. |
-
-### 75. `FpntqqyI-R0` — Learn English (EASY) with My Morning Routine
-
-- **Kategori:** Listening · **Jumlah baris:** 102 · **Seeder:** `YoutubeVideoSeeder.php › blok #98`
-- **Isu:** 2 — 🔴 0 · 🟠 2 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 5 | 00:25 | washroom. Toilet. Toilet seat, toilet cover. | bilik air saya. Mangkuk tandas (toilet). Tempat duduk tandas (toilet seat), penutup mangkuk tandas (toilet cover). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 16 patah, EN 6 patah; nisbah 2.7×, median video 0.9×). |
-| 63 | 05:52 | contacts. Okay, guys, let's show you some stuff | kanta lekap. Baiklah kawan-kawan, mari saya tunjukkan beberapa barang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#64): padanan I; tidak sepadan dengan EN baris ini: I, you. |
-
-### 76. `0h77QfCMaBM` — You Pay For What You Say - Mufti Menk \| 2014
-
-- **Kategori:** Special · **Jumlah baris:** 207 · **Seeder:** `SpecialVideo57Seeder.php` · **Baris `video_progress_special.md`:** #12
-- **Isu:** 1 — 🔴 0 · 🟠 0 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 189 | 26:30 | And then one card it's called hadith will be one card will fall out of one of the files 99 files from east to west. | Kemudian satu kad, ia dipanggil kad syahadah, satu kad akan terjatuh daripada salah satu daripada 99 fail dari timur ke barat itu. | 🔵 Rendah | Istilah 'Hadis' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-
-### 77. `Kvk-9ZjG8Ug` — Agree to Disagree \| Mufti Menk \| Birmingham 2026
-
-- **Kategori:** Special · **Jumlah baris:** 158 · **Seeder:** `SpecialVideo84Seeder.php` · **Baris `video_progress_special.md`:** #21
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 14 | 02:07 | is known as They both come after a huge pillar of | dikenali sebagai Aidiladha. Kedua-duanya datang selepas satu rukun Islam yang besar. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#13): padanan nombor [1, 2], istilah Raya/Eid; tidak sepadan dengan EN baris ini: they. |
-
-### 78. `k65lzGUI1M0` — NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff
-
-- **Kategori:** Special · **Jumlah baris:** 238 · **Seeder:** `SpecialVideo85Seeder.php` · **Baris `video_progress_special.md`:** #34
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 88 | 12:23 | So, every one of you has been conned conned in what way? Because why would I need your 50 if I knew how to make 5,000 | Jadi, setiap seorang daripada anda telah ditipu, ditipu dengan cara apa? Kerana mengapa saya perlu wang 50 anda jika saya tahu bagaimana membuat 5,000 | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#87): padanan nombor [50, 5000]; tidak sepadan dengan EN baris ini: nombor [1, 50, 5000]≠[50, 5000], tanda tanya. |
-
-### 79. `zaPQFLFyCPU` — If your Heart is broken listen to this message! Mufti Menk
-
-- **Kategori:** Special · **Jumlah baris:** 165 · **Seeder:** `SpecialVideo89Seeder.php` · **Baris `video_progress_special.md`:** #55
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 80 | 11:31 | Another way of mending your heart. Help those who are in trouble and in need and Allah will help you. | Satu lagi cara memulihkan hati anda: tolonglah mereka yang dalam kesusahan dan kesusahan, dan Allah akan menolong anda. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#81): padanan they, nombor [1]; tidak sepadan dengan EN baris ini: they. |
-
-### 80. `Gm4VfyGL5ic` — NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds
-
-- **Kategori:** Special · **Jumlah baris:** 248 · **Seeder:** `SpecialVideo93Seeder.php` · **Baris `video_progress_special.md`:** #25
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 131 | 17:28 | camels up to 10 generations. We do not know our own lineage up to 10 generations. Any one of you can stand up | unta mereka sehingga 10 keturunan. Kita tidak mengetahui salasilah kita sendiri sehingga 10 keturunan. Sesiapa antara kamu boleh berdiri | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#130): padanan they; tidak sepadan dengan EN baris ini: they, nombor [1, 10]≠[10]. |
-
-### 81. `jUbDqie4p3E` — When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025
-
-- **Kategori:** Special · **Jumlah baris:** 322 · **Seeder:** `SpecialVideo98Seeder.php` · **Baris `video_progress_special.md`:** #30
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 253 | 34:04 | to that one? One of the best explanation was obviously that is in a way that Allah knows. It's physical in a way | orang itu? Salah satu penjelasan terbaik jelaslah bahawa ia dalam cara yang Allah mengetahui. Ia bersifat fizikal dalam cara yang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#252): padanan people, nombor [1]; tidak sepadan dengan EN baris ini: people, nombor [2]≠[1], tanda tanya. |
-
-### 82. `_Dlqh6vUmko` — NEW \| How 5 Days of Hajj Transforms You! \| Mufti Menk \| Zimbabwe - 2026
-
-- **Kategori:** Special · **Jumlah baris:** 179 · **Seeder:** `SpecialVideo109Seeder.php` · **Baris `video_progress_special.md`:** #17
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 166 | 22:45 | It might take you an hour, 2 hours, 3 hours. Why? There are millions of others who also want Jenna. One thing I tell | Ia mungkin mengambil masa sejam, dua jam, tiga jam. Mengapa? Ada jutaan orang lain yang juga mahukan syurga. Satu perkara yang saya beritahu | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#165): padanan people; tidak sepadan dengan EN baris ini: you, want, people, tanda tanya. |
-
-### 83. `E0bdcoSj9Q8` — LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice
-
-- **Kategori:** Beginner · **Jumlah baris:** 480 · **Seeder:** `YoutubeVideoSeeder.php › blok #6`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 142 | 06:10 | Oh, hell no. | Memang tak lah aku nak beli harga mahal macam ni. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 10 patah, EN 3 patah; nisbah 3.3×, median video 1.1×). |
-
-### 84. `zx6lF1TL_xI` — Real English Listening Practice in Vietnam \| HCMC City Vlog
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 304 · **Seeder:** `YoutubeVideoSeeder.php › blok #12`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 146 | 08:05 | So, yeah, they just scanned the QR code here. | Diorang baru je imbas kod QR tiket kami dekat sini. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#147): padanan we; tidak sepadan dengan EN baris ini: we, they. |
-
-### 85. `ryHUL_7aAew` — Improve Your English Listening With Real Life Comprehensible Input
-
-- **Kategori:** Comprehensible Input · **Jumlah baris:** 232 · **Seeder:** `YoutubeVideoSeeder.php › blok #17`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 87 | 04:07 | The road or the street. | Jalan raya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-
-### 86. `8wCOUqByLm0` — Slow English Podcast \| Natural English Listening Practice
-
-- **Kategori:** Podcast · **Jumlah baris:** 418 · **Seeder:** `YoutubeVideoSeeder.php › blok #31`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 369 | 21:14 | If you're serious about becoming fluent in English, I've built a full speaking and pronunciation course that shows you exactly | Kalau korang serius nak fasih bertutur bahasa Inggeris, saya dah bina kursus bertutur dan sebutan lengkap yang tunjukkan kepada korang secara tepat | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#368): padanan want; tidak sepadan dengan EN baris ini: you, want. |
-
-### 87. `IbNNQF-BsJg` — ENGLISH Podcast for Thinking in English \| Listen and Practice
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 204 · **Seeder:** `YoutubeVideoSeeder.php › blok #33`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 88 | 06:39 | I have already spent near 2K on him in the last few months. | Saya dah habiskan dekat 2,000 paun untuk dia sejak beberapa bulan kebelakangan ni. | 🟠 Sederhana | Nombor EN [2] tiada dalam nombor BM [2000]. |
-
-### 88. `X5pi6OSwsEM` — Slow English Podcast \| Speak English With Us While Trying Indonesian Food
-
-- **Kategori:** Podcast · **Jumlah baris:** 352 · **Seeder:** `YoutubeVideoSeeder.php › blok #35`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 248 | 12:13 | Take a look at that. | Tengoklah tu. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 5 patah; nisbah 0.4×, median video 1.0×). |
-
-### 89. `xmsXFQxWcG8` — A Day in Indonesia \| Comprehensible Input Vlog
-
-- **Kategori:** Vlog · **Jumlah baris:** 464 · **Seeder:** `YoutubeVideoSeeder.php › blok #38`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 282 | 12:57 | This pillar feels very stable. | 'This pillar feels very stable' (Tiang ini terasa sangat kukuh dan stabil). | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 12 patah, EN 5 patah; nisbah 2.4×, median video 0.9×). |
-
-### 90. `MVw7tKj-keg` — Shadow Real English With Me \| Easy Speaking Practice about my Daily Life
-
-- **Kategori:** Speaking · **Jumlah baris:** 325 · **Seeder:** `YoutubeVideoSeeder.php › blok #41`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 270 | 11:18 | It's more more sweet than spicy, so it's like a sweet and sour sauce, and I think you dip the meat in there. | Rasa dia lebih kepada manis daripada pedas, macam sos masam manis dan rasanya kita kena cicah daging ke dalam sos ni. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#269): padanan we; tidak sepadan dengan EN baris ini: I, you, we. |
-
-### 91. `JcqSO5Ofnsc` — Start Thinking in English (practice) \| Easy Listening
-
-- **Kategori:** Listening · **Jumlah baris:** 368 · **Seeder:** `YoutubeVideoSeeder.php › blok #43`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 180 | 08:17 | Singular, there is a fountain. | Tunggal (singular), \\"there is a fountain\\". | 🟠 Sederhana | Sebahagian besar perkataan BM sama dengan EN (mungkin belum diterjemah). |
-
-### 92. `u3K80xEDj68` — English Shadowing \| Copy Me and Improve Your Speaking
-
-- **Kategori:** Speaking · **Jumlah baris:** 463 · **Seeder:** `YoutubeVideoSeeder.php › blok #48`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 416 | 16:10 | And at the end, they give you rice at the bottom, so let's go have that. | Dan di bahagian akhir nanti, dorang akan goreng nasi kat bahagian bawah kuali, jadi jom kita makan. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#415): padanan we; tidak sepadan dengan EN baris ini: you, we, they. |
-
-### 93. `HQTRtjyWyPY` — Slow English Podcast #2 \| Clear, slow, natural English (Shadowing)
-
-- **Kategori:** Listening · **Jumlah baris:** 245 · **Seeder:** `YoutubeVideoSeeder.php › blok #55`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 191 | 12:56 | So, he is misogynistic. | Jadi dia memang jenis lelaki yang anti-wanita dan patriarki melampau. | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 4 patah; nisbah 2.8×, median video 1.0×). |
-
-### 94. `gLdgEYAxJ8A` — Learn English Naturally at the Grocery Store (Real-Life English)
-
-- **Kategori:** Speaking · **Jumlah baris:** 273 · **Seeder:** `YoutubeVideoSeeder.php › blok #64`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 196 | 07:52 | See how yellow they are? | Tengoklah betapa kuningnya pisang ni. | 🟠 Sederhana | EN ialah soalan (?) tetapi BM tiada tanda tanya. |
-
-### 95. `e-u86nHJAb0` — Intermediate English \| Car Vocabulary You'll Actually Use
-
-- **Kategori:** Listening · **Jumlah baris:** 234 · **Seeder:** `YoutubeVideoSeeder.php › blok #73`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 160 | 12:38 | not pop any tires. So let's go. I'll put you guys down right there. | tayar kereta tak pancit terkena batu. Jom kita gerak. Aku letak kamera kat bawah situ. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#161): padanan we; tidak sepadan dengan EN baris ini: I, you, we. |
-
-### 96. `1Ajrg8rfUB0` — Learn English Naturally with This Vlog \| Canada, Nature & Cooking
-
-- **Kategori:** Listening · **Jumlah baris:** 248 · **Seeder:** `YoutubeVideoSeeder.php › blok #77`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 198 | 16:11 | like a family tradition, you could say, to make this exact meal for breakfast | tradisi keluarga kami, boleh dikatakan begitu, masak hidangan yang sama untuk sarapan | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#199): padanan we; tidak sepadan dengan EN baris ini: you, we. |
-
-### 97. `yViqQ7LpaRc` — Daily Life in Canada \| Learn English Naturally
-
-- **Kategori:** Listening · **Jumlah baris:** 180 · **Seeder:** `YoutubeVideoSeeder.php › blok #79`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 175 | 15:28 | the shop where my dad is working on his camper van. | van karavannya. | 🟠 Sederhana | BM jauh lebih pendek daripada EN (BM 2 patah, EN 11 patah; nisbah 0.2×, median video 0.9×). |
-
-### 98. `sFifU1Kfru0` — Learn Real English With Me in Mexico
-
-- **Kategori:** Listening · **Jumlah baris:** 204 · **Seeder:** `YoutubeVideoSeeder.php › blok #80`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 139 | 10:52 | >> so we decided to eat at a buffet since it looked really good. I don't usually | >> Kami buat keputusan makan di bufet sebab hidangannya nampak sangat menyelerakan. Saya jarang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#140): padanan because; tidak sepadan dengan EN baris ini: I, we, because, neg. |
-
-### 99. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 21. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
+- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
 
 | Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
 |---|---|---|---|---|---|
-| 89 | 07:32 | of three items that you bring along with you while traveling. So, these two bags, | barang yang anda bawa bersama semasa melancong. Jadi, dua beg ini, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#90): padanan nombor [2]; tidak sepadan dengan EN baris ini: nombor [2, 3]≠[2]. |
-
-### 100. `fEkavdQRdK8` — LEARN 15 English Idioms (and Sound Fluent)
-
-- **Kategori:** Listening · **Jumlah baris:** 279 · **Seeder:** `YoutubeVideoSeeder.php › blok #83`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 269 | 19:51 | I'm going to hit the hit. So, rise and shine. Waking up on the wrong side of | nak masuk tidur. Jadi, 'rise and shine'. Bangun dengan emosi tak menentu ('waking up on the wrong side of | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#268): padanan neg, want; tidak sepadan dengan EN baris ini: I, neg, want. |
-
-### 101. `1YPte6apdvw` — The BEST way to learn ENGLISH Naturally at the GYM
-
-- **Kategori:** Listening · **Jumlah baris:** 335 · **Seeder:** `YoutubeVideoSeeder.php › blok #85`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 275 | 22:55 | drink any pre-workout. Do you have extra pre-workout? Can I get some? Yeah, I got | minum suplemen 'pre-workout'. Awak ada lebihan 'pre-workout' tak? Boleh saya minta sikit? Boleh, tiada masalah, | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#274): padanan neg; tidak sepadan dengan EN baris ini: you, neg, tanda tanya. |
-
-### 102. `rQ7euQSWKGM` — Speak Like a Native NOW \| 25 Phrasal Verbs in Action
-
-- **Kategori:** Listening · **Jumlah baris:** 205 · **Seeder:** `YoutubeVideoSeeder.php › blok #88`
-- **Isu:** 1 — 🔴 0 · 🟠 0 · 🔵 1
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 194 | 19:35 | Hey, do you know David? Yeah. He didn't show up to my birthday party when I was | Eh, kau kenal David? Kenal. Dia tak datang langsung (didn't show up) masa majlis hari lahir aku masa umur aku | 🔵 Rendah | Istilah 'Daud' ada dalam EN tetapi tiada padanan BM (mungkin sinonim — semak). |
-
-### 103. `FUyZeN2FKik` — Learn English at the Beach \| Real Phrases & Vocabulary
-
-- **Kategori:** Listening · **Jumlah baris:** 106 · **Seeder:** `YoutubeVideoSeeder.php › blok #89`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 65 | 05:51 | these are beach umbrellas. So they're umbrellas for the beach to keep the sun | ini payung pantai (beach umbrellas). Payung khas untuk pantai bagi melindungi anda daripada terik | 🟠 Sederhana | BM kelihatan sepadan dengan baris SELEPASNYA (#66): padanan you; tidak sepadan dengan EN baris ini: you, they. |
-
-### 104. `m2uOnNe8K3g` — Learn English at Home (Cooking, Daily life) w/ Comprehensible Input
-
-- **Kategori:** Listening · **Jumlah baris:** 198 · **Seeder:** `YoutubeVideoSeeder.php › blok #93`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 20 | 01:34 | off. Thoughts on that? Oil in here. We're about to fry | bahagian tu. Apa pandangan kau? Minyak ada dalam kuali ni. Kita nak goreng | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#19): padanan you; tidak sepadan dengan EN baris ini: you, we, want, tanda tanya. |
-
-### 105. `rQreJ6uvy8k` — LEARN ENGLISH Exploring the Middle of the EARTH
-
-- **Kategori:** Listening · **Jumlah baris:** 243 · **Seeder:** `YoutubeVideoSeeder.php › blok #94`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 19 | 01:17 | the world. The bus only cost4, which is really cheap. Usually a | dunia. Tambang bas cuma $0.40, sangat murah. Biasanya | 🟠 Sederhana | Nombor EN [4] tiada dalam nombor BM [0, 40]. |
-
-### 106. `Dkg-9bQm7k8` — Learn English (EASY) naturally with this VLOG
-
-- **Kategori:** Listening · **Jumlah baris:** 108 · **Seeder:** `YoutubeVideoSeeder.php › blok #100`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 88 | 07:19 | wet. So everyone here is just it's just standing outside. They're building and | anda. Semua orang di sini berdiri di luar menjual hasil tanaman | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#87): padanan you; tidak sepadan dengan EN baris ini: you, they, people. |
-
-### 107. `mrQ8Aet8Ids` — LEARN ENGLISH naturally with this VLOG (road trip and daily life)
-
-- **Kategori:** Listening · **Jumlah baris:** 278 · **Seeder:** `YoutubeVideoSeeder.php › blok #103`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 249 | 22:40 | more phrasal verbs, more | lebih banyak kata kerja frasa (phrasal verbs), lebih banyak | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 9 patah, EN 4 patah; nisbah 2.2×, median video 0.9×). |
-
-### 108. `RlMR2BfljM0` — 50 Action Verbs You ACTUALLY Use Every Day
-
-- **Kategori:** Vocabulary · **Jumlah baris:** 110 · **Seeder:** `YoutubeVideoSeeder.php › blok #104`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 4 | 00:15 | anything, walking. This is | atau di mana-mana sahaja. Ini berjalan (walking). Yang ini pula | 🟠 Sederhana | BM jauh lebih panjang daripada EN (BM 11 patah, EN 4 patah; nisbah 2.8×, median video 1.0×). |
-
-### 109. `eX_M_zjze8I` — LEARN ENGLISH naturally with this Vlog
-
-- **Kategori:** Listening · **Jumlah baris:** 123 · **Seeder:** `YoutubeVideoSeeder.php › blok #106`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 117 | 12:18 | did. So they fit good. My teeth will move now because of the retainer. Okay. | buat. Sekarang ia muat elok dan gigi saya akan bergerak mengikut acuan retainer ini. Baiklah. | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#116): padanan I; tidak sepadan dengan EN baris ini: I, they, because. |
-
-### 110. `NLEsrMms6mw` — Learn English at Home: Everyday Vocabulary & Phrases
-
-- **Kategori:** Vocabulary · **Jumlah baris:** 79 · **Seeder:** `YoutubeVideoSeeder.php › blok #107`
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 34 | 03:37 | clothes so we saw the washroom now let's go to the kitchen the kitchen so I'm | pakaian anda. Kita dah tengok bilik air, sekarang jom ke dapur (kitchen). Saya sedang | 🟠 Sederhana | BM kelihatan sepadan dengan baris SEBELUMNYA (#33): padanan you; tidak sepadan dengan EN baris ini: I, you, we. |
+| 50 | 04:13 | >> Extra hasn't surprised | >> Extra hasn't surprised | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
 ---
 
@@ -1767,6 +1007,8 @@ python scripts/scan_subtitles.py --scope regular     # hanya video /video
 python scripts/scan_subtitles.py --include-inactive  # termasuk video yang disembunyikan
 python scripts/scan_subtitles.py --video PYbU9cRrtFc # scan satu video sahaja
 ```
+
+> Lapisan semakan AI: keputusan semakan makna disimpan dalam `scripts/ai_review_subtitles.json` (`ok` / `drift` / `untranslated` per baris). AI mengatasi heuristik teks untuk baris yang disemak.
 
 > Tool ini **tidak mengubah** seeder/sari kata. Selepas semakan manual, betulkan terus dalam fail seeder yang dirujuk (atau minta pembetulan dibuat), kemudian jalankan semula tool ini untuk mengesahkan.
 
