@@ -3945,6 +3945,21 @@ export const phraseDictionary: Record<string, string> = {
   "solve a lot of it": "menyelesaikan banyak daripadanya",
   "in the sight of Allah": "di sisi Allah",
   "the best of employers": "sebaik-baik majikan",
+  "Dhul Hijjah": "bulan Zulhijjah",
+  "the first 10 days of Dhul Hijjah": "10 hari pertama Zulhijjah",
+  "the months that are Haram": "bulan-bulan Haram (bulan suci)",
+  "day of Arafah": "hari Arafah",
+  "bad habits": "tabiat buruk",
+  "make an intention": "memasang niat",
+  "work hard": "bekerja keras",
+  "magnetizing effect": "kesan magnet (yang menarik)",
+  "word of Allah": "kalam Allah",
+  "act of charity": "amalan sedekah",
+  "from your own pocket": "daripada poket anda sendiri",
+  "historic wrong": "kesilapan sejarah",
+  "ancestral land": "tanah nenek moyang",
+  "in charge": "yang memerintah / bertanggungjawab",
+  "bank account": "akaun bank",
 };
 
 /**

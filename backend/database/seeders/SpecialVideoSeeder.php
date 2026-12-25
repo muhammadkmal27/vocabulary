@@ -1003,6 +1003,7 @@ class SpecialVideoSeeder extends Seeder
         $this->call(SpecialVideo112Seeder::class); // Ceramah Pilihan: Loss Of Wealth & Life
         $this->call(SpecialVideo113Seeder::class); // Ceramah Pilihan: Revert Issues
         $this->call(SpecialVideo114Seeder::class); // Ceramah Pilihan: Workplace
+        $this->call(SpecialVideo115Seeder::class); // Ceramah Pilihan: NEW
         // Seed Useful Vocabulary & Practical Expressions untuk semua video aktif
         $this->call(VideoExpressionSeeder::class);
     }

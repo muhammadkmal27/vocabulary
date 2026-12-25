@@ -1,7 +1,7 @@
 {
  "reviewed_at": "2026-12-25",
  "reviewer": "AI (semantic review) ? GitHub Copilot",
- "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 142 video aktif (35 /special + 107 /video) ? termasuk heuristik sempadan baris (boundary_split), terjemahan bercampur (partial_translation), BM berulang (duplicate_bm), baris pendek belum diterjemah (short_untranslated) dan hanyutan makna (semantic_drift_run).",
+ "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 143 video aktif (36 /special + 107 /video) ? termasuk heuristik sempadan baris (boundary_split), terjemahan bercampur (partial_translation), BM berulang (duplicate_bm), baris pendek belum diterjemah (short_untranslated) dan hanyutan makna (semantic_drift_run).",
  "legend": {
   "drift": "Terjemahan BM maknanya lari jauh / tergeser daripada ayat EN (?? Tinggi)",
   "untranslated": "Ayat belum diterjemah ? teks BM masih dalam Bahasa Inggeris (?? Tinggi)",
@@ -864,6 +864,11 @@
    "92": "ok",
    "93": "ok",
    "94": "ok"
+  },
+  "xTMOY9TNXOc": {
+   "341": "ok",
+   "355": "ok",
+   "447": "ok"
   }
  }
 }

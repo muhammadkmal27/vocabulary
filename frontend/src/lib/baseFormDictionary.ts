@@ -4351,6 +4351,14 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "dissatisfied": { base: "dissatisfy", category: "Past Participle (V3)", meaning: "tidak berpuas hati" },
   "considerate": { base: "consider", category: "Adjective Form", meaning: "bertimbang rasa" },
   "miserly": { base: "miser", category: "Adjective Form", meaning: "kedekut" },
+  "commenced": { base: "commence", category: "Past Participle (V3)", meaning: "bermula" },
+  "governing": { base: "govern", category: "Continuous / Gerund (-ing)", meaning: "mengawal" },
+  "eradicate": { base: "eradicate", category: "Base Form (V1)", meaning: "menghapuskan" },
+  "energize": { base: "energize", category: "Base Form (V1)", meaning: "memberi tenaga" },
+  "instill": { base: "instill", category: "Base Form (V1)", meaning: "menanamkan" },
+  "reiterate": { base: "reiterate", category: "Base Form (V1)", meaning: "menegaskan" },
+  "exterminate": { base: "exterminate", category: "Base Form (V1)", meaning: "menghapuskan" },
+  "perpetrating": { base: "perpetrate", category: "Continuous / Gerund (-ing)", meaning: "melakukan (jenayah)" },
 };
 
 /**
