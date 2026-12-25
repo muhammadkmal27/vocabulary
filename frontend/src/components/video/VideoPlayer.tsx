@@ -1239,17 +1239,6 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
                     {wordTranslation}
                   </div>
                 )}
-                {audioStatus === "loading" && (
-                  <div className="flex items-center gap-1.5 mt-1 text-[10px] font-medium text-sky-300">
-                    <Loader2 className="w-3 h-3 animate-spin" />
-                    <span>Memuatkan audio sebutan…</span>
-                  </div>
-                )}
-                {audioStatus === "error" && (
-                  <div className="mt-1 text-[10px] font-medium text-rose-300">
-                    Audio tidak dapat dimainkan — tekan butang Ulang.
-                  </div>
-                )}
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
                 <button
