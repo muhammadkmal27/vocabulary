@@ -626,20 +626,20 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 31 | 02:03 - 02:07 | Be sure to use your own name and not my name. | Pastikan guna nama anda sendiri ya, bukan nama saya. | be: [ ] • sure: [ ] • to: [ ] • use: [ ] • your: [ ] • own: [ ] • name: [ ] • and: [ ] • not: [ ] • my: [ ] |
 | 32 | 02:07 - 02:08 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 33 | 02:08 - 02:12 | Say your name and pause if you want. | Sebut nama anda dan jeda video kalau perlu. | say: [ ] • your: [ ] • name: [ ] • and: [ ] • pause: [ ] • if: [ ] • you: [ ] • want: [ ] |
-| 34 | 02:13 - 02:15 | I'm Leon. | I'm Leon. | i'm: [ ] • leon: [ ] |
+| 34 | 02:13 - 02:15 | I'm Leon. | Saya Leon. | i'm: [ ] • leon: [ ] |
 | 35 | 02:15 - 02:16 | Perfect. | Bagus. | perfect: [ ] |
 | 36 | 02:16 - 02:19 | Step three, where you're from. | Langkah ketiga: dari mana anda berasal (where you're from). | step: [ ] • three: [ ] • where: [ ] • you're: [ ] • from: [ ] |
 | 37 | 02:19 - 02:22 | You can say I'm from Canada. | Anda boleh sebut 'I'm from Canada'. | you: [ ] • can: [ ] • say: [ ] • i'm: [ ] • from: [ ] • canada: [ ] |
 | 38 | 02:22 - 02:23 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 39 | 02:23 - 02:26 | Where are you from? | Dari mana anda berasal? (Where are you from?) | where: [ ] • are (asal: be): [ ] • you: [ ] • from: [ ] |
-| 40 | 02:26 - 02:28 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 40 | 02:26 - 02:28 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
 | 41 | 02:28 - 02:29 | Good job. | Bagus sekali. | good: [ ] • job: [ ] |
 | 42 | 02:29 - 02:33 | Be sure to say which country you are from. | Pastikan sebut nama negara asal anda. | be: [ ] • sure: [ ] • to: [ ] • say: [ ] • which: [ ] • country: [ ] • you: [ ] • are (asal: be): [ ] • from: [ ] |
 | 43 | 02:33 - 02:35 | Step four, what you do. | Langkah keempat: apa pekerjaan anda (what you do). | step: [ ] • four: [ ] • what: [ ] • you: [ ] • do: [ ] |
 | 44 | 02:35 - 02:44 | You can say I'm a student, or I'm a teacher, or I work in a restaurant. | Anda boleh sebut 'I'm a student', 'I'm a teacher', atau 'I work in a restaurant'. | you: [ ] • can: [ ] • say: [ ] • i'm: [ ] • a: [ ] • student: [ ] • or: [ ] • teacher: [ ] • i: [ ] • work: [ ] • in: [ ] • restaurant: [ ] |
 | 45 | 02:44 - 02:45 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 46 | 02:45 - 02:47 | What do you do? | Apa kerja anda? (What do you do?) | what: [ ] • do: [ ] • you: [ ] |
-| 47 | 02:48 - 02:49 | I'm a student. | I'm a student. | i'm: [ ] • a: [ ] • student: [ ] |
+| 47 | 02:48 - 02:49 | I'm a student. | Saya seorang pelajar. | i'm: [ ] • a: [ ] • student: [ ] |
 | 48 | 02:49 - 02:50 | Good job. | Bagus. | good: [ ] • job: [ ] |
 | 49 | 02:50 - 02:54 | Step five, one extra detail. | Langkah kelima: satu butiran tambahan (one extra detail). | step: [ ] • five: [ ] • one: [ ] • extra: [ ] • detail: [ ] |
 | 50 | 02:54 - 02:56 | One short sentence. | Satu ayat pendek saja. | one: [ ] • short: [ ] • sentence: [ ] |
@@ -650,53 +650,53 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 55 | 03:05 - 03:07 | I'm here on vacation. | 'I'm here on vacation' (Saya di sini untuk bercuti). | i'm: [ ] • here: [ ] • on: [ ] • vacation: [ ] |
 | 56 | 03:07 - 03:08 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 57 | 03:08 - 03:12 | Choose one extra detail. | Pilih satu butiran tambahan. | choose: [ ] • one: [ ] • extra: [ ] • detail: [ ] |
-| 58 | 03:12 - 03:15 | I'm learning English. | I'm learning English. | i'm: [ ] • learning (asal: learn): [ ] • english: [ ] |
+| 58 | 03:12 - 03:15 | I'm learning English. | Saya sedang belajar bahasa Inggeris. | i'm: [ ] • learning (asal: learn): [ ] • english: [ ] |
 | 59 | 03:15 - 03:15 | Perfect. | Terbaik. | perfect: [ ] |
 | 60 | 03:15 - 03:21 | The final step, step six, nice to meet you. | Langkah terakhir, langkah keenam: 'nice to meet you' (selamat berkenalan). | the: [ ] • final: [ ] • step: [ ] • six: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 61 | 03:21 - 03:22 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 62 | 03:22 - 03:26 | Say it and pause if you want. | Sebutkan sekarang dan jeda video jika perlu. | say: [ ] • it: [ ] • and: [ ] • pause: [ ] • if: [ ] • you: [ ] • want: [ ] |
-| 63 | 03:27 - 03:28 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 63 | 03:27 - 03:28 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 64 | 03:29 - 03:32 | So, that is a full introduction. | Itulah satu perkenalan yang lengkap. | so: [ ] • that: [ ] • is: [ ] • a: [ ] • full: [ ] • introduction: [ ] |
 | 65 | 03:32 - 03:35 | Now, listen to a full introduction. | Sekarang, dengarkan satu contoh perkenalan penuh. | now: [ ] • listen: [ ] • to: [ ] • a: [ ] • full: [ ] • introduction: [ ] |
-| 66 | 03:35 - 03:37 | Hi, I'm Volkan. | Hi, I'm Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
-| 67 | 03:37 - 03:38 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 68 | 03:38 - 03:40 | I'm a teacher. | I'm a teacher. | i'm: [ ] • a: [ ] • teacher: [ ] |
-| 69 | 03:40 - 03:41 | I like snowboarding. | I like snowboarding. | i: [ ] • like: [ ] • snowboarding (asal: snowboard): [ ] |
-| 70 | 03:41 - 03:43 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 66 | 03:35 - 03:37 | Hi, I'm Volkan. | Hai, saya Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
+| 67 | 03:37 - 03:38 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 68 | 03:38 - 03:40 | I'm a teacher. | Saya seorang guru. | i'm: [ ] • a: [ ] • teacher: [ ] |
+| 69 | 03:40 - 03:41 | I like snowboarding. | Saya suka bermain papan salji (snowboarding). | i: [ ] • like: [ ] • snowboarding (asal: snowboard): [ ] |
+| 70 | 03:41 - 03:43 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 71 | 03:43 - 03:44 | Now, you do your version. | Sekarang, giliran anda buat versi anda sendiri. | now: [ ] • you: [ ] • do: [ ] • your: [ ] • version: [ ] |
 | 72 | 03:44 - 03:48 | Speak out loud and pause if you want. | Sebut kuat-kuat dan jeda jika mahu. | speak: [ ] • out: [ ] • loud: [ ] • and: [ ] • pause: [ ] • if: [ ] • you: [ ] • want: [ ] |
-| 73 | 03:49 - 03:51 | Hi, I'm Leon. | Hi, I'm Leon. | hi: [ ] • i'm: [ ] • leon: [ ] |
-| 74 | 03:52 - 03:53 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 75 | 03:53 - 03:56 | I'm a student, and I'm learning English. | I'm a student, and I'm learning English. | i'm: [ ] • a: [ ] • student: [ ] • and: [ ] • learning (asal: learn): [ ] • english: [ ] |
-| 76 | 03:56 - 03:58 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 73 | 03:49 - 03:51 | Hi, I'm Leon. | Hai, saya Leon. | hi: [ ] • i'm: [ ] • leon: [ ] |
+| 74 | 03:52 - 03:53 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 75 | 03:53 - 03:56 | I'm a student, and I'm learning English. | Saya seorang pelajar, dan saya sedang belajar bahasa Inggeris. | i'm: [ ] • a: [ ] • student: [ ] • and: [ ] • learning (asal: learn): [ ] • english: [ ] |
+| 76 | 03:56 - 03:58 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 77 | 03:58 - 03:59 | Perfect. | Sempurna. | perfect: [ ] |
 | 78 | 03:59 - 04:02 | That sounded clean and natural. | Bunyinya sangat lancar dan bersahaja. | that: [ ] • sounded (asal: sound): [ ] • clean: [ ] • and: [ ] • **natural**: semula jadi / santai |
 | 79 | 04:02 - 04:04 | Now, I'll give you three versions. | Sekarang, saya akan berikan tiga versi berbeza. | now: [ ] • i'll: [ ] • give: [ ] • you: [ ] • three: [ ] • versions (asal: version): [ ] |
 | 80 | 04:04 - 04:08 | Easy, normal, and professional. | Versi mudah, versi biasa, dan versi profesional. | easy: [ ] • normal: [ ] • and: [ ] • professional: [ ] |
 | 81 | 04:08 - 04:09 | Easy version. | Versi mudah (Easy version). | easy: [ ] • version: [ ] |
-| 82 | 04:09 - 04:11 | Hi, I'm Volkan. | Hi, I'm Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
-| 83 | 04:11 - 04:12 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 84 | 04:12 - 04:13 | I'm a teacher. | I'm a teacher. | i'm: [ ] • a: [ ] • teacher: [ ] |
-| 85 | 04:13 - 04:15 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 82 | 04:09 - 04:11 | Hi, I'm Volkan. | Hai, saya Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
+| 83 | 04:11 - 04:12 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 84 | 04:12 - 04:13 | I'm a teacher. | Saya seorang guru. | i'm: [ ] • a: [ ] • teacher: [ ] |
+| 85 | 04:13 - 04:15 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 86 | 04:15 - 04:15 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 87 | 04:16 - 04:18 | Easy version. | Versi mudah. | easy: [ ] • version: [ ] |
-| 88 | 04:18 - 04:20 | Hi, I'm Leon. | Hi, I'm Leon. | hi: [ ] • i'm: [ ] • leon: [ ] |
-| 89 | 04:21 - 04:22 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 90 | 04:22 - 04:25 | I'm a student, and it's nice to meet you. | I'm a student, and it's nice to meet you. | i'm: [ ] • a: [ ] • student: [ ] • and: [ ] • it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 88 | 04:18 - 04:20 | Hi, I'm Leon. | Hai, saya Leon. | hi: [ ] • i'm: [ ] • leon: [ ] |
+| 89 | 04:21 - 04:22 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 90 | 04:22 - 04:25 | I'm a student, and it's nice to meet you. | Saya seorang pelajar, dan senang dapat berkenalan dengan anda. | i'm: [ ] • a: [ ] • student: [ ] • and: [ ] • it's: [ ] • nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 91 | 04:26 - 04:26 | Perfect. | Bagus. | perfect: [ ] |
 | 92 | 04:26 - 04:29 | Now, time for the normal version. | Sekarang, masa untuk versi biasa (normal version). | now: [ ] • time: [ ] • for: [ ] • the: [ ] • normal: [ ] • version: [ ] |
-| 93 | 04:29 - 04:31 | Hi, I'm Volkan. | Hi, I'm Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
-| 94 | 04:31 - 04:32 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 95 | 04:32 - 04:36 | I teach English online through YouTube videos. | I teach English online through YouTube videos. | i: [ ] • teach: [ ] • english: [ ] • online: [ ] • through: [ ] • youtube: [ ] • videos (asal: video): [ ] |
-| 96 | 04:36 - 04:38 | I love to travel the world. | I love to travel the world. | i: [ ] • love: [ ] • to: [ ] • travel: [ ] • the: [ ] • world: [ ] |
-| 97 | 04:38 - 04:39 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 93 | 04:29 - 04:31 | Hi, I'm Volkan. | Hai, saya Volkan. | hi: [ ] • i'm: [ ] • volkan: [ ] |
+| 94 | 04:31 - 04:32 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 95 | 04:32 - 04:36 | I teach English online through YouTube videos. | Saya mengajar bahasa Inggeris secara dalam talian melalui video YouTube. | i: [ ] • teach: [ ] • english: [ ] • online: [ ] • through: [ ] • youtube: [ ] • videos (asal: video): [ ] |
+| 96 | 04:36 - 04:38 | I love to travel the world. | Saya suka melancong ke seluruh dunia. | i: [ ] • love: [ ] • to: [ ] • travel: [ ] • the: [ ] • world: [ ] |
+| 97 | 04:38 - 04:39 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 98 | 04:39 - 04:40 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 99 | 04:40 - 04:42 | Normal version. | Versi biasa. | normal: [ ] • version: [ ] |
-| 100 | 04:44 - 04:46 | Hey, I'm Leon. | Hey, I'm Leon. | hey: [ ] • i'm: [ ] • leon: [ ] |
-| 101 | 04:46 - 04:48 | I live in Canada. | I live in Canada. | i: [ ] • live: [ ] • in: [ ] • canada: [ ] |
-| 102 | 04:48 - 04:49 | I'm a student. | I'm a student. | i'm: [ ] • a: [ ] • student: [ ] |
-| 103 | 04:49 - 04:52 | I like to play sports like hockey. | I like to play sports like hockey. | i: [ ] • like: [ ] • to: [ ] • play: [ ] • sports (asal: sport): [ ] • hockey: [ ] |
-| 104 | 04:52 - 04:54 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 100 | 04:44 - 04:46 | Hey, I'm Leon. | Hai, saya Leon. | hey: [ ] • i'm: [ ] • leon: [ ] |
+| 101 | 04:46 - 04:48 | I live in Canada. | Saya tinggal di Kanada. | i: [ ] • live: [ ] • in: [ ] • canada: [ ] |
+| 102 | 04:48 - 04:49 | I'm a student. | Saya seorang pelajar. | i'm: [ ] • a: [ ] • student: [ ] |
+| 103 | 04:49 - 04:52 | I like to play sports like hockey. | Saya suka bersukan seperti hoki. | i: [ ] • like: [ ] • to: [ ] • play: [ ] • sports (asal: sport): [ ] • hockey: [ ] |
+| 104 | 04:52 - 04:54 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 105 | 04:54 - 04:54 | Perfect. | Sempurna. | perfect: [ ] |
 | 106 | 04:55 - 04:56 | Nice to meet you, too. | Selamat berkenalan dengan anda juga. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] • too: [ ] |
 | 107 | 04:56 - 04:58 | Now, for the professional version. | Sekarang, untuk versi profesional. | now: [ ] • for: [ ] • the: [ ] • professional: [ ] • version: [ ] |
@@ -740,24 +740,24 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 145 | 06:50 - 06:52 | Say it fast and smooth. | Sebutkannya dengan pantas dan lancar. | say: [ ] • it: [ ] • fast: [ ] • and: [ ] • smooth: [ ] |
 | 146 | 06:52 - 06:54 | I'm. | I'm. | i'm: [ ] |
 | 147 | 06:54 - 06:54 | I'm. | I'm. | i'm: [ ] |
-| 148 | 06:55 - 06:56 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
-| 149 | 06:56 - 06:57 | I'm Volkan. | I'm Volkan. | i'm: [ ] • volkan: [ ] |
+| 148 | 06:55 - 06:56 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 149 | 06:56 - 06:57 | I'm Volkan. | Saya Volkan. | i'm: [ ] • volkan: [ ] |
 | 150 | 06:57 - 07:01 | Don't say I am Volkan every time. | Jangan asyik sebut \"I am Volkan\" setiap kali. | don't: [ ] • say: [ ] • i: [ ] • am: [ ] • volkan: [ ] • **every**: setiap / tiap-tiap • time: [ ] |
 | 151 | 07:01 - 07:03 | I'm Volkan sounds natural. | \"I'm Volkan\" kedengaran lebih semula jadi. | i'm: [ ] • volkan: [ ] • sounds (asal: sound): [ ] • **natural**: semula jadi / santai |
-| 152 | 07:04 - 07:06 | My name is. | My name is. | my: [ ] • name: [ ] • is: [ ] |
+| 152 | 07:04 - 07:06 | My name is. | Nama saya. | my: [ ] • name: [ ] • is: [ ] |
 | 153 | 07:06 - 07:15 | To sound more natural, you can kind of blend it together and say my name is, my name is instead of my name is. | Untuk bunyi lebih bersahaja, anda boleh sambungkan sebutannya jadi \"my name is\", daripada sebut satu-satu secara kaku. | to: [ ] • sound: [ ] • more (asal: much / many): [ ] • **natural**: semula jadi / santai • you: [ ] • can: [ ] • kind: [ ] • of: [ ] • blend: [ ] • it: [ ] • together: [ ] • and: [ ] • say: [ ] • my: [ ] • name: [ ] • is: [ ] • instead: [ ] |
 | 154 | 07:15 - 07:24 | To sound more natural and smooth, you can say my name is, my name is instead of pronouncing each word completely separate. | Supaya kedengaran lebih lancar dan natural, sebutkan bersambung \"my name is\", bukan sebut setiap perkataan terpisah. | to: [ ] • sound: [ ] • more (asal: much / many): [ ] • **natural**: semula jadi / santai • and: [ ] • smooth: [ ] • you: [ ] • can: [ ] • say: [ ] • my: [ ] • name: [ ] • is: [ ] • instead: [ ] • of: [ ] • pronouncing (asal: pronounce): [ ] • each: [ ] • word: [ ] • completely: [ ] • separate: [ ] |
-| 155 | 07:24 - 07:27 | My name is Volkan. | My name is Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
-| 156 | 07:27 - 07:29 | My name is Volkan. | My name is Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
-| 157 | 07:29 - 07:32 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
-| 158 | 07:32 - 07:33 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
-| 159 | 07:33 - 07:35 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
-| 160 | 07:35 - 07:36 | Nice to meet you. | Nice to meet you. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 155 | 07:24 - 07:27 | My name is Volkan. | Nama saya Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
+| 156 | 07:27 - 07:29 | My name is Volkan. | Nama saya Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
+| 157 | 07:29 - 07:32 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 158 | 07:32 - 07:33 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 159 | 07:33 - 07:35 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
+| 160 | 07:35 - 07:36 | Nice to meet you. | Selamat berkenalan. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 161 | 07:36 - 07:38 | Now, repeat with me. | Sekarang, ulang bersama saya. | now: [ ] • repeat: [ ] • with: [ ] • me: [ ] |
-| 162 | 07:38 - 07:40 | I'm Volkan. | I'm Volkan. | i'm: [ ] • volkan: [ ] |
-| 163 | 07:40 - 07:42 | I'm Leon. | I'm Leon. | i'm: [ ] • leon: [ ] |
-| 164 | 07:42 - 07:44 | My name is Volkan. | My name is Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
-| 165 | 07:45 - 07:47 | My name is Leon. | My name is Leon. | my: [ ] • name: [ ] • is: [ ] • leon: [ ] |
+| 162 | 07:38 - 07:40 | I'm Volkan. | Saya Volkan. | i'm: [ ] • volkan: [ ] |
+| 163 | 07:40 - 07:42 | I'm Leon. | Saya Leon. | i'm: [ ] • leon: [ ] |
+| 164 | 07:42 - 07:44 | My name is Volkan. | Nama saya Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
+| 165 | 07:45 - 07:47 | My name is Leon. | Nama saya Leon. | my: [ ] • name: [ ] • is: [ ] • leon: [ ] |
 | 166 | 07:47 - 07:49 | Nice to meet you. | Senang berkenalan dengan anda. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 167 | 07:49 - 07:51 | Nice to meet you. | Senang berkenalan dengan anda. | nice: [ ] • to: [ ] • meet: [ ] • you: [ ] |
 | 168 | 07:51 - 07:51 | Perfect. | Terbaik. | perfect: [ ] |
@@ -765,18 +765,18 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 170 | 07:53 - 07:59 | Now, we'll go over three common mistakes English learners make and the correct version. | Sekarang, kita akan teliti tiga kesilapan biasa pelajar bahasa Inggeris dan versi yang betul. | now: [ ] • we'll: [ ] • go: [ ] • over: [ ] • three: [ ] • common: [ ] • mistakes (asal: mistake): [ ] • english: [ ] • learners (asal: learner): [ ] • make: [ ] • and: [ ] • the: [ ] • correct: [ ] • version: [ ] |
 | 171 | 07:59 - 08:02 | Mistake one, my name Volkan. | Kesilapan pertama, \"my name Volkan\". | mistake: [ ] • one: [ ] • my: [ ] • name: [ ] • volkan: [ ] |
 | 172 | 08:02 - 08:06 | The correct version is my name is Volkan. | Versi yang betul ialah \"my name is Volkan\". | the: [ ] • correct: [ ] • version: [ ] • is: [ ] • my: [ ] • name: [ ] • volkan: [ ] |
-| 173 | 08:06 - 08:07 | My name is Volkan. | My name is Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
+| 173 | 08:06 - 08:07 | My name is Volkan. | Nama saya Volkan. | my: [ ] • name: [ ] • is: [ ] • volkan: [ ] |
 | 174 | 08:07 - 08:08 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 175 | 08:08 - 08:10 | Say the corrected version. | Sebut versi yang telah diperbetulkan. | say: [ ] • the: [ ] • corrected (asal: correct): [ ] • version: [ ] |
 | 176 | 08:10 - 08:12 | Pause if you want. | Jeda jika anda mahu. | pause: [ ] • if: [ ] • you: [ ] • want: [ ] |
-| 177 | 08:13 - 08:15 | My name is Leon. | My name is Leon. | my: [ ] • name: [ ] • is: [ ] • leon: [ ] |
+| 177 | 08:13 - 08:15 | My name is Leon. | Nama saya Leon. | my: [ ] • name: [ ] • is: [ ] • leon: [ ] |
 | 178 | 08:15 - 08:16 | Perfect. | Bagus. | perfect: [ ] |
 | 179 | 08:16 - 08:20 | Mistake two, I am come from Canada. | Kesilapan kedua, \"I am come from Canada\". | mistake: [ ] • two: [ ] • i: [ ] • am: [ ] • come: [ ] • from: [ ] • canada: [ ] |
 | 180 | 08:20 - 08:23 | The correct version, I'm from Canada. | Versi yang betul, \"I'm from Canada\". | the: [ ] • correct: [ ] • version: [ ] • i'm: [ ] • from: [ ] • canada: [ ] |
 | 181 | 08:23 - 08:27 | Also correct, but less common, I come from Canada. | Betul juga, tetapi kurang biasa digunakan, \"I come from Canada\". | also: [ ] • correct: [ ] • but: [ ] • less (asal: little): [ ] • common: [ ] • i: [ ] • come: [ ] • from: [ ] • canada: [ ] |
 | 182 | 08:27 - 08:28 | Your turn. | Giliran anda. | your: [ ] • turn: [ ] |
 | 183 | 08:28 - 08:31 | Choose one correct option. | Pilih satu pilihan yang betul. | choose: [ ] • one: [ ] • correct: [ ] • option: [ ] |
-| 184 | 08:32 - 08:34 | I'm from Canada. | I'm from Canada. | i'm: [ ] • from: [ ] • canada: [ ] |
+| 184 | 08:32 - 08:34 | I'm from Canada. | Saya dari Kanada. | i'm: [ ] • from: [ ] • canada: [ ] |
 | 185 | 08:34 - 08:35 | Perfect. | Bagus sekali. | perfect: [ ] |
 | 186 | 08:35 - 08:39 | Mistake three, I have 25 years old. | Kesilapan ketiga, \"I have 25 years old\". | mistake: [ ] • three: [ ] • i: [ ] • have: [ ] • years (asal: year): [ ] • old: [ ] |
 | 187 | 08:39 - 08:43 | The correct version is I'm 25 years old. | Versi yang betul ialah \"I'm 25 years old\". | the: [ ] • correct: [ ] • version: [ ] • is: [ ] • i'm: [ ] • years (asal: year): [ ] • old: [ ] |
