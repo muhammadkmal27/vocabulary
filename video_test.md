@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 18:19
+> **Tarikh semakan:** 2026-12-25 18:24
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
@@ -15,35 +15,27 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 139 |
-| Video dengan isu | 3 |
-| Jumlah isu dikekalkan | **12** |
-| 🔴 Tinggi | 12 |
+| Video tanpa isu | 142 |
+| Video dengan isu | 0 |
+| Jumlah isu dikekalkan | **0** |
+| 🔴 Tinggi | 0 |
 | 🟠 Sederhana | 0 |
 | 🔵 Rendah | 0 |
 | 🤖 Baris disemak oleh AI (dinilai semula) | 631 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 0 |
-| 🔴 Tinggi — makna lari jauh (AI) | 6 |
-| 🔴 Tinggi — sempadan baris tergeser / terpotong (AI) | 6 |
+| 🔴 Tinggi — makna lari jauh (AI) | 0 |
+| 🔴 Tinggi — sempadan baris tergeser / terpotong (AI) | 0 |
 | 🔴 Tinggi — terjemahan tidak lengkap (AI) | 0 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 435 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 420 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
-
-### 🔴 Isu Tinggi — perlu tindakan
-
-| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh | 🔴 Sempadan tergeser | 🔴 Tidak lengkap |
-|---|---|---|---|---|---|---|---|
-| `mZ4W5zrMEzQ` | Beginner | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 565–570 | 0 | 6 | 0 | 0 |
-| `vBKBcenlI-s` | Listening | Beginner English Listening Practice (Comprehensible input) | 53–54, 204–205 | 0 | 0 | 4 | 0 |
-| `szlo5QxdNZE` | Listening Practice | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 444–445 | 0 | 0 | 2 | 0 |
 
 ### Isu mengikut jenis
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 6 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 0 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 0 |
-| `ai_boundary_split` | Disemak AI: sempadan baris BM tidak sepadan dgn EN (terjemahan terpotong / bercampur baris jiran) | Tinggi | 6 |
+| `ai_boundary_split` | Disemak AI: sempadan baris BM tidak sepadan dgn EN (terjemahan terpotong / bercampur baris jiran) | Tinggi | 0 |
 | `ai_partial_translation` | Disemak AI: terjemahan BM tidak lengkap (sebahagian ayat EN ditinggalkan) | Tinggi | 0 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `boundary_split` | BM jauh lebih pendek drpd jangkaan & baris jiran BM jauh lebih panjang (sempadan baris mungkin tergeser) | Sederhana | 0 |
@@ -113,10 +105,10 @@
 | 37 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | — |
 | 38 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | — |
 | 39 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | — |
-| 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | 6 |
+| 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
 | 41 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
 | 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | — |
-| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | 2 |
+| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | — |
 | 44 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
 | 45 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
 | 46 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | — |
@@ -178,7 +170,7 @@
 | 102 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | — |
 | 103 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | — |
 | 104 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | — |
-| 105 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | 4 |
+| 105 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | — |
 | 106 | ✅ | Listening | `q29Gn4gQfxE` | Intermediate English Listening Practice (Comprehensible Input) | 169 | — |
 | 107 | ✅ | Listening | `bDoE4JI0DBg` | Learn English the EASY way (comprehensible input) | 310 | — |
 | 108 | ✅ | Listening | `e-u86nHJAb0` | Intermediate English \| Car Vocabulary You'll Actually Use | 234 | — |
@@ -223,41 +215,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `mZ4W5zrMEzQ` — Follow Along While I Talk to You Like My Best Friend in Clear Natural English
-
-- **Kategori:** Beginner · **Jumlah baris:** 597 · **Seeder:** `YoutubeVideoSeeder.php › blok #5`
-- **Isu:** 6 — 🔴 6 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 565 | 22:20 | So, we're exploring the park, but Leon has something to say. | Sekarang dah tiba masa untuk kita rehat santai dan minum air sejuk. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 566 | 22:24 | >> Guys, if you want some more English videos, I'm making some on my channel as well at Nomadipedia | Korang boleh tengok deretan apartmen mewah ni sekali lagi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 567 | 22:31 | on YouTube and all the social medias. | Cantik sungguh pemandangan dia kan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 568 | 22:34 | Check it out. | >> Pokok-pokok hijau yang rendang dan redup. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 569 | 22:34 | So, make sure to follow Leon and watch his videos on YouTube and everywhere else. | >> Pokok-pokok kat sini memang sangat cantik dan redup. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 570 | 22:39 | It's in the description. | Leon pun dah mulakan saluran YouTube sendiri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 2. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
-
-- **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #70`
-- **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 36 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 53 | 04:23 | edit faster. So >> if I'm editing with a mouse, it's a lot | sunting video lebih pantas. Kalau | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
-| 54 | 04:28 | quicker because these keys on the mouse are all customizable so you can work | aku edit guna tetikus, kerja jadi jauh lebih cepat sebab butang-butang kat tetikus ni boleh diubah suai mengikut fungsi kita | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
-| 204 | 15:09 | runner. So, >> so I got this running vest because I | pelari tegar pun. Jadi... | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
-| 205 | 15:14 | really want to start running, but I'm really not good at running and I'm out | aku beli jaket larian ni sebab aku betul-betul nak mula berjoging dan berlari, tapi aku memang tak pandai berlari dan badan | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
-
-### 3. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
-- **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 444 | 22:45 | out together and having a normal conversation and you know, we're just chilling, then let me know in the comments and I'll | bersama sambil bersembang kosong, | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
-| 445 | 22:50 | make more videos like this where it's just like a chill casual conversation. | kongsikan kat ruangan komen dan saya akan buat lebih banyak video santai macam ni di mana kita berborak secara bersahaja. | 🔴 Tinggi | Disemak AI: sempadan baris BM tidak sepadan dgn EN — terjemahan terpotong / bercampur dengan baris jiran. |
+Tiada isu dikesan pada semua video yang discan. 🎉
 
 ---
 
