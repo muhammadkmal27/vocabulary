@@ -1746,8 +1746,8 @@ Senarai perkataan berimbuhan tatabahasa dalam video ini (past tense, continuous 
 | 432 | 22:15 - 22:15 | Right. | Kan betul. | right: [ ] |
 | 433 | 22:15 - 22:16 | So that's the only time. | Waktu tu jelah saya dengar biasa. | so: [ ] • that's: [ ] • the: [ ] • only: [ ] • time: [ ] |
 | 434 | 22:16 - 22:21 | But if it's ever like a funny video or a meme or someone talking, always two times speed. | Tapi kalau video kelakar, video meme, atau video orang bercakap, saya mesti tonton pada kelajuan 2x ganda. | but: [ ] • if: [ ] • it's: [ ] • ever: [ ] • like: [ ] • a: [ ] • funny: [ ] • video: [ ] • or: [ ] • meme: [ ] • someone: [ ] • talking (asal: talk): [ ] • always: [ ] • two: [ ] • times (asal: time): [ ] • speed: [ ] |
-| 435 | 22:21 - 22:22 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | let: [ ] • me: [ ] • know: [ ] |
-| 436 | 22:22 - 22:24 | Do you guys also do the same thing or is that just me? | Korang ada buat macam tu juga tak? | do: [ ] • you: [ ] • guys (asal: guy): [ ] • also: [ ] • the: [ ] • same: [ ] • thing: [ ] • or: [ ] • is: [ ] • that: [ ] • just: [ ] • me: [ ] |
+| 435 | 22:21 - 22:22 | Let me know. | Bagitahu saya. | let: [ ] • me: [ ] • know: [ ] |
+| 436 | 22:22 - 22:24 | Do you guys also do the same thing or is that just me? | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | do: [ ] • you: [ ] • guys (asal: guy): [ ] • also: [ ] • the: [ ] • same: [ ] • thing: [ ] • or: [ ] • is: [ ] • that: [ ] • just: [ ] • me: [ ] |
 | 437 | 22:24 - 22:26 | And do you watch YouTube shorts? | Dan korang ada tonton YouTube Shorts ke? | and: [ ] • do: [ ] • you: [ ] • watch: [ ] • youtube: [ ] • shorts (asal: short): [ ] |
 | 438 | 22:26 - 22:30 | Hey, I'm not judging, but I'm judging YouTube shorts, man. | Bukanlah saya nak menghakimi korang, tapi saya memang tak boleh terima YouTube Shorts ni kawan. | hey: [ ] • i'm: [ ] • not: [ ] • judging (asal: judge): [ ] • but: [ ] • youtube: [ ] • shorts (asal: short): [ ] • man: [ ] |
 | 439 | 22:30 - 22:31 | No. | Memang tak boleh masuk. | no: [ ] |

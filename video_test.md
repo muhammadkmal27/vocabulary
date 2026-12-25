@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 15:51
+> **Tarikh semakan:** 2026-12-25 15:56
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,23 +15,22 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 138 |
-| Video dengan isu | 4 |
-| Jumlah isu dikekalkan | **4** |
-| 🔴 Tinggi | 4 |
+| Video tanpa isu | 139 |
+| Video dengan isu | 3 |
+| Jumlah isu dikekalkan | **3** |
+| 🔴 Tinggi | 3 |
 | 🟠 Sederhana | 0 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 538 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 539 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 3 |
-| 🔴 Tinggi — makna lari jauh (AI) | 1 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 334 |
+| 🔴 Tinggi — makna lari jauh (AI) | 0 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 333 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
 
 ### 🔴 Isu Tinggi — perlu tindakan
 
 | Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
 |---|---|---|---|---|---|
-| `szlo5QxdNZE` | Listening Practice | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 435 | 0 | 1 |
 | `Zwo8vnqkQeE` | Comprehensible Input | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 102 | 1 | 0 |
 | `VtWeP6InJGk` | Listening | Think in English Faster \| Intermediate/Advanced | 285 | 1 | 0 |
 | `zcwbmpmvYVk` | Listening | Learn Airport English on the Way to Mexico | 50 | 1 | 0 |
@@ -40,7 +39,7 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 1 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 0 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 3 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
@@ -108,7 +107,7 @@
 | 40 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
 | 41 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
 | 42 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | — |
-| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | 1 |
+| 43 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | — |
 | 44 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
 | 45 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
 | 46 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | — |
@@ -215,16 +214,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
-
-- **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
-- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 2. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 1. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -233,7 +223,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 3. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 2. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -242,7 +232,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 4. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 3. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
