@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 16:08
+> **Tarikh semakan:** 2026-12-25 16:13
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,30 +15,24 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 141 |
-| Video dengan isu | 1 |
-| Jumlah isu dikekalkan | **1** |
-| 🔴 Tinggi | 1 |
+| Video tanpa isu | 142 |
+| Video dengan isu | 0 |
+| Jumlah isu dikekalkan | **0** |
+| 🔴 Tinggi | 0 |
 | 🟠 Sederhana | 0 |
 | 🔵 Rendah | 0 |
 | 🤖 Baris disemak oleh AI (dinilai semula) | 539 |
-| 🔴 Tinggi — ayat belum diterjemah (AI) | 1 |
+| 🔴 Tinggi — ayat belum diterjemah (AI) | 0 |
 | 🔴 Tinggi — makna lari jauh (AI) | 0 |
 | 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 333 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
-
-### 🔴 Isu Tinggi — perlu tindakan
-
-| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
-|---|---|---|---|---|---|
-| `zcwbmpmvYVk` | Listening | Learn Airport English on the Way to Mexico | 50 | 1 | 0 |
 
 ### Isu mengikut jenis
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
 | `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 0 |
-| `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 1 |
+| `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 0 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
 | `ratio_short` | BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap) | Sederhana | 0 |
@@ -178,7 +172,7 @@
 | 113 | ✅ | Listening | `Zgm7z5k77gA` | Everyday Chores & Camping Prep \| Learn Real English in Action | 226 | — |
 | 114 | ✅ | Listening | `yViqQ7LpaRc` | Daily Life in Canada \| Learn English Naturally | 180 | — |
 | 115 | ✅ | Listening | `sFifU1Kfru0` | Learn Real English With Me in Mexico | 204 | — |
-| 116 | ✅ | Listening | `zcwbmpmvYVk` | Learn Airport English on the Way to Mexico | 174 | 1 |
+| 116 | ✅ | Listening | `zcwbmpmvYVk` | Learn Airport English on the Way to Mexico | 174 | — |
 | 117 | ✅ | Listening | `pYmTRooZcl8` | A Tour of My House & Chore Day \| Comprehensible Input English | 207 | — |
 | 118 | ✅ | Listening | `fEkavdQRdK8` | LEARN 15 English Idioms (and Sound Fluent) | 279 | — |
 | 119 | ✅ | Listening | `n2JP3mc1j2s` | Come With Me on Vacation & Learn English Naturally | 159 | — |
@@ -212,14 +206,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
-
-- **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
-- **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 50 | 04:13 | >> Extra hasn't surprised | >> Extra hasn't surprised | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
+Tiada isu dikesan pada semua video yang discan. 🎉
 
 ---
 
