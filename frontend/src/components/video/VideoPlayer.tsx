@@ -120,6 +120,10 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
     width: number;
   } | null>(null);
   const [translationCache, setTranslationCache] = useState<{ [key: string]: string }>({});
+  const [audioStatus, setAudioStatus] = useState<"idle" | "loading" | "playing" | "error">("idle");
+  const audioSeqRef = useRef(0);
+  const audioTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const hoverCloseTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Panel sisi: Transkrip Interaktif / Kosa Kata & Ungkapan
   const [sidebarTab, setSidebarTab] = useState<"transcript" | "expressions">("transcript");
@@ -127,14 +131,85 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
   const hasExpressions = expressions.length > 0;
   const showExpressions = hasExpressions && sidebarTab === "expressions";
 
-  const speakWord = (text: string) => {
+  // Pra-muat senarai suara pelayar supaya sebutan pertama tidak lambat
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    const synth = window.speechSynthesis;
+    const loadVoices = () => synth.getVoices();
+    loadVoices();
+    synth.addEventListener?.("voiceschanged", loadVoices);
+    return () => synth.removeEventListener?.("voiceschanged", loadVoices);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (audioTimerRef.current) clearTimeout(audioTimerRef.current);
+      if (hoverCloseTimerRef.current) clearTimeout(hoverCloseTimerRef.current);
+      if (typeof window !== "undefined" && "speechSynthesis" in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
+  }, []);
+
+  const clearAudioWatchdog = () => {
+    if (audioTimerRef.current) {
+      clearTimeout(audioTimerRef.current);
+      audioTimerRef.current = null;
+    }
+  };
+
+  const stopAudio = () => {
+    clearAudioWatchdog();
+    audioSeqRef.current += 1;
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
-      utterance.lang = "en-US";
-      utterance.rate = 0.9;
-      window.speechSynthesis.speak(utterance);
     }
+    setAudioStatus("idle");
+  };
+
+  const speakWord = (text: string) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      setAudioStatus("error");
+      return;
+    }
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    clearAudioWatchdog();
+    const seq = ++audioSeqRef.current;
+
+    setAudioStatus("loading");
+
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "en-US";
+    utterance.rate = 0.9;
+    const voices = synth.getVoices?.() ?? [];
+    const enVoice =
+      voices.find((v) => v.lang?.toLowerCase().startsWith("en") && v.localService) ||
+      voices.find((v) => v.lang?.toLowerCase().startsWith("en"));
+    if (enVoice) utterance.voice = enVoice;
+
+    utterance.onstart = () => {
+      if (audioSeqRef.current === seq) {
+        clearAudioWatchdog();
+        setAudioStatus("playing");
+      }
+    };
+    utterance.onend = () => {
+      if (audioSeqRef.current === seq) setAudioStatus("idle");
+    };
+    utterance.onerror = () => {
+      if (audioSeqRef.current === seq) {
+        clearAudioWatchdog();
+        setAudioStatus("error");
+      }
+    };
+
+    synth.speak(utterance);
+
+    // Sesetengah pelayar tidak hantar onstart (suara belum sedia / disekat automatik)
+    audioTimerRef.current = setTimeout(() => {
+      if (audioSeqRef.current === seq) setAudioStatus("error");
+    }, 6000);
   };
 
   const handleWordHoverOrClick = async (
@@ -156,6 +231,11 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
 
     const cleanWord = cleanToken(word);
     if (!cleanWord) return;
+
+    // Hentikan audio sebutan perkataan sebelumnya bila fokus bertukar ke perkataan lain
+    if (hoveredWord && hoveredWord !== cleanWord) {
+      stopAudio();
+    }
 
     // Mainkan audio sebutan perkataan hanya jika diklik
     if (isClick) {
@@ -241,7 +321,16 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
     }
   };
 
+  const cancelScheduledClose = () => {
+    if (hoverCloseTimerRef.current) {
+      clearTimeout(hoverCloseTimerRef.current);
+      hoverCloseTimerRef.current = null;
+    }
+  };
+
   const handleWordLeave = () => {
+    cancelScheduledClose();
+    stopAudio();
     setHoveredWord(null);
     setWordTranslation("");
     setDetectedPhrase(null);
@@ -254,6 +343,15 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
     } else if (player && typeof player.playVideo === "function") {
       player.playVideo();
     }
+  };
+
+  // Beri masa sedikit untuk kursor bergerak dari perkataan ke popup (cth: tekan butang ulang audio)
+  const scheduleWordLeave = () => {
+    cancelScheduledClose();
+    hoverCloseTimerRef.current = setTimeout(() => {
+      hoverCloseTimerRef.current = null;
+      handleWordLeave();
+    }, 250);
   };
 
   // Helper to render interactive words (hover & click)
@@ -272,8 +370,11 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
           key={index}
           className="cursor-pointer hover:bg-amber-500/20 hover:text-amber-300 rounded px-0.5 transition-colors border-b border-dashed border-amber-500/40"
           onClick={(e) => handleWordHoverOrClick(chunk, text, currentIndex, e, true)}
-          onMouseEnter={(e) => handleWordHoverOrClick(chunk, text, currentIndex, e, false)}
-          onMouseLeave={handleWordLeave}
+          onMouseEnter={(e) => {
+            cancelScheduledClose();
+            handleWordHoverOrClick(chunk, text, currentIndex, e, false);
+          }}
+          onMouseLeave={scheduleWordLeave}
         >
           {chunk}
         </span>
@@ -1091,7 +1192,8 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
             top: `${popupPos.y}px`,
             width: `${popupPos.width}px`,
           }}
-          onMouseLeave={handleWordLeave}
+          onMouseEnter={cancelScheduledClose}
+          onMouseLeave={scheduleWordLeave}
         >
           {/* Kad Utama (dengan border, background & overflow-hidden) */}
           <div className="rounded-xl overflow-hidden border border-sky-500/40 bg-slate-950/95 shadow-2xl backdrop-blur-md text-white">
@@ -1123,33 +1225,76 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
 
             {/* Petak Bawah: Terjemahan Perkataan Tunggal */}
             <div className="p-2.5 text-left bg-slate-950/95 flex items-start justify-between gap-2">
-              <div className="flex-1">
+              <div className="flex-1 min-w-0">
                 <div className="text-[10px] text-amber-400/90 font-bold uppercase tracking-wider mb-0.5">
                   {detectedPhrase ? `Perkataan: ${hoveredWord}` : `Maksud: ${hoveredWord}`}
                 </div>
                 {loadingWord ? (
-                  <div className="flex justify-start py-1">
+                  <div className="flex items-center gap-1.5 py-1 text-[11px] text-amber-300/80">
                     <Loader2 className="w-3.5 h-3.5 animate-spin text-amber-500" />
+                    <span>Mencari maksud…</span>
                   </div>
                 ) : (
                   <div className="text-xs font-semibold leading-relaxed text-slate-200">
                     {wordTranslation}
                   </div>
                 )}
+                {audioStatus === "loading" && (
+                  <div className="flex items-center gap-1.5 mt-1 text-[10px] font-medium text-sky-300">
+                    <Loader2 className="w-3 h-3 animate-spin" />
+                    <span>Memuatkan audio sebutan…</span>
+                  </div>
+                )}
+                {audioStatus === "playing" && (
+                  <div className="flex items-center gap-1.5 mt-1 text-[10px] font-medium text-sky-300">
+                    <Volume2 className="w-3 h-3 animate-pulse" />
+                    <span>Sedang menyebut…</span>
+                  </div>
+                )}
+                {audioStatus === "error" && (
+                  <div className="mt-1 text-[10px] font-medium text-rose-300">
+                    Audio tidak dapat dimainkan — tekan butang Ulang.
+                  </div>
+                )}
               </div>
-              {!detectedPhrase && (
+              <div className="flex items-center gap-1.5 shrink-0">
                 <button
                   type="button"
                   onClick={(e) => {
                     e.stopPropagation();
-                    handleWordLeave();
+                    speakWord(hoveredWord);
                   }}
-                  className="text-slate-400 hover:text-white p-0.5 text-xs font-bold leading-none cursor-pointer"
-                  title="Tutup"
+                  className={`flex items-center gap-1 rounded-lg border px-1.5 py-1 text-[10px] font-bold transition-colors cursor-pointer ${
+                    audioStatus === "playing"
+                      ? "border-sky-400/60 bg-sky-500/20 text-sky-200"
+                      : "border-slate-600/70 bg-slate-800/80 text-slate-200 hover:border-sky-400/60 hover:text-sky-200"
+                  }`}
+                  title="Ulang audio sebutan"
+                  aria-label="Ulang audio sebutan"
                 >
-                  ✕
+                  {audioStatus === "loading" ? (
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                  ) : (
+                    <Volume2
+                      className={`w-3.5 h-3.5 ${audioStatus === "playing" ? "animate-pulse" : ""}`}
+                    />
+                  )}
+                  <span>Ulang</span>
                 </button>
-              )}
+                {!detectedPhrase && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleWordLeave();
+                    }}
+                    className="text-slate-400 hover:text-white p-0.5 text-xs font-bold leading-none cursor-pointer"
+                    title="Tutup"
+                  >
+                    ✕
+                  </button>
+                )}
+              </div>
             </div>
 
             {/* Petak 3 (Bahagian 1C): Bentuk Asal / Kata Dasar Tatabahasa */}

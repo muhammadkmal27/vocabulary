@@ -111,6 +111,16 @@ const videoSlides: UsageGuideSlide[] = [
           Klik perkataan juga akan <strong className="text-white">menyebut perkataan</strong>{" "}
           dan video dijeda secara automatik semasa anda membaca maksud.
         </Point>
+        <Point>
+          Sebutan audio kadang-kadang mengambil sedikit masa untuk dimuatkan. Popup akan
+          memaparkan <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong>{" "}
+          sehingga audio mula dimainkan, kemudian{" "}
+          <strong className="text-white">&quot;Sedang menyebut…&quot;</strong>.
+        </Point>
+        <Point>
+          Tekan butang <strong className="text-white">Ulang</strong> (ikon pembesar suara) di
+          popup untuk mendengar sebutan perkataan itu semula seberapa banyak kali yang anda mahu.
+        </Point>
         <Highlight>
           Popup akan tertutup dan video bersambung semula apabila anda menekan butang tutup atau
           mengalihkan kursor keluar.
@@ -241,6 +251,16 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
         <Point>
           Klik perkataan juga akan <strong className="text-white">menyebut perkataan</strong>{" "}
           dan video dijeda secara automatik semasa anda membaca maksud.
+        </Point>
+        <Point>
+          Sebutan audio kadang-kadang mengambil sedikit masa untuk dimuatkan. Popup akan
+          memaparkan <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong>{" "}
+          sehingga audio mula dimainkan, kemudian{" "}
+          <strong className="text-white">&quot;Sedang menyebut…&quot;</strong>.
+        </Point>
+        <Point>
+          Tekan butang <strong className="text-white">Ulang</strong> (ikon pembesar suara) di
+          popup untuk mendengar sebutan perkataan itu semula seberapa banyak kali yang anda mahu.
         </Point>
         <Highlight>
           Popup akan tertutup dan video bersambung semula apabila anda menekan butang tutup atau
