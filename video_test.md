@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 15:42
+> **Tarikh semakan:** 2026-12-25 15:51
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,11 +15,11 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 137 |
-| Video dengan isu | 5 |
-| Jumlah isu dikekalkan | **5** |
+| Video tanpa isu | 138 |
+| Video dengan isu | 4 |
+| Jumlah isu dikekalkan | **4** |
 | 🔴 Tinggi | 4 |
-| 🟠 Sederhana | 1 |
+| 🟠 Sederhana | 0 |
 | 🔵 Rendah | 0 |
 | 🤖 Baris disemak oleh AI (dinilai semula) | 538 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 3 |
@@ -47,7 +47,7 @@
 | `ratio_short` | BM jauh lebih pendek daripada EN (kemungkinan terjemahan tidak lengkap) | Sederhana | 0 |
 | `question_missing` | EN ialah soalan (?) tetapi BM tiada tanda tanya | Sederhana | 0 |
 | `number_mismatch` | Nombor eksplisit EN tiada dalam BM | Sederhana | 0 |
-| `overlap` | Masa mula baris bertindih dengan baris sebelumnya | Sederhana | 1 |
+| `overlap` | Masa mula baris bertindih dengan baris sebelumnya | Sederhana | 0 |
 | `order_gap` | Nilai 'order' tidak sepadan dengan urutan baris | Sederhana | 0 |
 | `same_en_bm` | Teks BM sama dengan teks EN (mungkin belum diterjemah) | Sederhana | 0 |
 | `mostly_same` | Sebahagian besar perkataan BM sama dengan EN | Sederhana | 0 |
@@ -83,7 +83,7 @@
 | 15 | ✅ | Special | `wQChpA7E_5I` | NEW \| Laylatul Qadr in London \| Mufti Menk | 125 | — |
 | 16 | ✅ | Special | `O1kR9d634kw` | NEW \| Are you ready for Marriage? Mufti Menk | 128 | — |
 | 17 | ✅ | Special | `wMEbaeg69sE` | You're Not Racist...Right? \| Mufti Menk \| Ramadan 2025 | 138 | — |
-| 18 | ✅ | Special | `Cnc5FPFtUgc` | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk | 172 | 1 |
+| 18 | ✅ | Special | `Cnc5FPFtUgc` | The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk | 172 | — |
 | 19 | ✅ | Special | `Kvk-9ZjG8Ug` | Agree to Disagree \| Mufti Menk \| Birmingham 2026 | 158 | — |
 | 20 | ✅ | Special | `k65lzGUI1M0` | NEW \| The disease of I'M BETTER THAN HIM - Mufti Menk in Cardiff | 238 | — |
 | 21 | ✅ | Special | `zaPQFLFyCPU` | If your Heart is broken listen to this message! Mufti Menk | 165 | — |
@@ -215,16 +215,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
-
-- **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
-- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
-
-### 2. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
+### 1. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
@@ -233,7 +224,7 @@
 |---|---|---|---|---|---|
 | 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 3. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 2. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -242,7 +233,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 4. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 3. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -251,7 +242,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 5. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 4. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
