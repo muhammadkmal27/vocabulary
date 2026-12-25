@@ -113,9 +113,9 @@ const videoSlides: UsageGuideSlide[] = [
         </Point>
         <Point>
           Sebutan audio kadang-kadang mengambil sedikit masa untuk dimuatkan. Popup akan
-          memaparkan <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong>{" "}
-          sehingga audio mula dimainkan, kemudian{" "}
-          <strong className="text-white">&quot;Sedang menyebut…&quot;</strong>.
+          memaparkan{" "}
+          <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong> sehingga
+          audio mula dimainkan.
         </Point>
         <Point>
           Tekan butang <strong className="text-white">Ulang</strong> (ikon pembesar suara) di
@@ -254,9 +254,9 @@ export const SPECIAL_USAGE_SLIDES: UsageGuideSlide[] = [
         </Point>
         <Point>
           Sebutan audio kadang-kadang mengambil sedikit masa untuk dimuatkan. Popup akan
-          memaparkan <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong>{" "}
-          sehingga audio mula dimainkan, kemudian{" "}
-          <strong className="text-white">&quot;Sedang menyebut…&quot;</strong>.
+          memaparkan{" "}
+          <strong className="text-white">&quot;Memuatkan audio sebutan…&quot;</strong> sehingga
+          audio mula dimainkan.
         </Point>
         <Point>
           Tekan butang <strong className="text-white">Ulang</strong> (ikon pembesar suara) di

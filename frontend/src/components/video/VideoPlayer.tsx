@@ -1245,12 +1245,6 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
                     <span>Memuatkan audio sebutan…</span>
                   </div>
                 )}
-                {audioStatus === "playing" && (
-                  <div className="flex items-center gap-1.5 mt-1 text-[10px] font-medium text-sky-300">
-                    <Volume2 className="w-3 h-3 animate-pulse" />
-                    <span>Sedang menyebut…</span>
-                  </div>
-                )}
                 {audioStatus === "error" && (
                   <div className="mt-1 text-[10px] font-medium text-rose-300">
                     Audio tidak dapat dimainkan — tekan butang Ulang.
