@@ -1,7 +1,7 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-25 11:05
+> **Tarikh semakan:** 2026-12-25 11:30
 > **Skop:** Video aktif sahaja — 35 video Special + 107 video Video = **142 video**, **48,726 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-25. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah** dan **ayat yang maknanya lari jauh** ditanda 🔴 Tinggi.
@@ -15,23 +15,22 @@
 | ✅ Video berjaya discan | **142 / 142** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 48,726 |
-| Video tanpa isu | 123 |
-| Video dengan isu | 19 |
-| Jumlah isu dikekalkan | **306** |
-| 🔴 Tinggi | 305 |
+| Video tanpa isu | 124 |
+| Video dengan isu | 18 |
+| Jumlah isu dikekalkan | **245** |
+| 🔴 Tinggi | 244 |
 | 🟠 Sederhana | 1 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 632 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 571 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 73 |
-| 🔴 Tinggi — makna lari jauh (AI) | 232 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 476 |
-| 🔀 Video dgn kemungkinan anjakan berterusan | 5 |
+| 🔴 Tinggi — makna lari jauh (AI) | 171 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 452 |
+| 🔀 Video dgn kemungkinan anjakan berterusan | 4 |
 
 ### 🔴 Isu Tinggi — perlu tindakan
 
 | Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh |
 |---|---|---|---|---|---|
-| `jpq3TiejmU8` | Listening | Learn Real Life English in Daily Life with Comprehensible Input | 160–220 | 0 | 61 |
 | `p8MgSH-0G8c` | Speaking | Stop Saying This When You Introduce Yourself (A1-B2) | 34, 40, 47, 58, 63, 66–70, 73–76, 82–85, 88–90, 93–97, 100–104, 148–149, 152, 155–160, 162–165, 173, 177, 184 | 47 | 0 |
 | `SRCmJfteNPw` | Listening | Learn English Naturally While Cooking \| Comprehensible Input | 277–320 | 0 | 44 |
 | `u3883nez48w` | Daily Life | LEARN ENGLISH Practice Thinking in English While Shopping | 251–282 | 0 | 32 |
@@ -56,8 +55,6 @@
 |---|---|---|---|---|
 | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 252–282 | 10 | BM sepadan dgn baris SELEPASNYA |
 | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 76–91 | 4 | BM sepadan dgn baris SEBELUMNYA |
-| `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 160–173 | 4 | BM sepadan dgn baris SELEPASNYA |
-| `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 196–218 | 11 | BM sepadan dgn baris SELEPASNYA |
 | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 277–301 | 10 | BM sepadan dgn baris SELEPASNYA |
 | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 125–150 | 7 | BM sepadan dgn baris SEBELUMNYA |
 
@@ -65,7 +62,7 @@
 
 | Kod | Maksud | Tahap | Bilangan |
 |---|---|---|---|
-| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 232 |
+| `ai_meaning_drift` | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada EN | Tinggi | 171 |
 | `ai_untranslated` | Disemak AI: ayat belum diterjemah (teks BM masih dalam Bahasa Inggeris) | Tinggi | 73 |
 | `shift_suspect` | BM kelihatan lebih sepadan dengan baris jiran (kemungkinan anjakan baris) | Sederhana | 0 |
 | `ratio_long` | BM jauh lebih panjang daripada EN (nisbah perkataan melampau) | Sederhana | 0 |
@@ -192,7 +189,7 @@
 | 99 | ✅ | Speaking | `gLdgEYAxJ8A` | Learn English Naturally at the Grocery Store (Real-Life English) | 273 | — |
 | 100 | ✅ | Listening | `Hsr6p18pyW8` | EASY English Listening Practice for Beginners | 551 | 10 |
 | 101 | ✅ | Listening | `K7ek9sYHV8U` | Learn English Naturally with Real-Life Comprehensible Input | 413 | — |
-| 102 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | 61 |
+| 102 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | — |
 | 103 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | — |
 | 104 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | 44 |
 | 105 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | 26 |
@@ -240,77 +237,7 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-### 1. `jpq3TiejmU8` — Learn Real Life English in Daily Life with Comprehensible Input
-
-- **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #67`
-- **Isu:** 61 — 🔴 61 · 🟠 0 · 🔵 0 · 🤖 63 baris disemak AI
-- 🔀 **Kemungkinan anjakan berterusan:** baris **160–173** (4 baris ditanda; BM sepadan dgn baris SELEPASNYA); baris **196–218** (11 baris ditanda; BM sepadan dgn baris SELEPASNYA)
-
-| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
-|---|---|---|---|---|---|
-| 160 | 12:05 | happened. It didn't like blow up or anything. It's just uh there's no more | cuma bateri kereta dah habis kuasa langsung. Jadi sekarang kita kena beli bateri baharu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 161 | 12:09 | power left in the battery. So, we now we need to buy a new battery. We're just | Kita tunggu kat tepi jalan raya ni dulu. Adik aku tengah dalam perjalanan hantarkan bateri baharu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 162 | 12:13 | waiting on the side here on the side of the road. My brother is going to bring a | untuk kita. Dia pergi beli bateri kat Canadian Tire dan mungkin sampai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 163 | 12:18 | battery for us. So, he went to go buy a battery from Canadian Tire and he'll be | dalam setengah jam lagi, lepas tu kita pasang bateri baharu ni dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 164 | 12:21 | here maybe in half an hour and then we'll put the new battery in and | harapnya kereta boleh hidup balik jalan macam biasa. Harap-harap memang bateri lah puncanya. Ya, kita masih | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 165 | 12:25 | hopefully be on our way. Hopefully, that's the problem. Yeah, we're still | tengah tunggu adik aku dengan ayah aku sampai. Rasanya ayah aku yang bawa bateri baharu tu, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 166 | 12:28 | waiting for my brother and my dad. I think my dad is bringing the new | tapi ya, kita masih tunggu diorang berdua. Bahagian tepi jalan ni kawan-kawan, sepanjang laluan ni dan sebelah sana juga, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 167 | 12:32 | battery, but uh yeah, we're still waiting for them. And this part of the | dan kat seberang jalan sana, bahagian ni dipanggil parit jalan (ditch). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 168 | 12:37 | road, guys, all along there and on this side, too. And on the other side of the | Ini parit tepi jalan. Ditch ni sentiasa ada kat tepi jalan raya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 169 | 12:41 | road, this is called the ditch. This is the ditch. The ditch is on the side of | Kat kedua-dua belah jalan raya ada parit ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 170 | 12:46 | the road. Always on the side of the road. And there's one on each side. | Ayah aku baru je sampai. Haa tu kabel jumper bateri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 171 | 12:50 | There's a ditch on each side of the highway. My dad just got here. So, those | Dan juga | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 172 | 12:56 | are the jumper cables. And also | kamu dapat tak gambar yang ayah hantar tadi? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 173 | 13:03 | >> you got can you get the one I sent you the | kita ada satu... terbalik. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 174 | 13:05 | >> we have we have one >> backwards. | Bateri kereta ni terletak kat bawah kerusi kenderaan. Jadi kita kena buka dari situ. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 175 | 13:08 | >> The battery is underneath the seat in the vehicle. So we have to access the | Besar macam nilah saiz bateri kereta Audi mak dulu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 176 | 13:12 | battery from there. >> This is how big the battery was in my | Mak oi, besarnya saiz bateri ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 177 | 13:14 | Audi. >> This is Dude, that battery is huge. | Ya, ini bateri baharu dan ini set alatan pertukangan aku. Ini sepana (wrenches). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 178 | 13:17 | Yeah. So this is a new battery and this is my uh tool kit. These are wrenches. | Yang ni mata soket. Dan ni pula perengkuh ratchet untuk soket. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 179 | 13:22 | These right here these are sockets. This is a ratchet | Keluarkan bateri lama ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 180 | 13:27 | for the sockets. >> Get this thing out. | Oh ada cecair keluar. Tu asid bateri. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 181 | 13:34 | >> Oh, that's liquid. >> That's acid. | Goncang sikit biar diorang nampak cecair tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 182 | 13:36 | >> So, shake it a little bit so they can see it. | Bateri jenis ni ialah bateri asid plumbum (lead acid battery). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 183 | 13:38 | >> So, this type of battery is a lead acid battery. | Ada cecair asid dalam bateri ni. Cabut klip bateri tu. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 184 | 13:41 | >> So, there's liquid in this battery. So, unhook that battery. | Biar aku cabut bahagian sebelah sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 185 | 13:46 | I'll unhook this side. | Ayah aku tengah siapkan pemasangan bateri baharu tu, dan aku dengan adik aku nak | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 186 | 13:52 | and my dad are just finishing installing that new battery and me and are going to | uji bateri lama ni kat sini. Gantikan balik. Kita baru je uji bateri lama ni | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 187 | 13:56 | test the old battery right here. Replace it. So, we just tested the old battery | guna alat penguji bateri ni. Kita cuma kapitkan dua penyepit ni pada kepala | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 188 | 14:02 | with the with this battery tester. We just attached these two clamps to the | bateri untuk uji. Mak dan ayah aku naik lori pikap, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 189 | 14:06 | battery and we tested that. So, uh my mom and dad are taking the pickup truck | dan aku dengan Oz naik kereta dia. Jadi kita ada tiga biji kereta berbeza kat sini. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 190 | 14:11 | and me and OS were taking his vehicle. So, we're in three different vehicles | Elok aku pakai tali pinggang keledar dulu. Aku dengan Oz tengah memandu balik ke rumah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 191 | 14:16 | here. Maybe I should strap in. So yeah, me and us are now going home in | naik kereta dia. Manalah tahu kot-kot terserempak dengan Leon tersadai kat tepi jalan atau masuk parit ke. Hai | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 192 | 14:20 | his vehicle. Maybe we'll see Leon on the side of the road or in the ditch. Hey | kawan, sihat ke? Hai brader. Ini lampu hadapan kereta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 193 | 14:24 | buddy, how you doing? Hey buddy. These are the headlights. | Ini gril depan. Dan ini bampar, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 194 | 14:30 | This is the grill. And this is the bumper, | tayar, rim, roda, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 195 | 14:33 | tire, rim, wheel, | lampu brek, dan lampu isyarat membelok. Sekarang dia dah memandu pergi. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 196 | 14:37 | brake lights, and signal lights. And now he's driving away. | Okey korang, kita baru je sampai rumah. Kita bermalam kat bandar dengan adik aku lepas tu kereta pula rosak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 197 | 14:43 | So guys, we just got home. We spent the night in the city with my brother and we | Tapi akhirnya selamat sampai rumah juga. Kan mak? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 198 | 14:50 | broke down. But finally made it home. Isn't that right? | Ya betul. Kita selamat sampai rumah lepas skuad bantuan pit-stop datang selamatkan kita. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 199 | 14:54 | >> Yes, that's right. We made it home after the pit crew came and saved us. | Ya betul. Sekarang kita dah sampai rumah. Korang tengah buat apa kat sini? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 200 | 14:59 | >> Yes. So, yeah, now we're home. What are you guys doing over here? | Mak nak punggah barang-barang beli-belah dari kereta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 201 | 15:04 | >> I'm going to take out the shopping from the car. | Okey. Semua barang yang kita beli nak bawa masuk ke dalam | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 202 | 15:07 | >> Okay. >> All the stuff we purchased and take to | rumah. Dan mak rasa kita kena beli alternator baharu untuk kereta mak. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 203 | 15:09 | the house. And I think we're going to need an alternator for my car. So, | Okey, sekarang kita ada kat dalam bengkel. Ini tangga. Dan inilah motor lasak scrambler (dirt bike). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 204 | 15:13 | >> okay. So, yeah, we're in the shop right now. This is a ladder. And this guys is | Aku tahu ramai antara korang yang suruh aku tunggang motor ni, nanti aku buat, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 205 | 15:18 | the dirt bike. I know a lot of you have been asking me to ride this, and I will, | cuma sebelum ni aku kena beli beberapa barang dulu sebelum boleh tunggang. Hari ni aku dah beli barang-barang tu | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 206 | 15:24 | but I needed to buy a few things before I could ride it. I bought the things I | kat bandar tadi, meh aku tunjuk kat korang. Tadi aku singgah | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 207 | 15:28 | needed today from the city, and let me show you. So, I had I had to go to the | kedai Honda untuk beli alat ganti ni. Meh aku tunjuk | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 208 | 15:34 | to the Honda store to the Honda store to buy these parts. So, let me show you | apa yang aku dapat. Benda pertama sekali ialah penapis udara (air filter). Ini penapis udara. Lepas | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 209 | 15:39 | what I got. The first thing I got is an air filter. This is an air filter. And | tu aku beli minyak semburan khas untuk penapis udara. Nampak ni, minyak semburan penapis | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 210 | 15:44 | then I bought oil, spray on oil for the air filter. So you can see spray on air | udara. Yang ni tin aerosol. Ni sebotol minyak 1 liter sebab kita kat Kanada, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 211 | 15:50 | filter oil. So this is an aerosol can. So this is a liter cuz we're in Canada, | tapi kalau kat Amerika, sukatan ni dipanggil 'quart' sebab suku daripada segelen, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 212 | 15:56 | but if we were in the US, this would be called a quart because it's a quarter of | dan segelen hampir 4 liter. Quart tu unit ukuran bermaksud suku gelen. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 213 | 16:00 | a gallon and a gallon is almost 4 L. >> Yeah. So quart is a measurement and it | Tapi kita kat Kanada, jadi kita guna ukuran liter. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 214 | 16:06 | just means quarter of a gallon. But we're in Canada, so we're using liters | Ini sebotol satu liter. Ini pula penapis minyak enjin (oil filter). | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 215 | 16:10 | here. So this is one liter. This is an oil filter. | Barang ni diganti sekali. Setiap kali korang tukar minyak hitam motor, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 216 | 16:13 | >> So, this goes together. So, every time you uh change the oil on your bike, you | korang kena tukar sekali penapis minyak hitam tu. Dan pada motor scrambler ni, setiap kali | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 217 | 16:19 | also need to change the oil filter. And every time on these dirt bikes, you | korang tukar penapis udara, korang kena sembur minyak pada penapis udara tu sekali. Kita dah beli semua | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 218 | 16:23 | change the air filter, you also have to oil the air filter. So, we got all this | barang ni. Total harga sekitar $130 dolar untuk semua barang ni. Nanti aku servis pasang kat motor, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 219 | 16:28 | stuff. It cost about like $130 for all this. I'll change the stuff on the bike, | tukar minyak hitam, tukar penapis udara, lepas tu barulah aku tunggang motor scrambler ni. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-| 220 | 16:34 | change the oil, change the air filter, and then I'll ride the dirt bike. And | Dan | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
-
-### 2. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
+### 1. `p8MgSH-0G8c` — Stop Saying This When You Introduce Yourself (A1-B2)
 
 - **Kategori:** Speaking · **Jumlah baris:** 311 · **Seeder:** `YoutubeVideoSeeder.php › blok #42`
 - **Isu:** 47 — 🔴 47 · 🟠 0 · 🔵 0 · 🤖 50 baris disemak AI
@@ -365,7 +292,7 @@
 | 177 | 08:13 | My name is Leon. | My name is Leon. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 184 | 08:32 | I'm from Canada. | I'm from Canada. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 3. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
+### 2. `SRCmJfteNPw` — Learn English Naturally While Cooking \| Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #69`
 - **Isu:** 44 — 🔴 44 · 🟠 0 · 🔵 0 · 🤖 49 baris disemak AI
@@ -418,7 +345,7 @@
 | 319 | 22:07 | >> 2/3. | Mak nak aku tutup bekas ni dengan apa-apa ke? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 320 | 22:11 | Do you want me to cover this with something? | Tolong tutupkan ya. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 4. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
+### 3. `u3883nez48w` — LEARN ENGLISH Practice Thinking in English While Shopping
 
 - **Kategori:** Daily Life · **Jumlah baris:** 470 · **Seeder:** `YoutubeVideoSeeder.php › blok #44`
 - **Isu:** 32 — 🔴 32 · 🟠 0 · 🔵 0 · 🤖 33 baris disemak AI
@@ -459,7 +386,7 @@
 | 281 | 10:43 | >> Yeah, that would suck. | Tapi sejujurnya, asalkan air sejuk, rasanya tidaklah teruk sangat. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 282 | 10:44 | But honestly, as long as water's cold, it's not that bad. | Jadi, sekarang saya akan hulurkan botol ini kepada Leon. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 5. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
+### 4. `vBKBcenlI-s` — Beginner English Listening Practice (Comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 289 · **Seeder:** `YoutubeVideoSeeder.php › blok #70`
 - **Isu:** 26 — 🔴 26 · 🟠 0 · 🔵 0 · 🤖 29 baris disemak AI
@@ -494,7 +421,7 @@
 | 149 | 11:22 | >> So, this video isn't sponsored by Air, but Air did send me this backpack for | wah, memang satu hadiah yang sangat menarik. Jom kita keluarkan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 150 | 11:26 | free. And the reason I chose Air and reached out to them was because this was | Video ini bukan tajaan syarikat Aer, tapi Aer memang hadiahkan beg galas ni secara | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 6. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
+### 5. `Iu1xIUCKV9M` — What's Your Real ENGLISH Level? Take This A1–C2 Test
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 225 · **Seeder:** `YoutubeVideoSeeder.php › blok #7`
 - **Isu:** 21 — 🔴 21 · 🟠 0 · 🔵 0 · 🤖 22 baris disemak AI
@@ -523,7 +450,7 @@
 | 196 | 14:22 | It's not exact, but it gives you a good idea where your English level is currently at. | Korang tidak berada di tahap B2 kerana korang tidak melepasi tahap B2. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 197 | 14:28 | Now, guys, time for your results. | Sekarang, apakah maksud setiap tahap tersebut? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 7. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
+### 6. `8qrO6Izwtes` — Real English Listening Practice Comprehensible Input
 
 - **Kategori:** Listening · **Jumlah baris:** 572 · **Seeder:** `YoutubeVideoSeeder.php › blok #52`
 - **Isu:** 20 — 🔴 20 · 🟠 0 · 🔵 0 · 🤖 20 baris disemak AI
@@ -552,7 +479,7 @@
 | 94 | 03:09 | Now, we have to transfer. | Saya baru je keluar dari subway. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 95 | 03:10 | So, we have to go to line five, a purple line. | Sekarang, kita kena tukar tren. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 8. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
+### 7. `bDoE4JI0DBg` — Learn English the EASY way (comprehensible input)
 
 - **Kategori:** Listening · **Jumlah baris:** 310 · **Seeder:** `YoutubeVideoSeeder.php › blok #72`
 - **Isu:** 13 — 🔴 13 · 🟠 0 · 🔵 0 · 🤖 17 baris disemak AI
@@ -573,7 +500,7 @@
 | 79 | 06:17 | >> Yeah, cuz uh we have no connection here. And there's no cellular connection, so | kita tak boleh guna internet atau data mudah alih kita. Semua barang kita dah sedia untuk bertolak. Jadi, | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 80 | 06:22 | we can't use the internet or our data. We have everything ready to go. So, | mari kita teruskan perjalanan. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 9. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
+### 8. `Hsr6p18pyW8` — EASY English Listening Practice for Beginners
 
 - **Kategori:** Listening · **Jumlah baris:** 551 · **Seeder:** `YoutubeVideoSeeder.php › blok #65`
 - **Isu:** 10 — 🔴 10 · 🟠 0 · 🔵 0 · 🤖 19 baris disemak AI
@@ -591,7 +518,7 @@
 | 78 | 03:23 | And back there you have the yachts. | Rupa dia tak macam feri besar biasa, tapi feri kat sini saiz dia memang kecil-kecil. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 79 | 03:26 | So that's a yacht. | Dan kat bahagian belakang sana ada kapal layar mewah. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 10. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
+### 9. `qNsq7k8qJPQ` — I'm Not Fine... Let's Talk About Feelings in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 324 · **Seeder:** `YoutubeVideoSeeder.php › blok #3`
 - **Isu:** 9 — 🔴 9 · 🟠 0 · 🔵 0 · 🤖 14 baris disemak AI
@@ -608,7 +535,7 @@
 | 277 | 11:48 | He feel sad. | He feel sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 280 | 11:54 | He feels sad. | He feels sad. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 11. `030RzwpiK8U` — How to Talk About Your Home in English
+### 10. `030RzwpiK8U` — How to Talk About Your Home in English
 
 - **Kategori:** Beginner · **Jumlah baris:** 421 · **Seeder:** `YoutubeVideoSeeder.php › blok #1`
 - **Isu:** 7 — 🔴 7 · 🟠 0 · 🔵 0 · 🤖 11 baris disemak AI
@@ -623,7 +550,7 @@
 | 373 | 22:27 | I'm taking a shower. | I'm taking a shower. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 386 | 23:01 | I sit on the table. | I sit on the table. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 12. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
+### 11. `olIjQhtDKLY` — Think in English for Beginners \| Easy Listening Practice
 
 - **Kategori:** Listening · **Jumlah baris:** 253 · **Seeder:** `YoutubeVideoSeeder.php › blok #45`
 - **Isu:** 5 — 🔴 5 · 🟠 0 · 🔵 0 · 🤖 9 baris disemak AI
@@ -636,7 +563,7 @@
 | 222 | 11:16 | \\"Hi, sorry to bother you. | \\"Hi, sorry to bother you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 223 | 11:17 | Could you help me find the entrance, please? | Could you help me find the entrance, please? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 13. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
+### 12. `FegqTguAP4k` — Easy English in Beijing \| Real-Life Listening Practice
 
 - **Kategori:** Beginner · **Jumlah baris:** 499 · **Seeder:** `YoutubeVideoSeeder.php › blok #4`
 - **Isu:** 4 — 🔴 4 · 🟠 0 · 🔵 0 · 🤖 16 baris disemak AI
@@ -648,7 +575,7 @@
 | 168 | 08:42 | What do you think? | Jom kita cuba pergi tengok dan jenguk bahagian dalam bilik takhta. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 | 169 | 08:43 | >> I think it's really nice but I really want to see inside. | Tapi ada terlalu ramai orang, jadi kita kena tunggu giliran sikit. | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 14. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
+### 13. `YKdnI4KjsCY` — 25 Most Useful English Questions & Answers for Beginners
 
 - **Kategori:** Speaking · **Jumlah baris:** 161 · **Seeder:** `YoutubeVideoSeeder.php › blok #40`
 - **Isu:** 2 — 🔴 2 · 🟠 0 · 🔵 0 · 🤖 10 baris disemak AI
@@ -658,7 +585,7 @@
 | 127 | 07:08 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 | 128 | 07:09 | It's nice to meet you. | It's nice to meet you. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 15. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
+### 14. `Cnc5FPFtUgc` — The Call to Goodness \| Jumuah Khutbah in Kuala Lumpur at IIUM 🇲🇾 \| Mufti Menk
 
 - **Kategori:** Special · **Jumlah baris:** 172 · **Seeder:** `SpecialVideo83Seeder.php` · **Baris `video_progress_special.md`:** #19
 - **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 2 baris disemak AI
@@ -667,7 +594,7 @@
 |---|---|---|---|---|---|
 | 108 | 13:02 | That is Allah. So don't worry about this world. It's temporary. If you're going through a challenge, inshallah, tomorrow will be a better day. That's the way | Itulah Allah. Jadi jangan risau tentang dunia ini. Ia sementara. Jika anda sedang melalui satu cabaran, insya Allah, esok akan menjadi hari yang lebih baik. Begitulah cara | 🟠 Sederhana | Masa mula (782.0s) bertindih dengan baris sebelumnya (tamat 782.2s). |
 
-### 16. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
+### 15. `szlo5QxdNZE` — LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend
 
 - **Kategori:** Listening Practice · **Jumlah baris:** 479 · **Seeder:** `YoutubeVideoSeeder.php › blok #8`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 8 baris disemak AI
@@ -676,7 +603,7 @@
 |---|---|---|---|---|---|
 | 435 | 22:21 | Let me know. | Korang pun buat benda yang sama macam saya juga ke, atau saya seorang je yang buat perangai macam ni? | 🔴 Tinggi | Disemak AI: makna BM lari jauh / terjemahan tergeser daripada ayat EN ini. |
 
-### 17. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
+### 16. `Zwo8vnqkQeE` — LEARN ENGLISH While Walking Outside \| Comprehensible Input
 
 - **Kategori:** Comprehensible Input · **Jumlah baris:** 340 · **Seeder:** `YoutubeVideoSeeder.php › blok #13`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
@@ -685,7 +612,7 @@
 |---|---|---|---|---|---|
 | 102 | 05:18 | I always, I usually, I sometimes, I never. | I always, I usually, I sometimes, I never. | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 18. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
+### 17. `VtWeP6InJGk` — Think in English Faster \| Intermediate/Advanced
 
 - **Kategori:** Listening · **Jumlah baris:** 395 · **Seeder:** `YoutubeVideoSeeder.php › blok #46`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 4 baris disemak AI
@@ -694,7 +621,7 @@
 |---|---|---|---|---|---|
 | 285 | 10:46 | Cross the road, go across the road, or go through the road? | Cross the road, go across the road, atau go through the road? | 🔴 Tinggi | Disemak AI: ayat belum diterjemah — teks BM masih dalam Bahasa Inggeris. |
 
-### 19. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
+### 18. `zcwbmpmvYVk` — Learn Airport English on the Way to Mexico
 
 - **Kategori:** Listening · **Jumlah baris:** 174 · **Seeder:** `YoutubeVideoSeeder.php › blok #81`
 - **Isu:** 1 — 🔴 1 · 🟠 0 · 🔵 0 · 🤖 2 baris disemak AI
