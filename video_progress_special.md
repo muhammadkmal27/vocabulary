@@ -2,7 +2,7 @@
 
 > Saluran YouTube Rasmi: **[@muftimenkofficial](https://www.youtube.com/@muftimenkofficial)** (Mufti Menk)
 > Liputan Tempoh: **Tahun 2026 & 2025**
-> Video Siap Sedia di Web: **38 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, aDL839zsgew, Zqg_ft2CSk4, PcYeA9Oq72s, q-eevdVUVWQ, _Dlqh6vUmko, Cnc5FPFtUgc, wQChpA7E_5I, Kvk-9ZjG8Ug, Fsy2AQYlvS8, Gm4VfyGL5ic, G5R5a3e6SsM, NBPBSLr5j5E, wFzUSfYoF2k, jUbDqie4p3E, k65lzGUI1M0, vPJvf9-RklY, O1kR9d634kw, QRl7Qw5ecFQ, 0iHTqxttRQM, fLeFdWfmxWg, wMEbaeg69sE, FIg-P_8kL7A, zaPQFLFyCPU, xTMOY9TNXOc, xpdTXkUa6sA, r_4UK9cj4eA) = ✅ SIAP**
+> Video Siap Sedia di Web: **39 Video (PYbU9cRrtFc, L6QE6Vp7Oa4, Ivb_Nnop4xs, xxzQDuyjWj4, uZT3McCJHzQ, 6rXG_fPTbl8, bxQEtrhjuXo, gMc0jRygktg, fEif1GIWhFg, wXZxTkGD_YQ, UGCfxQCA93w, 0h77QfCMaBM, aDL839zsgew, Zqg_ft2CSk4, PcYeA9Oq72s, q-eevdVUVWQ, _Dlqh6vUmko, Cnc5FPFtUgc, wQChpA7E_5I, Kvk-9ZjG8Ug, Fsy2AQYlvS8, Gm4VfyGL5ic, G5R5a3e6SsM, NBPBSLr5j5E, wFzUSfYoF2k, jUbDqie4p3E, k65lzGUI1M0, vPJvf9-RklY, O1kR9d634kw, QRl7Qw5ecFQ, 0iHTqxttRQM, fLeFdWfmxWg, wMEbaeg69sE, FIg-P_8kL7A, zaPQFLFyCPU, xTMOY9TNXOc, xpdTXkUa6sA, r_4UK9cj4eA, w8G2piyhNlY) = ✅ SIAP**
 > Video Siri Episod (45 video: Siri 1, Siri 2, Siri 3) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 > Video Tidak Berkenan (video pendek rakaman studio, tour/vlog, AI Visualised, podcast, promosi) telah dipindahkan ke bahagian SKIP & disembunyikan daripada pengguna (Status Aktif dimatikan).
 
@@ -399,7 +399,7 @@
 | 26 | ✅ SIAP | G5R5a3e6SsM | NEW\| Preparing for The Scales of Justice \| Mufti Menk \| Belfast |
 | 27 | ✅ SIAP | NBPBSLr5j5E | NEW \| Reflection & Self Improvement \| Mufti Menk \| Manchester 2025 |
 | 28 | ✅ SIAP | wFzUSfYoF2k | Guaranteed Ease During Hardship - Faith, Prayer and Action - Mufti Menk |
-| 29 | ⬜ BELUM | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
+| 118 | ✅ SIAP | w8G2piyhNlY | B+ \| Jumu'ah Talk \| Mufti Menk |
 | 30 | ✅ SIAP | jUbDqie4p3E | When Gratitude Becomes Your Superpower \| Mufti Menk \| Hong Kong - 2025 |
 | 31 | ⬜ BELUM | i8Vpn_L9X0Q | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 |
 | 32 | ⬜ BELUM | Y9PPG6DBnpM | How The Impossible Actually Happened! - A lesson in Hope, Conviction & Effort - Mufti Menk |
@@ -432,4 +432,4 @@
 
 ---
 
-**Progress: 38/58 selesai** — 38 Video Perintis Khas (ceramah & khutbah pilihan di halayak ramai) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 70 video tidak berkaitan (video pendek rakaman studio, tour/vlog, AI Visualised, podcast, promosi) dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
+**Progress: 39/58 selesai** — 39 Video Perintis Khas (ceramah & khutbah pilihan di halayak ramai) sudah dimasukkan sari kata Bahasa Melayu & Inggeris secara rasmi ✅ | 70 video tidak berkaitan (video pendek rakaman studio, tour/vlog, AI Visualised, podcast, promosi) dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️ | 45 video siri episod dipindahkan ke SKIP & disembunyikan (Status Aktif dimatikan) ⏭️
