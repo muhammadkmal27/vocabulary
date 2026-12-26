@@ -1,8 +1,8 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-26 14:40
-> **Skop:** Video aktif sahaja — 39 video Special + 107 video Video = **146 video**, **50,370 baris sari kata**
+> **Tarikh semakan:** 2026-12-26 16:57
+> **Skop:** Video aktif sahaja — 39 video Special + 107 video Video = **146 video**, **50,495 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
 > **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-26. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
 
@@ -14,19 +14,19 @@
 |---|---|
 | ✅ Video berjaya discan | **146 / 146** |
 | Video gagal discan | 0 |
-| Jumlah baris sari kata | 50,370 |
+| Jumlah baris sari kata | 50,495 |
 | Video tanpa isu | 146 |
 | Video dengan isu | 0 |
 | Jumlah isu dikekalkan | **0** |
 | 🔴 Tinggi | 0 |
 | 🟠 Sederhana | 0 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 660 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 641 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 0 |
 | 🔴 Tinggi — makna lari jauh (AI) | 0 |
 | 🔴 Tinggi — sempadan baris tergeser / terpotong (AI) | 0 |
 | 🔴 Tinggi — terjemahan tidak lengkap (AI) | 0 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 451 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 430 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
 
 ### Isu mengikut jenis
@@ -104,7 +104,7 @@
 | 36 | ✅ | Special | `xTMOY9TNXOc` | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk | 519 | — |
 | 37 | ✅ | Special | `xpdTXkUa6sA` | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 | 317 | — |
 | 38 | ✅ | Special | `r_4UK9cj4eA` | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light | 624 | — |
-| 39 | ✅ | Special | `w8G2piyhNlY` | B+ \| Jumu'ah Talk \| Mufti Menk | 184 | — |
+| 39 | ✅ | Special | `w8G2piyhNlY` | B+ \| Jumu'ah Talk \| Mufti Menk | 309 | — |
 | 40 | ✅ | Beginner | `030RzwpiK8U` | How to Talk About Your Home in English | 421 | — |
 | 41 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | — |
 | 42 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | — |
