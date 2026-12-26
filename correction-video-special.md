@@ -15,7 +15,7 @@ Bahagian ini memuatkan siri video ceramah agama bertaraf antarabangsa yang dibin
 
 ## 📑 Jadual Indeks Video Khas Agama (Special Videos)
 
-**Jumlah Video Khas:** 116 video (semua `✅ SIAP` — lihat [video_progress_special.md](file:///c:/Users/mypc/Desktop/Vocabulary/video_progress_special.md))
+**Jumlah Video Khas:** 117 video (semua `✅ SIAP` — lihat [video_progress_special.md](file:///c:/Users/mypc/Desktop/Vocabulary/video_progress_special.md))
 *Jadual ini disegerakkan daripada pengepala setiap fail terperinci dalam `correction-videos-special/`.*
 
 | # | Video ID | Tajuk Video | Kategori | Akses | Jumlah Subtitle | Fail Terperinci (.md) |
@@ -136,3 +136,4 @@ Bahagian ini memuatkan siri video ceramah agama bertaraf antarabangsa yang dibin
 | 114 | `MZDTuwMq4C8` | Workplace \| Mufti Menk \| Ramadan 2025 | Special | Percuma (Free) | 77 | [Buka Subtitle & Kosa Kata (441 Kata + 25 Frasa + 13 Kata Asal)](file:///c:/Users/mypc/Desktop/Vocabulary/correction-videos-special/video_114_MZDTuwMq4C8.md) |
 | 115 | `xTMOY9TNXOc` | NEW \| Dhul Hijjah - Prepare For The Best 10 Days \| Mufti Menk | Special | Percuma (Free) | 519 | [Buka Subtitle & Kosa Kata (911 Kata + 24 Frasa + 18 Kata Asal)](file:///c:/Users/mypc/Desktop/Vocabulary/correction-videos-special/video_115_xTMOY9TNXOc.md) |
 | 116 | `xpdTXkUa6sA` | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 | Special | Percuma (Free) | 317 | [Buka Subtitle & Kosa Kata (780 Kata + 24 Frasa + 18 Kata Asal)](file:///c:/Users/mypc/Desktop/Vocabulary/correction-videos-special/video_116_xpdTXkUa6sA.md) |
+| 117 | `r_4UK9cj4eA` | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light | Special | Percuma (Free) | 624 | [Buka Subtitle & Kosa Kata (925 Kata + 24 Frasa + 18 Kata Asal)](file:///c:/Users/mypc/Desktop/Vocabulary/correction-videos-special/video_117_r_4UK9cj4eA.md) |

@@ -9516,4 +9516,11 @@ export const localDictionary: Record<string, string> = {
   "prizes": "hadiah",
   "villa": "vila",
   "historic": "bersejarah",
+  "deviated": "menyimpang",
+  "filter": "penapis",
+  "bald": "botak",
+  "haste": "tergesa-gesa",
+  "blossom": "berkembang mekar",
+  "stingy": "kedekut / bakhil",
+  "realization": "kesedaran / kefahaman",
 };

@@ -3974,6 +3974,21 @@ export const phraseDictionary: Record<string, string> = {
   "the last Friday": "Jumaat terakhir",
   "the month of Ramadan": "bulan Ramadan",
   "at the end of Ramadan": "di penghujung Ramadan",
+  "call out to allah": "berdoa kepada Allah",
+  "gave up hope": "berputus asa",
+  "has your back": "melindungi / menyokong",
+  "light years away": "tahun cahaya jauhnya",
+  "out of coincidence": "secara kebetulan",
+  "in advance": "terlebih dahulu / lebih awal",
+  "struggle upon struggle": "ujian demi ujian",
+  "stab me in the back": "menikam saya dari belakang",
+  "make haste": "bersegera / bergegas",
+  "grant you paradise": "mengurniakan syurga kepadamu",
+  "start your own business": "memulakan perniagaan sendiri",
+  "the favors of allah": "nikmat-nikmat Allah",
+  "a sense of awe": "rasa kagum / gerun",
+  "may allah bless you": "semoga Allah memberkati kamu",
+  "hope in allah": "berharap kepada Allah",
 };
 
 /**
