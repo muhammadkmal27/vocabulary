@@ -4359,6 +4359,12 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "reiterate": { base: "reiterate", category: "Base Form (V1)", meaning: "menegaskan" },
   "exterminate": { base: "exterminate", category: "Base Form (V1)", meaning: "menghapuskan" },
   "perpetrating": { base: "perpetrate", category: "Continuous / Gerund (-ing)", meaning: "melakukan (jenayah)" },
+  "crumpled": { base: "crumple", category: "Past Participle (V3)", meaning: "kusut / hancur" },
+  "backbitten": { base: "backbite", category: "Past Participle (V3)", meaning: "diumpat" },
+  "diminished": { base: "diminish", category: "Past Participle (V3)", meaning: "berkurangan" },
+  "fragment": { base: "fragment", category: "Base Form (V1)", meaning: "memecahbelahkan" },
+  "reclined": { base: "recline", category: "Past Tense (V2)", meaning: "berbaring" },
+  "reach out": { base: "reach out", category: "Phrasal Verb", meaning: "menghulurkan bantuan" },
 };
 
 /**

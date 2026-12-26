@@ -3960,6 +3960,20 @@ export const phraseDictionary: Record<string, string> = {
   "ancestral land": "tanah nenek moyang",
   "in charge": "yang memerintah / bertanggungjawab",
   "bank account": "akaun bank",
+  "the straight path": "jalan yang lurus",
+  "evil speech": "kata-kata buruk",
+  "false witness": "kesaksian palsu",
+  "stand up for one another": "membela satu sama lain",
+  "pointing fingers": "menunding jari",
+  "Jumu'ah and Jama'ah": "Jumaat dan jemaah",
+  "Masjid al-Aqsa": "Masjid al-Aqsa",
+  "Lailatul Qadr": "Lailatul Qadr (malam kemuliaan)",
+  "Jannatul Firdaus": "Jannatul Firdaus (syurga tertinggi)",
+  "Amirul Mumineen": "Amirul Mukminin (pemimpin orang beriman)",
+  "cutting a long story short": "memendekkan cerita yang panjang",
+  "the last Friday": "Jumaat terakhir",
+  "the month of Ramadan": "bulan Ramadan",
+  "at the end of Ramadan": "di penghujung Ramadan",
 };
 
 /**
