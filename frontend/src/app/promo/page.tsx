@@ -175,7 +175,9 @@ export default function PromoLandingPage() {
       <section className="py-16 md:py-20 px-4 md:px-6 bg-amber-50 rounded-t-[3rem] -mt-8 relative z-30" id="pricing">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-black mb-6 text-slate-800">Pilihan Pakej Promo 1 Tahun 🎁</h2>
-          <p className="text-red-500 font-black mb-10 md:mb-12 text-lg md:text-xl bg-red-100 inline-block px-4 py-2 md:px-6 md:py-2 rounded-full rotate-2">Terhad untuk 100 orang terawal sahaja!</p>
+          {toyyibpayStatus?.plan?.member_limit != null && (
+            <p className="text-red-500 font-black mb-10 md:mb-12 text-lg md:text-xl bg-red-100 inline-block px-4 py-2 md:px-6 md:py-2 rounded-full rotate-2">Terhad untuk {toyyibpayStatus.plan.member_limit} orang terawal sahaja!</p>
+          )}
 
           {loading ? (
             <div className="flex justify-center py-12">
@@ -208,7 +210,9 @@ export default function PromoLandingPage() {
                   >
                     MULA BELAJAR SEKARANG
                   </button>
-                  <p className="mt-6 text-sm text-slate-400 font-bold bg-slate-100 py-2 rounded-full">Tinggal {toyyibpayStatus.quota_remaining} quota sahaja!</p>
+                  {toyyibpayStatus.quota_remaining != null && (
+                    <p className="mt-6 text-sm text-slate-400 font-bold bg-slate-100 py-2 rounded-full">Tinggal {toyyibpayStatus.quota_remaining} quota sahaja!</p>
+                  )}
                 </div>
               )}
 

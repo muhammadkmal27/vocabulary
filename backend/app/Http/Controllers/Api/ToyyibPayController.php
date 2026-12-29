@@ -74,7 +74,9 @@ class ToyyibPayController extends Controller
     public function status()
     {
         $plan = SubscriptionPlan::where('slug', 'lifetime')->first();
-        $limit = $plan ? ($plan->member_limit ?? 100) : 100;
+        // member_limit null (lalai) = tanpa had — tiada sekatan kuota.
+        $limit = $plan ? $plan->member_limit : null;
+        $unlimited = $limit === null;
 
         $count = Subscription::where('payment_gateway', 'toyyibpay')
             ->where('is_lifetime', true)
@@ -83,8 +85,9 @@ class ToyyibPayController extends Controller
 
         return response()->json([
             'quota_used' => $count,
-            'quota_remaining' => max(0, $limit - $count),
-            'is_available' => $count < $limit && ($plan ? (bool) $plan->is_active : true),
+            'quota_remaining' => $unlimited ? null : max(0, $limit - $count),
+            'quota_unlimited' => $unlimited,
+            'is_available' => ($unlimited || $count < $limit) && ($plan ? (bool) $plan->is_active : true),
             'plan' => $plan,
         ]);
     }

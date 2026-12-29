@@ -41,6 +41,7 @@ export default function AdminPlansPage() {
   const [name, setName] = useState("");
   const [priceMyr, setPriceMyr] = useState("");
   const [isActive, setIsActive] = useState(true);
+  const [unlimited, setUnlimited] = useState(true);
   const [memberLimit, setMemberLimit] = useState("");
   const [durationMonths, setDurationMonths] = useState("");
   const [submitting, setSubmitting] = useState(false);
@@ -97,7 +98,9 @@ export default function AdminPlansPage() {
     setName(plan.name);
     setPriceMyr(plan.price_myr.toString());
     setIsActive(plan.is_active);
-    setMemberLimit(plan.member_limit ? plan.member_limit.toString() : "");
+    const isUnlimited = plan.member_limit == null;
+    setUnlimited(isUnlimited);
+    setMemberLimit(isUnlimited ? "" : plan.member_limit!.toString());
     setDurationMonths(plan.duration_months ? plan.duration_months.toString() : "");
     setOpen(true);
   };
@@ -105,6 +108,10 @@ export default function AdminPlansPage() {
   const handleSubmitEdit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name || !priceMyr || !editingPlan) return;
+    if (editingPlan.slug === "lifetime" && !unlimited && !memberLimit) {
+      toast("Sila masukkan had ahli atau aktifkan Tanpa Had.", "error");
+      return;
+    }
     setSubmitting(true);
     try {
       const res = await fetch(`/api/admin/plans/${editingPlan.id}`, {
@@ -118,7 +125,7 @@ export default function AdminPlansPage() {
           name,
           price_myr: parseFloat(priceMyr),
           is_active: isActive,
-          member_limit: memberLimit ? parseInt(memberLimit) : null,
+          member_limit: unlimited ? null : parseInt(memberLimit),
           duration_months: durationMonths ? parseInt(durationMonths) : null,
         }),
       });
@@ -221,7 +228,7 @@ export default function AdminPlansPage() {
                 {plan.slug === "lifetime" && (
                   <div className="space-y-1 text-xs text-muted-foreground">
                     <p>
-                      Had Pengguna: <strong className="text-foreground">{plan.member_limit ?? 100} orang</strong>
+                      Had Pengguna: <strong className="text-foreground">{plan.member_limit != null ? `${plan.member_limit} orang` : "Tanpa had (Unlimited)"}</strong>
                     </p>
                     <p>
                       Tempoh Aktif: <strong className="text-foreground">{plan.duration_months ? `${plan.duration_months} bulan` : "Seumur Hidup"}</strong>
@@ -279,16 +286,33 @@ export default function AdminPlansPage() {
             </div>
             {editingPlan?.slug === "lifetime" && (
               <>
-                <div className="space-y-1.5">
-                  <Label htmlFor="plan_limit">Had Ahli / Quota Promo</Label>
-                  <Input
-                    id="plan_limit"
-                    type="number"
-                    placeholder="Tiada had (Lalai 100)"
-                    value={memberLimit}
-                    onChange={(e) => setMemberLimit(e.target.value)}
+                <div className="flex items-center justify-between gap-3 rounded-lg border p-3">
+                  <div className="space-y-0.5">
+                    <Label htmlFor="plan_unlimited" className="cursor-pointer">Tanpa Had (Unlimited)</Label>
+                    <p className="text-xs text-muted-foreground">
+                      Aktifkan supaya quota promo tidak terhad (lalai).
+                    </p>
+                  </div>
+                  <Switch
+                    id="plan_unlimited"
+                    checked={unlimited}
+                    onCheckedChange={setUnlimited}
                   />
                 </div>
+                {!unlimited && (
+                  <div className="space-y-1.5">
+                    <Label htmlFor="plan_limit">Had Ahli / Quota Promo</Label>
+                    <Input
+                      id="plan_limit"
+                      type="number"
+                      min="1"
+                      placeholder="Contoh: 100"
+                      value={memberLimit}
+                      onChange={(e) => setMemberLimit(e.target.value)}
+                      required
+                    />
+                  </div>
+                )}
                 <div className="space-y-1.5">
                   <Label htmlFor="plan_duration">Tempoh Aktif (Bulan)</Label>
                   <Input

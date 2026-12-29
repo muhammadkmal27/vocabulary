@@ -29,8 +29,69 @@ class ToyyibPayTest extends TestCase
         $response->assertStatus(200)
             ->assertJson([
                 'quota_used' => 0,
-                'quota_remaining' => 100,
+                'quota_remaining' => null,
+                'quota_unlimited' => true,
                 'is_available' => true,
+            ]);
+    }
+
+    public function test_get_toyyibpay_status_is_unlimited_by_default()
+    {
+        SubscriptionPlan::create([
+            'name' => 'Lifetime Promo',
+            'slug' => 'lifetime',
+            'price_myr' => 100.00,
+            'is_active' => true,
+        ]);
+
+        $response = $this->actingAs($this->user)
+            ->getJson('/api/subscription/toyyibpay/status');
+
+        $response->assertStatus(200)
+            ->assertJson([
+                'quota_used' => 0,
+                'quota_remaining' => null,
+                'quota_unlimited' => true,
+                'is_available' => true,
+            ]);
+    }
+
+    public function test_create_toyyibpay_bill_succeeds_without_limit_when_unlimited()
+    {
+        $plan = SubscriptionPlan::create([
+            'name' => 'Lifetime Promo',
+            'slug' => 'lifetime',
+            'price_myr' => 100.00,
+            'is_active' => true,
+        ]);
+
+        for ($i = 0; $i < 120; $i++) {
+            $u = User::factory()->create();
+            Subscription::create([
+                'user_id' => $u->id,
+                'plan_id' => $plan->id,
+                'stripe_status' => 'active',
+                'stripe_subscription_id' => 'toyyibpay_unlimited_' . $i,
+                'payment_gateway' => 'toyyibpay',
+                'is_lifetime' => true,
+                'auto_renew' => false,
+            ]);
+        }
+
+        Http::fake([
+            'dev.toyyibpay.com/index.php/api/createBill' => Http::response([
+                ['BillCode' => 'bill_unlimited_123'],
+            ], 200),
+        ]);
+
+        $response = $this->actingAs($this->user)
+            ->postJson('/api/subscription/toyyibpay/create-bill', [
+                'success_url' => 'http://localhost/success',
+            ]);
+
+        $response->assertStatus(200)
+            ->assertJson([
+                'url' => 'https://dev.toyyibpay.com/bill_unlimited_123',
             ]);
     }
 
@@ -120,6 +181,7 @@ class ToyyibPayTest extends TestCase
             ->assertJson([
                 'quota_used' => 0,
                 'quota_remaining' => 25,
+                'quota_unlimited' => false,
                 'is_available' => true,
             ]);
     }

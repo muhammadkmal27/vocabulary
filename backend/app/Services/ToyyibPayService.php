@@ -18,13 +18,16 @@ class ToyyibPayService
             throw new \Exception("Pelan promosi tidak dijumpai.");
         }
 
-        $limit = $plan->member_limit ?? 100;
-        $count = Subscription::where('payment_gateway', 'toyyibpay')
-            ->where('stripe_status', 'active')
-            ->count();
+        // member_limit null (lalai) = tanpa had — tiada sekatan kuota.
+        $limit = $plan->member_limit;
+        if ($limit !== null) {
+            $count = Subscription::where('payment_gateway', 'toyyibpay')
+                ->where('stripe_status', 'active')
+                ->count();
 
-        if ($count >= $limit) {
-            throw new \Exception("Kuota promosi ({$limit} pengguna) telah dicapai sepenuhnya.");
+            if ($count >= $limit) {
+                throw new \Exception("Kuota promosi ({$limit} pengguna) telah dicapai sepenuhnya.");
+            }
         }
 
         $url = config('toyyibpay.url') . 'index.php/api/createBill';

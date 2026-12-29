@@ -275,7 +275,7 @@ export default function PricingPage() {
                 <CardHeader className="text-center pt-6">
                   <div className="flex justify-center mb-2">
                     <Badge className="bg-warning text-warning-foreground font-semibold flex items-center gap-1">
-                      <Sparkles className="w-3.5 h-3.5 fill-warning-foreground" /> {toyyibpayStatus.plan.duration_months ? "PROMO TERHAD" : "PROMO LIFETIME (Terhad)"}
+                      <Sparkles className="w-3.5 h-3.5 fill-warning-foreground" /> {toyyibpayStatus.plan.duration_months ? "PROMO" : "PROMO LIFETIME"}
                     </Badge>
                   </div>
                   <CardTitle>{toyyibpayStatus.plan.name}</CardTitle>
@@ -285,9 +285,6 @@ export default function PricingPage() {
                       {toyyibpayStatus.plan.duration_months ? ` / ${toyyibpayStatus.plan.duration_months} bulan` : " /sekali bayar"}
                     </span>
                   </div>
-                  <p className="text-[11px] text-warning font-bold bg-warning/10 py-1 px-3 rounded-full mt-2 inline-block mx-auto">
-                    🔥 Tinggal {toyyibpayStatus.quota_remaining}/{toyyibpayStatus.plan.member_limit || 100} kuota sahaja!
-                  </p>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-3">
