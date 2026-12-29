@@ -258,7 +258,7 @@ export default function PricingPage() {
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-bold">Pilih Plan Anda</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Naik taraf ke premium atau langgan bulanan Stripe bila-bila masa.
+            Pilih pakej yang sesuai untuk anda — satu bayaran, akses penuh ke semua bahasa dan level.
           </p>
         </div>
 
