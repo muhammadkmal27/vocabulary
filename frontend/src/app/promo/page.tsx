@@ -22,7 +22,7 @@ import { PromoSolution } from "./PromoSolution";
 interface PlanRecord {
   id: string;
   name: string;
-  price_myr: number;
+  price_myr: number | string;
   slug: string;
   is_active: boolean;
   stripe_price_id?: string | null;
@@ -80,7 +80,7 @@ export default function PromoLandingPage() {
     }
     trackFbEvent("InitiateCheckout", {
       content_name: isToyyibPay ? "ToyyibPay Lifetime Promo" : plan?.name,
-      value: isToyyibPay ? 100.0 : plan?.price_myr,
+      value: isToyyibPay ? 100.0 : parseFloat(String(plan?.price_myr ?? 0)),
       currency: "MYR"
     });
     setSelectedPlan(plan);
@@ -217,7 +217,7 @@ export default function PromoLandingPage() {
                 <div key={plan.id} className="max-w-md mx-auto border-8 border-slate-200 rounded-[2rem] md:rounded-[3rem] p-6 md:p-10 bg-white shadow-xl relative overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 w-full" data-purpose="pricing-card">
                   <h4 className="text-xl md:text-2xl font-black text-slate-400 mb-4 mt-4">{plan.name}</h4>
                   <div className="flex justify-center items-baseline gap-1.5 md:gap-2 mb-8 md:mb-10">
-                    <span className="text-5xl md:text-6xl font-black text-slate-800">RM{plan.price_myr.toFixed(0)}</span>
+                    <span className="text-5xl md:text-6xl font-black text-slate-800">RM{parseFloat(String(plan.price_myr)).toFixed(0)}</span>
                     <span className="text-slate-400 font-bold text-base md:text-lg">/ Bulan</span>
                   </div>
                   <ul className="text-left space-y-4 md:space-y-5 mb-10 text-slate-700 font-bold text-base md:text-lg bg-slate-50 p-5 md:p-6 rounded-2xl md:rounded-3xl">
