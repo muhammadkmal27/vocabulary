@@ -12,24 +12,6 @@ import { localDictionary } from "@/lib/localDictionary";
 import { findMatchingPhrase, cleanToken } from "@/lib/phraseDictionary";
 import { findBaseForm, type BaseFormInfo } from "@/lib/baseFormDictionary";
 
-/**
- * Tonjolkan (bold) perkataan/frasa kosa kata yang ditetapkan dalam sesuatu ayat contoh.
- * `highlight` ialah teks tepat (tidak sensitif huruf) yang perlu di-bold dalam `text`.
- */
-function renderHighlightedText(text: string, highlight?: string | null) {
-  const needle = (highlight || "").trim();
-  if (!needle) return text;
-  const idx = text.toLowerCase().indexOf(needle.toLowerCase());
-  if (idx === -1) return text;
-  return (
-    <>
-      {text.slice(0, idx)}
-      <strong className="font-bold text-foreground">{text.slice(idx, idx + needle.length)}</strong>
-      {text.slice(idx + needle.length)}
-    </>
-  );
-}
-
 // Extend window object for YouTube API
 declare global {
   interface Window {
@@ -53,9 +35,7 @@ interface VideoExpression {
   term: string;
   meaning: string;
   example?: string | null;
-  example_highlight?: string | null;
   example_translation?: string | null;
-  example_translation_highlight?: string | null;
   order: number;
 }
 
@@ -1135,12 +1115,12 @@ export default function VideoPlayer({ basePath = "/video" }: VideoPlayerProps) {
                           <span className="text-[10px] uppercase tracking-wide text-muted-foreground font-semibold mr-1">
                             Example:
                           </span>
-                          &ldquo;{renderHighlightedText(expr.example, expr.example_highlight)}&rdquo;
+                          &ldquo;{expr.example}&rdquo;
                         </p>
                       )}
                       {expr.example_translation && (
                         <p className="text-[11px] text-muted-foreground leading-snug">
-                          &ldquo;{renderHighlightedText(expr.example_translation, expr.example_translation_highlight)}&rdquo;
+                          &ldquo;{expr.example_translation}&rdquo;
                         </p>
                       )}
                     </div>
