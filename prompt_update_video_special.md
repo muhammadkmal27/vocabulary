@@ -28,9 +28,14 @@ Buat direct 1:1 array mapping. Bilangan item dalam array terjemahan MESTI sama d
 4) update feature "Kosa Kata Menarik & Frasa Praktikal" (`backend/database/data/video_expressions.php`) dan update "Bahagian 1D: Useful Vocabulary & Practical Expressions" (30 ungkapan + 30 definisi EN `exp_en`; contoh ayat EN & BM mesti petikan TEPAT daripada baris transkrip).
 
 5) selepas siap Jalankan scan sari kata video + lapisan semakan AI (Abu Hanifah) terhadap video tersebut:
+- jika video baharu: jalankan `python scripts/fetch_video_meta.py` untuk simpan metadata YouTube
+  (tajuk, saluran, tempoh, tempoh mirror `$mirrorMap`) dalam `scripts/video_meta_cache.json`
 - jalankan `scripts/scan_subtitles.py`
 - semak semula dengan AI semua baris yang ditanda heuristik
    (ok / drift / untranslated / split / partial)
+- semak isu **keselarasan kandungan video ↔ sari kata** (bahagian 🎯 dalam `video_test.md`):
+   tempoh sari kata vs tempoh video, tempoh/tajuk mirror, sari kata sama persis antara video
+   (mengelak kesilapan mirror salah seperti `w8G2piyhNlY` → `7izUfgg4zX0`)
 - kemas kini `scripts/ai_review_subtitles.json` dan jana semula `video_test.md`
 - laporkan ringkasan isu 🔴 Tinggi
 - dan terus betulkan

@@ -13,5 +13,7 @@ landing_page_formula.md
 raw_safeguard_output.json
 implementation_plan_videofeature.md
 scratch/
+__pycache__/
+*.pyc
 all_sentences_l1_l50.json
 ~$*

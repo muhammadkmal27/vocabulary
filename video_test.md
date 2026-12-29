@@ -1,10 +1,11 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-26 16:57
+> **Tarikh semakan:** 2026-12-29 15:57
 > **Skop:** Video aktif sahaja — 39 video Special + 107 video Video = **146 video**, **50,495 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
-> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-26. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
+> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-29. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
+> **Keselarasan kandungan video ↔ sari kata:** metadata YouTube (cache `scripts/video_meta_cache.json`, diambil 2026-12-29) — 146/146 video mempunyai tempoh video. Semakan: tempoh sari kata vs tempoh video, tempoh & tajuk mirror (`$mirrorMap`), kata kunci tajuk dalam sari kata, dan sari kata sama persis antara video.
 
 ---
 
@@ -15,11 +16,11 @@
 | ✅ Video berjaya discan | **146 / 146** |
 | Video gagal discan | 0 |
 | Jumlah baris sari kata | 50,495 |
-| Video tanpa isu | 146 |
-| Video dengan isu | 0 |
-| Jumlah isu dikekalkan | **0** |
+| Video tanpa isu | 144 |
+| Video dengan isu | 2 |
+| Jumlah isu dikekalkan | **2** |
 | 🔴 Tinggi | 0 |
-| 🟠 Sederhana | 0 |
+| 🟠 Sederhana | 2 |
 | 🔵 Rendah | 0 |
 | 🤖 Baris disemak oleh AI (dinilai semula) | 641 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 0 |
@@ -28,6 +29,32 @@
 | 🔴 Tinggi — terjemahan tidak lengkap (AI) | 0 |
 | 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 430 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
+| 🎯 Video disemak keselarasan kandungan (ada tempoh video) | 146 / 146 |
+| 🎯 Video ditanda isu keselarasan kandungan (🔴/🟠) | **2** |
+
+### 🎯 Keselarasan kandungan video ↔ sari kata
+
+> Semakan silang menggunakan metadata YouTube (tajuk, saluran, tempoh) dalam `scripts/video_meta_cache.json`. Tujuannya mengesan sari kata yang **milik video lain** (kesilapan mirror / salinan salah) — kesilapan lepas: `w8G2piyhNlY` dipetakan ke mirror `7izUfgg4zX0` (khutbah lain) menyebabkan semua sari kata salah.
+
+| Video | Tajuk | Tempoh video | Sari kata tamat | Liputan | Mirror | Tempoh mirror | Isu |
+|---|---|---|---|---|---|---|---|
+| `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 41:52 | 41:46 | 100% | 8NvN8o_z5Jk | tiada data | content_mirror_unverified |
+| `xxzQDuyjWj4` | NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk | 31:51 | 31:52 | 100% | H2Ya4EyMiDA | tiada data | content_mirror_unverified |
+
+**Butiran isu keselarasan kandungan:**
+
+- `fEif1GIWhFg` — Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026
+  - 🟠 Sederhana: Entri $mirrorMap '8NvN8o_z5Jk' wujud tetapi metadata mirror tiada dalam cache (`scripts/fetch_video_meta.py`) — sumber sari kata tidak dapat disahkan.
+- `xxzQDuyjWj4` — NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk
+  - 🟠 Sederhana: Entri $mirrorMap 'H2Ya4EyMiDA' wujud tetapi metadata mirror tiada dalam cache (`scripts/fetch_video_meta.py`) — sumber sari kata tidak dapat disahkan.
+
+**Isyarat lemah (bukan isu — semak manual jika berkaitan):**
+
+- `content_title_keywords_absent` — `w8G2piyhNlY` — B+ \| Jumu'ah Talk \| Mufti Menk: Tiada/hampir tiada kata kunci tajuk dijumpai dalam sari kata EN (tajuk: jumu'ah; padanan: tiada) — isyarat lemah, semak manual sama ada sari kata sepadan dgn video.
+- `content_title_keywords_absent` — `Gm4VfyGL5ic` — NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds: Tiada/hampir tiada kata kunci tajuk dijumpai dalam sari kata EN (tajuk: deceived, leeds; padanan: tiada) — isyarat lemah, semak manual sama ada sari kata sepadan dgn video.
+- `content_mirror_title_unrelated` — `Gm4VfyGL5ic` — NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds: Tajuk mirror '3ova8-S26TQ' tidak berkongsi kata kunci dgn video asal (asal: «NEW \| They Deceived You \| The Age of AI \| Mufti Menk \| Leeds»; mirror: «DON'T LET AI DESTROY YOUR FAITH! \| Protect Your Imaan in the Age of AI») — isyarat lemah, sahkan mirror ialah video yang sama.
+- `content_title_keywords_absent` — `VespH2F_Jyc` — LEARN ENGLISH naturally with this VLOG #5: Tiada/hampir tiada kata kunci tajuk dijumpai dalam sari kata EN (tajuk: comprehensible, english, input, learn, naturally, vlog; padanan: tiada) — isyarat lemah, semak manual sama ada sari kata sepadan dgn video.
+- `content_title_keywords_absent` — `I03-zigVvHs` — LEARN ENGLISH naturally while travelling: Tiada/hampir tiada kata kunci tajuk dijumpai dalam sari kata EN (tajuk: comprehensible, english, input, learn, naturally, travelling, while; padanan: learn) — isyarat lemah, semak manual sama ada sari kata sepadan dgn video.
 
 ### Isu mengikut jenis
 
@@ -57,6 +84,14 @@
 | `timing_invalid` | Masa tamat <= masa mula / masa mula negatif | Tinggi | 0 |
 | `empty_en` | Teks English kosong | Tinggi | 0 |
 | `empty_bm` | Teks Bahasa Melayu kosong | Tinggi | 0 |
+| `content_duration_mismatch` | Sari kata berakhir melebihi tempoh video — kemungkinan sari kata milik video lain / mirror salah | Tinggi | 0 |
+| `content_mirror_duration_mismatch` | Tempoh mirror ($mirrorMap) berbeza jauh daripada video asal — kemungkinan mirror salah | Tinggi | 0 |
+| `content_duplicate` | Banyak baris EN sama persis dengan video lain — kemungkinan sari kata tersalin | Tinggi | 0 |
+| `content_duration_short` | Sari kata hanya meliputi sebahagian tempoh video (<80%) — mungkin tidak lengkap | Sederhana | 0 |
+| `content_mirror_unverified` | Entri $mirrorMap wujud tetapi metadata mirror tiada — sumber sari kata tidak dapat disahkan | Sederhana | 2 |
+| `content_title_keywords_absent` | Tiada kata kunci tajuk dijumpai dalam sari kata EN (isyarat lemah — semak manual) | Rendah | 0 |
+| `content_mirror_title_unrelated` | Tajuk mirror tidak berkongsi kata kunci dgn video asal (isyarat lemah — semak manual) | Rendah | 0 |
+| `content_meta_missing` | Metadata video tiada dalam cache — semakan keselarasan kandungan dilangkau | Rendah | 0 |
 
 > 📌 Nota: Isu 🔴 Tinggi (`ai_untranslated` / `ai_meaning_drift` / `ai_boundary_split` / `ai_partial_translation`) ialah keputusan **semakan AI** (teks BM masih Inggeris, maknanya lari jauh, sempadan baris tergeser/terpotong, atau terjemahan tidak lengkap). Isu 🟠/🔵 ialah sisa heuristik yang belum dibatalkan AI — terjemahan natural yang sah (sinonim/struktur ayat berbeza) tidak dianggap isu.
 
@@ -68,13 +103,13 @@
 |---|---|---|---|---|---|---|
 | 1 | ✅ | Special | `L6QE6Vp7Oa4` | Lessons from African Roads & Safari \| Mufti Menk - Cape Town | 817 | — |
 | 2 | ✅ | Special | `Ivb_Nnop4xs` | NEW \| Lessons from the Prophetic Household \| Mufti Menk \| Light Upon Light - Tanzania 2026 | 472 | — |
-| 3 | ✅ | Special | `xxzQDuyjWj4` | NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk | 570 | — |
+| 3 | ✅ | Special | `xxzQDuyjWj4` | NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk | 570 | 1 |
 | 4 | ✅ | Special | `uZT3McCJHzQ` | The Ummah Can’t Heal Without This One Thing \| Mufti Menk | 390 | — |
 | 5 | ✅ | Special | `6rXG_fPTbl8` | NEW \| Allah Knows What's in Your Heart, But… \| Mufti Menk - Aberdeen \| 2026 | 1099 | — |
 | 6 | ✅ | Special | `PYbU9cRrtFc` | NEW \| Why Make Peace? Resolving your Disputes - Mufti Menk | 482 | — |
 | 7 | ✅ | Special | `bxQEtrhjuXo` | Don't Lose Faith \| Mufti Menk - Dundee \| 2026 | 805 | — |
 | 8 | ✅ | Special | `gMc0jRygktg` | Ease Comes After Hardship \| Mufti Menk - Perth \| 2026 | 318 | — |
-| 9 | ✅ | Special | `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 826 | — |
+| 9 | ✅ | Special | `fEif1GIWhFg` | Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026 | 826 | 1 |
 | 10 | ✅ | Special | `wXZxTkGD_YQ` | Are the Men of Glasgow the Most Handsome? \| Mufti Menk - Cumbernauld \| 2026 | 967 | — |
 | 11 | ✅ | Special | `UGCfxQCA93w` | Is Roberto Carlos Muslim? \| Mufti Menk - Deswbury \| 2026 | 512 | — |
 | 12 | ✅ | Special | `0h77QfCMaBM` | You Pay For What You Say - Mufti Menk \| 2014 | 207 | — |
@@ -219,7 +254,23 @@
 
 ## 📋 Laporan Terperinci Per Video (yang mempunyai isu)
 
-Tiada isu dikesan pada semua video yang discan. 🎉
+### 1. `xxzQDuyjWj4` — NEW \| Special Talk on the Favours of Allah - Zimbabwe - Mufti Menk
+
+- **Kategori:** Special · **Jumlah baris:** 570 · **Seeder:** `SpecialVideo3Seeder.php` · **Baris `video_progress_special.md`:** #4
+- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 8 baris disemak AI
+
+| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
+|---|---|---|---|---|---|
+| — | — | — | — | 🟠 Sederhana | Entri $mirrorMap 'H2Ya4EyMiDA' wujud tetapi metadata mirror tiada dalam cache (`scripts/fetch_video_meta.py`) — sumber sari kata tidak dapat disahkan. |
+
+### 2. `fEif1GIWhFg` — Just One Piece of Advice \| Mufti Menk - Lanarkshire \| 2026
+
+- **Kategori:** Special · **Jumlah baris:** 826 · **Seeder:** `SpecialVideo54Seeder.php` · **Baris `video_progress_special.md`:** #9
+- **Isu:** 1 — 🔴 0 · 🟠 1 · 🔵 0 · 🤖 8 baris disemak AI
+
+| Baris | Masa | English | Bahasa Melayu | Tahap | Isu |
+|---|---|---|---|---|---|
+| — | — | — | — | 🟠 Sederhana | Entri $mirrorMap '8NvN8o_z5Jk' wujud tetapi metadata mirror tiada dalam cache (`scripts/fetch_video_meta.py`) — sumber sari kata tidak dapat disahkan. |
 
 ---
 

@@ -19,6 +19,15 @@ Lapisan semakan AI:
       - "ok"           (terjemahan natural & sepadan) -> heuristik dibatalkan
     Tanpa fail itu, skrip tetap berfungsi menggunakan heuristik sahaja.
 
+Semakan keselarasan kandungan video <-> sari kata:
+    Menggunakan metadata YouTube yang dicache dalam `scripts/video_meta_cache.json`
+    (jana dengan `python scripts/fetch_video_meta.py`). Ia mengesan sari kata yang
+    milik video LAIN (kesilapan mirror / salinan) melalui:
+      - liputan tempoh  : masa tamat sari kata vs tempoh video
+      - peta mirror     : tempoh & tajuk mirror ($mirrorMap) vs video asal
+      - kata kunci tajuk: kata kunci tajuk video tiada dalam sari kata EN (isyarat lemah)
+      - kandungan serupa: dua video berkongsi banyak baris EN yang sama persis
+
 Penggunaan:
     python scripts/scan_subtitles.py
     python scripts/scan_subtitles.py --scope special
@@ -45,6 +54,20 @@ SEED_DIR = os.path.join(REPO_ROOT, "backend", "database", "seeders")
 PROGRESS_FILE = os.path.join(REPO_ROOT, "video_progress_special.md")
 DEFAULT_REPORT = os.path.join(REPO_ROOT, "video_test.md")
 AI_REVIEW_FILE = os.path.join(REPO_ROOT, "scripts", "ai_review_subtitles.json")
+META_CACHE_FILE = os.path.join(REPO_ROOT, "scripts", "video_meta_cache.json")
+VIDEO_CONTROLLER_FILE = os.path.join(
+    REPO_ROOT, "backend", "app", "Http", "Controllers", "Admin", "VideoController.php"
+)
+
+# ---- parameter semakan keselarasan kandungan video <-> sari kata ----
+CONTENT_COV_MIN = 0.80          # liputan tempoh minimum (sari kata tamat / tempoh video)
+CONTENT_COV_MIN_HIGH = 0.60     # di bawah ini -> 🔴 Tinggi
+CONTENT_COV_MAX = 1.10          # sari kata tidak boleh melebihi 110% tempoh video
+CONTENT_COV_SLACK_S = 25        # toleransi saat (video pendek)
+CONTENT_MIRROR_DUR_TOL = 0.12   # beza tempoh mirror vs video > 12% -> curiga
+CONTENT_MIRROR_DUR_SLACK_S = 20
+CONTENT_DUP_MIN_FRAC = 0.25     # syer baris sama persis untuk dianggap salinan
+CONTENT_DUP_MIN_LINES = 15
 
 # ---------------------------------------------------------------------------
 # 1. PARSER SEEDER (PHP single-quoted array)
@@ -206,6 +229,119 @@ def load_ai_review():
             verdicts[vid] = parsed
     meta = {k: v for k, v in data.items() if k != "verdicts"}
     return {"meta": meta, "verdicts": verdicts}
+
+
+# ---------------------------------------------------------------------------
+# 1B. METADATA VIDEO (untuk semakan keselarasan kandungan video <-> sari kata)
+# ---------------------------------------------------------------------------
+
+
+def load_video_meta():
+    """Muat cache metadata YouTube `scripts/video_meta_cache.json`.
+
+    Pulangkan dict {video_id: {title, channel, duration_s, ...}} atau None jika
+    fail cache tiada (semakan keselarasan kandungan akan dilangkau).
+    """
+    if not os.path.exists(META_CACHE_FILE):
+        return None
+    try:
+        data = json.load(open(META_CACHE_FILE, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+    vids = data.get("videos") if isinstance(data, dict) else None
+    return vids if isinstance(vids, dict) else None
+
+
+def load_meta_cache_date():
+    try:
+        data = json.load(open(META_CACHE_FILE, encoding="utf-8"))
+        return data.get("fetched_at", "")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def load_mirror_map():
+    """Baca `$mirrorMap` daripada Admin\\VideoController.php -> {video_id: mirror_id}."""
+    try:
+        t = open(VIDEO_CONTROLLER_FILE, encoding="utf-8").read()
+    except OSError:
+        return {}
+    m = re.search(r"\$mirrorMap\s*=\s*\[(.*?)\];", t, re.S)
+    if not m:
+        return {}
+    return dict(re.findall(r"'([A-Za-z0-9_\-]+)'\s*=>\s*'([A-Za-z0-9_\-]+)'", m.group(1)))
+
+
+TITLE_NOISE = {
+    "new", "mufti", "menk", "official", "full", "lecture", "live", "talk", "talks",
+    "jumuah", "khutbah", "ramadan", "part", "episode", "series", "with", "from",
+    "this", "that", "your", "you", "they", "them", "their", "there", "what", "when",
+    "where", "why", "how", "have", "has", "had", "was", "were", "are", "not", "but",
+    "all", "can", "will", "just", "one", "two", "more", "most", "about", "into",
+    "sh", "dr", "the", "today", "tonight", "full", "video", "videos", "watch",
+    "2023", "2024", "2025", "2026", "2014",
+}
+
+
+def title_keywords(title: str):
+    """Kata kunci kandungan tajuk (buang perkataan umum/tahun/nama saluran)."""
+    toks = re.findall(r"[a-zA-Z][a-zA-Z']+", (title or "").lower())
+    out = []
+    for t in toks:
+        t2 = t.strip("'")
+        if len(t2) >= 4 and t2 not in TITLE_NOISE and t2 not in EN_STOP:
+            out.append(t2)
+    return sorted(set(out))
+
+
+def _keyword_in_tokens(kw: str, tok_set) -> bool:
+    if kw in tok_set:
+        return True
+    stem = kw[:5]
+    return any(w.startswith(stem) for w in tok_set)
+
+
+def title_overlap(title_a: str, title_b: str):
+    """Jaccard kata kunci antara dua tajuk (None jika salah satu tiada kata kunci)."""
+    a, b = set(title_keywords(title_a)), set(title_keywords(title_b))
+    if not a or not b:
+        return None
+    return len(a & b) / len(a | b)
+
+
+def detect_duplicate_content(videos):
+    """Kesan video yang berkongsi banyak baris EN sama persis (sari kata tersalin).
+
+    Pulangkan {video_id: [(video_lain, syer_baris_sama)]}.
+    """
+    from collections import defaultdict
+
+    owners = defaultdict(list)
+    uniq_counts = {}
+    for v in videos:
+        lines = set()
+        for s in v["subtitles"]:
+            x = norm_text(s.get("target_text") or "")
+            if len(x) >= 25:
+                lines.add(x)
+        uniq_counts[v["youtube_video_id"]] = len(lines)
+        for x in lines:
+            owners[x].append(v["youtube_video_id"])
+
+    pair = defaultdict(int)
+    for x, ids in owners.items():
+        if len(ids) > 1:
+            for i in range(len(ids)):
+                for j in range(i + 1, len(ids)):
+                    pair[tuple(sorted((ids[i], ids[j])))] += 1
+
+    out = defaultdict(list)
+    for (a, b), c in pair.items():
+        base = min(uniq_counts[a], uniq_counts[b])
+        if base >= CONTENT_DUP_MIN_LINES and (c / base) >= CONTENT_DUP_MIN_FRAC:
+            out[a].append((b, c / base))
+            out[b].append((a, c / base))
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -549,10 +685,20 @@ CHECK_INFO = [
     ("timing_invalid", "Masa tamat <= masa mula / masa mula negatif", "Tinggi"),
     ("empty_en", "Teks English kosong", "Tinggi"),
     ("empty_bm", "Teks Bahasa Melayu kosong", "Tinggi"),
+    # --- semakan keselarasan kandungan video <-> sari kata (metadata YouTube) ---
+    ("content_duration_mismatch", "Sari kata berakhir melebihi tempoh video — kemungkinan sari kata milik video lain / mirror salah", "Tinggi"),
+    ("content_mirror_duration_mismatch", "Tempoh mirror ($mirrorMap) berbeza jauh daripada video asal — kemungkinan mirror salah", "Tinggi"),
+    ("content_duplicate", "Banyak baris EN sama persis dengan video lain — kemungkinan sari kata tersalin", "Tinggi"),
+    ("content_duration_short", "Sari kata hanya meliputi sebahagian tempoh video (<80%) — mungkin tidak lengkap", "Sederhana"),
+    ("content_mirror_unverified", "Entri $mirrorMap wujud tetapi metadata mirror tiada — sumber sari kata tidak dapat disahkan", "Sederhana"),
+    ("content_title_keywords_absent", "Tiada kata kunci tajuk dijumpai dalam sari kata EN (isyarat lemah — semak manual)", "Rendah"),
+    ("content_mirror_title_unrelated", "Tajuk mirror tidak berkongsi kata kunci dgn video asal (isyarat lemah — semak manual)", "Rendah"),
+    ("content_meta_missing", "Metadata video tiada dalam cache — semakan keselarasan kandungan dilangkau", "Rendah"),
 ]
 
 
-def analyze_video(video, ai_verdicts=None, lexicon=None):
+def analyze_video(video, ai_verdicts=None, lexicon=None, meta=None, mirror_id="", mirror_meta=None,
+                  duplicate_with=None):
     subs = video["subtitles"]
     n = len(subs)
     issues = []
@@ -574,6 +720,33 @@ def analyze_video(video, ai_verdicts=None, lexicon=None):
             "code": code,
             "sev": sev,
             "msg": msg,
+            "video_level": False,
+        })
+
+    signals: list = []
+
+    def add_signal(code, msg):
+        """Isyarat lemah peringkat video (tidak dikira sebagai isu)."""
+        if not any(s[0] == code for s in signals):
+            signals.append((code, msg))
+
+    def add_video(code, sev, msg):
+        """Isu peringkat video (bukan baris tertentu)."""
+        key = (0, code)
+        if key in seen:
+            return
+        seen.add(key)
+        issues.append({
+            "i": -1,
+            "line": 0,
+            "start": 0.0,
+            "end": 0.0,
+            "en": "",
+            "bm": "",
+            "code": code,
+            "sev": sev,
+            "msg": msg,
+            "video_level": True,
         })
 
     en_txt, bm_txt = [], []
@@ -833,10 +1006,117 @@ def analyze_video(video, ai_verdicts=None, lexicon=None):
         if len(group) >= 4:
             runs.append((d, subs[group[0]]["order"], subs[group[-1]]["order"], len(group)))
 
+    # --- semakan keselarasan kandungan video <-> sari kata ---
+    content = {
+        "end_time": round(max((s["end_time"] for s in subs), default=0.0), 1),
+        "duration_s": None,
+        "coverage": None,
+        "mirror_id": mirror_id or "",
+        "mirror_duration_s": None,
+        "mirror_title_overlap": None,
+        "duplicate_with": duplicate_with or [],
+        "meta_title": "",
+        "checked": False,
+    }
+    if meta and meta.get("duration_s"):
+        dur = int(meta["duration_s"])
+        end = max((s["end_time"] for s in subs), default=0.0)
+        cov = end / dur if dur else None
+        content.update({"duration_s": dur, "coverage": round(cov, 3) if cov else None, "checked": True})
+        content["meta_title"] = meta.get("title") or video.get("title") or ""
+
+        if cov is not None and end > dur * CONTENT_COV_MAX and (end - dur) > CONTENT_COV_SLACK_S:
+            add_video(
+                "content_duration_mismatch", "high",
+                f"Sari kata tamat pada {fmt_time(end)} ({end:.0f}s) tetapi tempoh video hanya "
+                f"{fmt_time(dur)} ({dur}s) — lebihan {end - dur:.0f}s. Kemungkinan sari kata ini milik "
+                f"video LAIN (mirror salah / salinan salah).",
+            )
+        elif cov is not None and cov < CONTENT_COV_MIN and (dur - end) > CONTENT_COV_SLACK_S:
+            sev = "high" if cov < CONTENT_COV_MIN_HIGH else "medium"
+            add_video(
+                "content_duration_short", sev,
+                f"Sari kata hanya meliputi {cov * 100:.0f}% tempoh video (tamat {fmt_time(end)} drpd "
+                f"{fmt_time(dur)}) — {dur - end:.0f}s terakhir tiada sari kata. Kemungkinan tidak lengkap.",
+            )
+
+        # --- kata kunci tajuk dalam teks sari kata EN (isyarat lemah) ---
+        title_src = meta.get("title") or video.get("title") or ""
+        kws = title_keywords(title_src)
+        if kws:
+            toks = set()
+            for s in subs:
+                toks.update(w.lower() for w in words(s.get("target_text") or ""))
+            hits = [k for k in kws if _keyword_in_tokens(k, toks)]
+            content["title_keywords"] = kws
+            content["title_hits"] = hits
+            if len(hits) / len(kws) <= 0.2:
+                add_signal(
+                    "content_title_keywords_absent",
+                    f"Tiada/hampir tiada kata kunci tajuk dijumpai dalam sari kata EN "
+                    f"(tajuk: {', '.join(kws[:8])}; padanan: {', '.join(hits) or 'tiada'}) — "
+                    f"isyarat lemah, semak manual sama ada sari kata sepadan dgn video.",
+                )
+
+    # --- peta mirror ($mirrorMap): tempoh & tajuk mirror vs video asal ---
+    if mirror_id:
+        mm = mirror_meta or {}
+        mdur = mm.get("duration_s")
+        content["mirror_duration_s"] = mdur
+        if not mm or not mdur:
+            add_video(
+                "content_mirror_unverified", "medium",
+                f"Entri $mirrorMap '{mirror_id}' wujud tetapi metadata mirror tiada dalam cache "
+                f"(`scripts/fetch_video_meta.py`) — sumber sari kata tidak dapat disahkan.",
+            )
+        elif meta and meta.get("duration_s"):
+            src_dur = int(meta["duration_s"])
+            diff = abs(mdur - src_dur)
+            tol = max(CONTENT_MIRROR_DUR_SLACK_S, src_dur * CONTENT_MIRROR_DUR_TOL)
+            if diff > tol:
+                add_video(
+                    "content_mirror_duration_mismatch", "high",
+                    f"Tempoh mirror '{mirror_id}' ({fmt_time(mdur)}) berbeza {diff}s drpd video asal "
+                    f"({fmt_time(src_dur)}) — kemungkinan mirror salah (video lain).",
+                )
+        # tajuk mirror vs tajuk video asal (isyarat lemah)
+        if mm.get("title") and meta and meta.get("title"):
+            j = title_overlap(meta["title"], mm["title"])
+            content["mirror_title_overlap"] = j
+            if j is not None and j < 0.2:
+                add_signal(
+                    "content_mirror_title_unrelated",
+                    f"Tajuk mirror '{mirror_id}' tidak berkongsi kata kunci dgn video asal "
+                    f"(asal: «{meta['title'][:70]}»; mirror: «{mm['title'][:70]}») — isyarat lemah, "
+                    f"sahkan mirror ialah video yang sama.",
+                )
+
+    # --- kandungan sama persis dengan video lain ---
+    if duplicate_with:
+        for other_id, frac in duplicate_with:
+            add_video(
+                "content_duplicate", "high",
+                f"{frac * 100:.0f}% baris EN sama persis dgn video lain `{other_id}` — "
+                f"kemungkinan sari kata tersalin / mirror digunakan untuk dua video.",
+            )
+
+    if not content["checked"] and not mirror_id:
+        add_signal(
+            "content_meta_missing",
+            "Metadata video tiada (tiada tempoh) — semakan keselarasan kandungan dilangkau. "
+            "Jalankan `python scripts/fetch_video_meta.py`.",
+        )
+    content["signals"] = signals
+
     # --- lapisan semakan AI (jika ada): gantikan heuristik teks dengan keputusan AI ---
     cleared = 0
     reviewed_count = 0
-    structural_codes = {"empty_en", "empty_bm", "timing_invalid", "overlap", "order_gap"}
+    structural_codes = {
+        "empty_en", "empty_bm", "timing_invalid", "overlap", "order_gap",
+        "content_duration_mismatch", "content_mirror_duration_mismatch", "content_duplicate",
+        "content_duration_short", "content_mirror_unverified", "content_title_keywords_absent",
+        "content_mirror_title_unrelated", "content_meta_missing",
+    }
     if ai_verdicts:
         reviewed = {ln for ln in ai_verdicts if 1 <= ln <= n}
         reviewed_count = len(reviewed)
@@ -863,7 +1143,7 @@ def analyze_video(video, ai_verdicts=None, lexicon=None):
                 add(i, "ai_partial_translation", "high",
                     "Disemak AI: terjemahan BM tidak lengkap — sebahagian ayat EN ditinggalkan.")
 
-    return issues, med_ratio, runs, {"cleared": cleared, "reviewed": reviewed_count}
+    return issues, med_ratio, runs, {"cleared": cleared, "reviewed": reviewed_count, "content": content}
 
 
 # ---------------------------------------------------------------------------
@@ -902,7 +1182,7 @@ def compress_ranges(nums) -> str:
     return ", ".join(parts)
 
 
-def build_report(videos, failures, results, args, ai_meta=None):
+def build_report(videos, failures, results, args, ai_meta=None, meta_date=""):
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
     scanned_ok = [v for v in videos if v["scan_ok"]]
     total_lines = sum(len(v["subtitles"]) for v in scanned_ok)
@@ -932,6 +1212,18 @@ def build_report(videos, failures, results, args, ai_meta=None):
         if r:
             special_runs.append((v, r))
 
+    # Semakan keselarasan kandungan video <-> sari kata
+    content_checked = [v for v in scanned_ok if (results[v["youtube_video_id"]].get("content") or {}).get("checked")]
+    content_rows = []
+    for v in scanned_ok:
+        c = results[v["youtube_video_id"]].get("content") or {}
+        if not c:
+            continue
+        cf = [x for x in results[v["youtube_video_id"]]["issues"] if x["code"].startswith("content_")]
+        content_rows.append((v, c, cf))
+    content_flagged = [t for t in content_rows if any(x["sev"] in ("high", "medium") for x in t[2])]
+    content_flagged.sort(key=lambda t: (-sum(1 for x in t[2] if x["sev"] == "high"), t[0]["title"].lower()))
+
     # Ringkasan isu 🔴 Tinggi per video (susunan: paling banyak isu tinggi dahulu)
     high_by_video = []
     for v in scanned_ok:
@@ -957,6 +1249,11 @@ def build_report(videos, failures, results, args, ai_meta=None):
             f"Heuristik yang tersasar (terjemahan natural) telah dibatalkan; "
             f"**ayat belum diterjemah**, **ayat yang maknanya lari jauh**, "
             f"**sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.")
+    if meta_date:
+        add(f"> **Keselarasan kandungan video ↔ sari kata:** metadata YouTube (cache `scripts/video_meta_cache.json`, "
+            f"diambil {meta_date}) — {len(content_checked)}/{len(scanned_ok)} video mempunyai tempoh video. "
+            f"Semakan: tempoh sari kata vs tempoh video, tempoh & tajuk mirror (`$mirrorMap`), "
+            f"kata kunci tajuk dalam sari kata, dan sari kata sama persis antara video.")
     add("")
     add("---")
     add("")
@@ -981,22 +1278,70 @@ def build_report(videos, failures, results, args, ai_meta=None):
         add(f"| 🔴 Tinggi — terjemahan tidak lengkap (AI) | {ai_partial_total} |")
         add(f"| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | {cleared_total} |")
     add(f"| 🔀 Video dgn kemungkinan anjakan berterusan | {len(special_runs)} |")
+    add(f"| 🎯 Video disemak keselarasan kandungan (ada tempoh video) | {len(content_checked)} / {len(scanned_ok)} |")
+    add(f"| 🎯 Video ditanda isu keselarasan kandungan (🔴/🟠) | **{len(content_flagged)}** |")
     add("")
 
     if high_by_video:
         add("### 🔴 Isu Tinggi — perlu tindakan")
         add("")
-        add("| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh | 🔴 Sempadan tergeser | 🔴 Tidak lengkap |")
-        add("|---|---|---|---|---|---|---|---|")
+        add("| Video | Kategori | Tajuk | Baris terjejas | 🔴 Belum diterjemah | 🔴 Makna lari jauh | 🔴 Sempadan tergeser | 🔴 Tidak lengkap | 🔴 Kandungan video |")
+        add("|---|---|---|---|---|---|---|---|---|")
         for v, hi in high_by_video:
             vid = v["youtube_video_id"]
             n_un = sum(1 for x in hi if x["code"] == "ai_untranslated")
             n_dr = sum(1 for x in hi if x["code"] == "ai_meaning_drift")
             n_sp = sum(1 for x in hi if x["code"] == "ai_boundary_split")
             n_pa = sum(1 for x in hi if x["code"] == "ai_partial_translation")
-            ranges = compress_ranges([x["line"] for x in hi])
-            add(f"| `{vid}` | {md_escape(v['category'])} | {md_escape(v['title'])} | {ranges} | {n_un} | {n_dr} | {n_sp} | {n_pa} |")
+            n_cn = sum(1 for x in hi if x["code"].startswith("content_"))
+            ranges = compress_ranges([x["line"] for x in hi if x["line"] > 0]) or "—"
+            add(f"| `{vid}` | {md_escape(v['category'])} | {md_escape(v['title'])} | {ranges} | {n_un} | {n_dr} | {n_sp} | {n_pa} | {n_cn} |")
         add("")
+
+    if content_rows:
+        add("### 🎯 Keselarasan kandungan video ↔ sari kata")
+        add("")
+        add("> Semakan silang menggunakan metadata YouTube (tajuk, saluran, tempoh) dalam "
+            "`scripts/video_meta_cache.json`. Tujuannya mengesan sari kata yang **milik video lain** "
+            "(kesilapan mirror / salinan salah) — kesilapan lepas: `w8G2piyhNlY` dipetakan ke mirror "
+            "`7izUfgg4zX0` (khutbah lain) menyebabkan semua sari kata salah.")
+        add("")
+        add("| Video | Tajuk | Tempoh video | Sari kata tamat | Liputan | Mirror | Tempoh mirror | Isu |")
+        add("|---|---|---|---|---|---|---|---|")
+        for v, c, cf in content_flagged:
+            vid = v["youtube_video_id"]
+            dur = c.get("duration_s")
+            cov = c.get("coverage")
+            dur_txt = fmt_time(dur) if dur else "—"
+            end_txt = fmt_time(c.get("end_time") or 0)
+            cov_txt = f"{cov * 100:.0f}%" if cov is not None else "—"
+            mir = c.get("mirror_id") or "—"
+            mdur = c.get("mirror_duration_s")
+            mir_txt = fmt_time(mdur) if mdur else ("tiada data" if mir != "—" else "—")
+            codes = ", ".join(sorted({x["code"] for x in cf}))
+            add(f"| `{vid}` | {md_escape(v['title'])} | {dur_txt} | {end_txt} | {cov_txt} | "
+                f"{md_escape(mir)} | {mir_txt} | {md_escape(codes)} |")
+        add("")
+        if content_flagged:
+            add("**Butiran isu keselarasan kandungan:**")
+            add("")
+            for v, c, cf in content_flagged:
+                vid = v["youtube_video_id"]
+                add(f"- `{vid}` — {md_escape(v['title'])}")
+                for x in cf:
+                    sev_txt = SEV_LABEL[x["sev"]]
+                    add(f"  - {sev_txt}: {md_escape(x['msg'])}")
+            add("")
+        semi = [v for v in scanned_ok
+                if (results[v["youtube_video_id"]].get("content") or {}).get("signals")]
+        if semi:
+            add("**Isyarat lemah (bukan isu — semak manual jika berkaitan):**")
+            add("")
+            for v in semi:
+                vid = v["youtube_video_id"]
+                for code, msg in results[vid]["content"]["signals"]:
+                    add(f"- `{code}` — `{vid}` — {md_escape(v['title'])}: {md_escape(msg)}")
+            add("")
 
     if failures:
         add("### ❌ Fail gagal diproses")
@@ -1088,8 +1433,11 @@ def build_report(videos, failures, results, args, ai_meta=None):
         add("|---|---|---|---|---|---|")
         for x in issues:
             sev_txt = SEV_LABEL[x["sev"]]
-            add(f"| {x['line']} | {fmt_time(x['start'])} | {md_escape(x['en'])} | {md_escape(x['bm'])} | "
-                f"{sev_txt} | {md_escape(x['msg'])} |")
+            if x.get("video_level"):
+                add(f"| — | — | — | — | {sev_txt} | {md_escape(x['msg'])} |")
+            else:
+                add(f"| {x['line']} | {fmt_time(x['start'])} | {md_escape(x['en'])} | {md_escape(x['bm'])} | "
+                    f"{sev_txt} | {md_escape(x['msg'])} |")
         add("")
 
     add("---")
@@ -1164,20 +1512,40 @@ def main():
     # Kamus silang-bahasa ringan (PMI) untuk kesan hanyutan makna — dibina daripada video aktif
     lexicon = build_cross_lexicon([v for v in videos if v["is_active"]])
 
+    # Metadata YouTube (cache) + peta mirror + kesan sari kata tersalin
+    video_meta = load_video_meta()
+    meta_date = load_meta_cache_date()
+    mirror_map = load_mirror_map()
+    dup_map = detect_duplicate_content([v for v in videos if v["is_active"]])
+    print(f"Semakan keselarasan kandungan: metadata={'ada' if video_meta else 'TIADA'} ({meta_date or '-'}) | "
+          f"peta mirror={len(mirror_map)} | pasangan sari kata sama={sum(len(x) for x in dup_map.values()) // 2}")
+
     results = {}
     for v in selected:
         vid = v["youtube_video_id"]
-        issues, med_ratio, runs, ai_stats = analyze_video(v, ai_verdicts.get(vid), lexicon)
+        mis = mirror_map.get(vid, "")
+        issues, med_ratio, runs, ai_stats = analyze_video(
+            v, ai_verdicts.get(vid), lexicon,
+            meta=(video_meta or {}).get(vid),
+            mirror_id=mis,
+            mirror_meta=((video_meta or {}).get(mis) if mis else None),
+            duplicate_with=dup_map.get(vid),
+        )
         results[vid] = {
             "issues": issues,
             "med_ratio": med_ratio,
             "runs": runs,
             "cleared": ai_stats.get("cleared", 0),
             "reviewed": ai_stats.get("reviewed", 0),
+            "content": ai_stats.get("content", {}),
         }
         v["scan_ok"] = True
 
-    report = build_report(selected, failures, results, args, ai_meta=(ai_review or {}).get("meta"))
+    report = build_report(
+        selected, failures, results, args,
+        ai_meta=(ai_review or {}).get("meta"),
+        meta_date=meta_date,
+    )
     report_path = args.report if os.path.isabs(args.report) else os.path.join(REPO_ROOT, args.report)
     with open(report_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(report)
