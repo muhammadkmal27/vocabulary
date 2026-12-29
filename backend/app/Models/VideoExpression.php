@@ -15,7 +15,9 @@ class VideoExpression extends Model
         'term',
         'meaning',
         'example',
+        'example_highlight',
         'example_translation',
+        'example_translation_highlight',
         'order',
     ];
 
