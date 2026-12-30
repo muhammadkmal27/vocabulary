@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29",
+ "fetched_at": "2026-12-30",
  "videos": {
   "FIg-P_8kL7A": {
    "title": "Mufti Menk - Connect with the Prophet pbuh - Seerah Program",
@@ -1470,12 +1470,28 @@
    "error": "",
    "kind": "mirror",
    "duration_s": 1005
+  },
+  "i8Vpn_L9X0Q": {
+   "title": "Stop Complaining, Start Living | Mufti Menk | Hong Kong 2025",
+   "channel": "Mufti Menk",
+   "channel_url": "https://www.youtube.com/@muftimenkofficial",
+   "error": "",
+   "kind": "video",
+   "duration_s": 3154
+  },
+  "sUR7GwvRR3k": {
+   "title": "Stop Complaining, Start Living | Mufti Menk",
+   "channel": "The Eternal Quran",
+   "channel_url": "https://www.youtube.com/@786eternalquran",
+   "error": "",
+   "kind": "mirror",
+   "duration_s": 3162
   }
  },
  "channels": {
   "https://www.youtube.com/@muftimenkofficial": {
    "count": 4932,
-   "fetched_at": "2026-12-29",
+   "fetched_at": "2026-12-30",
    "durations": {
     "PYbU9cRrtFc": 1551,
     "L6QE6Vp7Oa4": 2431,
@@ -1507,6 +1523,7 @@
     "wFzUSfYoF2k": 979,
     "w8G2piyhNlY": 1241,
     "jUbDqie4p3E": 2615,
+    "i8Vpn_L9X0Q": 3154,
     "k65lzGUI1M0": 2018,
     "vPJvf9-RklY": 2559,
     "O1kR9d634kw": 1144,
@@ -1808,6 +1825,13 @@
    "fetched_at": "2026-12-29",
    "durations": {
     "J3w-UX18l6s": 2432
+   }
+  },
+  "https://www.youtube.com/@786eternalquran": {
+   "count": 32,
+   "fetched_at": "2026-12-30",
+   "durations": {
+    "sUR7GwvRR3k": 3162
    }
   }
  }

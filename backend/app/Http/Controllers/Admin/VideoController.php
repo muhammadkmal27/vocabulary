@@ -168,6 +168,7 @@ class VideoController extends Controller
             'wXZxTkGD_YQ' => 'qLHaEEm-SV4',
             'UGCfxQCA93w' => 'w8NB2jQAnas',
             '0h77QfCMaBM' => 'sj_--Pvy_tE',
+            'i8Vpn_L9X0Q' => 'sUR7GwvRR3k',
         ];
         $fetchId = $mirrorMap[$youtubeVideoId] ?? $youtubeVideoId;
 
@@ -175,6 +176,8 @@ class VideoController extends Controller
         $mirrorOffsetMap = [
             '6rXG_fPTbl8' => -3.105,
             'fEif1GIWhFg' => 11.2,
+            // Caption mirror sUR7GwvRR3k berjalan ~2.62s lebih lewat daripada audio video rasmi
+            'i8Vpn_L9X0Q' => -2.62,
         ];
         $timeOffset = $mirrorOffsetMap[$youtubeVideoId] ?? 0.0;
 

@@ -9536,4 +9536,8 @@ export const localDictionary: Record<string, string> = {
   "farmer": "petani",
   "sacks": "guni / karung",
   "consumption": "penggunaan / memakan",
+  "electricity": "elektrik",
+  "durian": "durian (buah)",
+  "swine": "babi",
+  "worm": "umpan",
 };

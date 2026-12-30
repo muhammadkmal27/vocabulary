@@ -1,11 +1,11 @@
 # 🧪 Laporan Semakan Sari Kata Video (English ↔ Bahasa Melayu)
 
 > **Dijana oleh:** `scripts/scan_subtitles.py` — laporan sahaja, **tiada pembetulan automatik dibuat**.
-> **Tarikh semakan:** 2026-12-29 15:57
-> **Skop:** Video aktif sahaja — 39 video Special + 107 video Video = **146 video**, **50,495 baris sari kata**
+> **Tarikh semakan:** 2026-12-30 09:49
+> **Skop:** Video aktif sahaja — 40 video Special + 107 video Video = **147 video**, **51,546 baris sari kata**
 > **Mod:** Semak laporan → buka seeder yang dirujuk → betulkan secara manual.
-> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-29. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
-> **Keselarasan kandungan video ↔ sari kata:** metadata YouTube (cache `scripts/video_meta_cache.json`, diambil 2026-12-29) — 146/146 video mempunyai tempoh video. Semakan: tempoh sari kata vs tempoh video, tempoh & tajuk mirror (`$mirrorMap`), kata kunci tajuk dalam sari kata, dan sari kata sama persis antara video.
+> **Semakan AI:** lapisan semakan makna (AI) telah dijalankan pada 2026-12-30. Heuristik yang tersasar (terjemahan natural) telah dibatalkan; **ayat belum diterjemah**, **ayat yang maknanya lari jauh**, **sempadan baris tergeser** dan **terjemahan tidak lengkap** ditanda 🔴 Tinggi.
+> **Keselarasan kandungan video ↔ sari kata:** metadata YouTube (cache `scripts/video_meta_cache.json`, diambil 2026-12-30) — 147/147 video mempunyai tempoh video. Semakan: tempoh sari kata vs tempoh video, tempoh & tajuk mirror (`$mirrorMap`), kata kunci tajuk dalam sari kata, dan sari kata sama persis antara video.
 
 ---
 
@@ -13,23 +13,23 @@
 
 | Perkara | Nilai |
 |---|---|
-| ✅ Video berjaya discan | **146 / 146** |
+| ✅ Video berjaya discan | **147 / 147** |
 | Video gagal discan | 0 |
-| Jumlah baris sari kata | 50,495 |
-| Video tanpa isu | 144 |
+| Jumlah baris sari kata | 51,546 |
+| Video tanpa isu | 145 |
 | Video dengan isu | 2 |
 | Jumlah isu dikekalkan | **2** |
 | 🔴 Tinggi | 0 |
 | 🟠 Sederhana | 2 |
 | 🔵 Rendah | 0 |
-| 🤖 Baris disemak oleh AI (dinilai semula) | 641 |
+| 🤖 Baris disemak oleh AI (dinilai semula) | 643 |
 | 🔴 Tinggi — ayat belum diterjemah (AI) | 0 |
 | 🔴 Tinggi — makna lari jauh (AI) | 0 |
 | 🔴 Tinggi — sempadan baris tergeser / terpotong (AI) | 0 |
 | 🔴 Tinggi — terjemahan tidak lengkap (AI) | 0 |
-| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 430 |
+| 🟠 Isu heuristik teks digantikan/dibersihkan oleh semakan AI | 432 |
 | 🔀 Video dgn kemungkinan anjakan berterusan | 0 |
-| 🎯 Video disemak keselarasan kandungan (ada tempoh video) | 146 / 146 |
+| 🎯 Video disemak keselarasan kandungan (ada tempoh video) | 147 / 147 |
 | 🎯 Video ditanda isu keselarasan kandungan (🔴/🟠) | **2** |
 
 ### 🎯 Keselarasan kandungan video ↔ sari kata
@@ -140,113 +140,114 @@
 | 37 | ✅ | Special | `xpdTXkUa6sA` | The FRAGMENTED Ummah \| Mufti Menk \| London 2026 | 317 | — |
 | 38 | ✅ | Special | `r_4UK9cj4eA` | NEW \| How to ask Allah \| Mufti Menk \| London Excel - Light Upon Light | 624 | — |
 | 39 | ✅ | Special | `w8G2piyhNlY` | B+ \| Jumu'ah Talk \| Mufti Menk | 309 | — |
-| 40 | ✅ | Beginner | `030RzwpiK8U` | How to Talk About Your Home in English | 421 | — |
-| 41 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | — |
-| 42 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | — |
-| 43 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | — |
-| 44 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
-| 45 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
-| 46 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | — |
-| 47 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | — |
-| 48 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
-| 49 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
-| 50 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | — |
-| 51 | ✅ | Listening Practice | `zx6lF1TL_xI` | Real English Listening Practice in Vietnam \| HCMC City Vlog | 304 | — |
-| 52 | ✅ | Comprehensible Input | `Zwo8vnqkQeE` | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 340 | — |
-| 53 | ✅ | Comprehensible Input | `_ncGyUSRtWo` | Learn English Naturally With This Easy Vlog \| Comprehensible Input | 319 | — |
-| 54 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | — |
-| 55 | ✅ | Pronunciation Practice | `dcgI8GM-XFc` | Practice your English pronunciation with me! | 402 | — |
-| 56 | ✅ | Comprehensible Input | `ryHUL_7aAew` | Improve Your English Listening With Real Life Comprehensible Input | 232 | — |
-| 57 | ✅ | Comprehensible Input | `X3DKySerzZQ` | A Day Shopping in English \| Comprehensible Input Vlog | 457 | — |
-| 58 | ✅ | Comprehensible Input | `rzFS6eqyepw` | LEARN ENGLISH the Easy Way (Comprehensible input) | 573 | — |
-| 59 | ✅ | Comprehensible Input | `uUz_giBtLYA` | LEARN ENGLISH Comprehensible Input Vlog in Vietnam | 329 | — |
-| 60 | ✅ | Vlog | `md8u7i__omo` | Learn English NATURALLY With My Daily Routine | 492 | — |
-| 61 | ✅ | Vlog | `tvJEkq8IORg` | LEARN ENGLISH \| Think in English With This Easy Vlog | 474 | — |
-| 62 | ✅ | Vlog | `EoOkWxc0-j0` | Learn English Naturally With This Easy Vlog | 520 | — |
-| 63 | ✅ | Vlog | `9A5220m-u2c` | A Day in Indonesia \| Comprehensible Input Vlog #73 | 372 | — |
-| 64 | ✅ | Listening | `Ia7BLZgz9ho` | Start Thinking in English With This Vlog \| Vlog #72 | 503 | — |
-| 65 | ✅ | Listening | `H6qiRTJZSu0` | Learn English in Nature \| Think in English | 739 | — |
-| 66 | ✅ | Listening | `dgQZx_ctsYc` | Learn 21 English Slang Words Native Speakers ACTUALLY Use | 235 | — |
-| 67 | ✅ | Listening | `9ledjiOXnvo` | Learn English in Nature With My Mom | 412 | — |
-| 68 | ✅ | Speaking | `-a0wUa0sF3w` | English Speaking Practice - Speak with me! (Shadowing Method) | 201 | — |
-| 69 | ✅ | Vlog | `RRf3zJR872g` | City Streets English Practice \| Pronunciation & Vocabulary Vlog | 675 | — |
-| 70 | ✅ | Podcast | `8wCOUqByLm0` | Slow English Podcast \| Natural English Listening Practice | 418 | — |
-| 71 | ✅ | Vlog | `wtPMWMB1F20` | Learn English Naturally with this Comprehensible Input Vlog | 443 | — |
-| 72 | ✅ | Listening Practice | `IbNNQF-BsJg` | ENGLISH Podcast for Thinking in English \| Listen and Practice | 204 | — |
-| 73 | ✅ | Vlog | `DZP5ZL-JxSQ` | Speak English Naturally With Me \| Easy Comprehensible Input Vlog | 367 | — |
-| 74 | ✅ | Podcast | `X5pi6OSwsEM` | Slow English Podcast \| Speak English With Us While Trying Indonesian Food | 352 | — |
-| 75 | ✅ | Speaking Practice | `8BZG12uRcMc` | How to Start Thinking in English \| A1-B2 Beginner Practice | 274 | — |
-| 76 | ✅ | Speaking | `svquts376lo` | How to ACTUALLY Start Speaking English and Sound like a Native | 429 | — |
-| 77 | ✅ | Vlog | `xmsXFQxWcG8` | A Day in Indonesia \| Comprehensible Input Vlog | 464 | — |
-| 78 | ✅ | Stories | `e0H-nCR3ypo` | Real-Life English Stories From Native Speakers \| A1–B2 Listening Practice | 243 | — |
-| 79 | ✅ | Speaking | `YKdnI4KjsCY` | 25 Most Useful English Questions & Answers for Beginners | 161 | — |
-| 80 | ✅ | Speaking | `MVw7tKj-keg` | Shadow Real English With Me \| Easy Speaking Practice about my Daily Life | 325 | — |
-| 81 | ✅ | Speaking | `p8MgSH-0G8c` | Stop Saying This When You Introduce Yourself (A1-B2) | 311 | — |
-| 82 | ✅ | Listening | `JcqSO5Ofnsc` | Start Thinking in English (practice) \| Easy Listening | 368 | — |
-| 83 | ✅ | Daily Life | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 470 | — |
-| 84 | ✅ | Listening | `olIjQhtDKLY` | Think in English for Beginners \| Easy Listening Practice | 253 | — |
-| 85 | ✅ | Listening | `VtWeP6InJGk` | Think in English Faster \| Intermediate/Advanced | 395 | — |
-| 86 | ✅ | Speaking | `cqSSuYojAfY` | Speak With Me and Shadow to Improve Your English | 507 | — |
-| 87 | ✅ | Speaking | `u3K80xEDj68` | English Shadowing \| Copy Me and Improve Your Speaking | 463 | — |
-| 88 | ✅ | Speaking | `LnWGGJH7Qf0` | Easy English Shadowing \| Copy Me, Speak More Clearly | 314 | — |
-| 89 | ✅ | Speaking | `SK0bkQXyTj8` | Easy English Shadowing Copy Me and Speak Better | 546 | — |
-| 90 | ✅ | Speaking | `oD1smJjawsA` | If You Understand This Conversation, Your English Is Great | 732 | — |
-| 91 | ✅ | Listening | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 572 | — |
-| 92 | ✅ | Listening | `9Ca1P0xuytw` | Slow English Podcast #3 \| My trip to Thailand | 443 | — |
-| 93 | ✅ | Speaking | `FO-4eJwv1iE` | Learn Real English Naturally the Easy Way | 830 | — |
-| 94 | ✅ | Listening | `HQTRtjyWyPY` | Slow English Podcast #2 \| Clear, slow, natural English (Shadowing) | 245 | — |
-| 95 | ✅ | Speaking | `NW-n7gNBBEk` | Speak Along Real Life English Comprehensible Input | 430 | — |
-| 96 | ✅ | Speaking | `R0BaGXVG29o` | Speak English With Me Real-Life Comprehensible Input | 435 | — |
-| 97 | ✅ | Listening | `b9OVPcW1gfY` | Slow English Podcast #1 \| Listen and learn clear, slow, natural English | 158 | — |
-| 98 | ✅ | Speaking | `pStPM6rMj10` | The Easiest Way to Learn Real English Naturally | 660 | — |
-| 99 | ✅ | Speaking | `uHbYwDXIl04` | Speak English With Me This Christmas | 515 | — |
-| 100 | ✅ | Speaking | `hsL5BTWD_wg` | Speak English With Me around the City | 564 | — |
-| 101 | ✅ | Speaking | `N3UPBztxcUo` | Speak English With Me While I Pack | 306 | — |
-| 102 | ✅ | Speaking | `CKfziSGU2-E` | Learn English Naturally Around The House With Comprehensible Input | 449 | — |
-| 103 | ✅ | Speaking | `gLdgEYAxJ8A` | Learn English Naturally at the Grocery Store (Real-Life English) | 273 | — |
-| 104 | ✅ | Listening | `Hsr6p18pyW8` | EASY English Listening Practice for Beginners | 551 | — |
-| 105 | ✅ | Listening | `K7ek9sYHV8U` | Learn English Naturally with Real-Life Comprehensible Input | 413 | — |
-| 106 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | — |
-| 107 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | — |
-| 108 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | — |
-| 109 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | — |
-| 110 | ✅ | Listening | `q29Gn4gQfxE` | Intermediate English Listening Practice (Comprehensible Input) | 169 | — |
-| 111 | ✅ | Listening | `bDoE4JI0DBg` | Learn English the EASY way (comprehensible input) | 310 | — |
-| 112 | ✅ | Listening | `e-u86nHJAb0` | Intermediate English \| Car Vocabulary You'll Actually Use | 234 | — |
-| 113 | ✅ | Listening | `FzjKocVsAqU` | 50 Action Verbs You NEED to Know in English \| Beginner English | 124 | — |
-| 114 | ✅ | Listening | `ofPPsEXbEKM` | Beginner English \| Daily Words You'll Use at Home | 290 | — |
-| 115 | ✅ | Listening | `0y4-1WIvDrI` | Intermediate English \| Live a Week in Canada & Learn English | 263 | — |
-| 116 | ✅ | Listening | `1Ajrg8rfUB0` | Learn English Naturally with This Vlog \| Canada, Nature & Cooking | 248 | — |
-| 117 | ✅ | Listening | `Zgm7z5k77gA` | Everyday Chores & Camping Prep \| Learn Real English in Action | 226 | — |
-| 118 | ✅ | Listening | `yViqQ7LpaRc` | Daily Life in Canada \| Learn English Naturally | 180 | — |
-| 119 | ✅ | Listening | `sFifU1Kfru0` | Learn Real English With Me in Mexico | 204 | — |
-| 120 | ✅ | Listening | `zcwbmpmvYVk` | Learn Airport English on the Way to Mexico | 174 | — |
-| 121 | ✅ | Listening | `pYmTRooZcl8` | A Tour of My House & Chore Day \| Comprehensible Input English | 207 | — |
-| 122 | ✅ | Listening | `fEkavdQRdK8` | LEARN 15 English Idioms (and Sound Fluent) | 279 | — |
-| 123 | ✅ | Listening | `n2JP3mc1j2s` | Come With Me on Vacation & Learn English Naturally | 159 | — |
-| 124 | ✅ | Listening | `1YPte6apdvw` | The BEST way to learn ENGLISH Naturally at the GYM | 335 | — |
-| 125 | ✅ | Listening | `KaU7T1wOHdc` | Learn Real-life English \|\| Daily life, Cooking, Nature | 172 | — |
-| 126 | ✅ | Listening | `u3Bh78fKu0Q` | Learn English naturally while Cooking (Comprehensible Input) | 272 | — |
-| 127 | ✅ | Listening | `rQ7euQSWKGM` | Speak Like a Native NOW \| 25 Phrasal Verbs in Action | 205 | — |
-| 128 | ✅ | Listening | `FUyZeN2FKik` | Learn English at the Beach \| Real Phrases & Vocabulary | 106 | — |
-| 129 | ✅ | Listening | `z7PH_S4x-_k` | Learn the 3000 Most Common English Words (Vlog 16) | 129 | — |
-| 130 | ✅ | Listening | `rcESd52sp9g` | Learn English While Shopping (Super Easy!) | 133 | — |
-| 131 | ✅ | Listening | `YCT3FcRnmSA` | Learn English in Nature w/ comprehensible input | 204 | — |
-| 132 | ✅ | Listening | `m2uOnNe8K3g` | Learn English at Home (Cooking, Daily life) w/ Comprehensible Input | 198 | — |
-| 133 | ✅ | Listening | `rQreJ6uvy8k` | LEARN ENGLISH Exploring the Middle of the EARTH | 243 | — |
-| 134 | ✅ | Listening | `TgptXAAmKX8` | You'll NEVER Forget These English Words After This Vlog | 248 | — |
-| 135 | ✅ | Listening | `GxJXBRwm7Is` | LEARN ENGLISH Naturally while Exploring Ecuador | 151 | — |
-| 136 | ✅ | Listening | `bcuJw0fgNxo` | LEARN ENGLISH naturally while exploring the city | 212 | — |
-| 137 | ✅ | Listening | `FpntqqyI-R0` | Learn English (EASY) with My Morning Routine | 102 | — |
-| 138 | ✅ | Listening | `adyiqxAdGpY` | LEARN ENGLISH at the mall with this Vlog | 148 | — |
-| 139 | ✅ | Listening | `Dkg-9bQm7k8` | Learn English (EASY) naturally with this VLOG | 108 | — |
-| 140 | ✅ | Listening | `VespH2F_Jyc` | LEARN ENGLISH naturally with this VLOG #5 | 147 | — |
-| 141 | ✅ | Listening | `bo47JoSxl1s` | The ONLY way to become fluent in ENGLISH | 70 | — |
-| 142 | ✅ | Listening | `mrQ8Aet8Ids` | LEARN ENGLISH naturally with this VLOG (road trip and daily life) | 278 | — |
-| 143 | ✅ | Vocabulary | `RlMR2BfljM0` | 50 Action Verbs You ACTUALLY Use Every Day | 110 | — |
-| 144 | ✅ | Listening | `I03-zigVvHs` | LEARN ENGLISH naturally while travelling | 102 | — |
-| 145 | ✅ | Listening | `eX_M_zjze8I` | LEARN ENGLISH naturally with this Vlog | 123 | — |
-| 146 | ✅ | Vocabulary | `NLEsrMms6mw` | Learn English at Home: Everyday Vocabulary & Phrases | 79 | — |
+| 40 | ✅ | Special | `i8Vpn_L9X0Q` | Stop Complaining, Start Living \| Mufti Menk \| Hong Kong 2025 | 1051 | — |
+| 41 | ✅ | Beginner | `030RzwpiK8U` | How to Talk About Your Home in English | 421 | — |
+| 42 | ✅ | Beginner | `mNzj1eABGB0` | Daily Life English You Can Actually Understand | 440 | — |
+| 43 | ✅ | Beginner | `FegqTguAP4k` | Easy English in Beijing \| Real-Life Listening Practice | 499 | — |
+| 44 | ✅ | Beginner | `qNsq7k8qJPQ` | I'm Not Fine... Let's Talk About Feelings in English | 324 | — |
+| 45 | ✅ | Beginner | `mZ4W5zrMEzQ` | Follow Along While I Talk to You Like My Best Friend in Clear Natural English | 597 | — |
+| 46 | ✅ | Beginner | `E0bdcoSj9Q8` | LEARN ENGLISH While Grocery Shopping \| Real-Life Vocabulary Practice | 480 | — |
+| 47 | ✅ | Listening Practice | `Iu1xIUCKV9M` | What's Your Real ENGLISH Level? Take This A1–C2 Test | 225 | — |
+| 48 | ✅ | Listening Practice | `szlo5QxdNZE` | LEARN ENGLISH Like You're Talking to Your Native Speaker Best Friend | 479 | — |
+| 49 | ✅ | Listening Practice | `mworzi0jO_Y` | Listen and Speak With a Natural Street Conversation | 573 | — |
+| 50 | ✅ | Listening Practice | `Z2CZ8mkECpU` | Slow English Podcast #2 \| Eating, Talking, and Learning Natural English | 524 | — |
+| 51 | ✅ | Action Verbs | `1hBMy6NRd98` | LEARN 50 English Action Verbs Through Real Actions | 623 | — |
+| 52 | ✅ | Listening Practice | `zx6lF1TL_xI` | Real English Listening Practice in Vietnam \| HCMC City Vlog | 304 | — |
+| 53 | ✅ | Comprehensible Input | `Zwo8vnqkQeE` | LEARN ENGLISH While Walking Outside \| Comprehensible Input | 340 | — |
+| 54 | ✅ | Comprehensible Input | `_ncGyUSRtWo` | Learn English Naturally With This Easy Vlog \| Comprehensible Input | 319 | — |
+| 55 | ✅ | Comprehensible Input | `vVFL3k361A0` | Learn English Naturally with Me! \| Comprehensible Input | 752 | — |
+| 56 | ✅ | Pronunciation Practice | `dcgI8GM-XFc` | Practice your English pronunciation with me! | 402 | — |
+| 57 | ✅ | Comprehensible Input | `ryHUL_7aAew` | Improve Your English Listening With Real Life Comprehensible Input | 232 | — |
+| 58 | ✅ | Comprehensible Input | `X3DKySerzZQ` | A Day Shopping in English \| Comprehensible Input Vlog | 457 | — |
+| 59 | ✅ | Comprehensible Input | `rzFS6eqyepw` | LEARN ENGLISH the Easy Way (Comprehensible input) | 573 | — |
+| 60 | ✅ | Comprehensible Input | `uUz_giBtLYA` | LEARN ENGLISH Comprehensible Input Vlog in Vietnam | 329 | — |
+| 61 | ✅ | Vlog | `md8u7i__omo` | Learn English NATURALLY With My Daily Routine | 492 | — |
+| 62 | ✅ | Vlog | `tvJEkq8IORg` | LEARN ENGLISH \| Think in English With This Easy Vlog | 474 | — |
+| 63 | ✅ | Vlog | `EoOkWxc0-j0` | Learn English Naturally With This Easy Vlog | 520 | — |
+| 64 | ✅ | Vlog | `9A5220m-u2c` | A Day in Indonesia \| Comprehensible Input Vlog #73 | 372 | — |
+| 65 | ✅ | Listening | `Ia7BLZgz9ho` | Start Thinking in English With This Vlog \| Vlog #72 | 503 | — |
+| 66 | ✅ | Listening | `H6qiRTJZSu0` | Learn English in Nature \| Think in English | 739 | — |
+| 67 | ✅ | Listening | `dgQZx_ctsYc` | Learn 21 English Slang Words Native Speakers ACTUALLY Use | 235 | — |
+| 68 | ✅ | Listening | `9ledjiOXnvo` | Learn English in Nature With My Mom | 412 | — |
+| 69 | ✅ | Speaking | `-a0wUa0sF3w` | English Speaking Practice - Speak with me! (Shadowing Method) | 201 | — |
+| 70 | ✅ | Vlog | `RRf3zJR872g` | City Streets English Practice \| Pronunciation & Vocabulary Vlog | 675 | — |
+| 71 | ✅ | Podcast | `8wCOUqByLm0` | Slow English Podcast \| Natural English Listening Practice | 418 | — |
+| 72 | ✅ | Vlog | `wtPMWMB1F20` | Learn English Naturally with this Comprehensible Input Vlog | 443 | — |
+| 73 | ✅ | Listening Practice | `IbNNQF-BsJg` | ENGLISH Podcast for Thinking in English \| Listen and Practice | 204 | — |
+| 74 | ✅ | Vlog | `DZP5ZL-JxSQ` | Speak English Naturally With Me \| Easy Comprehensible Input Vlog | 367 | — |
+| 75 | ✅ | Podcast | `X5pi6OSwsEM` | Slow English Podcast \| Speak English With Us While Trying Indonesian Food | 352 | — |
+| 76 | ✅ | Speaking Practice | `8BZG12uRcMc` | How to Start Thinking in English \| A1-B2 Beginner Practice | 274 | — |
+| 77 | ✅ | Speaking | `svquts376lo` | How to ACTUALLY Start Speaking English and Sound like a Native | 429 | — |
+| 78 | ✅ | Vlog | `xmsXFQxWcG8` | A Day in Indonesia \| Comprehensible Input Vlog | 464 | — |
+| 79 | ✅ | Stories | `e0H-nCR3ypo` | Real-Life English Stories From Native Speakers \| A1–B2 Listening Practice | 243 | — |
+| 80 | ✅ | Speaking | `YKdnI4KjsCY` | 25 Most Useful English Questions & Answers for Beginners | 161 | — |
+| 81 | ✅ | Speaking | `MVw7tKj-keg` | Shadow Real English With Me \| Easy Speaking Practice about my Daily Life | 325 | — |
+| 82 | ✅ | Speaking | `p8MgSH-0G8c` | Stop Saying This When You Introduce Yourself (A1-B2) | 311 | — |
+| 83 | ✅ | Listening | `JcqSO5Ofnsc` | Start Thinking in English (practice) \| Easy Listening | 368 | — |
+| 84 | ✅ | Daily Life | `u3883nez48w` | LEARN ENGLISH Practice Thinking in English While Shopping | 470 | — |
+| 85 | ✅ | Listening | `olIjQhtDKLY` | Think in English for Beginners \| Easy Listening Practice | 253 | — |
+| 86 | ✅ | Listening | `VtWeP6InJGk` | Think in English Faster \| Intermediate/Advanced | 395 | — |
+| 87 | ✅ | Speaking | `cqSSuYojAfY` | Speak With Me and Shadow to Improve Your English | 507 | — |
+| 88 | ✅ | Speaking | `u3K80xEDj68` | English Shadowing \| Copy Me and Improve Your Speaking | 463 | — |
+| 89 | ✅ | Speaking | `LnWGGJH7Qf0` | Easy English Shadowing \| Copy Me, Speak More Clearly | 314 | — |
+| 90 | ✅ | Speaking | `SK0bkQXyTj8` | Easy English Shadowing Copy Me and Speak Better | 546 | — |
+| 91 | ✅ | Speaking | `oD1smJjawsA` | If You Understand This Conversation, Your English Is Great | 732 | — |
+| 92 | ✅ | Listening | `8qrO6Izwtes` | Real English Listening Practice Comprehensible Input | 572 | — |
+| 93 | ✅ | Listening | `9Ca1P0xuytw` | Slow English Podcast #3 \| My trip to Thailand | 443 | — |
+| 94 | ✅ | Speaking | `FO-4eJwv1iE` | Learn Real English Naturally the Easy Way | 830 | — |
+| 95 | ✅ | Listening | `HQTRtjyWyPY` | Slow English Podcast #2 \| Clear, slow, natural English (Shadowing) | 245 | — |
+| 96 | ✅ | Speaking | `NW-n7gNBBEk` | Speak Along Real Life English Comprehensible Input | 430 | — |
+| 97 | ✅ | Speaking | `R0BaGXVG29o` | Speak English With Me Real-Life Comprehensible Input | 435 | — |
+| 98 | ✅ | Listening | `b9OVPcW1gfY` | Slow English Podcast #1 \| Listen and learn clear, slow, natural English | 158 | — |
+| 99 | ✅ | Speaking | `pStPM6rMj10` | The Easiest Way to Learn Real English Naturally | 660 | — |
+| 100 | ✅ | Speaking | `uHbYwDXIl04` | Speak English With Me This Christmas | 515 | — |
+| 101 | ✅ | Speaking | `hsL5BTWD_wg` | Speak English With Me around the City | 564 | — |
+| 102 | ✅ | Speaking | `N3UPBztxcUo` | Speak English With Me While I Pack | 306 | — |
+| 103 | ✅ | Speaking | `CKfziSGU2-E` | Learn English Naturally Around The House With Comprehensible Input | 449 | — |
+| 104 | ✅ | Speaking | `gLdgEYAxJ8A` | Learn English Naturally at the Grocery Store (Real-Life English) | 273 | — |
+| 105 | ✅ | Listening | `Hsr6p18pyW8` | EASY English Listening Practice for Beginners | 551 | — |
+| 106 | ✅ | Listening | `K7ek9sYHV8U` | Learn English Naturally with Real-Life Comprehensible Input | 413 | — |
+| 107 | ✅ | Listening | `jpq3TiejmU8` | Learn Real Life English in Daily Life with Comprehensible Input | 289 | — |
+| 108 | ✅ | Listening | `GnjL3s7p3Yw` | Learn Real English Naturally \| Comprehensible Input Method | 234 | — |
+| 109 | ✅ | Listening | `SRCmJfteNPw` | Learn English Naturally While Cooking \| Comprehensible Input | 479 | — |
+| 110 | ✅ | Listening | `vBKBcenlI-s` | Beginner English Listening Practice (Comprehensible input) | 289 | — |
+| 111 | ✅ | Listening | `q29Gn4gQfxE` | Intermediate English Listening Practice (Comprehensible Input) | 169 | — |
+| 112 | ✅ | Listening | `bDoE4JI0DBg` | Learn English the EASY way (comprehensible input) | 310 | — |
+| 113 | ✅ | Listening | `e-u86nHJAb0` | Intermediate English \| Car Vocabulary You'll Actually Use | 234 | — |
+| 114 | ✅ | Listening | `FzjKocVsAqU` | 50 Action Verbs You NEED to Know in English \| Beginner English | 124 | — |
+| 115 | ✅ | Listening | `ofPPsEXbEKM` | Beginner English \| Daily Words You'll Use at Home | 290 | — |
+| 116 | ✅ | Listening | `0y4-1WIvDrI` | Intermediate English \| Live a Week in Canada & Learn English | 263 | — |
+| 117 | ✅ | Listening | `1Ajrg8rfUB0` | Learn English Naturally with This Vlog \| Canada, Nature & Cooking | 248 | — |
+| 118 | ✅ | Listening | `Zgm7z5k77gA` | Everyday Chores & Camping Prep \| Learn Real English in Action | 226 | — |
+| 119 | ✅ | Listening | `yViqQ7LpaRc` | Daily Life in Canada \| Learn English Naturally | 180 | — |
+| 120 | ✅ | Listening | `sFifU1Kfru0` | Learn Real English With Me in Mexico | 204 | — |
+| 121 | ✅ | Listening | `zcwbmpmvYVk` | Learn Airport English on the Way to Mexico | 174 | — |
+| 122 | ✅ | Listening | `pYmTRooZcl8` | A Tour of My House & Chore Day \| Comprehensible Input English | 207 | — |
+| 123 | ✅ | Listening | `fEkavdQRdK8` | LEARN 15 English Idioms (and Sound Fluent) | 279 | — |
+| 124 | ✅ | Listening | `n2JP3mc1j2s` | Come With Me on Vacation & Learn English Naturally | 159 | — |
+| 125 | ✅ | Listening | `1YPte6apdvw` | The BEST way to learn ENGLISH Naturally at the GYM | 335 | — |
+| 126 | ✅ | Listening | `KaU7T1wOHdc` | Learn Real-life English \|\| Daily life, Cooking, Nature | 172 | — |
+| 127 | ✅ | Listening | `u3Bh78fKu0Q` | Learn English naturally while Cooking (Comprehensible Input) | 272 | — |
+| 128 | ✅ | Listening | `rQ7euQSWKGM` | Speak Like a Native NOW \| 25 Phrasal Verbs in Action | 205 | — |
+| 129 | ✅ | Listening | `FUyZeN2FKik` | Learn English at the Beach \| Real Phrases & Vocabulary | 106 | — |
+| 130 | ✅ | Listening | `z7PH_S4x-_k` | Learn the 3000 Most Common English Words (Vlog 16) | 129 | — |
+| 131 | ✅ | Listening | `rcESd52sp9g` | Learn English While Shopping (Super Easy!) | 133 | — |
+| 132 | ✅ | Listening | `YCT3FcRnmSA` | Learn English in Nature w/ comprehensible input | 204 | — |
+| 133 | ✅ | Listening | `m2uOnNe8K3g` | Learn English at Home (Cooking, Daily life) w/ Comprehensible Input | 198 | — |
+| 134 | ✅ | Listening | `rQreJ6uvy8k` | LEARN ENGLISH Exploring the Middle of the EARTH | 243 | — |
+| 135 | ✅ | Listening | `TgptXAAmKX8` | You'll NEVER Forget These English Words After This Vlog | 248 | — |
+| 136 | ✅ | Listening | `GxJXBRwm7Is` | LEARN ENGLISH Naturally while Exploring Ecuador | 151 | — |
+| 137 | ✅ | Listening | `bcuJw0fgNxo` | LEARN ENGLISH naturally while exploring the city | 212 | — |
+| 138 | ✅ | Listening | `FpntqqyI-R0` | Learn English (EASY) with My Morning Routine | 102 | — |
+| 139 | ✅ | Listening | `adyiqxAdGpY` | LEARN ENGLISH at the mall with this Vlog | 148 | — |
+| 140 | ✅ | Listening | `Dkg-9bQm7k8` | Learn English (EASY) naturally with this VLOG | 108 | — |
+| 141 | ✅ | Listening | `VespH2F_Jyc` | LEARN ENGLISH naturally with this VLOG #5 | 147 | — |
+| 142 | ✅ | Listening | `bo47JoSxl1s` | The ONLY way to become fluent in ENGLISH | 70 | — |
+| 143 | ✅ | Listening | `mrQ8Aet8Ids` | LEARN ENGLISH naturally with this VLOG (road trip and daily life) | 278 | — |
+| 144 | ✅ | Vocabulary | `RlMR2BfljM0` | 50 Action Verbs You ACTUALLY Use Every Day | 110 | — |
+| 145 | ✅ | Listening | `I03-zigVvHs` | LEARN ENGLISH naturally while travelling | 102 | — |
+| 146 | ✅ | Listening | `eX_M_zjze8I` | LEARN ENGLISH naturally with this Vlog | 123 | — |
+| 147 | ✅ | Vocabulary | `NLEsrMms6mw` | Learn English at Home: Everyday Vocabulary & Phrases | 79 | — |
 
 > ✅ = berjaya discan. Video dengan **Isu = —** bermakna tiada isu dikesan oleh semakan automatik.
 

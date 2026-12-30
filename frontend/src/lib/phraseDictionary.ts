@@ -4012,6 +4012,19 @@ export const phraseDictionary: Record<string, string> = {
   "give it away": "memberikannya",
   "don't worry": "jangan risau",
   "in need": "dalam kesusahan / memerlukan",
+  "complain about": "mengeluh tentang",
+  "complain to": "mengadu kepada",
+  "thank allah": "bersyukur kepada Allah",
+  "in the hands of": "di dalam tangan",
+  "stay awake": "berjaga (tidak tidur)",
+  "backdoor deals": "urusan sulit di belakang tabir",
+  "stop smoking": "berhenti merokok",
+  "halal food": "makanan halal",
+  "medical benefits": "manfaat perubatan",
+  "make a promise": "membuat janji",
+  "look forward": "menantikan / berharap",
+  "make up your mind": "tetapkan fikiran anda",
+  "never say never": "jangan sekali-kali berkata tidak akan",
 };
 
 /**

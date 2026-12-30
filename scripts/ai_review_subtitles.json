@@ -1,7 +1,7 @@
 {
- "reviewed_at": "2026-12-29",
+ "reviewed_at": "2026-12-30",
  "reviewer": "AI (semantic review) — GitHub Copilot",
- "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 146 video aktif (39 /special + 107 /video) — termasuk heuristik sempadan baris (boundary_split), terjemahan bercampur (partial_translation), BM berulang (duplicate_bm), baris pendek belum diterjemah (short_untranslated), hanyutan makna (semantic_drift_run) dan anjakan baris (shift_suspect). Semakan semula 2026-12-29: tiada baris baharu ditanda (semua 420 baris ditanda sudah disemak); kesilapan nombor/ayat dalam teks EN dijejak kepada kapsyen auto YouTube (cth. '400 p.m.' = 4:00 petang, '$950' = $9.50, 'Israel' = Israfil, '50 ml' = 250 ml) dan terjemahan BM telah mengikut maksud sebenar.",
+ "scope": "Semua baris yang ditanda oleh heuristik scripts/scan_subtitles.py untuk 147 video aktif (40 /special + 107 /video) ? termasuk heuristik sempadan baris (boundary_split), terjemahan bercampur (partial_translation), BM berulang (duplicate_bm), baris pendek belum diterjemah (short_untranslated), hanyutan makna (semantic_drift_run) dan anjakan baris (shift_suspect). Semakan semula 2026-12-30: 2 baris baharu ditanda bagi video #119 i8Vpn_L9X0Q (baris 513 & 878) ? kedua-duanya disemak dan disahkan terjemahan natural (ok).",
  "legend": {
   "drift": "Terjemahan BM maknanya lari jauh / tergeser daripada ayat EN (?? Tinggi)",
   "untranslated": "Ayat belum diterjemah ? teks BM masih dalam Bahasa Inggeris (?? Tinggi)",
@@ -882,6 +882,10 @@
   },
   "w8G2piyhNlY": {
    "161": "ok"
+  },
+  "i8Vpn_L9X0Q": {
+   "513": "ok",
+   "878": "ok"
   }
  },
  "content_alignment_note": "Semakan keselarasan kandungan video <-> sari kata (tempoh video, tempoh/tajuk mirror $mirrorMap, kata kunci tajuk, sari kata sama persis) dijalankan automatik oleh scan_subtitles.py menggunakan scripts/video_meta_cache.json — ia bukan keputusan AI per baris."

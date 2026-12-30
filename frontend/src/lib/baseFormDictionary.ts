@@ -4401,6 +4401,11 @@ export const baseFormDictionary: Record<string, BaseFormInfo> = {
   "witness": { base: "witness", category: "Base Form (V1)", meaning: "menyaksikan" },
   "statement": { base: "state", category: "Noun Form", meaning: "ucapan / pernyataan" },
   "combination": { base: "combine", category: "Noun Form", meaning: "gabungan" },
+  "materialistic": { base: "material", category: "Adjective Form", meaning: "materialistik" },
+  "closeness": { base: "close", category: "Noun Form", meaning: "kedekatan" },
+  "acknowledgement": { base: "acknowledge", category: "Noun Form", meaning: "pengiktirafan" },
+  "justified": { base: "justify", category: "Past Participle (V3)", meaning: "di pihak yang benar" },
+  "hardship": { base: "hard", category: "Noun Form", meaning: "kepayahan" },
 };
 
 /**
