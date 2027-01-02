@@ -61,6 +61,15 @@ function SubscriptionContent() {
   const [verifying, setVerifying] = useState(false);
   const hasVerifiedRef = useRef(false);
 
+  // Buang parameter pulangan pembayaran (billcode / transaction_id / session_id) daripada URL
+  const cleanReturnUrl = () => {
+    try {
+      window.history.replaceState({}, "", "/subscription");
+    } catch {
+      router.replace("/subscription", { scroll: false });
+    }
+  };
+
   const fetchSubscriptionStatus = async () => {
     if (!token) return;
     try {
@@ -104,6 +113,8 @@ function SubscriptionContent() {
     const statusId = searchParams.get("status_id");
     const billcode = searchParams.get("billcode");
     const sessionId = searchParams.get("session_id");
+    const bayarcashTx = searchParams.get("transaction_id");
+    const bayarcashOrder = searchParams.get("order_number");
 
     if (success === "1" && statusId === "1" && billcode) {
       hasVerifiedRef.current = true;
@@ -111,7 +122,7 @@ function SubscriptionContent() {
         setVerifying(true);
         setLoading(true);
         try {
-          const res = await fetch("/api/subscription/toyyibpay/verify-return", {
+          const res = await fetch("/api/subscription/payment/verify-return", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
@@ -127,7 +138,7 @@ function SubscriptionContent() {
           }
           const data = await res.json();
           if (data.activated) {
-            toast(data.message || "Langganan Lifetime berjaya diaktifkan!", "success");
+            toast(data.message || "Langganan berjaya diaktifkan!", "success");
             trackFbEvent("Purchase", { value: 100.0, currency: "MYR" });
           } else {
             toast(data.message || "Pembayaran belum dapat disahkan.", "error");
@@ -137,12 +148,52 @@ function SubscriptionContent() {
         } finally {
           setVerifying(false);
           // Clean URL params to prevent re-triggering
-          router.replace("/subscription", { scroll: false });
+          cleanReturnUrl();
           // Re-fetch subscription status
           await fetchSubscriptionStatus();
         }
       };
       verifyPayment();
+    } else if (bayarcashTx && bayarcashOrder) {
+      hasVerifiedRef.current = true;
+      const verifyBayarcash = async () => {
+        setVerifying(true);
+        setLoading(true);
+        try {
+          const params: Record<string, string> = {};
+          searchParams.forEach((value, key) => {
+            params[key] = value;
+          });
+          const res = await fetch("/api/subscription/payment/verify-return", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Authorization: `Bearer ${token}`,
+              Accept: "application/json",
+            },
+            body: JSON.stringify(params),
+          });
+          if (res.status === 401) {
+            logout();
+            router.push("/login?redirect=/subscription");
+            return;
+          }
+          const data = await res.json();
+          if (data.activated) {
+            toast(data.message || "Langganan berjaya diaktifkan!", "success");
+            trackFbEvent("Purchase", { value: 100.0, currency: "MYR" });
+          } else {
+            toast(data.message || "Pembayaran belum dapat disahkan.", "error");
+          }
+        } catch {
+          toast("Ralat menyambung ke pelayan untuk pengesahan pembayaran.", "error");
+        } finally {
+          setVerifying(false);
+          cleanReturnUrl();
+          await fetchSubscriptionStatus();
+        }
+      };
+      verifyBayarcash();
     } else if (success === "1" && sessionId) {
       hasVerifiedRef.current = true;
       const verifyStripe = async () => {
@@ -174,7 +225,7 @@ function SubscriptionContent() {
           toast("Ralat menyambung ke pelayan untuk pengesahan pembayaran Stripe.", "error");
         } finally {
           setVerifying(false);
-          router.replace("/subscription", { scroll: false });
+          cleanReturnUrl();
           await fetchSubscriptionStatus();
         }
       };
@@ -224,7 +275,7 @@ function SubscriptionContent() {
       <div className="min-h-screen bg-background flex flex-col items-center justify-center gap-3">
         <Loader2 className="w-8 h-8 animate-spin text-primary" />
         <p className="text-muted-foreground text-sm">
-          {verifying ? "Mengesahkan pembayaran ToyyibPay anda..." : "Memproses status langganan..."}
+          {verifying ? "Mengesahkan pembayaran anda..." : "Memproses status langganan..."}
         </p>
         {verifying && (
           <p className="text-xs text-muted-foreground/70">Sila tunggu, jangan tutup halaman ini.</p>

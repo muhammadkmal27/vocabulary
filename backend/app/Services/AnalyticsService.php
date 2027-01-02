@@ -422,7 +422,7 @@ class AnalyticsService
         });
         $activeSubscribers = $activeNowSubs->unique('user_id')->count();
         $activeStripe = $activeNowSubs->where('payment_gateway', 'stripe')->unique('user_id')->count();
-        $activeToyyibpay = $activeNowSubs->where('payment_gateway', 'toyyibpay')->unique('user_id')->count();
+        $activeToyyibpay = $activeNowSubs->whereIn('payment_gateway', ['toyyibpay', 'bayarcash'])->unique('user_id')->count();
 
         $subscriptionCreatedIn = function (Carbon $start, Carbon $end) use ($subscriptions) {
             return $subscriptions->filter(fn ($sub) => $sub->created_at && $sub->created_at->gte($start) && $sub->created_at->lte($end))->count();

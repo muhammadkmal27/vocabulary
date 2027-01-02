@@ -24,7 +24,7 @@ class DashboardController extends Controller
             ->count();
 
         $activeToyyibpay = Subscription::where('stripe_status', 'active')
-            ->where('payment_gateway', 'toyyibpay')
+            ->whereIn('payment_gateway', ['toyyibpay', 'bayarcash'])
             ->count();
 
         // 1. Live Now: Pelawat aktif dalam tempoh 35 saat terakhir (pantas & peka terhadap penutupan pelayar)

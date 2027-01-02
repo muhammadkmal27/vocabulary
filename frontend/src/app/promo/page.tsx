@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -34,7 +34,7 @@ export default function PromoLandingPage() {
   const router = useRouter();
 
   const [plans, setPlans] = useState<PlanRecord[]>([]);
-  const [toyyibpayStatus, setToyyibpayStatus] = useState<any>(null);
+  const [paymentInfo, setPaymentInfo] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [turnstileToken, setTurnstileToken] = useState("");
 
@@ -52,14 +52,14 @@ export default function PromoLandingPage() {
     } catch { /* graceful fallback */ }
   };
 
-  const fetchToyyibpayStatus = async () => {
+  const fetchPaymentInfo = async () => {
     try {
       const headers: Record<string, string> = { Accept: "application/json" };
       if (token) headers.Authorization = `Bearer ${token}`;
-      const res = await fetch("/api/subscription/toyyibpay/status", { cache: "no-store", headers });
+      const res = await fetch("/api/subscription/payment-info", { cache: "no-store", headers });
       if (res.ok) {
         const data = await res.json();
-        setToyyibpayStatus(data);
+        setPaymentInfo(data);
       }
     } catch { /* graceful fallback */ }
   };
@@ -67,7 +67,7 @@ export default function PromoLandingPage() {
   useEffect(() => {
     const init = async () => {
       setLoading(true);
-      await Promise.all([fetchPlans(), fetchToyyibpayStatus()]);
+      await Promise.all([fetchPlans(), fetchPaymentInfo()]);
       setLoading(false);
     };
     init();
@@ -78,9 +78,10 @@ export default function PromoLandingPage() {
       router.push("/login?redirect=/promo");
       return;
     }
+    const promoPrice = parseFloat(String(paymentInfo?.plan?.price_myr ?? 100));
     trackFbEvent("InitiateCheckout", {
-      content_name: isToyyibPay ? "ToyyibPay Lifetime Promo" : plan?.name,
-      value: isToyyibPay ? 100.0 : parseFloat(String(plan?.price_myr ?? 0)),
+      content_name: isToyyibPay ? `${paymentInfo?.gateway_label || "ToyyibPay"} Lifetime Promo` : plan?.name,
+      value: isToyyibPay ? promoPrice : parseFloat(String(plan?.price_myr ?? 0)),
       currency: "MYR"
     });
     setSelectedPlan(plan);
@@ -108,14 +109,18 @@ export default function PromoLandingPage() {
     }
   };
 
-  const handleToyyibPaySubscribe = async () => {
+  const handleGatewaySubscribe = async () => {
     if (!turnstileToken) return;
     try {
-      const res = await fetch("/api/subscription/toyyibpay/create-bill", {
+      const isBayarcash = paymentInfo?.gateway === "bayarcash";
+      const successUrl = isBayarcash
+        ? window.location.origin + "/subscription"
+        : window.location.origin + "/subscription?success=1";
+      const res = await fetch("/api/subscription/payment/create", {
         method: "POST",
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}`, Accept: "application/json" },
         body: JSON.stringify({
-          success_url: window.location.origin + "/subscription?success=1",
+          success_url: successUrl,
           "cf-turnstile-response": turnstileToken
         })
       });
@@ -124,14 +129,14 @@ export default function PromoLandingPage() {
         if (data.url) window.location.href = data.url;
       } else {
         const errData = await res.json();
-        toast(errData.message || "Gagal membuat bil ToyyibPay.", "error");
+        toast(errData.message || "Gagal membuat pembayaran.", "error");
       }
     } catch {
       toast("Ralat menyambung ke pelayan.", "error");
     }
   };
 
-  const isPromoAvailable = toyyibpayStatus?.is_available;
+  const isPromoAvailable = paymentInfo?.is_available;
 
   return (
     <div className="min-h-screen bg-amber-50/30 text-slate-800 selection:bg-red-500/30 font-['Nunito',sans-serif]" style={{ fontFamily: "'Nunito', sans-serif" }}>
@@ -163,7 +168,7 @@ export default function PromoLandingPage() {
       <section className="py-16 md:py-20 px-4 md:px-6 bg-slate-800 text-white rounded-t-[3rem] -mt-8 relative z-20 overflow-hidden">
         <div className="absolute top-0 right-0 w-full h-full opacity-10" style={{ backgroundImage: "radial-gradient(circle at 50% 50%, #fef08a 0%, transparent 60%)" }}></div>
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <h2 className="text-3xl md:text-4xl font-black mb-6">Cuba Demo 15 Saat Kami ⏱️</h2>
+          <h2 className="text-3xl md:text-4xl font-black mb-6">Cuba Demo 15 Saat Kami â±ï¸</h2>
           <p className="text-slate-300 mb-10 md:mb-12 text-lg md:text-xl font-bold">Uji keupayaan ingatan visual dan interaktif anda serta-merta!</p>
           <div className="rotate-[-1deg]">
             <PromoQuizSimulator onUnlockClick={() => handlePlanClick(null, true)} />
@@ -174,9 +179,9 @@ export default function PromoLandingPage() {
       {/* Pricing / Plan Section */}
       <section className="py-16 md:py-20 px-4 md:px-6 bg-amber-50 rounded-t-[3rem] -mt-8 relative z-30" id="pricing">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black mb-6 text-slate-800">Pilihan Pakej Promo 1 Tahun 🎁</h2>
-          {toyyibpayStatus?.plan?.member_limit != null && (
-            <p className="text-red-500 font-black mb-10 md:mb-12 text-lg md:text-xl bg-red-100 inline-block px-4 py-2 md:px-6 md:py-2 rounded-full rotate-2">Terhad untuk {toyyibpayStatus.plan.member_limit} orang terawal sahaja!</p>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black mb-6 text-slate-800">Pilihan Pakej Promo 1 Tahun ðŸŽ</h2>
+          {paymentInfo?.plan?.member_limit != null && (
+            <p className="text-red-500 font-black mb-10 md:mb-12 text-lg md:text-xl bg-red-100 inline-block px-4 py-2 md:px-6 md:py-2 rounded-full rotate-2">Terhad untuk {paymentInfo.plan.member_limit} orang terawal sahaja!</p>
           )}
 
           {loading ? (
@@ -186,14 +191,14 @@ export default function PromoLandingPage() {
           ) : (
             <div className="flex flex-col md:flex-row justify-center items-stretch gap-8 max-w-4xl mx-auto">
               {/* ToyyibPay Lifetime Plan */}
-              {isPromoAvailable && toyyibpayStatus?.plan && (
+              {isPromoAvailable && paymentInfo?.plan && (
                 <div className="max-w-md mx-auto border-8 border-red-500 rounded-[2rem] md:rounded-[3rem] p-6 md:p-10 bg-white shadow-2xl relative overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 w-full" data-purpose="pricing-card">
                   <div className="absolute top-0 right-0 bg-yellow-400 text-slate-900 text-xs md:text-sm font-black px-4 py-1.5 md:px-6 md:py-2 uppercase tracking-widest rounded-bl-2xl md:rounded-bl-3xl">
-                    BEST VALUE 🔥
+                    BEST VALUE ðŸ”¥
                   </div>
-                  <h4 className="text-xl md:text-2xl font-black text-slate-400 mb-4 mt-6 md:mt-4">{toyyibpayStatus.plan.name}</h4>
+                  <h4 className="text-xl md:text-2xl font-black text-slate-400 mb-4 mt-6 md:mt-4">{paymentInfo.plan.name}</h4>
                   <div className="flex justify-center items-baseline gap-1.5 md:gap-2 mb-8 md:mb-10">
-                    <span className="text-5xl md:text-6xl font-black text-slate-800">RM{parseFloat(toyyibpayStatus.plan.price_myr).toFixed(0)}</span>
+                    <span className="text-5xl md:text-6xl font-black text-slate-800">RM{parseFloat(paymentInfo.plan.price_myr).toFixed(0)}</span>
                     <span className="text-slate-400 font-bold text-base md:text-lg">/ Sekali bayar</span>
                   </div>
                   <ul className="text-left space-y-4 md:space-y-5 mb-10 text-slate-700 font-bold text-base md:text-lg bg-slate-50 p-5 md:p-6 rounded-2xl md:rounded-3xl">
@@ -210,8 +215,8 @@ export default function PromoLandingPage() {
                   >
                     MULA BELAJAR SEKARANG
                   </button>
-                  {toyyibpayStatus.quota_remaining != null && (
-                    <p className="mt-6 text-sm text-slate-400 font-bold bg-slate-100 py-2 rounded-full">Tinggal {toyyibpayStatus.quota_remaining} quota sahaja!</p>
+                  {paymentInfo.quota_remaining != null && (
+                    <p className="mt-6 text-sm text-slate-400 font-bold bg-slate-100 py-2 rounded-full">Tinggal {paymentInfo.quota_remaining} quota sahaja!</p>
                   )}
                 </div>
               )}
@@ -258,7 +263,7 @@ export default function PromoLandingPage() {
               </div>
               <span className="font-black text-slate-500 text-base md:text-lg">Vocabulary</span>
             </div>
-            <p className="text-xs md:text-sm font-bold text-slate-400 bg-white px-3 py-1.5 md:px-4 md:py-2 rounded-full inline-block shadow-sm">© {new Date().getFullYear()} Vocabulary. Hak Cipta Terpelihara.</p>
+            <p className="text-xs md:text-sm font-bold text-slate-400 bg-white px-3 py-1.5 md:px-4 md:py-2 rounded-full inline-block shadow-sm">Â© {new Date().getFullYear()} Vocabulary. Hak Cipta Terpelihara.</p>
           </div>
         </div>
       </footer>
@@ -277,7 +282,7 @@ export default function PromoLandingPage() {
           </div>
           <DialogFooter className="sm:justify-center">
             <Button
-              onClick={isToyyibPayPromo ? handleToyyibPaySubscribe : handleStripeSubscribe}
+              onClick={isToyyibPayPromo ? handleGatewaySubscribe : handleStripeSubscribe}
               disabled={!turnstileToken}
               className="w-full sm:w-auto"
             >

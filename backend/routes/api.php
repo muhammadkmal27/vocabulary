@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\LanguageController;
 use App\Http\Controllers\Admin\LevelController;
 use App\Http\Controllers\Admin\PlanController;
+use App\Http\Controllers\Admin\PaymentGatewayController;
 use App\Http\Controllers\Admin\SentenceController;
 use App\Http\Controllers\Admin\TransactionController;
 use App\Http\Controllers\Admin\UserController;
@@ -80,6 +81,7 @@ Route::middleware('throttle:webhook')->group(function () {
 // ToyyibPay Webhook (public, no CSRF) — Rate limited
 Route::middleware('throttle:webhook')->group(function () {
     Route::post('/subscription/toyyibpay/webhook', [App\Http\Controllers\Api\ToyyibPayController::class, 'webhook']);
+    Route::post('/subscription/bayarcash/callback', [App\Http\Controllers\Api\BayarcashController::class, 'callback']);
 });
 
 // Subscription — Payment creation endpoints (strict rate limit)
@@ -88,6 +90,11 @@ Route::middleware(['auth:sanctum', 'throttle:payment-create'])->group(function (
     Route::post('/subscription/stripe/verify-return', [App\Http\Controllers\Api\SubscriptionController::class, 'verifyReturn']);
     Route::post('/subscription/toyyibpay/create-bill', [App\Http\Controllers\Api\ToyyibPayController::class, 'createBill']);
     Route::post('/subscription/toyyibpay/verify-return', [App\Http\Controllers\Api\ToyyibPayController::class, 'verifyReturn']);
+    Route::post('/subscription/bayarcash/create-payment', [App\Http\Controllers\Api\BayarcashController::class, 'createPayment']);
+    Route::post('/subscription/bayarcash/verify-return', [App\Http\Controllers\Api\BayarcashController::class, 'verifyReturn']);
+    // Aliran bersatu mengikut gateway aktif (Admin → Payment Gateway)
+    Route::post('/subscription/payment/create', [App\Http\Controllers\Api\PaymentController::class, 'create']);
+    Route::post('/subscription/payment/verify-return', [App\Http\Controllers\Api\PaymentController::class, 'verifyReturn']);
 });
 
 // Subscription — Management endpoints (moderate rate limit)
@@ -98,6 +105,11 @@ Route::middleware(['auth:sanctum', 'throttle:payment-manage'])->group(function (
 
 // Public ToyyibPay Promo status
 Route::middleware('throttle:60,1')->get('/subscription/toyyibpay/status', [App\Http\Controllers\Api\ToyyibPayController::class, 'status']);
+// Public Bayarcash Promo status
+Route::middleware('throttle:60,1')->get('/subscription/bayarcash/status', [App\Http\Controllers\Api\BayarcashController::class, 'status']);
+
+// Public Payment info — gateway aktif + status promo/kuota (digunakan /promo & /pricing)
+Route::middleware('throttle:60,1')->get('/subscription/payment-info', [App\Http\Controllers\Api\PaymentController::class, 'info']);
 
 Route::middleware('auth:sanctum')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout']);
@@ -140,4 +152,10 @@ Route::middleware(['auth:sanctum', 'admin'])->prefix('admin')->group(function ()
     Route::get('emails/recipients', [EmailBroadcastController::class, 'recipients']);
     Route::post('emails/send', [EmailBroadcastController::class, 'send']);
     Route::get('emails/history', [EmailBroadcastController::class, 'history']);
+
+    // Payment Gateway — tukar gateway aktif (ToyyibPay / Bayarcash / Stripe) & simpan kredential
+    Route::get('payment-gateways', [PaymentGatewayController::class, 'index']);
+    Route::put('payment-gateways/{code}', [PaymentGatewayController::class, 'update']);
+    Route::post('payment-gateways/{code}/activate', [PaymentGatewayController::class, 'activate']);
+    Route::post('payment-gateways/{code}/test', [PaymentGatewayController::class, 'test']);
 });

@@ -78,7 +78,7 @@ class ToyyibPayController extends Controller
         $limit = $plan ? $plan->member_limit : null;
         $unlimited = $limit === null;
 
-        $count = Subscription::where('payment_gateway', 'toyyibpay')
+        $count = Subscription::whereIn('payment_gateway', ['toyyibpay', 'bayarcash'])
             ->where('is_lifetime', true)
             ->where('stripe_status', 'active')
             ->count();

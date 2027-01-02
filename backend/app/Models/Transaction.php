@@ -18,6 +18,7 @@ class Transaction extends Model
         'status',
         'paid_at',
         'payment_gateway',
+        'gateway_reference',
     ];
 
     protected function casts(): array

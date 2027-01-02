@@ -20,6 +20,7 @@ import {
   Video,
   Sparkles,
   Mail,
+  Wallet,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
@@ -32,6 +33,7 @@ const NAV_ITEMS = [
   { href: "/admin/videos", label: "Video YouTube", icon: Video },
   { href: "/admin/special", label: "Video Khas", icon: Sparkles },
   { href: "/admin/plans", label: "Plan Harga", icon: CreditCard },
+  { href: "/admin/payment-gateways", label: "Payment Gateway", icon: Wallet },
   { href: "/admin/coupons", label: "Kupon", icon: Ticket },
   { href: "/admin/users", label: "Pengguna", icon: Users },
   { href: "/admin/emails", label: "Hantar Emel", icon: Mail },

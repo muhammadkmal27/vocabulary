@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -41,7 +41,7 @@ export default function PricingPage() {
   const { toast } = useAlert();
   const router = useRouter();
   const [plans, setPlans] = useState<PlanRecord[]>([]);
-  const [toyyibpayStatus, setToyyibpayStatus] = useState<any>(null);
+  const [paymentInfo, setPaymentInfo] = useState<any>(null);
   const [loading, setLoading] = useState(true);
   const [turnstileToken, setTurnstileToken] = useState("");
   const [couponTurnstileToken, setCouponTurnstileToken] = useState("");
@@ -72,17 +72,17 @@ export default function PricingPage() {
     }
   };
 
-  const fetchToyyibpayStatus = async () => {
+  const fetchPaymentInfo = async () => {
     try {
       const headers: Record<string, string> = { Accept: "application/json" };
       if (token) headers.Authorization = `Bearer ${token}`;
-      const res = await fetch("/api/subscription/toyyibpay/status", {
+      const res = await fetch("/api/subscription/payment-info", {
         cache: "no-store",
         headers,
       });
       if (res.ok) {
         const data = await res.json();
-        setToyyibpayStatus(data);
+        setPaymentInfo(data);
       }
     } catch (err) {
       console.error(err);
@@ -92,7 +92,7 @@ export default function PricingPage() {
   useEffect(() => {
     const init = async () => {
       setLoading(true);
-      await Promise.all([fetchPlans(), fetchToyyibpayStatus()]);
+      await Promise.all([fetchPlans(), fetchPaymentInfo()]);
       setLoading(false);
     };
     init();
@@ -156,7 +156,7 @@ export default function PricingPage() {
     setShowSubscriptionDialog(true);
   };
 
-  const handleToyyibPaySubscribe = async () => {
+  const handleGatewaySubscribe = async () => {
     if (!token) {
       router.push("/login");
       return;
@@ -166,7 +166,11 @@ export default function PricingPage() {
       return;
     }
     try {
-      const res = await fetch("/api/subscription/toyyibpay/create-bill", {
+      const isBayarcash = paymentInfo?.gateway === "bayarcash";
+      const successUrl = isBayarcash
+        ? window.location.origin + "/subscription"
+        : window.location.origin + "/subscription?success=1";
+      const res = await fetch("/api/subscription/payment/create", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -174,7 +178,7 @@ export default function PricingPage() {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          success_url: window.location.origin + "/subscription?success=1",
+          success_url: successUrl,
           "cf-turnstile-response": turnstileToken,
         }),
       });
@@ -185,7 +189,7 @@ export default function PricingPage() {
         }
       } else {
         const errData = await res.json();
-        toast(errData.message || "Gagal membuat bil ToyyibPay.", "error");
+        toast(errData.message || "Gagal membuat pembayaran.", "error");
       }
     } catch {
       toast("Ralat menyambung ke pelayan.", "error");
@@ -232,7 +236,8 @@ export default function PricingPage() {
     }
   };
 
-  const isPromoAvailable = toyyibpayStatus?.is_available;
+  const isPromoAvailable = paymentInfo?.is_available;
+  const promoPaymentLabel = `Pembayaran ${paymentInfo?.gateway_label ?? "ToyyibPay"} (${paymentInfo?.payment_method_label ?? "FPX"})`;
 
   return (
     <div className="min-h-screen bg-background">
@@ -258,7 +263,7 @@ export default function PricingPage() {
           </Badge>
           <h1 className="text-3xl sm:text-4xl font-bold">Pilih Plan Anda</h1>
           <p className="text-muted-foreground max-w-lg mx-auto">
-            Pilih pakej yang sesuai untuk anda — satu bayaran, akses penuh ke semua bahasa dan level.
+            Pilih pakej yang sesuai untuk anda â€” satu bayaran, akses penuh ke semua bahasa dan level.
           </p>
         </div>
 
@@ -270,35 +275,35 @@ export default function PricingPage() {
           <div className={`grid md:grid-cols-${isPromoAvailable ? "2" : "1"} gap-6 max-w-${isPromoAvailable ? "3xl" : "md"} mx-auto`}>
 
             {/* ToyyibPay Lifetime/Promo Plan */}
-            {isPromoAvailable && toyyibpayStatus?.plan && (
+            {isPromoAvailable && paymentInfo?.plan && (
               <Card className="border-warning ring-1 ring-warning relative bg-gradient-to-br from-warning/5 to-background">
                 <CardHeader className="text-center pt-6">
                   <div className="flex justify-center mb-2">
                     <Badge className="bg-warning text-warning-foreground font-semibold flex items-center gap-1">
-                      <Sparkles className="w-3.5 h-3.5 fill-warning-foreground" /> {toyyibpayStatus.plan.duration_months ? "PROMO" : "PROMO LIFETIME"}
+                      <Sparkles className="w-3.5 h-3.5 fill-warning-foreground" /> {paymentInfo.plan.duration_months ? "PROMO" : "PROMO LIFETIME"}
                     </Badge>
                   </div>
-                  <CardTitle>{toyyibpayStatus.plan.name}</CardTitle>
+                  <CardTitle>{paymentInfo.plan.name}</CardTitle>
                   <div className="mt-2">
-                    <span className="text-4xl font-bold">RM{parseFloat(toyyibpayStatus.plan.price_myr).toFixed(0)}</span>
+                    <span className="text-4xl font-bold">RM{parseFloat(paymentInfo.plan.price_myr).toFixed(0)}</span>
                     <span className="text-muted-foreground text-sm">
-                      {toyyibpayStatus.plan.duration_months ? ` / ${toyyibpayStatus.plan.duration_months} bulan` : " /sekali bayar"}
+                      {paymentInfo.plan.duration_months ? ` / ${paymentInfo.plan.duration_months} bulan` : " /sekali bayar"}
                     </span>
                   </div>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-3">
-                    {(toyyibpayStatus.plan.duration_months ? [
-                      `Akses selama ${toyyibpayStatus.plan.duration_months} bulan`,
+                    {(paymentInfo.plan.duration_months ? [
+                      `Akses selama ${paymentInfo.plan.duration_months} bulan`,
                       "Semua bahasa & semua level",
                       "Akses penuh tanpa had",
-                      "Pembayaran ToyyibPay (FPX)",
+                      promoPaymentLabel,
                       "Sokongan VIP priority",
                     ] : [
                       "Guna seumur hidup tanpa bulanan",
                       "Semua bahasa & semua level",
                       "Akses penuh tanpa had",
-                      "Pembayaran ToyyibPay (FPX)",
+                      promoPaymentLabel,
                       "Jimat RM240 setahun!",
                       "Sokongan VIP priority",
                     ]).map((f) => (
@@ -311,7 +316,7 @@ export default function PricingPage() {
                 </CardContent>
                 <CardFooter>
                   <Button className="w-full bg-warning text-black hover:bg-warning/80 font-bold shadow-sm" onClick={handleToyyibPaySubscribeClick}>
-                    Dapatkan {toyyibpayStatus.plan.name}
+                    Dapatkan {paymentInfo.plan.name}
                   </Button>
                 </CardFooter>
               </Card>
@@ -368,7 +373,7 @@ export default function PricingPage() {
             <DialogHeader>
               <DialogTitle className="text-center">Sahkan Langganan</DialogTitle>
               <DialogDescription className="text-center">
-                Sila sahkan anda bukan bot untuk meneruskan dengan {isToyyibPayPromo ? toyyibpayStatus?.plan?.name : selectedPlan?.name}.
+                Sila sahkan anda bukan bot untuk meneruskan dengan {isToyyibPayPromo ? paymentInfo?.plan?.name : selectedPlan?.name}.
               </DialogDescription>
             </DialogHeader>
             <div className="flex justify-center py-4">
@@ -376,7 +381,7 @@ export default function PricingPage() {
             </div>
             <DialogFooter className="sm:justify-center">
               <Button 
-                onClick={isToyyibPayPromo ? handleToyyibPaySubscribe : handleSubscribe}
+                onClick={isToyyibPayPromo ? handleGatewaySubscribe : handleSubscribe}
                 disabled={!turnstileToken}
                 className="w-full sm:w-auto"
               >

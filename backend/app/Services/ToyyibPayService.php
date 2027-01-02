@@ -11,6 +11,19 @@ use Illuminate\Support\Facades\Log;
 
 class ToyyibPayService
 {
+    public function __construct(private PaymentGatewayManager $gateways) {}
+
+    private function cfg(): array
+    {
+        return $this->gateways->configFor('toyyibpay');
+    }
+
+    private function baseUrl(): string
+    {
+        $sandbox = (bool) ($this->cfg()['sandbox'] ?? true);
+        return $sandbox ? 'https://dev.toyyibpay.com/' : 'https://toyyibpay.com/';
+    }
+
     public function createBill(User $user, string $successUrl): string
     {
         $plan = SubscriptionPlan::where('slug', 'lifetime')->first();
@@ -21,7 +34,7 @@ class ToyyibPayService
         // member_limit null (lalai) = tanpa had — tiada sekatan kuota.
         $limit = $plan->member_limit;
         if ($limit !== null) {
-            $count = Subscription::where('payment_gateway', 'toyyibpay')
+            $count = Subscription::whereIn('payment_gateway', ['toyyibpay', 'bayarcash'])
                 ->where('stripe_status', 'active')
                 ->count();
 
@@ -30,7 +43,8 @@ class ToyyibPayService
             }
         }
 
-        $url = config('toyyibpay.url') . 'index.php/api/createBill';
+        $url = $this->baseUrl() . 'index.php/api/createBill';
+        $config = $this->cfg();
         
         // Tukar harga (RM) ke sen untuk ToyyibPay. Contoh: RM1.00 -> 100 sen
         $billAmount = (int) round(floatval($plan->price_myr) * 100);
@@ -42,8 +56,8 @@ class ToyyibPayService
         }
 
         $params = [
-            'userSecretKey' => config('toyyibpay.secret_key'),
-            'categoryCode' => config('toyyibpay.category_code'),
+            'userSecretKey' => $config['secret_key'],
+            'categoryCode' => $config['category_code'],
             'billName' => $plan->name,
             'billDescription' => 'Vocabulary Premium Access - ' . $plan->name,
             'billPriceSetting' => 1,
@@ -67,7 +81,7 @@ class ToyyibPayService
         $data = $response->json();
         
         if (is_array($data) && isset($data[0]['BillCode'])) {
-            return config('toyyibpay.url') . $data[0]['BillCode'];
+            return $this->baseUrl() . $data[0]['BillCode'];
         }
 
         Log::error("ToyyibPay Response Error", ['data' => $data]);
@@ -89,10 +103,10 @@ class ToyyibPayService
                 return;
             }
             
-            $verifyUrl = config('toyyibpay.url') . 'index.php/api/getBillTransactions';
+            $verifyUrl = $this->baseUrl() . 'index.php/api/getBillTransactions';
             $verifyResponse = Http::asForm()->post($verifyUrl, [
                 'billCode' => $billcode,
-                'userSecretKey' => config('toyyibpay.secret_key'),
+                'userSecretKey' => $this->cfg()['secret_key'],
             ]);
             
             if (!$verifyResponse->successful()) {
@@ -141,10 +155,10 @@ class ToyyibPayService
         }
 
         // Verify with ToyyibPay API
-        $verifyUrl = config('toyyibpay.url') . 'index.php/api/getBillTransactions';
+        $verifyUrl = $this->baseUrl() . 'index.php/api/getBillTransactions';
         $verifyResponse = Http::asForm()->post($verifyUrl, [
             'billCode' => $billcode,
-            'userSecretKey' => config('toyyibpay.secret_key'),
+            'userSecretKey' => $this->cfg()['secret_key'],
         ]);
 
         if (!$verifyResponse->successful()) {

@@ -96,8 +96,8 @@ class User extends Authenticatable
             ->first();
 
         if ($activeSub) {
-            if ($activeSub->payment_gateway === 'toyyibpay') {
-                return $activeSub->is_lifetime ? 'Lifetime' : 'ToyyibPay';
+            if (in_array($activeSub->payment_gateway, ['toyyibpay', 'bayarcash'], true)) {
+                return $activeSub->is_lifetime ? 'Lifetime' : ($activeSub->payment_gateway === 'bayarcash' ? 'Bayarcash' : 'ToyyibPay');
             }
             return 'Stripe';
         }

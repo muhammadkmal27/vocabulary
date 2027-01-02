@@ -22,7 +22,7 @@ const FAQS: FAQItem[] = [
   },
   {
     question: "Adakah pembayaran ini selamat?",
-    answer: "Ya, sangat selamat. Kami menggunakan gateway pembayaran Stripe (Standard Antarabangsa) dan ToyyibPay (Standard Tempatan FPX Malaysia) yang disokong oleh enkripsi SSL ketat untuk menjamin keselamatan transaksi anda."
+    answer: "Ya, sangat selamat. Kami menggunakan gateway pembayaran Stripe (Standard Antarabangsa) dan gateway FPX tempatan (ToyyibPay / Bayarcash) yang disokong oleh enkripsi SSL ketat untuk menjamin keselamatan transaksi anda."
   },
   {
     question: "Boleh saya gunakan aplikasi ini di telefon pintar?",
