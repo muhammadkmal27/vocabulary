@@ -32,7 +32,7 @@ class PaymentController extends Controller
      */
     public function info()
     {
-        $code = $this->gateways->activeCode();
+        $code = $this->gateways->enabledPromoCode();
         $plan = SubscriptionPlan::where('slug', 'lifetime')->first();
         $limit = $plan ? $plan->member_limit : null;
         $unlimited = $limit === null;
@@ -42,17 +42,15 @@ class PaymentController extends Controller
             ->where('stripe_status', 'active')
             ->count();
 
-        $promoGateway = in_array($code, ['toyyibpay', 'bayarcash'], true);
-
         return response()->json([
             'gateway' => $code,
-            'gateway_label' => $this->gateways->label($code),
-            'payment_method_label' => $this->gateways->paymentMethodLabel($code),
-            'gateway_configured' => $this->gateways->isConfigured($code),
+            'gateway_label' => $code ? $this->gateways->label($code) : null,
+            'payment_method_label' => $code ? $this->gateways->paymentMethodLabel($code) : null,
+            'gateway_configured' => $code ? $this->gateways->isConfigured($code) : false,
             'quota_used' => $count,
             'quota_remaining' => $unlimited ? null : max(0, $limit - $count),
             'quota_unlimited' => $unlimited,
-            'is_available' => $promoGateway
+            'is_available' => $code !== null
                 && ($unlimited || $count < $limit)
                 && ($plan ? (bool) $plan->is_active : true),
             'plan' => $plan,
@@ -69,9 +67,13 @@ class PaymentController extends Controller
             'cf-turnstile-response' => [app()->environment('testing') ? 'nullable' : 'required', new \App\Rules\Turnstile()],
         ]);
 
-        $gateway = $this->gateways->activeCode();
+        $gateway = $this->gateways->enabledPromoCode();
 
         try {
+            if ($gateway === null) {
+                throw new \Exception('Tiada payment gateway promo diaktifkan. Sila hubungi sokongan.');
+            }
+
             $successUrl = $this->safeSuccessUrl($request->success_url);
 
             if ($gateway === 'toyyibpay') {

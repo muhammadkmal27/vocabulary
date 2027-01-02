@@ -17,17 +17,41 @@ class PaymentGatewayManager
 
     public const GATEWAYS = ['toyyibpay', 'bayarcash', 'stripe'];
 
-    public function activeCode(): string
+    /** Gateway untuk pelan Promo 1 Tahun — saling eksklusif (hanya satu hidup pada satu masa). */
+    public const PROMO_GATEWAYS = ['toyyibpay', 'bayarcash'];
+
+    /**
+     * Gateway promo yang sedang dihidupkan (toggle ON), atau null jika kedua-duanya dimatikan.
+     */
+    public function enabledPromoCode(): ?string
     {
         try {
             $code = PaymentGateway::where('is_active', true)
+                ->whereIn('code', self::PROMO_GATEWAYS)
                 ->orderBy('sort_order')
                 ->value('code');
         } catch (\Throwable $e) {
             $code = null;
         }
 
-        return $code && in_array($code, self::GATEWAYS, true) ? $code : self::DEFAULT_GATEWAY;
+        return $code ?: null;
+    }
+
+    public function isEnabled(string $code): bool
+    {
+        try {
+            return (bool) PaymentGateway::where('code', $code)->value('is_active');
+        } catch (\Throwable $e) {
+            return false;
+        }
+    }
+
+    /**
+     * Gateway promo aktif; jika tiada (kedua-dua OFF), pulangkan null.
+     */
+    public function activeCode(): ?string
+    {
+        return $this->enabledPromoCode();
     }
 
     public function label(string $code): string
@@ -183,6 +207,31 @@ class PaymentGatewayManager
             'toyyibpay' => ['TOYYIBPAY_SECRET_KEY', 'TOYYIBPAY_CATEGORY_CODE', 'TOYYIBPAY_SANDBOX'],
             'bayarcash' => ['BAYARCASH_API_TOKEN', 'BAYARCASH_API_SECRET', 'BAYARCASH_PORTAL_KEY', 'BAYARCASH_SANDBOX', 'BAYARCASH_PAYMENT_CHANNELS'],
             'stripe' => ['STRIPE_SECRET_KEY', 'STRIPE_WEBHOOK_SECRET'],
+            default => [],
+        };
+    }
+
+    /**
+     * Pemboleh ubah .env wajib yang belum dibaca (kosong/tiada) bagi gateway ini.
+     */
+    public function missingEnvVars(string $code): array
+    {
+        $cfg = $this->configFor($code);
+
+        return match ($code) {
+            'toyyibpay' => array_values(array_filter([
+                empty($cfg['secret_key']) ? 'TOYYIBPAY_SECRET_KEY' : null,
+                empty($cfg['category_code']) ? 'TOYYIBPAY_CATEGORY_CODE' : null,
+            ])),
+            'bayarcash' => array_values(array_filter([
+                empty($cfg['api_token']) ? 'BAYARCASH_API_TOKEN' : null,
+                empty($cfg['api_secret']) ? 'BAYARCASH_API_SECRET' : null,
+                empty($cfg['portal_key']) ? 'BAYARCASH_PORTAL_KEY' : null,
+                empty($cfg['payment_channels']) ? 'BAYARCASH_PAYMENT_CHANNELS' : null,
+            ])),
+            'stripe' => array_values(array_filter([
+                empty($cfg['secret_key']) ? 'STRIPE_SECRET_KEY' : null,
+            ])),
             default => [],
         };
     }

@@ -84,7 +84,7 @@ Kredential **tidak perlu** dimasukkan melalui halaman admin — cukup letak dala
    docker exec vocabulary-laravel-prod php artisan config:cache
    docker compose restart laravel-app laravel-worker
    ```
-3. Buka **Admin → Payment Gateway** (`/admin/payment-gateways`). Kad **Bayarcash** akan menunjukkan lencana hijau **"Kredential lengkap (dari .env)"** dan butang **Jadikan Aktif** terus boleh ditekan.
+3. Buka **Admin → Payment Gateway** (`/admin/payment-gateways`). Kad **Bayarcash** akan menunjukkan lencana hijau **"Kredential lengkap (dari .env)"**. Hidupkan **suis ON** di penjuru kad Bayarcash — suis ToyyibPay akan **automatik OFF** (kedua-duanya untuk pelan Promo 1 Tahun yang sama).
 
 Lencana sumber kredential pada kad:
 | Lencana | Maksud |
@@ -101,9 +101,10 @@ Klik **Uji Sambungan** pada kad Bayarcash.
 - Kejayaan: **"Sambungan berjaya! Portal: <nama> · N channel aktif."**
 - Jika gagal: rujuk bahagian [Penyelesaian masalah](#7-penyelesaian-masalah).
 
-### Langkah 7 — Jadikan Bayarcash gateway aktif
-Klik **Jadikan Aktif**. Butang ini aktif apabila kredential lengkap (dari `.env` atau admin).
+### Langkah 7 — Hidupkan Bayarcash (suis ON)
+Hidupkan **suis ON** pada kad Bayarcash. Suis ToyyibPay akan dimatikan automatik kerana kedua-duanya untuk pelan **Promo 1 Tahun** yang sama. Suis **Stripe** (pelan Monthly Premium) berdiri sendiri — boleh ON serentak.
 Selepas itu, halaman `/promo` dan `/pricing` akan memaparkan **"Pembayaran Bayarcash (FPX)"** (atau channel yang dipilih) dan butang beli akan menggunakan Bayarcash.
+Jika gateway dihidupkan tetapi kredential belum dibaca, sistem tetap menukar suis tetapi memaparkan amaran dengan senarai pemboleh ubah `.env` yang belum lengkap.
 
 ### Langkah 8 — (Tiada tetapan tambahan di console diperlukan)
 `callback_url` (`/api/subscription/bayarcash/callback`) dan `return_url` (`/subscription`) dihantar dalam setiap permintaan `payment-intents`, jadi Bayarcash akan memanggil URL tersebut seperti yang diberi. Pastikan sahaja domain boleh dicapai dari internet melalui HTTPS.
@@ -148,7 +149,9 @@ Senarai semak menukar sandbox → production:
 | Endpoint callback | `POST /api/subscription/bayarcash/callback` (server-to-server) |
 | Endpoint return | `GET /subscription?transaction_id=...&order_number=...&checksum=...` |
 | Webhook ToyyibPay (jika tukar balik) | `POST /api/subscription/toyyibpay/webhook` |
-| Tukar balik ke ToyyibPay | Kad ToyyibPay → **Jadikan Aktif** (kredential kekal) |
+| Tukar balik ke ToyyibPay | Kad ToyyibPay → hidupkan **suis ON** (Bayarcash auto OFF; kredential kekal) |
+| Gateway Promo 1 Tahun saling eksklusif | ToyyibPay ↔ Bayarcash — hanya satu boleh ON pada satu masa |
+| Stripe (Monthly Premium) | Suis berasingan — boleh ON serentak dengan gateway promo |
 
 Status promo/kuota boleh disemak melalui `GET /api/subscription/payment-info` (digunakan oleh `/promo` & `/pricing`).
 
@@ -161,7 +164,7 @@ Status promo/kuota boleh disemak melalui `GET /api/subscription/payment-info` (d
 | Uji Sambungan: "Personal Access Token tidak sah atau telah tamat tempoh." | PAT salah atau daripada environment lain (sandbox vs production). Cipta token semula di console yang betul. |
 | Uji Sambungan: "Portal Key tidak dijumpai dalam akaun Bayarcash ini." | Portal Key tidak sepadan dengan akaun token. Salin semula dari menu Portal. |
 | Uji Sambungan: "channel berikut belum diaktifkan pada portal: ..." | Channel belum diaktifkan. Buang tanda channel tersebut atau minta Bayarcash aktifkan. |
-| Butang "Jadikan Aktif" tidak boleh diklik | Kredential belum lengkap. Tetapkan `BAYARCASH_API_TOKEN`, `BAYARCASH_API_SECRET`, `BAYARCASH_PORTAL_KEY` dalam `.env` pelayan lalu jalankan `php artisan config:cache` + restart container (atau isi borang admin). |
+| Suis ON tetapi lencana masih "Belum dikonfigurasi" | Kredential belum dibaca. Tetapkan `BAYARCASH_API_TOKEN`, `BAYARCASH_API_SECRET`, `BAYARCASH_PORTAL_KEY` dalam `.env` pelayan lalu jalankan `php artisan config:cache` + restart container (atau isi borang admin). Amaran toast akan menyenaraikan pemboleh ubah yang belum lengkap. |
 | Kredential sudah ada dalam `.env` tetapi kad masih "Belum dikonfigurasi" | Production menggunakan config cache — jalankan `docker exec vocabulary-laravel-prod php artisan config:cache` kemudian `docker compose restart laravel-app` (`laravel-worker` juga jika mahu). Semak juga ejaan nama pemboleh ubah. |
 | Ralat semasa cipta pembayaran: "Gateway Bayarcash belum dikonfigurasi sepenuhnya." | Medan config masih kosong. Simpan semula kredential. |
 | Callback ditolak (`400 INVALID`) | Checksum tidak sepadan. Pastikan **API Secret Key** yang sama digunakan semasa membuat payment intent dan semasa mengesahkan callback. Jangan tukar secret di tengah aliran. |

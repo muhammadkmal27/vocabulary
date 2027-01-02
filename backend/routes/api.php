@@ -156,6 +156,6 @@ Route::middleware(['auth:sanctum', 'admin'])->prefix('admin')->group(function ()
     // Payment Gateway — tukar gateway aktif (ToyyibPay / Bayarcash / Stripe) & simpan kredential
     Route::get('payment-gateways', [PaymentGatewayController::class, 'index']);
     Route::put('payment-gateways/{code}', [PaymentGatewayController::class, 'update']);
-    Route::post('payment-gateways/{code}/activate', [PaymentGatewayController::class, 'activate']);
+    Route::post('payment-gateways/{code}/toggle', [PaymentGatewayController::class, 'toggle']);
     Route::post('payment-gateways/{code}/test', [PaymentGatewayController::class, 'test']);
 });

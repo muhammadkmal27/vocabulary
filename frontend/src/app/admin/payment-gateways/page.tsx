@@ -34,11 +34,13 @@ interface Gateway {
   name: string;
   description?: string | null;
   is_active: boolean;
+  is_promo?: boolean;
   configured: boolean;
   config_source?: "admin" | "env" | "none";
   source_label?: string;
   env_configured?: boolean;
   env_vars?: string[];
+  missing_env_vars?: string[];
   editable: boolean;
   sandbox: boolean;
   payment_channels: number[];
@@ -52,10 +54,12 @@ interface Gateway {
 }
 
 interface GatewayResponse {
-  active: string;
-  active_label?: string;
+  active: string | null;
+  active_label?: string | null;
+  stripe_enabled?: boolean;
   gateways: Gateway[];
   available_channels: Record<string, string>;
+  config_cached?: boolean;
 }
 
 interface TestResult {
@@ -84,7 +88,7 @@ export default function AdminPaymentGatewaysPage() {
   const [bcChannels, setBcChannels] = useState<number[]>([1]);
 
   const [saving, setSaving] = useState<string | null>(null);
-  const [activating, setActivating] = useState<string | null>(null);
+  const [toggling, setToggling] = useState<string | null>(null);
   const [testing, setTesting] = useState<string | null>(null);
   const [testResults, setTestResults] = useState<Record<string, TestResult>>({});
   const [openForms, setOpenForms] = useState<Record<string, boolean>>({});
@@ -189,22 +193,28 @@ export default function AdminPaymentGatewaysPage() {
     }
   };
 
-  const activateGateway = async (gateway: Gateway) => {
+  const toggleGateway = async (gateway: Gateway, enabled: boolean) => {
     if (!token) return;
-    setActivating(gateway.code);
+    setToggling(gateway.code);
     try {
-      const res = await fetch(`/api/admin/payment-gateways/${gateway.code}/activate`, {
+      const res = await fetch(`/api/admin/payment-gateways/${gateway.code}/toggle`, {
         method: "POST",
         headers: headers(),
+        body: JSON.stringify({ enabled }),
       });
       const json = await res.json();
-      if (!res.ok) throw new Error(json.message || "Gagal menukar payment gateway.");
-      toast(json.message || `${gateway.name} kini gateway aktif.`, "success");
+      if (!res.ok) throw new Error(json.message || "Gagal menukar status payment gateway.");
+      if (json.warning) {
+        toast(json.message || json.warning, "success");
+        toast(json.warning, "error");
+      } else {
+        toast(json.message || `${gateway.name} ${enabled ? "dihidupkan" : "dimatikan"}.`, "success");
+      }
       await fetchGateways();
     } catch (err: any) {
       toast(err.message || "Ralat menyambung ke pelayan.", "error");
     } finally {
-      setActivating(null);
+      setToggling(null);
     }
   };
 
@@ -285,13 +295,19 @@ export default function AdminPaymentGatewaysPage() {
             Payment Gateway
           </h1>
           <p className="text-sm text-muted-foreground mt-1">
-            Pilih gateway yang digunakan untuk pembayaran pelanggan. Hanya satu gateway aktif pada satu masa —
-            tetapan ini terus mengawal aliran pembayaran di halaman <code>/promo</code> dan <code>/pricing</code>.
+            Hidupkan atau matikan gateway dengan suis (ON/OFF). <strong>ToyyibPay &amp; Bayarcash</strong>{" "}
+            (pelan Promo 1 Tahun) saling eksklusif — hidupkan satu, yang satu lagi dimatikan automatik.{" "}
+            <strong>Stripe</strong> (pelan Monthly Premium) boleh hidup serentak.
           </p>
         </div>
-        <Badge variant="secondary" className="text-sm px-3 py-1.5">
-          Aktif: {data.active_label || data.active}
-        </Badge>
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="secondary" className="text-sm px-3 py-1.5">
+            Promo 1 Tahun: {data.active_label || "Tiada gateway aktif"}
+          </Badge>
+          <Badge variant="secondary" className="text-sm px-3 py-1.5">
+            Monthly (Stripe): {data.stripe_enabled ? "Hidup" : "Mati"}
+          </Badge>
+        </div>
       </div>
 
       <div className="grid gap-6 xl:grid-cols-3">
@@ -313,15 +329,34 @@ export default function AdminPaymentGatewaysPage() {
                       <CardDescription className="text-xs">{gateway.description}</CardDescription>
                     </div>
                   </div>
-                  {gateway.is_active ? (
-                    <Badge className="bg-success/20 text-success border-success/30 shrink-0">Aktif</Badge>
-                  ) : (
-                    <Badge variant="secondary" className="shrink-0">
-                      Tidak Aktif
-                    </Badge>
-                  )}
+                  <div className="flex flex-col items-end gap-1 shrink-0">
+                    <div className="flex items-center gap-2">
+                      {toggling === gateway.code && (
+                        <Loader2 className="w-4 h-4 animate-spin text-muted-foreground" />
+                      )}
+                      <Switch
+                        id={`toggle-${gateway.code}`}
+                        checked={gateway.is_active}
+                        disabled={toggling === gateway.code}
+                        onCheckedChange={(checked) => toggleGateway(gateway, checked)}
+                        aria-label={`Hidupkan atau matikan ${gateway.name}`}
+                      />
+                    </div>
+                    <span
+                      className={`text-[11px] font-semibold ${
+                        gateway.is_active ? "text-success" : "text-muted-foreground"
+                      }`}
+                    >
+                      {gateway.is_active ? "HIDUP" : "MATI"}
+                    </span>
+                  </div>
                 </div>
                 <div className="flex flex-wrap items-center gap-2 pt-2">
+                  {gateway.is_promo ? (
+                    <Badge variant="outline">Pelan Promo 1 Tahun</Badge>
+                  ) : gateway.code === "stripe" ? (
+                    <Badge variant="outline">Pelan Monthly Premium</Badge>
+                  ) : null}
                   {gateway.configured ? (
                     <Badge variant="outline" className="text-success border-success/40 gap-1">
                       <CheckCircle2 className="w-3 h-3" />
@@ -338,6 +373,11 @@ export default function AdminPaymentGatewaysPage() {
                     <Badge variant="outline">{gateway.sandbox ? "Sandbox" : "Production"}</Badge>
                   )}
                 </div>
+                {!gateway.configured && (gateway.missing_env_vars?.length ?? 0) > 0 && (
+                  <p className="text-xs text-destructive break-words">
+                    Belum dibaca: <span className="font-mono">{gateway.missing_env_vars!.join(", ")}</span>
+                  </p>
+                )}
               </CardHeader>
 
               <CardContent className="space-y-4">
@@ -347,10 +387,15 @@ export default function AdminPaymentGatewaysPage() {
                       Kredential diutamakan dari fail <code>.env</code> pelayan
                     </p>
                     <p className="text-muted-foreground">
-                      Tetapkan dalam <code>.env</code> di pelayan, kemudian jalankan{" "}
-                      <code>php artisan config:cache</code> (atau restart container), dan tekan{" "}
-                      &ldquo;Jadikan Aktif&rdquo; — borang di bawah tidak perlu diisi.
+                      Tetapkan dalam <code>.env</code> di pelayan (<code>/root/vocabulary/.env</code>), kemudian
+                      muat semula container &amp; cache config, dan hidupkan suis ON di penjuru kad — borang di
+                      bawah tidak perlu diisi.
                     </p>
+                    <pre className="whitespace-pre-wrap break-words rounded bg-background border border-border px-2 py-1 font-mono text-[11px]">
+                      {`cd /root/vocabulary
+docker compose up -d
+docker exec vocabulary-laravel-prod php artisan config:cache`}
+                    </pre>
                     <pre className="whitespace-pre-wrap break-words rounded bg-background border border-border px-2 py-1 font-mono text-[11px]">
                       {(gateway.env_vars || []).join("\n")}
                     </pre>
@@ -361,6 +406,12 @@ export default function AdminPaymentGatewaysPage() {
                     ) : gateway.config_source === "admin" ? (
                       <p className="text-muted-foreground">
                         Nilai melalui Admin sedang mengatasi nilai .env.
+                      </p>
+                    ) : data.config_cached ? (
+                      <p className="text-warning">
+                        Cache config sedang aktif — selepas ubah .env, wajib jalankan{" "}
+                        <code>docker compose up -d</code> (recreate container) dan{" "}
+                        <code>php artisan config:cache</code> semula.
                       </p>
                     ) : null}
                   </div>
@@ -542,29 +593,6 @@ export default function AdminPaymentGatewaysPage() {
               </CardContent>
 
               <CardFooter className="flex flex-col gap-2">
-                {gateway.is_active ? (
-                  <Button className="w-full" disabled>
-                    <CheckCircle2 className="w-4 h-4 mr-2" /> Sedang Digunakan
-                  </Button>
-                ) : (
-                  <Button
-                    className="w-full"
-                    onClick={() => activateGateway(gateway)}
-                    disabled={activating === gateway.code || !gateway.configured}
-                    title={
-                      !gateway.configured
-                        ? "Tetapkan kredential dalam .env pelayan (atau melalui borang admin) dahulu"
-                        : undefined
-                    }
-                  >
-                    {activating === gateway.code ? (
-                      <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                    ) : (
-                      <Zap className="w-4 h-4 mr-2" />
-                    )}
-                    Jadikan Aktif
-                  </Button>
-                )}
                 <div className="flex w-full gap-2">
                   {gateway.editable && isFormOpen(gateway) && (
                     <Button
@@ -601,11 +629,20 @@ export default function AdminPaymentGatewaysPage() {
         })}
       </div>
 
-      <div className="text-xs text-muted-foreground rounded-lg border border-border bg-card p-4">
-        <strong>Nota:</strong> Menukar gateway aktif tidak memadam langganan atau transaksi lama. Langganan sedia
-        ada kekal aktif; pembayaran baharu akan menggunakan gateway yang dipilih. Callback/webhook setiap gateway:
-        <code className="ml-1">/api/subscription/toyyibpay/webhook</code> dan
-        <code className="ml-1">/api/subscription/bayarcash/callback</code>.
+      <div className="text-xs text-muted-foreground rounded-lg border border-border bg-card p-4 space-y-1.5">
+        <p>
+          <strong>Nota:</strong> Menukar gateway tidak memadam langganan atau transaksi lama. Langganan sedia ada
+          kekal aktif; pembayaran baharu akan menggunakan gateway yang dihidupkan.
+        </p>
+        <p>
+          <strong>Promo 1 Tahun (ToyyibPay ↔ Bayarcash):</strong> suis saling eksklusif — hanya satu hidup pada
+          satu masa. <strong>Monthly Premium (Stripe):</strong> suis bebas — boleh hidup serentak dengan gateway
+          promo.
+        </p>
+        <p>
+          Callback/webhook gateway: <code>/api/subscription/toyyibpay/webhook</code> dan{" "}
+          <code>/api/subscription/bayarcash/callback</code>.
+        </p>
       </div>
     </div>
   );

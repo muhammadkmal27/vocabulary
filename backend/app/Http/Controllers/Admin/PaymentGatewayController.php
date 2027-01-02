@@ -18,16 +18,18 @@ class PaymentGatewayController extends Controller
 
     public function index()
     {
-        $active = $this->gateways->activeCode();
+        $promoActive = $this->gateways->enabledPromoCode();
         $items = PaymentGateway::orderBy('sort_order')->get()
-            ->map(fn (PaymentGateway $g) => $this->present($g, $active))
+            ->map(fn (PaymentGateway $g) => $this->present($g))
             ->values();
 
         return response()->json([
-            'active' => $active,
-            'active_label' => $this->gateways->label($active),
+            'active' => $promoActive,
+            'active_label' => $promoActive ? $this->gateways->label($promoActive) : null,
+            'stripe_enabled' => $this->gateways->isEnabled('stripe'),
             'gateways' => $items,
             'available_channels' => config('bayarcash.channels', []),
+            'config_cached' => app()->configurationIsCached(),
         ]);
     }
 
@@ -89,33 +91,66 @@ class PaymentGatewayController extends Controller
 
         return response()->json([
             'message' => "Konfigurasi {$gateway->name} telah disimpan.",
-            'gateway' => $this->present($gateway->fresh(), $this->gateways->activeCode()),
+            'gateway' => $this->present($gateway->fresh()),
         ]);
     }
 
     /**
-     * Tukar gateway pembayaran aktif (hanya satu aktif pada satu masa).
+     * Hidupkan / matikan gateway (toggle ON/OFF).
+     *
+     * - ToyyibPay & Bayarcash (Promo 1 Tahun): saling eksklusif — menghidupkan satu
+     *   akan mematikan yang satu lagi secara automatik.
+     * - Stripe (Monthly Premium): bebas, boleh hidup serentak dengan gateway promo.
      */
-    public function activate(string $code)
+    public function toggle(Request $request, string $code)
     {
         $gateway = PaymentGateway::where('code', $code)->firstOrFail();
+        // Terima flag dari body JSON atau query string (cth ?enabled=1).
+        $enabled = $request->boolean('enabled', !$gateway->is_active);
 
-        if (!$this->gateways->isConfigured($code)) {
-            $envVars = implode(', ', $this->gateways->envVarNames($code));
-            return response()->json([
-                'message' => "Gateway {$gateway->name} belum dikonfigurasi. Tetapkan kredential dalam .env pelayan ({$envVars}) atau isi di kad {$gateway->name}.",
-            ], 422);
-        }
+        $isPromo = in_array($code, PaymentGatewayManager::PROMO_GATEWAYS, true);
 
-        DB::transaction(function () use ($gateway) {
-            PaymentGateway::where('id', '!=', $gateway->id)->update(['is_active' => false]);
-            $gateway->update(['is_active' => true]);
+        DB::transaction(function () use ($gateway, $enabled, $isPromo, $code) {
+            if ($enabled && $isPromo) {
+                // Hidupkan gateway promo → matikan gateway promo yang lain.
+                PaymentGateway::where('code', '!=', $code)
+                    ->whereIn('code', PaymentGatewayManager::PROMO_GATEWAYS)
+                    ->update(['is_active' => false]);
+            }
+            $gateway->update(['is_active' => $enabled]);
         });
 
+        $warning = null;
+        if ($enabled && !$this->gateways->isConfigured($code)) {
+            $missing = $this->gateways->missingEnvVars($code);
+            $list = $missing ? implode(', ', $missing) : implode(', ', $this->gateways->envVarNames($code));
+            $warning = "{$gateway->name} dihidupkan, tetapi kredential belum lengkap — pemboleh ubah belum dibaca: {$list}. "
+                . (app()->configurationIsCached()
+                    ? 'Jika sudah ditambah dalam .env pelayan, jalankan: docker compose up -d && docker exec vocabulary-laravel-prod php artisan config:cache'
+                    : 'Tambah dalam .env pelayan atau isi borang admin.');
+        }
+
+        $promoActive = $this->gateways->enabledPromoCode();
+        $message = $enabled
+            ? ($isPromo
+                ? "{$gateway->name} dihidupkan (ToyyibPay/Bayarcash saling eksklusif — gateway promo lain dimatikan)."
+                : "{$gateway->name} dihidupkan (boleh serentak dengan gateway Promo 1 Tahun).")
+            : "{$gateway->name} dimatikan.";
+
+        if (!$enabled && $isPromo && $promoActive === null) {
+            $message .= ' Perhatian: tiada gateway promo yang hidup — pelan Promo 1 Tahun tidak akan dipaparkan.';
+        }
+
         return response()->json([
-            'message' => "{$gateway->name} kini menjadi payment gateway aktif.",
-            'active' => $gateway->code,
-            'active_label' => $gateway->name,
+            'message' => $message,
+            'enabled' => $enabled,
+            'warning' => $warning,
+            'missing_env_vars' => $enabled && !$this->gateways->isConfigured($code)
+                ? $this->gateways->missingEnvVars($code)
+                : [],
+            'active' => $promoActive,
+            'active_label' => $promoActive ? $this->gateways->label($promoActive) : null,
+            'stripe_enabled' => $this->gateways->isEnabled('stripe'),
         ]);
     }
 
@@ -127,6 +162,16 @@ class PaymentGatewayController extends Controller
         $gateway = PaymentGateway::where('code', $code)->firstOrFail();
 
         if ($code === 'bayarcash') {
+            if (!$this->gateways->isConfigured('bayarcash')) {
+                $missing = implode(', ', $this->gateways->missingEnvVars('bayarcash'));
+                return response()->json([
+                    'ok' => false,
+                    'message' => "Kredential Bayarcash belum lengkap — pemboleh ubah belum dibaca: {$missing}. "
+                        . (app()->configurationIsCached()
+                            ? 'Jika sudah ditambah dalam .env pelayan, jalankan: docker compose up -d && docker exec vocabulary-laravel-prod php artisan config:cache'
+                            : 'Tambah dalam .env pelayan atau isi borang admin.'),
+                ]);
+            }
             $result = $this->bayarcash->testConnection();
             return response()->json([
                 'ok' => (bool) ($result['ok'] ?? false),
@@ -139,11 +184,12 @@ class PaymentGatewayController extends Controller
             $cfg = $this->gateways->configFor('toyyibpay');
             $mode = !empty($cfg['sandbox']) ? 'Sandbox (dev.toyyibpay.com)' : 'Production (toyyibpay.com)';
             $source = $this->sourceLabel('toyyibpay');
+            $missing = implode(', ', $this->gateways->missingEnvVars('toyyibpay'));
             return response()->json([
                 'ok' => $configured,
                 'message' => $configured
                     ? "Kredential ToyyibPay lengkap ({$source}) · Mod: {$mode}. (Ujian API langsung tidak disokong oleh ToyyibPay.)"
-                    : 'Kredential ToyyibPay belum lengkap — tetapkan TOYYIBPAY_SECRET_KEY & TOYYIBPAY_CATEGORY_CODE dalam .env pelayan.',
+                    : "Kredential ToyyibPay belum lengkap — pemboleh ubah belum dibaca: {$missing}.",
             ]);
         }
 
@@ -165,7 +211,7 @@ class PaymentGatewayController extends Controller
         };
     }
 
-    private function present(PaymentGateway $gateway, string $active): array
+    private function present(PaymentGateway $gateway): array
     {
         $cfg = $this->gateways->configFor($gateway->code);
         $source = $this->gateways->configSource($gateway->code);
@@ -175,8 +221,10 @@ class PaymentGatewayController extends Controller
             'code' => $gateway->code,
             'name' => $gateway->name,
             'description' => $gateway->description,
-            'is_active' => $gateway->code === $active,
+            'is_active' => (bool) $gateway->is_active,
+            'is_promo' => in_array($gateway->code, PaymentGatewayManager::PROMO_GATEWAYS, true),
             'configured' => $this->gateways->isConfigured($gateway->code),
+            'missing_env_vars' => $this->gateways->missingEnvVars($gateway->code),
             'config_source' => $source,
             'source_label' => $this->sourceLabel($gateway->code),
             'env_configured' => $this->gateways->isEnvConfigured($gateway->code),
