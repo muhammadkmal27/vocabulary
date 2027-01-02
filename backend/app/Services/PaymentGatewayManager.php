@@ -49,29 +49,26 @@ class PaymentGatewayManager
     }
 
     /**
-     * Konfigurasi berkesan bagi gateway: nilai DB (jika ada) mengatasi nilai .env.
+     * Kredential lalai daripada fail .env pelayan (config/…php).
      */
-    public function configFor(string $code): array
+    public function envConfigFor(string $code): array
     {
-        $saved = $this->row($code)?->config ?? [];
-
         if ($code === 'toyyibpay') {
             return [
-                'secret_key' => $saved['secret_key'] ?? config('toyyibpay.secret_key'),
-                'category_code' => $saved['category_code'] ?? config('toyyibpay.category_code'),
-                'sandbox' => $saved['sandbox'] ?? (bool) config('toyyibpay.sandbox', true),
+                'secret_key' => config('toyyibpay.secret_key'),
+                'category_code' => config('toyyibpay.category_code'),
+                'sandbox' => (bool) config('toyyibpay.sandbox', true),
             ];
         }
 
         if ($code === 'bayarcash') {
-            $channels = $saved['payment_channels'] ?? config('bayarcash.payment_channels', [1]);
-            $channels = array_values(array_filter(array_map('intval', (array) $channels)));
+            $channels = array_values(array_filter(array_map('intval', (array) config('bayarcash.payment_channels', [1]))));
 
             return [
-                'api_token' => $saved['api_token'] ?? config('bayarcash.api_token'),
-                'api_secret' => $saved['api_secret'] ?? config('bayarcash.api_secret'),
-                'portal_key' => $saved['portal_key'] ?? config('bayarcash.portal_key'),
-                'sandbox' => $saved['sandbox'] ?? (bool) config('bayarcash.sandbox', true),
+                'api_token' => config('bayarcash.api_token'),
+                'api_secret' => config('bayarcash.api_secret'),
+                'portal_key' => config('bayarcash.portal_key'),
+                'sandbox' => (bool) config('bayarcash.sandbox', true),
                 'payment_channels' => $channels ?: [1],
             ];
         }
@@ -87,10 +84,70 @@ class PaymentGatewayManager
         return [];
     }
 
+    /**
+     * Konfigurasi berkesan bagi gateway: nilai .env pelayan menjadi asas,
+     * nilai yang disimpan melalui Admin → Payment Gateway (jika ada) mengatasinya.
+     */
+    public function configFor(string $code): array
+    {
+        $env = $this->envConfigFor($code);
+        $saved = $this->row($code)?->config ?? [];
+        if (!is_array($saved)) {
+            $saved = [];
+        }
+
+        if ($code === 'toyyibpay' || $code === 'stripe') {
+            return array_merge($env, array_filter($saved, fn ($v) => $v !== null && $v !== ''));
+        }
+
+        if ($code === 'bayarcash') {
+            $merged = $env;
+            foreach (['api_token', 'api_secret', 'portal_key'] as $key) {
+                if (!empty($saved[$key])) {
+                    $merged[$key] = $saved[$key];
+                }
+            }
+            if (array_key_exists('sandbox', $saved)) {
+                $merged['sandbox'] = (bool) $saved['sandbox'];
+            }
+            if (!empty($saved['payment_channels'])) {
+                $merged['payment_channels'] = array_values(array_filter(array_map('intval', (array) $saved['payment_channels'])));
+            }
+
+            return $merged;
+        }
+
+        return [];
+    }
+
     public function isConfigured(string $code): bool
     {
-        $cfg = $this->configFor($code);
+        return $this->isConfigComplete($code, $this->configFor($code));
+    }
 
+    public function isEnvConfigured(string $code): bool
+    {
+        return $this->isConfigComplete($code, $this->envConfigFor($code));
+    }
+
+    public function isAdminConfigured(string $code): bool
+    {
+        $saved = $this->row($code)?->config ?? [];
+        if (!is_array($saved) || $saved === []) {
+            return false;
+        }
+
+        // Kira 'admin' hanya jika ada kredential sebenar yang disimpan melalui borang
+        // (bukan sekadar toggle sandbox/channel).
+        return match ($code) {
+            'toyyibpay' => !empty($saved['secret_key']) || !empty($saved['category_code']),
+            'bayarcash' => !empty($saved['api_token']) || !empty($saved['api_secret']) || !empty($saved['portal_key']),
+            default => false,
+        };
+    }
+
+    private function isConfigComplete(string $code, array $cfg): bool
+    {
         return match ($code) {
             'toyyibpay' => !empty($cfg['secret_key']) && !empty($cfg['category_code']),
             'bayarcash' => !empty($cfg['api_token'])
@@ -99,6 +156,34 @@ class PaymentGatewayManager
                 && !empty($cfg['payment_channels']),
             'stripe' => !empty($cfg['secret_key']),
             default => false,
+        };
+    }
+
+    /**
+     * Sumber kredential berkesan: 'admin' (diisi di halaman admin), 'env' (.env pelayan), atau 'none'.
+     */
+    public function configSource(string $code): string
+    {
+        if ($this->isAdminConfigured($code)) {
+            return 'admin';
+        }
+        if ($this->isEnvConfigured($code)) {
+            return 'env';
+        }
+
+        return 'none';
+    }
+
+    /**
+     * Nama pemboleh ubah .env yang dibaca bagi gateway ini.
+     */
+    public function envVarNames(string $code): array
+    {
+        return match ($code) {
+            'toyyibpay' => ['TOYYIBPAY_SECRET_KEY', 'TOYYIBPAY_CATEGORY_CODE', 'TOYYIBPAY_SANDBOX'],
+            'bayarcash' => ['BAYARCASH_API_TOKEN', 'BAYARCASH_API_SECRET', 'BAYARCASH_PORTAL_KEY', 'BAYARCASH_SANDBOX', 'BAYARCASH_PAYMENT_CHANNELS'],
+            'stripe' => ['STRIPE_SECRET_KEY', 'STRIPE_WEBHOOK_SECRET'],
+            default => [],
         };
     }
 

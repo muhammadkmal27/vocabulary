@@ -35,6 +35,10 @@ interface Gateway {
   description?: string | null;
   is_active: boolean;
   configured: boolean;
+  config_source?: "admin" | "env" | "none";
+  source_label?: string;
+  env_configured?: boolean;
+  env_vars?: string[];
   editable: boolean;
   sandbox: boolean;
   payment_channels: number[];
@@ -83,6 +87,7 @@ export default function AdminPaymentGatewaysPage() {
   const [activating, setActivating] = useState<string | null>(null);
   const [testing, setTesting] = useState<string | null>(null);
   const [testResults, setTestResults] = useState<Record<string, TestResult>>({});
+  const [openForms, setOpenForms] = useState<Record<string, boolean>>({});
 
   const headers = () => ({
     Authorization: `Bearer ${token}`,
@@ -239,6 +244,16 @@ export default function AdminPaymentGatewaysPage() {
     return <ShieldCheck className="w-5 h-5" />;
   };
 
+  const isFormOpen = (gateway: Gateway) => {
+    if (gateway.code in openForms) return openForms[gateway.code];
+    // Borang admin disembunyikan secara lalai bila kredential sudah ada dalam .env pelayan.
+    return gateway.config_source !== "env";
+  };
+
+  const toggleForm = (code: string, current: boolean) => {
+    setOpenForms((prev) => ({ ...prev, [code]: !current }));
+  };
+
   if (loading) {
     return (
       <div className="p-6 flex justify-center items-center min-h-[40vh]">
@@ -309,7 +324,10 @@ export default function AdminPaymentGatewaysPage() {
                 <div className="flex flex-wrap items-center gap-2 pt-2">
                   {gateway.configured ? (
                     <Badge variant="outline" className="text-success border-success/40 gap-1">
-                      <CheckCircle2 className="w-3 h-3" /> Kredential lengkap
+                      <CheckCircle2 className="w-3 h-3" />
+                      {gateway.config_source === "env"
+                        ? "Kredential lengkap (dari .env)"
+                        : "Kredential lengkap (melalui Admin)"}
                     </Badge>
                   ) : (
                     <Badge variant="outline" className="text-destructive border-destructive/40 gap-1">
@@ -323,6 +341,41 @@ export default function AdminPaymentGatewaysPage() {
               </CardHeader>
 
               <CardContent className="space-y-4">
+                {gateway.editable && (
+                  <div className="rounded-lg border border-border bg-muted/40 p-3 text-xs space-y-2">
+                    <p className="font-medium text-foreground">
+                      Kredential diutamakan dari fail <code>.env</code> pelayan
+                    </p>
+                    <p className="text-muted-foreground">
+                      Tetapkan dalam <code>.env</code> di pelayan, kemudian jalankan{" "}
+                      <code>php artisan config:cache</code> (atau restart container), dan tekan{" "}
+                      &ldquo;Jadikan Aktif&rdquo; — borang di bawah tidak perlu diisi.
+                    </p>
+                    <pre className="whitespace-pre-wrap break-words rounded bg-background border border-border px-2 py-1 font-mono text-[11px]">
+                      {(gateway.env_vars || []).join("\n")}
+                    </pre>
+                    {gateway.config_source === "env" ? (
+                      <p className="text-success">
+                        Kredential sudah dibaca dari .env pelayan — tiada perlu isi apa-apa di sini.
+                      </p>
+                    ) : gateway.config_source === "admin" ? (
+                      <p className="text-muted-foreground">
+                        Nilai melalui Admin sedang mengatasi nilai .env.
+                      </p>
+                    ) : null}
+                  </div>
+                )}
+
+                {gateway.code === "stripe" && (
+                  <p className="text-sm text-muted-foreground">
+                    Kredential Stripe ditetapkan melalui fail <code>.env</code> pelayan
+                    (<code>STRIPE_SECRET_KEY</code>, <code>STRIPE_WEBHOOK_SECRET</code>). Stripe digunakan
+                    untuk pelan langganan bulanan.
+                  </p>
+                )}
+
+                {gateway.editable && isFormOpen(gateway) && (
+                  <>
                 {gateway.code === "toyyibpay" && (
                   <>
                     <div className="space-y-1.5">
@@ -453,13 +506,21 @@ export default function AdminPaymentGatewaysPage() {
                     </p>
                   </>
                 )}
+                  </>
+                )}
 
-                {gateway.code === "stripe" && (
-                  <p className="text-sm text-muted-foreground">
-                    Kredential Stripe ditetapkan melalui fail <code>.env</code> pelayan
-                    (<code>STRIPE_SECRET_KEY</code>, <code>STRIPE_WEBHOOK_SECRET</code>). Stripe digunakan
-                    untuk pelan langganan bulanan.
-                  </p>
+                {gateway.editable && (
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="sm"
+                    className="w-full justify-center text-xs"
+                    onClick={() => toggleForm(gateway.code, isFormOpen(gateway))}
+                  >
+                    {isFormOpen(gateway)
+                      ? "Sembunyikan borang kredential admin"
+                      : "Kemas kini kredential melalui admin (pilihan)"}
+                  </Button>
                 )}
 
                 {testResult && (
@@ -490,7 +551,11 @@ export default function AdminPaymentGatewaysPage() {
                     className="w-full"
                     onClick={() => activateGateway(gateway)}
                     disabled={activating === gateway.code || !gateway.configured}
-                    title={!gateway.configured ? "Lengkapkan kredential dahulu" : undefined}
+                    title={
+                      !gateway.configured
+                        ? "Tetapkan kredential dalam .env pelayan (atau melalui borang admin) dahulu"
+                        : undefined
+                    }
                   >
                     {activating === gateway.code ? (
                       <Loader2 className="w-4 h-4 mr-2 animate-spin" />
@@ -501,7 +566,7 @@ export default function AdminPaymentGatewaysPage() {
                   </Button>
                 )}
                 <div className="flex w-full gap-2">
-                  {gateway.editable && (
+                  {gateway.editable && isFormOpen(gateway) && (
                     <Button
                       variant="outline"
                       className="flex-1"

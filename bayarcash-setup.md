@@ -66,37 +66,43 @@ Pergi ke halaman Profile → salin **API Secret Key**. Kunci ini digunakan untuk
 ### Langkah 4 — Salin Portal Key
 Pergi ke menu Portal → buka portal yang digunakan untuk mengutip bayaran → salin `portal_key` (contoh format: `8071f96930373cfdec73c0fda23dcc75`).
 
-### Langkah 5 — Isi dalam Admin → Payment Gateway
-1. Log masuk sebagai **admin** ke aplikasi.
-2. Buka **Admin → Payment Gateway** (`/admin/payment-gateways`).
-3. Pada kad **Bayarcash**:
-   - **Personal Access Token (PAT)**: tampal token production.
-   - **API Secret Key**: tampal secret key production.
-   - **Portal Key**: tampal portal key production.
-   - **Mod Sandbox**: **MATIKAN** (OFF) — ini yang menukar daripada `api.console.bayarcash-sandbox.com/v3` kepada `api.console.bayar.cash/v3`.
-   - **Channel Pembayaran**: tandakan **FPX (1)** (atau channel lain yang telah diaktifkan pada portal).
-4. Klik **Simpan**.
+### Langkah 5 — Tetapkan kredential dalam `.env` pelayan (disyorkan)
+Kredential **tidak perlu** dimasukkan melalui halaman admin — cukup letak dalam `.env` pelayan (fail `.env` yang sama digunakan untuk `DB_*`, `STRIPE_*`, `TOYYIBPAY_*`).
 
-> Kredential disimpan dalam lajur `payment_gateways.config` yang **disulitkan** (`encrypted:array`) menggunakan `APP_KEY` pelayan. Medan kosong mengekalkan nilai lama; nilai dipaparkan bertopeng (`eyJ0••••••Djfo`).
+1. Edit `.env` di pelayan (folder `docker-compose` production, `/root/vocabulary/.env`), tambah:
+   ```dotenv
+   BAYARCASH_API_TOKEN=eyJ...
+   BAYARCASH_API_SECRET=...
+   BAYARCASH_PORTAL_KEY=...
+   BAYARCASH_SANDBOX=false
+   BAYARCASH_PAYMENT_CHANNELS=1
+   ```
+   (Semua channel yang disokong: `1`=FPX, `5`=DuitNow Online Banking/Wallets, `6`=DuitNow QR, `12`=Kad, `16`=Touch 'n Go, `17`=Boost, `18`=GrabPay, `21`=ShopeePay — pisahkan dengan koma, cth `BAYARCASH_PAYMENT_CHANNELS=1,5`.)
+2. Muat semula konfigurasi Laravel (wajib selepas ubah `.env` kerana production menggunakan config cache):
+   ```bash
+   cd /root/vocabulary
+   docker exec vocabulary-laravel-prod php artisan config:cache
+   docker compose restart laravel-app laravel-worker
+   ```
+3. Buka **Admin → Payment Gateway** (`/admin/payment-gateways`). Kad **Bayarcash** akan menunjukkan lencana hijau **"Kredential lengkap (dari .env)"** dan butang **Jadikan Aktif** terus boleh ditekan.
 
-Alternatif tanpa UI (jika admin belum bersedia), tetapkan dalam `.env` pelayan:
-```dotenv
-BAYARCASH_API_TOKEN=eyJ...
-BAYARCASH_API_SECRET=...
-BAYARCASH_PORTAL_KEY=...
-BAYARCASH_SANDBOX=false
-BAYARCASH_PAYMENT_CHANNELS=1
-```
-Nilai yang disimpan di Admin → Payment Gateway mengatasi nilai `.env`.
+Lencana sumber kredential pada kad:
+| Lencana | Maksud |
+|---|---|
+| **Kredential lengkap (dari .env)** | Kredential dibaca daripada `.env` pelayan (tiada apa perlu diisi di admin) |
+| **Kredential lengkap (melalui Admin)** | Kredential diisi melalui borang Admin → Payment Gateway |
+| **Belum dikonfigurasi** | Kunci `.env` belum ditetapkan (atau `config:cache` belum dijalankan) |
+
+> Pilihan lain (tidak disyorkan jika Tuan mahu segalanya di `.env`): klik **"Kemas kini kredential melalui admin (pilihan)"** pada kad dan isi borang. Nilai yang disimpan melalui Admin (disulitkan `encrypted:array` dalam lajur `payment_gateways.config` menggunakan `APP_KEY`) akan **mengatasi** nilai `.env`.
 
 ### Langkah 6 — Uji sambungan
 Klik **Uji Sambungan** pada kad Bayarcash.
-- Backend memanggil `GET {base}/portals?portal_key=...` dengan token production.
+- Backend memanggil `GET {base}/portals?portal_key=...` dengan token production (dibaca dari `.env`).
 - Kejayaan: **"Sambungan berjaya! Portal: <nama> · N channel aktif."**
 - Jika gagal: rujuk bahagian [Penyelesaian masalah](#7-penyelesaian-masalah).
 
 ### Langkah 7 — Jadikan Bayarcash gateway aktif
-Klik **Jadikan Aktif**. Butang ini hanya aktif apabila kredential lengkap.
+Klik **Jadikan Aktif**. Butang ini aktif apabila kredential lengkap (dari `.env` atau admin).
 Selepas itu, halaman `/promo` dan `/pricing` akan memaparkan **"Pembayaran Bayarcash (FPX)"** (atau channel yang dipilih) dan butang beli akan menggunakan Bayarcash.
 
 ### Langkah 8 — (Tiada tetapan tambahan di console diperlukan)
@@ -155,7 +161,8 @@ Status promo/kuota boleh disemak melalui `GET /api/subscription/payment-info` (d
 | Uji Sambungan: "Personal Access Token tidak sah atau telah tamat tempoh." | PAT salah atau daripada environment lain (sandbox vs production). Cipta token semula di console yang betul. |
 | Uji Sambungan: "Portal Key tidak dijumpai dalam akaun Bayarcash ini." | Portal Key tidak sepadan dengan akaun token. Salin semula dari menu Portal. |
 | Uji Sambungan: "channel berikut belum diaktifkan pada portal: ..." | Channel belum diaktifkan. Buang tanda channel tersebut atau minta Bayarcash aktifkan. |
-| Butang "Jadikan Aktif" tidak boleh diklik | Kredential belum lengkap (PAT, Secret, Portal, sekurang-kurangnya 1 channel). Lengkapkan dan Simpan dahulu. |
+| Butang "Jadikan Aktif" tidak boleh diklik | Kredential belum lengkap. Tetapkan `BAYARCASH_API_TOKEN`, `BAYARCASH_API_SECRET`, `BAYARCASH_PORTAL_KEY` dalam `.env` pelayan lalu jalankan `php artisan config:cache` + restart container (atau isi borang admin). |
+| Kredential sudah ada dalam `.env` tetapi kad masih "Belum dikonfigurasi" | Production menggunakan config cache — jalankan `docker exec vocabulary-laravel-prod php artisan config:cache` kemudian `docker compose restart laravel-app` (`laravel-worker` juga jika mahu). Semak juga ejaan nama pemboleh ubah. |
 | Ralat semasa cipta pembayaran: "Gateway Bayarcash belum dikonfigurasi sepenuhnya." | Medan config masih kosong. Simpan semula kredential. |
 | Callback ditolak (`400 INVALID`) | Checksum tidak sepadan. Pastikan **API Secret Key** yang sama digunakan semasa membuat payment intent dan semasa mengesahkan callback. Jangan tukar secret di tengah aliran. |
 | Pembayaran berjaya di Bayarcash tetapi langganan tidak aktif | Semak log Laravel (`storage/logs/laravel.log`) untuk `Bayarcash`. Pastikan `APP_URL` betul (callback URL betul), dan `checksum` lulus. Pengguna juga boleh kembali ke `/subscription` — verify-return akan mengesahkan terus melalui API `GET /v3/transactions/{id}`. |

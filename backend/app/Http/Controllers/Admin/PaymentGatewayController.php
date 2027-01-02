@@ -101,8 +101,9 @@ class PaymentGatewayController extends Controller
         $gateway = PaymentGateway::where('code', $code)->firstOrFail();
 
         if (!$this->gateways->isConfigured($code)) {
+            $envVars = implode(', ', $this->gateways->envVarNames($code));
             return response()->json([
-                'message' => "Gateway {$gateway->name} belum dikonfigurasi. Sila lengkapkan kredential terlebih dahulu.",
+                'message' => "Gateway {$gateway->name} belum dikonfigurasi. Tetapkan kredential dalam .env pelayan ({$envVars}) atau isi di kad {$gateway->name}.",
             ], 422);
         }
 
@@ -137,11 +138,12 @@ class PaymentGatewayController extends Controller
             $configured = $this->gateways->isConfigured('toyyibpay');
             $cfg = $this->gateways->configFor('toyyibpay');
             $mode = !empty($cfg['sandbox']) ? 'Sandbox (dev.toyyibpay.com)' : 'Production (toyyibpay.com)';
+            $source = $this->sourceLabel('toyyibpay');
             return response()->json([
                 'ok' => $configured,
                 'message' => $configured
-                    ? "Kredential ToyyibPay lengkap · Mod: {$mode}. (Ujian API langsung tidak disokong oleh ToyyibPay.)"
-                    : 'Kredential ToyyibPay belum lengkap (Secret Key / Category Code).',
+                    ? "Kredential ToyyibPay lengkap ({$source}) · Mod: {$mode}. (Ujian API langsung tidak disokong oleh ToyyibPay.)"
+                    : 'Kredential ToyyibPay belum lengkap — tetapkan TOYYIBPAY_SECRET_KEY & TOYYIBPAY_CATEGORY_CODE dalam .env pelayan.',
             ]);
         }
 
@@ -154,9 +156,19 @@ class PaymentGatewayController extends Controller
         ]);
     }
 
+    private function sourceLabel(string $code): string
+    {
+        return match ($this->gateways->configSource($code)) {
+            'admin' => 'melalui Admin',
+            'env' => 'dari .env',
+            default => 'tiada',
+        };
+    }
+
     private function present(PaymentGateway $gateway, string $active): array
     {
         $cfg = $this->gateways->configFor($gateway->code);
+        $source = $this->gateways->configSource($gateway->code);
 
         return [
             'id' => $gateway->id,
@@ -165,6 +177,10 @@ class PaymentGatewayController extends Controller
             'description' => $gateway->description,
             'is_active' => $gateway->code === $active,
             'configured' => $this->gateways->isConfigured($gateway->code),
+            'config_source' => $source,
+            'source_label' => $this->sourceLabel($gateway->code),
+            'env_configured' => $this->gateways->isEnvConfigured($gateway->code),
+            'env_vars' => $this->gateways->envVarNames($gateway->code),
             'editable' => in_array($gateway->code, ['toyyibpay', 'bayarcash'], true),
             'sandbox' => (bool) ($cfg['sandbox'] ?? false),
             'payment_channels' => $gateway->code === 'bayarcash'
